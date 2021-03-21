@@ -24,6 +24,11 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 
 (2021-09-05)
 
+* ``AUTOCREATE_MAILMAN_USER`` setting is now removed and a Mailman user is
+  always created when a User object in created in Django. Also remove duplicate
+  implementation of ``get_mailman_user`` from ``MailmanUserManager`` so that we
+  can use a single implementation that uses caching for efficient lookups.
+
 Security
 --------
 * Check that a user owns the email address they are trying to unsubscribe. This
