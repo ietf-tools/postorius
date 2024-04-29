@@ -13,13 +13,14 @@
 # Markus Schaaf <markuschaaf@gmail.com>, 2021.
 # Thorgrimsson <shop.news@posteo.de>, 2021.
 # Ettore Atalan <atalanttore@googlemail.com>, 2022, 2023.
+# Gian Klug <gian.klug@ict-scouts.ch>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-03-19 17:57+0000\n"
-"PO-Revision-Date: 2023-01-18 19:47+0000\n"
-"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
+"PO-Revision-Date: 2024-04-29 11:43+0000\n"
+"Last-Translator: Gian Klug <gian.klug@ict-scouts.ch>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/de/>\n"
 "Language: de\n"
@@ -27,7 +28,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 5.5.2\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -659,21 +660,15 @@ msgid "Administrivia"
 msgstr "Verwaltung"
 
 #: forms/list_forms.py:481
-#, fuzzy
-#| msgid ""
-#| "Administrivia tests will check postings to see whether it's really meant "
-#| "as an administrative request (like subscribe, unsubscribe, etc), and will "
-#| "add it to the the administrative requests queue, notifying the "
-#| "administrator of the new request, in the process."
 msgid ""
 "Administrivia tests will check postings to see whether it's really meant as "
 "an administrative request (like subscribe, unsubscribe, etc), and will add "
 "it to the administrative requests queue, notifying the administrator of the "
 "new request, in the process."
 msgstr ""
-"Postings werden daraufhin geprüft, ob sie wirklich als Verwaltungs-Anfragen "
-"(Mitgliedschaft anfragen oder beenden etc.) gedacht sind und werden erst "
-"dann in die Queue für administrative Anfragen zugefügt, woraufhin ein "
+"Postings werden daraufhin geprüft, ob sie wirklich als Verwaltungs-Anfragen ("
+"Mitgliedschaft anfragen oder beenden etc.) gedacht sind und werden erst dann "
+"in die Queue für administrative Anfragen zugefügt, woraufhin ein "
 "Administrator darüber benachrichtigt wird."
 
 #: forms/list_forms.py:490
@@ -944,10 +939,8 @@ msgstr ""
 "Domain."
 
 #: forms/list_forms.py:728
-#, fuzzy
-#| msgid "Addresses"
 msgid "DMARC Addresses"
-msgstr "Adressen"
+msgstr "DMARC-Adressen"
 
 #: forms/list_forms.py:731
 msgid ""
