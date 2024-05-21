@@ -5,6 +5,7 @@
 {% load tz %}
 {% load pagination %}
 {% load static %}
+{% load humanize%}
 
 {% block head_title %}
 {% trans 'Held messages' %} | {{ list.fqdn_listname }} - {{ block.super }}
@@ -40,6 +41,7 @@
                   <th>{% trans 'Subject' %}</th>
                   <th>{% trans 'Sender' %}</th>
                   <th>{% trans 'Reason' %}</th>
+                  <th>{% trans 'Message Size' %}</th>
                   <th>{% trans 'Hold Date' %}</th>
                 </tr>
               </thead>
@@ -67,6 +69,7 @@
                     </td>
                     <td>{{ msg.sender }}</td>
                     <td>{{ msg.reason }}</td>
+                    <td>{{ msg.msg|length|filesizeformat }}</td>
                     <td>{{ msg.hold_date|datetime_parse|localtime|date:"DATETIME_FORMAT"}}</td>
                   </tr>
                 {% endfor %}
