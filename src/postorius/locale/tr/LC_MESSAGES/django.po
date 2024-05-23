@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-23 08:36-0700\n"
-"PO-Revision-Date: 2024-03-21 14:31+0000\n"
+"PO-Revision-Date: 2024-05-23 19:58+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/tr/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.5-dev\n"
+"X-Generator: Weblate 5.6-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2528,7 +2528,7 @@ msgstr "Neden"
 
 #: templates/postorius/lists/held_messages.html:44
 msgid "Size"
-msgstr ""
+msgstr "Boyut"
 
 #: templates/postorius/lists/held_messages.html:45
 msgid "Hold Date"
@@ -2672,10 +2672,8 @@ msgid "Settings"
 msgstr "Ayarlar"
 
 #: templates/postorius/lists/subscription_requests.html:22
-#, fuzzy
-#| msgid "Hold Date"
 msgid "Date"
-msgstr "Bekleme Tarihi"
+msgstr "Tarih"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"

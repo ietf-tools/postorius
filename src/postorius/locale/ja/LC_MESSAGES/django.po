@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-23 08:36-0700\n"
-"PO-Revision-Date: 2024-04-12 13:02+0000\n"
+"PO-Revision-Date: 2024-05-23 19:58+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.5-dev\n"
+"X-Generator: Weblate 5.6-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2466,7 +2466,7 @@ msgstr "理由"
 
 #: templates/postorius/lists/held_messages.html:44
 msgid "Size"
-msgstr ""
+msgstr "サイズ"
 
 #: templates/postorius/lists/held_messages.html:45
 msgid "Hold Date"
@@ -2610,10 +2610,8 @@ msgid "Settings"
 msgstr "設定"
 
 #: templates/postorius/lists/subscription_requests.html:22
-#, fuzzy
-#| msgid "Hold Date"
 msgid "Date"
-msgstr "保留した日"
+msgstr "日付"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
