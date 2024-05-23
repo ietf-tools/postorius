@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-19 17:57+0000\n"
+"POT-Creation-Date: 2024-05-23 08:36-0700\n"
 "PO-Revision-Date: 2024-04-29 11:43+0000\n"
 "Last-Translator: Gian Klug <gian.klug@ict-scouts.ch>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -412,10 +412,10 @@ msgstr ""
 "bestätigen, dann muss ein Moderator autorisieren."
 
 #: forms/list_forms.py:278 forms/list_forms.py:777
-#: templates/postorius/lists/held_messages.html:30
-#: templates/postorius/lists/held_messages.html:119
+#: templates/postorius/lists/held_messages.html:31
+#: templates/postorius/lists/held_messages.html:122
 #: templates/postorius/lists/pending_confirmations.html:37
-#: templates/postorius/lists/subscription_requests.html:37
+#: templates/postorius/lists/subscription_requests.html:43
 msgid "Discard"
 msgstr "Verwerfen"
 
@@ -666,9 +666,9 @@ msgid ""
 "it to the administrative requests queue, notifying the administrator of the "
 "new request, in the process."
 msgstr ""
-"Postings werden daraufhin geprüft, ob sie wirklich als Verwaltungs-Anfragen ("
-"Mitgliedschaft anfragen oder beenden etc.) gedacht sind und werden erst dann "
-"in die Queue für administrative Anfragen zugefügt, woraufhin ein "
+"Postings werden daraufhin geprüft, ob sie wirklich als Verwaltungs-Anfragen "
+"(Mitgliedschaft anfragen oder beenden etc.) gedacht sind und werden erst "
+"dann in die Queue für administrative Anfragen zugefügt, woraufhin ein "
 "Administrator darüber benachrichtigt wird."
 
 #: forms/list_forms.py:490
@@ -1011,9 +1011,9 @@ msgstr ""
 "    Vollständig: Zusätzlich zur Individuell-Personalisierung werden die "
 "Kopfzeilen           verändert. "
 
-#: forms/list_forms.py:778 templates/postorius/lists/held_messages.html:29
-#: templates/postorius/lists/held_messages.html:118
-#: templates/postorius/lists/subscription_requests.html:40
+#: forms/list_forms.py:778 templates/postorius/lists/held_messages.html:30
+#: templates/postorius/lists/held_messages.html:121
+#: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "Zurückweisen"
 
@@ -1189,11 +1189,11 @@ msgstr ""
 "Header Reply-To: nicht einzufügen oder zu überschreiben. Zum einen hängen "
 "einige Poster von ihren eigenen Reply-To: Einstellungen ab, um ihre gültige "
 "Absenderadresse zu übermitteln. Eine andere ist die Änderung von Reply-To: "
-"macht es viel schwieriger, private Antworten zu senden. Siehe <a href="
-"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
+"macht es viel schwieriger, private Antworten zu senden. Siehe <a "
+"href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
 "Munging als Schädlich Erachtet</a> für eine allgemeine Behandlung dieses "
-"Themas. Siehe <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-"\">`Reply-To' Munging als Nützlich Erachtet</a> für eine abweichende "
+"Themas. Siehe <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
+"html\">`Reply-To' Munging als Nützlich Erachtet</a> für eine abweichende "
 "Meinung. Einige Mailinglisten haben eingeschränkte Veröffentlichungsrechte, "
 "wobei eine parallele Liste für Diskussionen vorgesehen ist. Beispiele sind "
 "`Patches' oder `Checkin'-Listen, in denen Softwareänderungen von einem "
@@ -2578,59 +2578,63 @@ msgid "Changes pending, click on the button to save them."
 msgstr ""
 "Änderungen nicht gesichert, klicken Sie auf den Button, um diese zu sichern."
 
-#: templates/postorius/lists/held_messages.html:10
+#: templates/postorius/lists/held_messages.html:11
 #: templates/postorius/menu/list_nav.html:42
 msgid "Held messages"
 msgstr "Zurückgehaltene Nachrichten"
 
-#: templates/postorius/lists/held_messages.html:26
+#: templates/postorius/lists/held_messages.html:27
 msgid "Perform action on selected messages"
 msgstr "Aktion auf ausgewählten Nachrichten ausführen"
 
-#: templates/postorius/lists/held_messages.html:28
-#: templates/postorius/lists/held_messages.html:117
-#: templates/postorius/lists/subscription_requests.html:36
+#: templates/postorius/lists/held_messages.html:29
+#: templates/postorius/lists/held_messages.html:120
+#: templates/postorius/lists/subscription_requests.html:42
 msgid "Accept"
 msgstr "Akzeptieren"
 
-#: templates/postorius/lists/held_messages.html:33
+#: templates/postorius/lists/held_messages.html:34
 msgid "Click the message's subject for more options."
 msgstr ""
 
-#: templates/postorius/lists/held_messages.html:40
+#: templates/postorius/lists/held_messages.html:41
 msgid "Subject"
 msgstr "Betreff"
 
-#: templates/postorius/lists/held_messages.html:41
+#: templates/postorius/lists/held_messages.html:42
 msgid "Sender"
 msgstr "Absender"
 
-#: templates/postorius/lists/held_messages.html:42
+#: templates/postorius/lists/held_messages.html:43
 msgid "Reason"
 msgstr "Grund"
 
-#: templates/postorius/lists/held_messages.html:43
+#: templates/postorius/lists/held_messages.html:44
+msgid "Size"
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:45
 msgid "Hold Date"
 msgstr "Haltezeitpunkt"
 
-#: templates/postorius/lists/held_messages.html:55
-#: templates/postorius/lists/held_messages.html:63
+#: templates/postorius/lists/held_messages.html:57
+#: templates/postorius/lists/held_messages.html:65
 msgid "No Subject"
 msgstr "Kein Betreff"
 
-#: templates/postorius/lists/held_messages.html:92
+#: templates/postorius/lists/held_messages.html:95
 msgid "Attachments"
 msgstr "Anhänge"
 
-#: templates/postorius/lists/held_messages.html:103
+#: templates/postorius/lists/held_messages.html:106
 msgid "Set member moderation"
 msgstr "Einstellen der Mitglieder-Moderation"
 
-#: templates/postorius/lists/held_messages.html:109
+#: templates/postorius/lists/held_messages.html:112
 msgid "Rejection reason:"
 msgstr "Grund der Zurückweisung:"
 
-#: templates/postorius/lists/held_messages.html:112
+#: templates/postorius/lists/held_messages.html:115
 msgid ""
 "Reason sent to the sender for message rejection. For other actions, this is "
 "ignored."
@@ -2638,15 +2642,15 @@ msgstr ""
 "Grund für die Ablehnung der Nachricht an den Absender. Bei anderen Aktionen "
 "wird dies ignoriert."
 
-#: templates/postorius/lists/held_messages.html:126
+#: templates/postorius/lists/held_messages.html:129
 msgid "Show Headers"
 msgstr "Header anzeigen"
 
-#: templates/postorius/lists/held_messages.html:134
+#: templates/postorius/lists/held_messages.html:137
 msgid "There are currently no held messages."
 msgstr "Derzeit gibt es keine zurückgehaltenen Nachrichten."
 
-#: templates/postorius/lists/held_messages.html:141
+#: templates/postorius/lists/held_messages.html:144
 msgid "Message could not be retrieved"
 msgstr "Nachricht konnte nicht abgerufen werden"
 
@@ -2728,22 +2732,22 @@ msgid "Create a new list"
 msgstr "Eine neue Liste erzeugen"
 
 #: templates/postorius/lists/pending_confirmations.html:19
-#: templates/postorius/lists/subscription_requests.html:19
+#: templates/postorius/lists/subscription_requests.html:21
 msgid "E-Mail Address"
 msgstr "E-Mail-Adresse"
 
 #: templates/postorius/lists/pending_confirmations.html:20
-#: templates/postorius/lists/subscription_requests.html:20
+#: templates/postorius/lists/subscription_requests.html:23
 msgid "Actions"
 msgstr "Aktionen"
 
 #: templates/postorius/lists/pending_confirmations.html:38
-#: templates/postorius/lists/subscription_requests.html:38
+#: templates/postorius/lists/subscription_requests.html:44
 msgid "Ban"
 msgstr "Sperren"
 
 #: templates/postorius/lists/pending_confirmations.html:48
-#: templates/postorius/lists/subscription_requests.html:51
+#: templates/postorius/lists/subscription_requests.html:57
 msgid "There are currently no subscription requests for this list."
 msgstr "Es gibt derzeit keine Mitgliedschaftsanfragen für diese Liste."
 
@@ -2752,7 +2756,13 @@ msgstr "Es gibt derzeit keine Mitgliedschaftsanfragen für diese Liste."
 msgid "Settings"
 msgstr "Einstellungen"
 
-#: templates/postorius/lists/subscription_requests.html:39
+#: templates/postorius/lists/subscription_requests.html:22
+#, fuzzy
+#| msgid "Hold Date"
+msgid "Date"
+msgstr "Haltezeitpunkt"
+
+#: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
 msgstr "Grund der Zurückweisung"
 
@@ -2775,13 +2785,13 @@ msgstr "Sie müssen sich einloggen, um das Archiv dieser Liste zu sehen."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archiv</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archiv</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2823,16 +2833,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Um Mitglied zu werden, senden Sie bitte eine E-Mail mit "
 "'subscribe' im Betreff an\n"
-"                  <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                  <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                  oder benutzen Sie das Formular unterhalb:\n"
 "            "
 
@@ -3704,13 +3714,14 @@ msgstr "Benutzerkonto erfolgreich geändert."
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a href="
-#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a "
+#~ "href=\"%(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"
-#~ "                Sie können Ihr Abonnement auf <a href="
-#~ "\"%(user_list_options_url)s\">Ihre Listenoptionen Seite</a> verwalten.\n"
+#~ "                Sie können Ihr Abonnement auf <a "
+#~ "href=\"%(user_list_options_url)s\">Ihre Listenoptionen Seite</a> "
+#~ "verwalten.\n"
 #~ "              "
 
 #~ msgid ""
