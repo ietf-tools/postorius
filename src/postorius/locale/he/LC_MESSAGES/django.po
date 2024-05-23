@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-23 08:36-0700\n"
-"PO-Revision-Date: 2024-03-19 18:23+0000\n"
+"PO-Revision-Date: 2024-05-23 19:58+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/he/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 5.5-dev\n"
+"X-Generator: Weblate 5.6-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2569,10 +2569,8 @@ msgid "Settings"
 msgstr "הגדרות"
 
 #: templates/postorius/lists/subscription_requests.html:22
-#, fuzzy
-#| msgid "Hold Date"
 msgid "Date"
-msgstr "מועד החזקה"
+msgstr "תאריך"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
