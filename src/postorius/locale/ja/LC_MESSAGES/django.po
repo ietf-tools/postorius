@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Shohei Kusakata <shohei@kusakata.com>, 2020, 2021, 2022.
 # Shuuji TAKAHASHI (shuuji3) <shuuji3@gmail.com>, 2020.
-# Matsubara <matsubara.cc@mie-u.ac.jp>, 2023.
+# Matsubara <matsubara.cc@mie-u.ac.jp>, 2023, 2024.
 # 総情バイト <cc-staff1.cc@mie-u.ac.jp>, 2023.
 # SATOH Fumiyasu <fumiyas@osstech.co.jp>, 2024.
 msgid ""
@@ -11,8 +11,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-23 08:36-0700\n"
-"PO-Revision-Date: 2024-05-23 19:58+0000\n"
-"Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
+"PO-Revision-Date: 2024-05-24 08:18+0000\n"
+"Last-Translator: Matsubara <matsubara.cc@mie-u.ac.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
 "Language: ja\n"
@@ -873,7 +873,8 @@ msgid ""
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
 "True."
 msgstr ""
-"From: ドメインの DMARC ポリシーが reject か quarantine の場合、または「DMARC "
+"From: のドメインの DMARC ポリシーが reject または quarantine "
+"だった場合、または「DMARC "
 "対策を無条件に実施」が「はい」に設定されている場合の動作。"
 
 #: forms/list_forms.py:720
@@ -1468,7 +1469,7 @@ msgstr "メーリングリストに転送"
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
-msgstr ""
+msgstr "リンク先のニュースグループへの投稿をリストに転送するかどうかを指定します"
 
 #: forms/list_forms.py:1191
 msgid "Gateway to news"
@@ -1478,7 +1479,7 @@ msgstr "ニュースグループへの転送"
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
-msgstr ""
+msgstr "リンク先のリストへの投稿をニュースグループに転送するかどうかを指定します。"
 
 #: forms/list_forms.py:1198
 msgid "Linked Newsgroup"
@@ -1504,7 +1505,8 @@ msgstr "NNTPに件名プレフィックスを適用 "
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
-msgstr ""
+msgstr "Usenetに転送される投稿にリストの「件名のプレフィックス」を含めるかどうかを指"
+"定します。"
 
 #: forms/list_forms.py:1233
 msgid "Emails to mass subscribe"
@@ -2963,12 +2965,10 @@ msgid "User has no subscriptions."
 msgstr "まだ、どのメーリングリストにも参加していません。"
 
 #: templates/postorius/user/manage.html:88
-#, fuzzy
 msgid "Ownerships"
 msgstr "オーナー"
 
 #: templates/postorius/user/manage.html:111
-#, fuzzy
 msgid "User has no ownerships."
 msgstr "まだ、どのメーリングリストにも参加していません。"
 
