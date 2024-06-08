@@ -1176,6 +1176,19 @@ class ListIdentityForm(ListSettingsForm):
             'Who is allowed to see members list for this MailingList?'
         ),
     )
+
+    def clean_subject_prefix(self):
+        """
+        Strip the leading whitespaces from the subject_prefix form field.
+        """
+        return self.cleaned_data.get('subject_prefix', '').lstrip()
+
+
+class NewsgroupGatewayForm(ListSettingsForm):
+    """
+    Settings for Mail-News gateway.
+    """
+
     gateway_to_mail = forms.BooleanField(
         widget=forms.RadioSelect(choices=((True, _('Yes')), (False, _('No')))),
         required=False,
@@ -1218,12 +1231,6 @@ class ListIdentityForm(ListSettingsForm):
             ' should be included in posts gated to usenet.'
         ),
     )
-
-    def clean_subject_prefix(self):
-        """
-        Strip the leading whitespaces from the subject_prefix form field.
-        """
-        return self.cleaned_data.get('subject_prefix', '').lstrip()
 
 
 class ListMassSubscription(forms.Form):
