@@ -10,10 +10,10 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2024-05-23 19:58+0000\n"
+"PO-Revision-Date: 2024-06-08 17:23+0000\n"
 "Last-Translator: Wellington Terumi Uemura <wellingtonuemura@gmail.com>\n"
-"Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/gnu-"
-"mailman/postorius/pt_BR/>\n"
+"Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
+"gnu-mailman/postorius/pt_BR/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -3477,10 +3477,8 @@ msgid "Bounce Processing"
 msgstr "Processamento de Retornos"
 
 #: views/list.py:1329
-#, fuzzy
-#| msgid "Newsgroup moderation"
 msgid "Newsgroup Gateway"
-msgstr "Moderação do grupo de notícias"
+msgstr "Gateway do grupo de notícias"
 
 #: views/list.py:1397
 msgid "The settings have been updated."
