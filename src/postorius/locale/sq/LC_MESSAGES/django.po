@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2024-05-24 08:18+0000\n"
+"PO-Revision-Date: 2024-06-08 17:23+0000\n"
 "Last-Translator: Besnik Bleta <besnik@programeshqip.org>\n"
 "Language-Team: Albanian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/sq/>\n"
@@ -3457,10 +3457,8 @@ msgid "Bounce Processing"
 msgstr "Përpunim Kthimesh"
 
 #: views/list.py:1329
-#, fuzzy
-#| msgid "Newsgroup moderation"
 msgid "Newsgroup Gateway"
-msgstr "Moderim grupi lajmesh"
+msgstr "Kanal Grupi Lajmesh"
 
 #: views/list.py:1397
 msgid "The settings have been updated."
