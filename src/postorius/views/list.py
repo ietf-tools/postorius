@@ -77,6 +77,7 @@ from postorius.forms import (
     MemberPolicyForm,
     MessageAcceptanceForm,
     MultipleChoiceForm,
+    NewsgroupGatewayForm,
     UserPreferences,
 )
 from postorius.forms.fields import (
@@ -1325,6 +1326,7 @@ SETTINGS_SECTION_NAMES = (
     ('archiving', _('Archiving')),
     ('subscription_policy', _('Member Policy')),
     ('bounce_processing', _('Bounce Processing')),
+    ('newsgroup_gateway', _('Newsgroup Gateway')),
 )
 
 SETTINGS_FORMS = {
@@ -1337,6 +1339,7 @@ SETTINGS_FORMS = {
     'archiving': ArchiveSettingsForm,
     'subscription_policy': MemberPolicyForm,
     'bounce_processing': BounceProcessingForm,
+    'newsgroup_gateway': NewsgroupGatewayForm,
 }
 
 

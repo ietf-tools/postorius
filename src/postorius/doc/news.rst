@@ -18,6 +18,29 @@ You should have received a copy of the GNU Lesser General Public License
 along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 
 
+.. _NEWS-1.3.11
+
+1.3.11
+======
+
+(xxxx-xx-xx)
+
+Fixes
+-----
+
+* Replace ``gettext`` with ``gettext_lazy`` to translate the strings
+  in the current language context (Clsoes #550)
+
+Features
+--------
+
+* Show which Lists a user is an owner or moderator of in 'Manage User'
+  page. (Closes #580)
+* Add date when the subscription request was created in 'Pending subscription'
+  and 'Pending un-subscription' pages. (Fixes #575)
+* Show the message size in the Held Messages view.  (Closes #593)
+* Mail-news gateway settings are now on a separate page.  (Closes #596)
+
 .. _NEWS-1.3.10:
 
 1.3.10
@@ -30,17 +53,6 @@ Fixes
 
 * Fix min dependency requirement of django-mailman3 to 1.3.10. This
   was missed in the previous 1.3.9 release.
-* Replace ``gettext`` with ``gettext_lazy`` to translate the strings
-  in the current language context (Clsoes #550)
-
-Features
---------
-
-* Show which Lists a user is an owner or moderator of in 'Manage User'
-  page. (Closes #580)
-* Add date when the subscription request was created in 'Pending subscription'
-  and 'Pending un-subscription' pages. (Fixes #575)
-
 
 .. _NEWS-1.3.9:
 
