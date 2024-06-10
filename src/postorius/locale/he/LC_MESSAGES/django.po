@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2024-05-23 19:58+0000\n"
+"PO-Revision-Date: 2024-06-10 05:09+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/he/>\n"
@@ -2427,7 +2427,7 @@ msgstr "סיבה"
 
 #: templates/postorius/lists/held_messages.html:44
 msgid "Size"
-msgstr ""
+msgstr "גודל"
 
 #: templates/postorius/lists/held_messages.html:45
 msgid "Hold Date"
@@ -3326,10 +3326,8 @@ msgid "Bounce Processing"
 msgstr "עיבוד החזרות"
 
 #: views/list.py:1329
-#, fuzzy
-#| msgid "Newsgroup moderation"
 msgid "Newsgroup Gateway"
-msgstr "פיקוח על קבוצות דיון"
+msgstr "שער קבוצות דיון"
 
 #: views/list.py:1397
 msgid "The settings have been updated."
