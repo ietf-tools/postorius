@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2024-06-11 06:09+0000\n"
+"PO-Revision-Date: 2024-06-19 01:09+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -1026,16 +1026,16 @@ msgid ""
 "headers, but this is not recommended (and in fact, your ability to disable "
 "these headers may eventually go away)."
 msgstr ""
-"「はい」を推奨します。RFC 2369 は List-*:ヘッダー群を定義しており、リストメン"
-"バーに送られるすべてのメッセージに追加することを想定しています。これらは標準"
-"に準拠したメールソフトを使っているエンドユーザーを大いに助けるものです。通常"
-"は常に有効にしておくべきです。しかし、まだすべてのメールソフトが標準に準拠し"
-"ているわけではありませんし、非準拠のメールソフトを使っているメンバーが多数い"
-"る場合は、これらのヘッダーに悩まされるかもしれません。まず、これらのヘッダー"
-"がなぜ存在するのか、メールソフトでどのように非表示にするのかについて、メン"
+"「はい」を推奨します。RFC 2369 は List-*: ヘッダー群を定義しており、リストメ"
+"ンバーに送られるすべてのメッセージに追加することを想定しています。これらは標"
+"準に準拠したメールソフトを使っているエンドユーザーを大いに助けるものです。通"
+"常は常に有効にしておくべきです。しかし、まだすべてのメールソフトが標準に準拠"
+"しているわけではありませんし、非準拠のメールソフトを使っているメンバーが多数"
+"いる場合は、これらのヘッダーに悩まされるかもしれません。まず、これらのヘッダ"
+"ーがなぜ存在するのか、メールソフトでどのように非表示にするのかについて、メン"
 "バーを教育する努力をすべきです。最後の手段として、これらのヘッダーを無効にす"
-"ることもできますが、これは推奨されません (実際、これらのヘッダーを無効にする"
-"機能はいずれなくなるかもしれません)。"
+"ることもできますが、これは推奨されません "
+"(実際、これらのヘッダーを無効にする機能はいずれなくなるかもしれません)。"
 
 #: forms/list_forms.py:841
 msgid "Include the list post header"
@@ -2002,7 +2002,7 @@ msgstr "Mailman ロゴ"
 #: templates/postorius/base.html:34 templates/postorius/base.html:117
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
-msgstr "サインイン"
+msgstr "ログイン"
 
 #: templates/postorius/base.html:38 templates/postorius/base.html:121
 msgid "Sign Up"
@@ -2026,7 +2026,7 @@ msgstr "投稿情報"
 #: templates/postorius/base.html:68 templates/postorius/base.html:144
 #: templates/postorius/base.html:173
 msgid "Sign Out"
-msgstr "サインアウト"
+msgstr "ログアウト"
 
 #: templates/postorius/base.html:78
 msgid "Lists"
@@ -2633,7 +2633,7 @@ msgstr ""
 
 #: templates/postorius/lists/summary.html:29
 msgid "You have to sign in to visit the archives of this list."
-msgstr "このリストのアーカイブを見るにはサインインが必要です。"
+msgstr "このリストのアーカイブを見るにはログインが必要です。"
 
 #: templates/postorius/lists/summary.html:35
 #, python-format
@@ -2722,9 +2722,9 @@ msgid ""
 "        "
 msgstr ""
 "\n"
-"        リストに入会あるいは退会するにはまずサインインしてください。\n"
-"        サインインしたことがない場合、適切なメールアドレス使って\n"
-"        アカウントをセットアップする必要があります。\n"
+"        リストに入会あるいは退会するにはまずログインしてください。\n"
+"        ログインしたことがない場合、適切なメールアドレス使って\n"
+"        アカウントを登録する必要があります。\n"
 "        "
 
 #: templates/postorius/lists/summary.html:116
@@ -2984,7 +2984,7 @@ msgstr "ユーザー名"
 
 #: templates/postorius/user/manage.html:122
 msgid "Superuser"
-msgstr "スーパーユーザー"
+msgstr "サイト管理者"
 
 #: templates/postorius/user/manage.html:126
 msgid "Last login"
@@ -3419,7 +3419,7 @@ msgstr "全メンバーがリストから退会しました。"
 
 #: views/list.py:1578
 msgid "The header matches were successfully modified."
-msgstr "ヘッダーの条件が変更されました。"
+msgstr "ヘッダーの条件を変更しました。"
 
 #: views/list.py:1585
 msgid "New header"
@@ -3471,20 +3471,20 @@ msgstr "入会は存在しません"
 
 #: views/user.py:457
 msgid "Successfully updated addresses {}"
-msgstr "アドレス{}の更新に成功しました"
+msgstr "アドレス {} を更新しました"
 
 #: views/user.py:471
 msgid "Successfully updated memberships for {}"
-msgstr "メンバー{}の更新に成功しました"
+msgstr "{} のメンバーシップを更新しました"
 
 #: views/user.py:480
 msgid "Successfully updated user."
-msgstr "ユーザーの更新に成功しました。"
+msgstr "ユーザーを更新しました。"
 
 #: views/user.py:490
 msgid "Password updated successfully"
-msgstr "パスワードの更新に成功しました"
+msgstr "パスワード を更新しました"
 
 #: views/user.py:528
 msgid "Successfully deleted account"
-msgstr "アカウントが削除されました"
+msgstr "アカウントを削除しました"
