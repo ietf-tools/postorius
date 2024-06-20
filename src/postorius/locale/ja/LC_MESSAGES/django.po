@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2024-06-19 01:09+0000\n"
+"PO-Revision-Date: 2024-06-20 03:09+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.6-dev\n"
+"X-Generator: Weblate 5.6-rc\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -452,9 +452,8 @@ msgid ""
 "This is the bounce score above which a member's subscription  will be "
 "automatically disabled. When the subscription is  re-enabled, their bounce "
 "score will be reset to zero."
-msgstr ""
-"これは、メンバーへの配信が自動的に無効になるバウンススコアです。配信が再度有"
-"効になると、バウンススコアはゼロにリセットされます。"
+msgstr "メンバーへの配信が自動的に無効になるバウンススコアです。配信を再度有効にする"
+"と、バウンススコアはゼロにリセットされます。"
 
 #: forms/list_forms.py:305
 msgid "Bounce info stale after"
@@ -479,9 +478,8 @@ msgid ""
 "This option controls whether or not the list owner is notified when a "
 "member's bounce score is incremented, but to a value less than their bounce "
 "threshold. "
-msgstr ""
-"このオプションは、メンバーのバウンススコアが増加した (かつしきい値未満) 場合"
-"に、リストオーナーに通知するかどうかを制御します。 "
+msgstr "このオプションは、メンバーのバウンススコアが増加した場合 "
+"(かつ基準値未満のとき) に、リストオーナーに通知するかどうかを制御します。 "
 
 #: forms/list_forms.py:329
 msgid "Notify owner on disable"
@@ -737,11 +735,11 @@ msgid ""
 "to add the address as a nonmember and set the nonmember's Moderation to "
 "Default Processing."
 msgstr ""
-"これは、メーリングリストに入会せずにこのメーリングリストへの投稿を許可するア"
-"ドレスにマッチする正規表現のリストです。入力項目は「^」で始まる正規表現で、"
-"メッセージ中の差出人アドレスとマッチします。正規表現以外のアドレスをここに入"
-"力することもできますが、メールアドレスを非メンバーとして登録し、非メンバーの"
-"投稿処理を「デフォルト処理」に設定する方法を推奨します。"
+"メーリングリストに入会せずにこのメーリングリストへの投稿を許可するアドレスに"
+"マッチする正規表現のリストです。入力項目は「^」で始まる正規表現で、メッセージ"
+"中の差出人アドレスとマッチします。正規表現以外のアドレスをここに入力すること"
+"もできますが、メールアドレスを非メンバーとして登録し、非メンバーの投稿処理を"
+"「デフォルト処理」に設定する方法を推奨します。"
 
 #: forms/list_forms.py:583
 msgid "Hold these non-members"
@@ -772,11 +770,11 @@ msgid ""
 "message. While non-regexp addresses can be entered here, it is preferred to "
 "add the address as a nonmember and set the nonmember's Moderation to Reject."
 msgstr ""
-"これは、非メンバーのアドレスにマッチする正規表現を1行に1つずつ並べたリスト"
-"で、 そのアドレスからの投稿は送信者に通知された上で拒否されます。入力項目は"
-"「^」で始まる正規表現で、メッセージ中の送信者アドレスと照合されます。正規表現"
-"以外のアドレスをここに入力することもできますが、そのアドレスを非メンバーとし"
-"て追加し、非メンバーの投稿処理を「拒否」に設定することをお勧めします。"
+"非メンバーのアドレスにマッチする正規表現を1行に1つずつ並べたリストです。その"
+"アドレスからの投稿は送信者に通知された上で拒否されます。入力項目は「^」で始ま"
+"る正規表現で、メッセージ中の送信者アドレスと照合されます。正規表現以外のアド"
+"レスをここに入力することもできますが、そのアドレスを非メンバーとして追加し、"
+"非メンバーの投稿処理を「拒否」に設定することをお勧めします。"
 
 #: forms/list_forms.py:612
 msgid "Discard these non-members"
@@ -3073,12 +3071,12 @@ msgstr "Mailman REST APIが利用できません。Mailman coreを起動して�
 
 #: views/domain.py:86
 msgid "New Domain registered"
-msgstr "新しいドメインが登録されました"
+msgstr "新しいドメインを登録しました"
 
 #: views/domain.py:127
 #, python-format
 msgid "Domain %s updated"
-msgstr "ドメイン %s が更新されました"
+msgstr "ドメイン %s を更新しました"
 
 #: views/domain.py:130 views/list.py:1032
 msgid "Please check the errors below"
@@ -3087,7 +3085,7 @@ msgstr "以下のエラーを確認してください"
 #: views/domain.py:154
 #, python-format
 msgid "The domain %s has been deleted."
-msgstr "ドメイン %s が削除されました。"
+msgstr "ドメイン %s を削除しました。"
 
 #: views/domain.py:160
 #, python-format
@@ -3108,7 +3106,7 @@ msgstr "オーナー {} をドメイン {} から削除しました"
 
 #: views/generic.py:116
 msgid "The email {} has been banned."
-msgstr "メールアドレス {} はブロックされました。"
+msgstr "メールアドレス {} をブロックしました。"
 
 #: views/generic.py:122 views/generic.py:137 views/list.py:1574
 #, python-format
@@ -3122,7 +3120,7 @@ msgstr "無効なデータ: %s"
 
 #: views/generic.py:132
 msgid "The email {} has been un-banned"
-msgstr "メールアドレス {} はブロック解除されました"
+msgstr "メールアドレス {} をブロック解除しました"
 
 #: views/list.py:151
 msgid "List {}s"
@@ -3142,12 +3140,12 @@ msgstr "リストには{}がありません"
 
 #: views/list.py:186
 msgid "The selected members have been unsubscribed"
-msgstr "選択されたメンバーは退会されました"
+msgstr "選択したメンバーを退会しました"
 
 #: views/list.py:207
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
-msgstr "{email} が役割 {role} で追加されました"
+msgstr "{email} を役割 {role} で追加しました"
 
 #: views/list.py:257
 msgid "Member does not exist"
@@ -3155,7 +3153,7 @@ msgstr "メンバーが存在しません"
 
 #: views/list.py:283
 msgid "The member's preferences have been updated."
-msgstr "メンバーのオプションが更新されました。"
+msgstr "メンバーのオプションを更新しました。"
 
 #: views/list.py:293
 msgid "No change to the member's moderation."
@@ -3163,7 +3161,7 @@ msgstr "メンバーの審査設定に変更はありません。"
 
 #: views/list.py:309
 msgid "The member's moderation settings have been updated."
-msgstr "メンバーの審査設定が更新されました。"
+msgstr "メンバーの審査設定を更新しました。"
 
 #: views/list.py:524
 msgid "You are not subscribed to {}."
@@ -3218,12 +3216,12 @@ msgstr "退会申請が送信され、モデレーターの審査待ちとなっ
 #: views/list.py:704
 #, python-format
 msgid "%s has been unsubscribed from this list."
-msgstr "%s はこのメーリングリストから退会されました。"
+msgstr "%s をこのメーリングリストから退会しました。"
 
 #: views/list.py:741
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
-msgstr "メールアドレス %(address)s が %(list)s に招待されました。"
+msgstr "メールアドレス %(address)s を %(list)s に招待しました。"
 
 #: views/list.py:746
 #, python-format
@@ -3250,19 +3248,19 @@ msgstr "フォームに正しくご記入ください。"
 #: views/list.py:826
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
-msgstr "メールアドレス {address} は {list} から退会されました。"
+msgstr "メールアドレス {address} を {list} から退会しました。"
 
 #: views/list.py:861
 msgid "The selected messages were accepted"
-msgstr "選択されたメッセージは受理されました"
+msgstr "選択したメッセージを受理しました"
 
 #: views/list.py:866
 msgid "The selected messages were rejected"
-msgstr "選択されたメッセージは拒否されました"
+msgstr "選択したメッセージを拒否しました"
 
 #: views/list.py:871
 msgid "The selected messages were discarded"
-msgstr "選択されたメッセージは破棄されました"
+msgstr "選択したメッセージを破棄しました"
 
 #: views/list.py:874
 msgid "Message could not be found"
@@ -3270,15 +3268,15 @@ msgstr "メッセージが見つかりません"
 
 #: views/list.py:905
 msgid "The message was accepted"
-msgstr "メッセージが承認されました"
+msgstr "メッセージを承認しました"
 
 #: views/list.py:908
 msgid "The message was rejected"
-msgstr "メッセージは拒否されました"
+msgstr "メッセージを拒否しました"
 
 #: views/list.py:911
 msgid "The message was discarded"
-msgstr "メッセージは破棄されました"
+msgstr "メッセージを破棄しました"
 
 #: views/list.py:914
 msgid "Held message was not found."
@@ -3286,7 +3284,7 @@ msgstr "保留されたメッセージは見つかりませんでした。"
 
 #: views/list.py:928
 msgid "Moderation action for {} set to {}"
-msgstr "{} の審査処理が {} に設定に設定されました"
+msgstr "{} の審査処理を {} に設定しました"
 
 #: views/list.py:936
 msgid "Failed to set moderation action for {}"
@@ -3318,24 +3316,24 @@ msgstr "審査中の退会申請"
 
 #: views/list.py:1279
 msgid "The request has been accepted."
-msgstr "申請が承認されました。"
+msgstr "申請を承認しました。"
 
 #: views/list.py:1280
 msgid "The request has been rejected."
-msgstr "申請は拒否されました。"
+msgstr "申請を拒否しました。"
 
 #: views/list.py:1281
 msgid "The request has been discarded."
-msgstr "申請は破棄されました。"
+msgstr "申請を破棄しました。"
 
 #: views/list.py:1282
 msgid "The request has been defered."
-msgstr "申請は保留されました。"
+msgstr "申請を保留しました。"
 
 #: views/list.py:1302
 #, python-format
 msgid "The request was already moderated: %s"
-msgstr "申請はすでに処理されました: %s"
+msgstr "申請はすでに処理済みです: %s"
 
 #: views/list.py:1306
 #, python-format
@@ -3384,7 +3382,7 @@ msgstr "ニュースグループゲートウェイ"
 
 #: views/list.py:1397
 msgid "The settings have been updated."
-msgstr "設定が更新されました。"
+msgstr "設定を更新しました。"
 
 #: views/list.py:1400
 msgid "An error occurred: "
@@ -3407,7 +3405,7 @@ msgstr "ユーザーを削除できませんでした: %(msg)s"
 #: views/list.py:1465
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
-msgstr "ユーザー %(address)s が %(role)s グループから削除されました。"
+msgstr "ユーザー %(address)s を %(role)s グループから削除しました。"
 
 #: views/list.py:1486
 msgid "No member is subscribed to the list currently."
@@ -3459,7 +3457,7 @@ msgstr "Mailman Core Python バージョン"
 
 #: views/user.py:103
 msgid "Your preferences have been updated."
-msgstr "設定が更新されました。"
+msgstr "設定を更新しました。"
 
 #: views/user.py:106
 msgid "Your preferences did not change."
@@ -3483,7 +3481,7 @@ msgstr "ユーザーを更新しました。"
 
 #: views/user.py:490
 msgid "Password updated successfully"
-msgstr "パスワード を更新しました"
+msgstr "パスワードを更新しました"
 
 #: views/user.py:528
 msgid "Successfully deleted account"
