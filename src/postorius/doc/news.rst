@@ -18,12 +18,12 @@ You should have received a copy of the GNU Lesser General Public License
 along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 
 
-.. _NEWS-1.3.11
+.. _NEWS-1.3.11:
 
 1.3.11
 ======
 
-(xxxx-xx-xx)
+(2024-06-22)
 
 Fixes
 -----
@@ -40,6 +40,11 @@ Features
   and 'Pending un-subscription' pages. (Fixes #575)
 * Show the message size in the Held Messages view.  (Closes #593)
 * Mail-news gateway settings are now on a separate page.  (Closes #596)
+
+Dependencies
+------------
+
+* Add support for Django 5.0 and remove support for <4.2.
 
 .. _NEWS-1.3.10:
 
