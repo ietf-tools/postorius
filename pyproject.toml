@@ -1,6 +1,3 @@
-[tool.pdm]
-package-dir = "src"
-
 [project]
 name = "postorius"
 dynamic = ["version"]
@@ -46,3 +43,17 @@ build-backend = "pdm.backend"
 source = "file"
 path = "src/postorius/__init__.py"
 
+
+[tool.pdm.build]
+includes = [
+  "example_project/",
+  "src/",
+]
+source-includes = [
+  "COPYING",
+  "*.rst",
+  "tox.ini",
+  "pytest.ini",
+  "requirements-docs.txt",
+  ".coveragerc"
+]

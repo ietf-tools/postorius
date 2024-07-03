@@ -18,12 +18,24 @@ You should have received a copy of the GNU Lesser General Public License
 along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 
 
+.. _NEWS-1.3.12:
+
+1.3.12
+======
+
+(2024-07-03)
+
+* Fix the build metadata in pyproject.toml to include the required
+  files for testing in the source distribution.
+
 .. _NEWS-1.3.11:
 
 1.3.11
 ======
 
 (2024-06-22)
+
+**This release has been yanked from PyPI due to bad build**.
 
 Fixes
 -----
