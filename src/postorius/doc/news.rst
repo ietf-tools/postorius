@@ -17,6 +17,15 @@ General Public License for more details.
 You should have received a copy of the GNU Lesser General Public License
 along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 
+.. _NEWS-1.3.13:
+
+1.3.13
+======
+
+(2024-07-04)
+
+* Fix the build metadata in pyproject.toml to remove `example_project`
+  from the wheels. (Fixes #599)
 
 .. _NEWS-1.3.12:
 
