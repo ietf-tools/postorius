@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2024-07-14 05:11+0000\n"
+"PO-Revision-Date: 2024-07-15 14:09+0000\n"
 "Last-Translator: phlostically <phlostically@mailinator.com>\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/eo/>\n"
@@ -76,7 +76,7 @@ msgstr ""
 
 #: forms/fields.py:36
 msgid "Regular"
-msgstr ""
+msgstr "Regula"
 
 #: forms/fields.py:37
 msgid "Plain Text Digests"
@@ -92,11 +92,11 @@ msgstr ""
 
 #: forms/fields.py:44 forms/list_forms.py:164
 msgid "Enabled"
-msgstr ""
+msgstr "Ŝaltita"
 
 #: forms/fields.py:45 forms/list_forms.py:165
 msgid "Disabled"
-msgstr ""
+msgstr "Malŝaltita"
 
 #: forms/fields.py:46
 msgid "Disabled by Owner"
@@ -181,23 +181,23 @@ msgstr ""
 
 #: forms/list_forms.py:43
 msgid "Daily"
-msgstr ""
+msgstr "Ĉiutage"
 
 #: forms/list_forms.py:44
 msgid "Weekly"
-msgstr ""
+msgstr "Ĉiusemajne"
 
 #: forms/list_forms.py:45
 msgid "Quarterly"
-msgstr ""
+msgstr "Ĉiukvaronjare"
 
 #: forms/list_forms.py:46
 msgid "Monthly"
-msgstr ""
+msgstr "ĉiumonate"
 
 #: forms/list_forms.py:47
 msgid "Yearly"
-msgstr ""
+msgstr "Ĉiujare"
 
 #: forms/list_forms.py:51
 msgid "Only mailinglist administrators"
@@ -209,19 +209,19 @@ msgstr ""
 
 #: forms/list_forms.py:53
 msgid "Anyone"
-msgstr ""
+msgstr "Ĉiuj"
 
 #: forms/list_forms.py:68 templates/postorius/user/subscriptions.html:22
 msgid "List Name"
-msgstr ""
+msgstr "Nomo de listo"
 
 #: forms/list_forms.py:71
 msgid "Please enter a name for your list."
-msgstr ""
+msgstr "Bonvolu tajpi nomon de via listo."
 
 #: forms/list_forms.py:72
 msgid "Please enter a valid list name."
-msgstr ""
+msgstr "Bonvolu tajpi validan nomon de listo."
 
 #: forms/list_forms.py:77
 msgid "Initial list owner address"
@@ -249,7 +249,7 @@ msgstr ""
 
 #: forms/list_forms.py:94 forms/list_forms.py:1139
 msgid "Short Description"
-msgstr ""
+msgstr "Mallonga priskribo"
 
 #: forms/list_forms.py:104
 msgid "Choose an existing Domain."
@@ -292,29 +292,29 @@ msgstr ""
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
 #: forms/system.py:38
 msgid "Please enter an email address."
-msgstr ""
+msgstr "Bonvolu tajpi retpoŝtan adreson."
 
 #: forms/list_forms.py:180 forms/list_forms.py:211 forms/member_forms.py:31
 #: forms/system.py:39
 msgid "Please enter a valid email address."
-msgstr ""
+msgstr "Bonvolu tajpi validan retpoŝtan adreson."
 
 #: forms/list_forms.py:185 forms/list_forms.py:216
 msgid "Your name (optional)"
-msgstr ""
+msgstr "Via nomo (nedeviga)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1427 views/list.py:546
 msgid "Primary Address ({})"
-msgstr ""
+msgstr "Ĉefa adreso ({})"
 
 #: forms/list_forms.py:233
 msgid "Open"
-msgstr ""
+msgstr "Malfermi"
 
 #: forms/list_forms.py:234 templates/postorius/domain/template_delete.html:27
 #: templates/postorius/lists/template_delete.html:24
 msgid "Confirm"
-msgstr ""
+msgstr "Konfirmi"
 
 #: forms/list_forms.py:235
 msgid "Moderate"
@@ -358,7 +358,7 @@ msgstr ""
 #: templates/postorius/lists/pending_confirmations.html:37
 #: templates/postorius/lists/subscription_requests.html:43
 msgid "Discard"
-msgstr ""
+msgstr "Forĵeti"
 
 #: forms/list_forms.py:279
 msgid "List Admins"
@@ -379,7 +379,7 @@ msgstr ""
 #: forms/list_forms.py:1202 forms/list_forms.py:1226 forms/list_forms.py:1298
 #: forms/user_forms.py:63
 msgid "Yes"
-msgstr ""
+msgstr "Jes"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
@@ -392,7 +392,7 @@ msgstr ""
 #: forms/list_forms.py:1202 forms/list_forms.py:1226 forms/list_forms.py:1299
 #: forms/user_forms.py:63
 msgid "No"
-msgstr ""
+msgstr "Ne"
 
 #: forms/list_forms.py:286
 msgid "Process Bounces"
@@ -839,7 +839,7 @@ msgstr ""
 #: templates/postorius/lists/held_messages.html:121
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
-msgstr ""
+msgstr "Malakcepti"
 
 #: forms/list_forms.py:779
 msgid "Forward"
@@ -1392,7 +1392,7 @@ msgstr ""
 
 #: forms/list_forms.py:1369 templates/postorius/domain/index.html:26
 msgid "Action"
-msgstr ""
+msgstr "Ago"
 
 #: forms/list_forms.py:1370
 msgid "Please enter a valid action."
@@ -1408,7 +1408,7 @@ msgstr ""
 
 #: forms/list_forms.py:1434
 msgid "Data"
-msgstr ""
+msgstr "Dateno"
 
 #: forms/member_forms.py:28
 msgid "Email Address"
@@ -1489,7 +1489,7 @@ msgstr ""
 
 #: forms/user_forms.py:268
 msgid "Verified"
-msgstr ""
+msgstr "Konfirmita"
 
 #: forms/user_forms.py:269
 msgid "Specifies whether or not this email address is verified"
@@ -1689,7 +1689,7 @@ msgstr ""
 
 #: templates/403.html:5
 msgid "Forbidden"
-msgstr ""
+msgstr "Malpermesita"
 
 #: templates/404.html:5
 msgid "Page not found"
@@ -1742,11 +1742,11 @@ msgstr "Afiŝa aktiveco"
 #: templates/postorius/base.html:68 templates/postorius/base.html:144
 #: templates/postorius/base.html:173
 msgid "Sign Out"
-msgstr ""
+msgstr "Adiaŭi"
 
 #: templates/postorius/base.html:78
 msgid "Lists"
-msgstr ""
+msgstr "Listoj"
 
 #: templates/postorius/base.html:84 templates/postorius/domain/index.html:5
 #: templates/postorius/domain/index.html:11
@@ -1764,7 +1764,7 @@ msgstr ""
 #: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:51
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
 msgid "Users"
-msgstr ""
+msgstr "Uzantoj"
 
 #: templates/postorius/base.html:109 templates/postorius/lists/summary.html:33
 msgid "Archives"
@@ -1821,7 +1821,7 @@ msgstr "Forviŝi"
 #: templates/postorius/lists/template_delete.html:25
 #: templates/postorius/user/confirm_delete.html:23
 msgid "Cancel"
-msgstr ""
+msgstr "Nuligi"
 
 #: templates/postorius/domain/edit.html:6
 #: templates/postorius/domain/edit.html:12
@@ -1834,7 +1834,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:46
 #: templates/postorius/user/manage.html:82
 msgid "Update"
-msgstr ""
+msgstr "Ĝisdatigi"
 
 #: templates/postorius/domain/index.html:14
 msgid "Add Domain"
@@ -1844,14 +1844,14 @@ msgstr ""
 #: templates/postorius/menu/list_nav.html:57
 #: templates/postorius/menu/list_nav.html:63
 msgid "Owners"
-msgstr ""
+msgstr "Posedantoj"
 
 #: templates/postorius/domain/index.html:38
 #: templates/postorius/domain/index.html:58
 #: templates/postorius/domain/template_index.html:34
 #: templates/postorius/lists/template_list.html:32
 msgid "Edit"
-msgstr ""
+msgstr "Modifi"
 
 #: templates/postorius/domain/index.html:50
 msgid "remove"
@@ -1872,7 +1872,7 @@ msgstr "Aldoni"
 #: templates/postorius/lists/template_update.html:7
 #: templates/postorius/menu/list_nav.html:71 templatetags/nav_helpers.py:39
 msgid "Templates"
-msgstr ""
+msgstr "Ŝablonoj"
 
 #: templates/postorius/domain/index.html:67
 msgid "No domains yet."
@@ -1911,7 +1911,7 @@ msgstr ""
 #: templates/postorius/user/address_preferences.html:64
 #: templates/postorius/user/subscription_preferences.html:75
 msgid "Save"
-msgstr ""
+msgstr "Konservi"
 
 #: templates/postorius/domain/template_delete.html:11
 msgid "Delete Template"
@@ -1929,12 +1929,12 @@ msgstr ""
 #: templates/postorius/domain/template_index.html:16
 #: templates/postorius/lists/template_list.html:15
 msgid "New Template"
-msgstr ""
+msgstr "Nova ŝablono"
 
 #: templates/postorius/domain/template_index.html:25
 #: templates/postorius/lists/template_list.html:24
 msgid "Template Name"
-msgstr ""
+msgstr "Nomo de ŝablono"
 
 #: templates/postorius/domain/template_index.html:45
 #: templates/postorius/lists/template_list.html:41
@@ -1975,7 +1975,7 @@ msgstr ""
 
 #: templates/postorius/index.html:41
 msgid "Owner"
-msgstr ""
+msgstr "Posedanto"
 
 #: templates/postorius/index.html:46
 msgid "Moderator"
@@ -1991,7 +1991,7 @@ msgstr ""
 
 #: templates/postorius/index.html:59
 msgid "All"
-msgstr ""
+msgstr "Ĉiuj"
 
 #: templates/postorius/index.html:72
 msgid "Create New Domain"
@@ -2138,7 +2138,7 @@ msgstr ""
 #: templates/postorius/lists/held_messages.html:120
 #: templates/postorius/lists/subscription_requests.html:42
 msgid "Accept"
-msgstr ""
+msgstr "Akcepti"
 
 #: templates/postorius/lists/held_messages.html:34
 msgid "Click the message's subject for more options."
@@ -2150,11 +2150,11 @@ msgstr "Temo"
 
 #: templates/postorius/lists/held_messages.html:42
 msgid "Sender"
-msgstr ""
+msgstr "Sendinto"
 
 #: templates/postorius/lists/held_messages.html:43
 msgid "Reason"
-msgstr ""
+msgstr "Kialo"
 
 #: templates/postorius/lists/held_messages.html:44
 msgid "Size"
@@ -2171,7 +2171,7 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:95
 msgid "Attachments"
-msgstr ""
+msgstr "Alkroĉaĵoj"
 
 #: templates/postorius/lists/held_messages.html:106
 msgid "Set member moderation"
@@ -2247,7 +2247,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:61
 #: templates/postorius/user/manage.html:97
 msgid "Address"
-msgstr ""
+msgstr "Adreso"
 
 #: templates/postorius/lists/members.html:82
 #: templates/postorius/user/subscriptions.html:24
@@ -2268,11 +2268,11 @@ msgstr ""
 
 #: templates/postorius/lists/new.html:6 templates/postorius/lists/new.html:17
 msgid "Create list"
-msgstr ""
+msgstr "Krei liston"
 
 #: templates/postorius/lists/new.html:12
 msgid "Create a new list"
-msgstr ""
+msgstr "Krei novan liston"
 
 #: templates/postorius/lists/pending_confirmations.html:19
 #: templates/postorius/lists/subscription_requests.html:21
@@ -2282,12 +2282,12 @@ msgstr ""
 #: templates/postorius/lists/pending_confirmations.html:20
 #: templates/postorius/lists/subscription_requests.html:23
 msgid "Actions"
-msgstr ""
+msgstr "Agoj"
 
 #: templates/postorius/lists/pending_confirmations.html:38
 #: templates/postorius/lists/subscription_requests.html:44
 msgid "Ban"
-msgstr ""
+msgstr "Forbaro"
 
 #: templates/postorius/lists/pending_confirmations.html:48
 #: templates/postorius/lists/subscription_requests.html:57
@@ -2297,7 +2297,7 @@ msgstr ""
 #: templates/postorius/lists/settings.html:7
 #: templates/postorius/menu/list_nav.html:72
 msgid "Settings"
-msgstr ""
+msgstr "Agordoj"
 
 #: templates/postorius/lists/subscription_requests.html:22
 msgid "Date"
@@ -2310,7 +2310,7 @@ msgstr ""
 #: templates/postorius/lists/summary.html:10
 #: templates/postorius/menu/list_nav.html:10
 msgid "Info"
-msgstr ""
+msgstr "Informoj"
 
 #: templates/postorius/lists/summary.html:23
 msgid "To contact the list owners, use the following email address:"
@@ -2328,6 +2328,10 @@ msgid ""
 "href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
+"\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s\""
+">Arĥivoj</a>\n"
+"          "
 
 #: templates/postorius/lists/summary.html:47
 #: templates/postorius/lists/summary.html:104
@@ -2342,12 +2346,12 @@ msgstr ""
 #: templates/postorius/lists/summary.html:55
 #: templates/postorius/user/all.html:37
 msgid "Manage"
-msgstr ""
+msgstr "Administri"
 
 #: templates/postorius/lists/summary.html:56
 #: templates/postorius/lists/summary.html:77
 msgid "Unsubscribe"
-msgstr ""
+msgstr "Malaboni"
 
 #: templates/postorius/lists/summary.html:63
 #: templates/postorius/user/subscription_preferences.html:49
@@ -2455,12 +2459,12 @@ msgstr ""
 #: templates/postorius/menu/list_nav.html:60
 #: templates/postorius/menu/list_nav.html:67
 msgid "Members"
-msgstr ""
+msgstr "Anoj"
 
 #: templates/postorius/menu/list_nav.html:55
 #: templates/postorius/menu/list_nav.html:61
 msgid "Non-Members"
-msgstr ""
+msgstr "Neanoj"
 
 #: templates/postorius/menu/list_nav.html:56
 #: templates/postorius/menu/list_nav.html:62
@@ -2548,18 +2552,18 @@ msgstr "Serĉi"
 
 #: templates/postorius/user/all.html:35
 msgid "User"
-msgstr ""
+msgstr "Uzanto"
 
 #: templates/postorius/user/all.html:36
 msgid "Created"
-msgstr ""
+msgstr "Kreita"
 
 #: templates/postorius/user/confirm_delete.html:9
 #: templates/postorius/user/confirm_delete.html:13
 #: templates/postorius/user/confirm_delete.html:22
 #: templates/postorius/user/manage.html:141
 msgid "Delete Account"
-msgstr ""
+msgstr "Forviŝi konton"
 
 #: templates/postorius/user/confirm_delete.html:17
 msgid ""
@@ -2596,11 +2600,11 @@ msgstr ""
 
 #: templates/postorius/user/manage.html:18
 msgid "Addresses"
-msgstr ""
+msgstr "Adresoj"
 
 #: templates/postorius/user/manage.html:28
 msgid "Email"
-msgstr ""
+msgstr "Retpoŝto"
 
 #: templates/postorius/user/manage.html:60
 #: templates/postorius/user/manage.html:96
@@ -2611,7 +2615,7 @@ msgstr "Listo"
 #: templates/postorius/user/manage.html:98
 #: templates/postorius/user/subscriptions.html:25
 msgid "Role"
-msgstr ""
+msgstr "Rolo"
 
 #: templates/postorius/user/manage.html:85
 msgid "User has no subscriptions."
@@ -2631,11 +2635,11 @@ msgstr ""
 
 #: templates/postorius/user/manage.html:118
 msgid "Username"
-msgstr ""
+msgstr "Salutnomo"
 
 #: templates/postorius/user/manage.html:122
 msgid "Superuser"
-msgstr ""
+msgstr "Superuzanto"
 
 #: templates/postorius/user/manage.html:126
 msgid "Last login"
@@ -2656,7 +2660,7 @@ msgstr ""
 
 #: templates/postorius/user/subscription_preferences.html:32
 msgid "Subscription"
-msgstr ""
+msgstr "Abonado"
 
 #: templates/postorius/user/subscriptions.html:17
 msgid "You are subscribed to the following mailing lists:"
@@ -2700,7 +2704,7 @@ msgstr ""
 
 #: templatetags/nav_helpers.py:35
 msgid "Summary"
-msgstr ""
+msgstr "Resumo"
 
 #: templatetags/nav_helpers.py:37
 msgid "Confirm Removal of All Members"
@@ -2712,7 +2716,7 @@ msgstr ""
 
 #: templatetags/nav_helpers.py:41
 msgid "Subscription Settings"
-msgstr ""
+msgstr "Agordoj pri abonado"
 
 #: templatetags/nav_helpers.py:42
 msgid "Global Settings"
@@ -2764,12 +2768,12 @@ msgstr ""
 #: views/generic.py:122 views/generic.py:137 views/list.py:1574
 #, python-format
 msgid "An error occurred: %s"
-msgstr ""
+msgstr "Okazis eraro: %s"
 
 #: views/generic.py:125 views/generic.py:139
 #, python-format
 msgid "Invalid data: %s"
-msgstr ""
+msgstr "Nevalida dateno: %s"
 
 #: views/generic.py:132
 msgid "The email {} has been un-banned"
@@ -3009,7 +3013,7 @@ msgstr ""
 
 #: views/list.py:1324
 msgid "Digest"
-msgstr ""
+msgstr "Resumo"
 
 #: views/list.py:1325
 msgid "Message Acceptance"
@@ -3116,7 +3120,7 @@ msgstr ""
 
 #: views/user.py:229
 msgid "Subscription does not exist"
-msgstr ""
+msgstr "Abono ne ekzistas"
 
 #: views/user.py:457
 msgid "Successfully updated addresses {}"
@@ -3136,4 +3140,4 @@ msgstr ""
 
 #: views/user.py:528
 msgid "Successfully deleted account"
-msgstr ""
+msgstr "Sukcese forviŝis konton"
