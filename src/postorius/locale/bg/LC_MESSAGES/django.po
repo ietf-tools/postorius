@@ -2,14 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # dpa-weblate@aegee.org <dpa-weblate@aegee.org>, 2022.
-# Дилян Палаузов <dpa-weblate@aegee.org>, 2022, 2023.
+# Дилян Палаузов <dpa-weblate@aegee.org>, 2022, 2023, 2024.
 # Salif Mehmed <mail@salif.eu>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2023-12-10 20:06+0000\n"
+"PO-Revision-Date: 2024-08-09 18:09+0000\n"
 "Last-Translator: Дилян Палаузов <dpa-weblate@aegee.org>\n"
 "Language-Team: Bulgarian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/bg/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3-dev\n"
+"X-Generator: Weblate 5.7-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -149,7 +149,7 @@ msgid ""
 msgstr ""
 "Ако избереш Сборни писма ще получаваш съобщенията окомплектовани (обикновено "
 "по веднъж на ден или по-често за по-натоварени списъци), вместо всяко писмо "
-"отделно когато е изпратено. Твоята програма за четене на електронни писма "
+"отделно, когато е изпратено. Твоята програма за четене на електронни писма "
 "може да не поддържа форматирани сборни писма. По принцип форматираните "
 "сборни писма са препоръчителни, но ако не можеш да ги отвориш избери Сборни "
 "писма в чист текст. Summary Digest в момента са еквивалентни на Форматирани "
@@ -168,9 +168,9 @@ msgid ""
 "be automatically re-enabled."
 msgstr ""
 "Включи тази опция, ако искаш да получаваш съобщения от пощенския списък. "
-"Изключи я, ако искаш да останеш абониран, но да не получаваш съобщения "
-"(например ако си във ваканция). Ако изключиш доставката на писма, не "
-"забравяй да я включиш когато се върнеш, тя няма да се включи автоматично."
+"Изключи я, ако искаш да останеш абониран, но да не получаваш съобщения ("
+"например ако си във ваканция). Ако изключиш доставката на писма, не забравяй "
+"да я включиш, когато се върнеш, тя няма да се включи автоматично."
 
 #: forms/fields.py:188
 msgid "Moderation"
@@ -484,7 +484,7 @@ msgid ""
 "member's subscription is automatically disabled due to their bounce "
 "threshold being reached. "
 msgstr ""
-"Дали да се уведомява собственика на списъка, когато абонат бъде автоматично "
+"Дали да се уведомява собственикът на списъка, когато абонат бъде автоматично "
 "изключен, защото много писма до него са били върнати като недоставени. "
 
 #: forms/list_forms.py:340
@@ -637,10 +637,10 @@ msgstr ""
 "Задръж за модериране: Задържа съобщението за проверка от модератор.\n"
 "Върни: Автоматично отхвърля писмо като изпраща съобщение на подателя. "
 "Текстът на върнатото съобщение може да го настроиш сам.\n"
-"Изтрий: Изтрива съобщението без да уведомява подателя.\n"
-"Приеми: Приема и разпространява всички съобщения, без допълнителни "
-"проверки.\n"
-"Обичайна обработка: извърши допълнителни проверки и приеми съобщението."
+"Изтрий: Изтрива съобщението, без да уведомява подателя.\n"
+"Приеми: Приема и разпространява всички съобщения, без допълнителни проверки."
+"\n"
+"Обичайна обработка: Извърши допълнителни проверки и приеми съобщението."
 
 #: forms/list_forms.py:512
 msgid "Default action to take when a non-member posts to the list"
@@ -678,7 +678,7 @@ msgid ""
 "with large attachments. A size of 0 disables the check."
 msgstr ""
 "Най-големият размер на съобщенията в KB. Това може да се използва за "
-"предотвратяване на посма с големи прикачени файлове. Размер 0 изключва "
+"предотвратяване на писма с големи прикачени файлове. Размер 0 изключва "
 "проверката."
 
 #: forms/list_forms.py:548
@@ -691,7 +691,7 @@ msgid ""
 "will be held for moderation. This can be used to prevent mass mailings from "
 "being accepted. A value of 0 disables the check."
 msgstr ""
-"Ако писмо има поне толкова изрични получателя (To: и Cc:) писмото ще бъде "
+"Ако писмо има поне толкова изрични получателя (To: и Cc:), писмото ще бъде "
 "задържано за модериране. Това може да се използва да предотврати "
 "разпространяването на масов спам през пощенския списък. Стойност 0 изключва "
 "проверката."
@@ -938,7 +938,7 @@ msgstr ""
 "след прилагане на филтрите.\n"
 " Изтрий = тихомълком изтрий съобщението.\n"
 " Върни = изтрий съобщението и уведоми подателя за отказа.\n"
-" Препрати = Препрати съобщението до собствениците на пощенския списък.\n"
+" Препрати = препрати съобщението до собствениците на пощенския списък.\n"
 " Съхрани = запази съобщението в папката qfiles/bad.\n"
 
 #: forms/list_forms.py:803
@@ -975,7 +975,7 @@ msgid ""
 "these headers may eventually go away)."
 msgstr ""
 "Това е препоръчително. RFC 2369 определя няколко List-* полета, които "
-"обикновенно се добавят към всяко съобщение изпратено до абонатите. Програми "
+"обикновено се добавят към всяко съобщение изпратено до абонатите. Програми "
 "за четене на писма, които разбират List-* полетата, помагат на потребителите "
 "за някои действия. Тези полета е желателно да се добавят. Не всички програми "
 "за четене на електронни писма обаче разбират тези полета и ако имаш голям "
@@ -995,7 +995,7 @@ msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
 msgstr ""
-"Това може да бъде „Не“ за списъци за еднопосочна комуникация, където полето "
+"Това може да бъде „Не“ при списъци за еднопосочна комуникация, където полето "
 "List-Post няма смисъл да се включва, тъй като писма от читатели на списъка "
 "не се разпространяват."
 
@@ -1233,9 +1233,9 @@ msgid ""
 "request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
-"Брой дни между автоматични отговори, изпратени до пощенския списък или -"
-"request/-owner адреса от същия подател. Сложи нула (или отрицателна "
-"стойност) за да изпраща отговор на всяко отдело съобщение."
+"Брой дни между автоматични отговори, изпратени до пощенския списък или "
+"-request/-owner адреса от същия подател. Сложи нула (или отрицателна "
+"стойност) за да изпраща отговор на всяко отделно съобщение."
 
 #: forms/list_forms.py:1060
 msgid "Notify users of held messages"
@@ -1263,7 +1263,7 @@ msgid ""
 "some other mailing list manager to Mailman.\n"
 "The text of Welcome message can be set via the Templates tab."
 msgstr ""
-"Изпращай съобщения за добре дошъл на нови абонати? Изключи само ако смяташ "
+"Изпращай съобщения за добре дошъл на нови абонати? Изключи само, ако смяташ "
 "да добавяш абонати ръчно и не искаш те да разберат какво си направил. "
 "Стойност НЕ е най-удачна за прозрачно мигриране на пощенски списъци от друга "
 "система към Mailman.\n"
@@ -1282,8 +1282,8 @@ msgid ""
 "The text of Goodbye message can be set via the Templates tab."
 msgstr ""
 "Да изпращам ли съобщения за изпроводяк на току-що отписали се членове? "
-"Изключи ако смяташ да отписваш членове ръчно и не искаш те да разберат какво "
-"правиш.\n"
+"Изключи, ако смяташ да отписваш членове ръчно и не искаш те да разберат "
+"какво правиш.\n"
 "Текстът на съобщението за довиждане може да се настрои от раздела Шаблони."
 
 #: forms/list_forms.py:1096
@@ -1578,8 +1578,8 @@ msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
 msgstr ""
-"Може да блокираш един адрес или да използваш регулярен израз за да прихванеш "
-"сходни електронни адреси."
+"Може да блокираш един адрес или да използваш регулярен израз, за да "
+"прихванеш сходни електронни адреси."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
@@ -1763,7 +1763,7 @@ msgid ""
 "Sent to the list administrators to notify them when a new member has been "
 "subscribed."
 msgstr ""
-"Изпратено до администраторите на пощенския списък за да ги уведомиш при нови "
+"Изпратено до администраторите на пощенския списък, за да ги уведоми при нови "
 "абонаменти."
 
 #: template_list.py:52
@@ -1936,7 +1936,7 @@ msgstr ""
 #: templates/postorius/base.html:34 templates/postorius/base.html:117
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
-msgstr "Вход"
+msgstr "Вписване"
 
 #: templates/postorius/base.html:38 templates/postorius/base.html:121
 msgid "Sign Up"
@@ -1977,7 +1977,7 @@ msgstr ""
 
 #: templates/postorius/base.html:96
 msgid "System Information"
-msgstr ""
+msgstr "Информация за системата"
 
 #: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:51
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
@@ -2499,7 +2499,7 @@ msgstr "Режим на доставка"
 
 #: templates/postorius/lists/members.html:85
 msgid "Moderation Action"
-msgstr "Действие на модериратора"
+msgstr "Действие на модератора"
 
 #: templates/postorius/lists/members.html:90
 msgid "Bounce Score"
@@ -2623,10 +2623,10 @@ msgid ""
 "            "
 msgstr ""
 "\n"
-"                За да се запишеш може да изпратиш писмо с думата 'subscribe' "
-"като тема до\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                За да се запишеш, може да изпратиш писмо с думата "
+"'subscribe' като тема до\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\""
+">%(address)s</a>\n"
 "                или да използваш формуляра по-долу:\n"
 "            "
 
