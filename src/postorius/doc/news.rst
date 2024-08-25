@@ -22,7 +22,7 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 1.3.13
 ======
 
-(2024-07-04)
+(2024-08-25)
 
 * Fix the build metadata in pyproject.toml to remove `example_project`
   from the wheels. (Fixes #599)

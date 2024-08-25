@@ -45,9 +45,6 @@ path = "src/postorius/__init__.py"
 
 
 [tool.pdm.build]
-includes = [
-  "src/",
-]
 source-includes = [
   "example_project/",
   "COPYING",
