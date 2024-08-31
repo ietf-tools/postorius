@@ -2,13 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # marklin0913da248e4cdada422a <marklin0913@protonmail.com>, 2020.
+# Eric Liu <ericliu.roc@gmail.com>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2020-08-26 03:31+0000\n"
-"Last-Translator: marklin0913da248e4cdada422a <marklin0913@protonmail.com>\n"
+"PO-Revision-Date: 2024-08-30 18:09+0000\n"
+"Last-Translator: Eric Liu <ericliu.roc@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://hosted.weblate.org/projects/"
 "gnu-mailman/postorius/zh_Hant/>\n"
 "Language: zh_TW\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.2.1-dev\n"
+"X-Generator: Weblate 5.7.1-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -29,15 +30,15 @@ msgstr ""
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
 msgid "Mail Host"
-msgstr ""
+msgstr "郵件主機"
 
 #: forms/domain_forms.py:48 forms/domain_forms.py:69
 msgid "Please enter a domain name"
-msgstr ""
+msgstr "請輸入網域名稱"
 
 #: forms/domain_forms.py:49 forms/domain_forms.py:70
 msgid "Please enter a valid domain name."
-msgstr ""
+msgstr "請輸入有效網域名稱。"
 
 #: forms/domain_forms.py:53
 msgid ""
@@ -64,19 +65,19 @@ msgstr ""
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Web Host"
-msgstr ""
+msgstr "虛擬主機"
 
 #: forms/domain_forms.py:83
 msgid "Please enter a valid domain name"
-msgstr ""
+msgstr "請輸入有效網域名稱"
 
 #: forms/domain_forms.py:111
 msgid "Owner's Email"
-msgstr ""
+msgstr "擁有者電子郵件"
 
 #: forms/fields.py:36
 msgid "Regular"
-msgstr ""
+msgstr "一般"
 
 #: forms/fields.py:37
 msgid "Plain Text Digests"
@@ -99,10 +100,8 @@ msgid "Disabled"
 msgstr "關閉"
 
 #: forms/fields.py:46
-#, fuzzy
-#| msgid "Disabled"
 msgid "Disabled by Owner"
-msgstr "關閉"
+msgstr "由擁有者關閉"
 
 #: forms/fields.py:47
 msgid "Disabled by Bounces"
@@ -114,27 +113,27 @@ msgstr ""
 
 #: forms/fields.py:52
 msgid "Reject (with notification)"
-msgstr ""
+msgstr "拒絕並通知"
 
 #: forms/fields.py:53
 msgid "Discard (no notification)"
-msgstr ""
+msgstr "拋棄（無通知）"
 
 #: forms/fields.py:54
 msgid "Accept immediately (bypass other rules)"
-msgstr ""
+msgstr "立即接受（忽略其他規則）"
 
 #: forms/fields.py:55
 msgid "Default processing"
-msgstr ""
+msgstr "預設處理"
 
 #: forms/fields.py:138
 msgid "Make at least one selection"
-msgstr ""
+msgstr "至少選擇一項"
 
 #: forms/fields.py:149 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
-msgstr ""
+msgstr "寄送模式"
 
 #: forms/fields.py:151
 msgid ""
@@ -147,7 +146,7 @@ msgstr ""
 
 #: forms/fields.py:173 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
-msgstr ""
+msgstr "寄送狀態"
 
 #: forms/fields.py:175
 msgid ""
@@ -165,7 +164,7 @@ msgstr ""
 #: forms/fields.py:190 forms/list_forms.py:1300
 #: templatetags/membership_helpers.py:84
 msgid "List default"
-msgstr ""
+msgstr "清單預設選項"
 
 #: forms/fields.py:192
 msgid ""
@@ -191,11 +190,11 @@ msgstr "每周"
 
 #: forms/list_forms.py:45
 msgid "Quarterly"
-msgstr "每四個月"
+msgstr "每季"
 
 #: forms/list_forms.py:46
 msgid "Monthly"
-msgstr ""
+msgstr "每月"
 
 #: forms/list_forms.py:47
 msgid "Yearly"
@@ -203,11 +202,11 @@ msgstr "每年"
 
 #: forms/list_forms.py:51
 msgid "Only mailinglist administrators"
-msgstr ""
+msgstr "僅限郵寄清單管理員"
 
 #: forms/list_forms.py:52
 msgid "Mailinglist administrators and members"
-msgstr ""
+msgstr "郵寄清單管理員及成員"
 
 #: forms/list_forms.py:53
 msgid "Anyone"
@@ -215,15 +214,15 @@ msgstr "任何人"
 
 #: forms/list_forms.py:68 templates/postorius/user/subscriptions.html:22
 msgid "List Name"
-msgstr ""
+msgstr "清單名稱"
 
 #: forms/list_forms.py:71
 msgid "Please enter a name for your list."
-msgstr ""
+msgstr "請輸入清單名稱。"
 
 #: forms/list_forms.py:72
 msgid "Please enter a valid list name."
-msgstr ""
+msgstr "請輸入有效清單名稱。"
 
 #: forms/list_forms.py:77
 msgid "Initial list owner address"
@@ -231,11 +230,11 @@ msgstr ""
 
 #: forms/list_forms.py:79
 msgid "Please enter the list owner's email address."
-msgstr ""
+msgstr "請輸入清單擁有者的電子郵件地址。"
 
 #: forms/list_forms.py:85
 msgid "Advertise this list?"
-msgstr ""
+msgstr "推廣此清單？"
 
 #: forms/list_forms.py:86
 msgid "Please choose a list type."
@@ -243,25 +242,23 @@ msgstr "請選擇目錄類型。"
 
 #: forms/list_forms.py:89
 msgid "Advertise this list in list index"
-msgstr ""
+msgstr "在清單索引中推廣此清單"
 
 #: forms/list_forms.py:90
 msgid "Hide this list in list index"
-msgstr ""
+msgstr "在清單索引中隱藏此清單"
 
 #: forms/list_forms.py:94 forms/list_forms.py:1139
-#, fuzzy
-#| msgid "Description"
 msgid "Short Description"
-msgstr "描述"
+msgstr "簡短描述"
 
 #: forms/list_forms.py:104
 msgid "Choose an existing Domain."
-msgstr ""
+msgstr "選擇既有網域。"
 
 #: forms/list_forms.py:105
 msgid "Choose a valid Mail Host"
-msgstr ""
+msgstr "選擇有效郵件主機"
 
 #: forms/list_forms.py:110
 msgid "List Style"
@@ -277,7 +274,7 @@ msgstr "選擇有效的目錄類型。"
 
 #: forms/list_forms.py:120
 msgid "Site admin has not created any domains"
-msgstr ""
+msgstr "站點管理員未建立任何網域"
 
 #: forms/list_forms.py:134
 msgid "Please enter a valid listname"
@@ -285,7 +282,7 @@ msgstr "請輸入有效的目錄名"
 
 #: forms/list_forms.py:169 forms/list_forms.py:207
 msgid "Your email address"
-msgstr ""
+msgstr "您的電子郵件地址"
 
 #: forms/list_forms.py:175
 msgid ""
@@ -296,12 +293,12 @@ msgstr ""
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
 #: forms/system.py:38
 msgid "Please enter an email address."
-msgstr ""
+msgstr "請輸入電子郵件地址。"
 
 #: forms/list_forms.py:180 forms/list_forms.py:211 forms/member_forms.py:31
 #: forms/system.py:39
 msgid "Please enter a valid email address."
-msgstr ""
+msgstr "請輸入有效電子郵件地址。"
 
 #: forms/list_forms.py:185 forms/list_forms.py:216
 msgid "Your name (optional)"
@@ -330,7 +327,7 @@ msgstr ""
 
 #: forms/list_forms.py:246
 msgid "Subscription Policy"
-msgstr ""
+msgstr "訂閱政策"
 
 #: forms/list_forms.py:249
 msgid ""
@@ -344,7 +341,7 @@ msgstr ""
 
 #: forms/list_forms.py:260
 msgid "Un-Subscription Policy"
-msgstr ""
+msgstr "取消訂閱政策"
 
 #: forms/list_forms.py:263
 msgid ""
@@ -366,11 +363,11 @@ msgstr "拋棄"
 
 #: forms/list_forms.py:279
 msgid "List Admins"
-msgstr ""
+msgstr "清單管理員"
 
 #: forms/list_forms.py:280
 msgid "Site Admin"
-msgstr ""
+msgstr "站點管理員"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
@@ -444,7 +441,7 @@ msgstr ""
 
 #: forms/list_forms.py:329
 msgid "Notify owner on disable"
-msgstr ""
+msgstr "停用時通知持有者"
 
 #: forms/list_forms.py:331
 msgid ""
@@ -497,19 +494,19 @@ msgstr ""
 
 #: forms/list_forms.py:387
 msgid "Public archives"
-msgstr ""
+msgstr "公開存檔"
 
 #: forms/list_forms.py:388
 msgid "Private archives"
-msgstr ""
+msgstr "私人存檔"
 
 #: forms/list_forms.py:389
 msgid "Do not archive this list"
-msgstr ""
+msgstr "請勿存檔此清單"
 
 #: forms/list_forms.py:393
 msgid "Plain text"
-msgstr ""
+msgstr "純文字"
 
 #: forms/list_forms.py:394
 msgid "Markdown text"
@@ -517,15 +514,15 @@ msgstr ""
 
 #: forms/list_forms.py:400
 msgid "Archive policy"
-msgstr ""
+msgstr "存檔政策"
 
 #: forms/list_forms.py:401
 msgid "Policy for archiving messages for this list"
-msgstr ""
+msgstr "存檔此清單訊息的方針"
 
 #: forms/list_forms.py:406
 msgid "Active archivers"
-msgstr ""
+msgstr "活躍存檔者"
 
 #: forms/list_forms.py:414
 msgid "Archive Rendering mode"
@@ -581,7 +578,7 @@ msgstr ""
 
 #: forms/list_forms.py:492
 msgid "Please choose a default member action."
-msgstr ""
+msgstr "請選擇成員預設操作。"
 
 #: forms/list_forms.py:497
 msgid ""
@@ -601,7 +598,7 @@ msgstr ""
 
 #: forms/list_forms.py:514
 msgid "Please choose a default non-member action."
-msgstr ""
+msgstr "請選擇非成員預設操作。"
 
 #: forms/list_forms.py:519
 msgid ""
@@ -705,7 +702,7 @@ msgstr ""
 
 #: forms/list_forms.py:660
 msgid "Enable Digests"
-msgstr ""
+msgstr "啟用摘要"
 
 #: forms/list_forms.py:661
 msgid "Should Mailman enable digests for this MailingList?"
@@ -713,7 +710,7 @@ msgstr ""
 
 #: forms/list_forms.py:667
 msgid "Send Digest Periodically"
-msgstr ""
+msgstr "定期寄送摘要"
 
 #: forms/list_forms.py:668
 msgid "Should Mailman send out digests periodically?"
@@ -721,7 +718,7 @@ msgstr ""
 
 #: forms/list_forms.py:674
 msgid "Digest Volume Frequency"
-msgstr ""
+msgstr "摘要寄送頻率"
 
 #: forms/list_forms.py:676
 msgid ""
@@ -731,7 +728,7 @@ msgstr ""
 
 #: forms/list_forms.py:681
 msgid "Digest size threshold"
-msgstr ""
+msgstr "摘要大小下限"
 
 #: forms/list_forms.py:683
 msgid "How big in Kb should a digest be before it gets sent out?"
@@ -821,7 +818,7 @@ msgstr ""
 #: templates/postorius/lists/summary.html:155
 #: templatetags/membership_helpers.py:78
 msgid "None"
-msgstr ""
+msgstr "無"
 
 #: forms/list_forms.py:761
 msgid "Individual"
@@ -855,7 +852,7 @@ msgstr ""
 
 #: forms/list_forms.py:780
 msgid "Preserve"
-msgstr ""
+msgstr "保留"
 
 #: forms/list_forms.py:784
 msgid ""
