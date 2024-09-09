@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2024-07-02 19:19+0000\n"
+"PO-Revision-Date: 2024-09-07 13:09+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.7-dev\n"
+"X-Generator: Weblate 5.8-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1449,7 +1449,7 @@ msgstr "件名プレフィックス"
 
 #: forms/list_forms.py:1165
 msgid "Preferred Language"
-msgstr "推奨言語"
+msgstr "優先言語"
 
 #: forms/list_forms.py:1171
 msgid "Members List Visibility"
@@ -1505,9 +1505,8 @@ msgstr "NNTPに件名プレフィックスを適用 "
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
-msgstr ""
-"Usenetに転送される投稿にリストの「件名のプレフィックス」を含めるかどうかを指"
-"定します。"
+msgstr "Usenet "
+"に転送する投稿にリストの「件名プレフィックス」を含めるかどうかを指定します。"
 
 #: forms/list_forms.py:1240
 msgid "Emails to mass subscribe"
@@ -1533,11 +1532,11 @@ msgstr ""
 
 #: forms/list_forms.py:1253
 msgid "Pre confirm"
-msgstr "事前確認"
+msgstr "事前確認済み"
 
 #: forms/list_forms.py:1257
 msgid "If checked, users will not have to confirm their subscription."
-msgstr "チェックを入れると、ユーザーは入会するかを確認する必要がなくなります。"
+msgstr "チェックした場合、ユーザーが入会するかを確認する必要がなくなります。"
 
 #: forms/list_forms.py:1263
 msgid "Pre approved"
@@ -1546,18 +1545,17 @@ msgstr "事前承認済み"
 #: forms/list_forms.py:1267
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
-msgstr "チェックした場合、モデレーターは申請を審査する必要はありません。"
+msgstr "チェックした場合、モデレーターが入会申請を承認手続する必要がなくなります。"
 
 #: forms/list_forms.py:1274
 msgid "Pre Verified"
-msgstr "検証済み"
+msgstr "事前検証済み"
 
 #: forms/list_forms.py:1278
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
-msgstr ""
-"チェックを入れると、ユーザーは自分のメールアドレスが有効かどうかを確認する必"
-"要がなくなります。"
+msgstr "チェックした場合、ユーザーが自分のメールアドレスが有効かどうかを確認する必要"
+"がなくなります。"
 
 #: forms/list_forms.py:1285
 msgid "Invitation"
@@ -1720,7 +1718,7 @@ msgstr ""
 
 #: forms/user_forms.py:112
 msgid "Preferred language"
-msgstr "使用言語"
+msgstr "優先言語"
 
 #: forms/user_forms.py:114
 msgid ""
