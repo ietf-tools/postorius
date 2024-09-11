@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2024-09-07 13:09+0000\n"
+"PO-Revision-Date: 2024-09-11 05:09+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -509,7 +509,7 @@ msgstr ""
 
 #: forms/list_forms.py:351
 msgid "Forward unrecognized bounces"
-msgstr "識別できないバウンスの転送"
+msgstr "識別できないバウンスを転送"
 
 #: forms/list_forms.py:353
 msgid ""
@@ -531,7 +531,7 @@ msgstr "無効にされた各通知の間の日数。"
 
 #: forms/list_forms.py:367
 msgid "Bounce disable warnings"
-msgstr "バウンスによる無効化の警告"
+msgstr "バウンスによる無効化を警告"
 
 #: forms/list_forms.py:370
 msgid ""
@@ -1217,7 +1217,7 @@ msgstr "投稿を許可するパートを拡張子で指定します。"
 
 #: forms/list_forms.py:965
 msgid "Collapse alternatives"
-msgstr "代替コンテンツ群の統合"
+msgstr "代替コンテンツ群を統合"
 
 #: forms/list_forms.py:967
 msgid ""
@@ -2176,7 +2176,7 @@ msgstr "ドメインを作成"
 
 #: templates/postorius/domain/owners.html:6
 msgid "Add domain owner "
-msgstr "ドメインオーナーの追加 "
+msgstr "ドメインオーナーを追加 "
 
 #: templates/postorius/domain/owners.html:12
 msgid "Add a new owner to"
@@ -2199,7 +2199,7 @@ msgstr "保存"
 
 #: templates/postorius/domain/template_delete.html:11
 msgid "Delete Template"
-msgstr "テンプレートの削除"
+msgstr "テンプレートを削除"
 
 #: templates/postorius/domain/template_delete.html:22
 #, python-format
@@ -2283,11 +2283,11 @@ msgstr "すべて"
 
 #: templates/postorius/index.html:72
 msgid "Create New Domain"
-msgstr "新しいドメインの作成"
+msgstr "新しいドメインを作成"
 
 #: templates/postorius/index.html:74
 msgid "Create New List"
-msgstr "新しいリストの作成"
+msgstr "新しいリストを作成"
 
 #: templates/postorius/index.html:86
 msgid "List name"
@@ -2345,7 +2345,7 @@ msgstr ""
 
 #: templates/postorius/lists/confirm_remove_role.html:5
 msgid "Confirm remove role"
-msgstr "役割の削除の確認"
+msgstr "役割の削除を確認"
 
 #: templates/postorius/lists/confirm_remove_role.html:15
 #, python-format
@@ -2363,7 +2363,7 @@ msgstr " %(role_translated)s を削除"
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:6
 msgid "Unsubscribe all members"
-msgstr "全メンバーの退会"
+msgstr "すべてのメンバーを退会"
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:14
 #, python-format
@@ -2579,7 +2579,7 @@ msgstr "ユーザーリクエストごとにマスク"
 
 #: templates/postorius/lists/new.html:6 templates/postorius/lists/new.html:17
 msgid "Create list"
-msgstr "リストの作成"
+msgstr "リストを作成"
 
 #: templates/postorius/lists/new.html:12
 msgid "Create a new list"
@@ -2938,7 +2938,7 @@ msgstr "入会設定"
 
 #: templates/postorius/user/manage.html:8
 msgid "Manage user"
-msgstr "ユーザーの管理"
+msgstr "ユーザーを管理"
 
 #: templates/postorius/user/manage.html:18
 msgid "Addresses"
@@ -2994,7 +2994,7 @@ msgstr "加入日"
 #: templates/postorius/user/manage.html:135
 #: templates/postorius/user/manage.html:138
 msgid "Change password"
-msgstr "パスワードの変更"
+msgstr "パスワードを変更"
 
 #: templates/postorius/user/subscription_preferences.html:21
 msgid "Each list subscription can have specific Mailman preferences."
