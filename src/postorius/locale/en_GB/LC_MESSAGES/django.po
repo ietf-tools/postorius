@@ -1,13 +1,13 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# Andi Chandler <andi@gowling.com>, 2023.
+# Andi Chandler <andi@gowling.com>, 2023, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2023-04-16 13:50+0000\n"
+"PO-Revision-Date: 2024-09-13 20:54+0000\n"
 "Last-Translator: Andi Chandler <andi@gowling.com>\n"
 "Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
 "gnu-mailman/postorius/en_GB/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.17-dev\n"
+"X-Generator: Weblate 5.8-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -317,7 +317,7 @@ msgstr ""
 #: forms/list_forms.py:234 templates/postorius/domain/template_delete.html:27
 #: templates/postorius/lists/template_delete.html:24
 msgid "Confirm"
-msgstr ""
+msgstr "Confirm"
 
 #: forms/list_forms.py:235
 msgid "Moderate"
@@ -1492,7 +1492,7 @@ msgstr ""
 
 #: forms/user_forms.py:268
 msgid "Verified"
-msgstr ""
+msgstr "Verified"
 
 #: forms/user_forms.py:269
 msgid "Specifies whether or not this email address is verified"
@@ -1721,16 +1721,16 @@ msgstr ""
 #: templates/postorius/base.html:34 templates/postorius/base.html:117
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
-msgstr ""
+msgstr "Sign In"
 
 #: templates/postorius/base.html:38 templates/postorius/base.html:121
 msgid "Sign Up"
-msgstr ""
+msgstr "Sign Up"
 
 #: templates/postorius/base.html:53 templates/postorius/base.html:130
 #: templates/postorius/base.html:158
 msgid "Account"
-msgstr ""
+msgstr "Account"
 
 #: templates/postorius/base.html:57 templates/postorius/base.html:134
 #: templates/postorius/base.html:162
@@ -1745,7 +1745,7 @@ msgstr ""
 #: templates/postorius/base.html:68 templates/postorius/base.html:144
 #: templates/postorius/base.html:173
 msgid "Sign Out"
-msgstr ""
+msgstr "Sign Out"
 
 #: templates/postorius/base.html:78
 msgid "Lists"
@@ -1837,7 +1837,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:46
 #: templates/postorius/user/manage.html:82
 msgid "Update"
-msgstr ""
+msgstr "Update"
 
 #: templates/postorius/domain/index.html:14
 msgid "Add Domain"
@@ -2562,7 +2562,7 @@ msgstr ""
 #: templates/postorius/user/confirm_delete.html:22
 #: templates/postorius/user/manage.html:141
 msgid "Delete Account"
-msgstr ""
+msgstr "Delete Account"
 
 #: templates/postorius/user/confirm_delete.html:17
 msgid ""
@@ -3139,4 +3139,4 @@ msgstr ""
 
 #: views/user.py:528
 msgid "Successfully deleted account"
-msgstr ""
+msgstr "Successfully deleted account"
