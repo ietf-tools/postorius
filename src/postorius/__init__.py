@@ -17,4 +17,4 @@
 # Postorius.  If not, see <http://www.gnu.org/licenses/>.
 
 
-__version__ = '1.3.13a1'
+__version__ = '1.3.13'
