@@ -8,21 +8,22 @@
 # Eric <alchemillatruth@purelymail.com>, 2022.
 # Yang Yulin <yylteam@hotmail.com>, 2022.
 # Eric <hamburger1024@mailbox.org>, 2022.
+# LS-Shandong <LS-Shandong@users.noreply.hosted.weblate.org>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-07 18:11-0700\n"
-"PO-Revision-Date: 2022-10-30 14:02+0000\n"
-"Last-Translator: Dingzhong Chen <wsxy162@gmail.com>\n"
-"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/gnu-"
-"mailman/postorius/zh_Hans/>\n"
+"PO-Revision-Date: 2024-09-17 00:09+0000\n"
+"Last-Translator: LS-Shandong <LS-Shandong@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
+"projects/gnu-mailman/postorius/zh_Hans/>\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.14.2-dev\n"
+"X-Generator: Weblate 5.8-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -225,14 +226,12 @@ msgid "Yearly"
 msgstr "年报"
 
 #: forms/list_forms.py:51
-#, fuzzy
-#| msgid "Only mailinglist moderators"
 msgid "Only mailinglist administrators"
-msgstr "仅邮件列表版主"
+msgstr "仅限邮件列表管理员"
 
 #: forms/list_forms.py:52
 msgid "Mailinglist administrators and members"
-msgstr ""
+msgstr "邮件列表管理员和成员"
 
 #: forms/list_forms.py:53
 msgid "Anyone"
@@ -872,10 +871,8 @@ msgstr ""
 "不管发件人（From:）域的 DMARC 策略如何。"
 
 #: forms/list_forms.py:728
-#, fuzzy
-#| msgid "Addresses"
 msgid "DMARC Addresses"
-msgstr "地址"
+msgstr "DMARC 地址"
 
 #: forms/list_forms.py:731
 msgid ""
