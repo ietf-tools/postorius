@@ -569,10 +569,13 @@ class MessageAcceptanceForm(ListSettingsForm):
         required=False,
         help_text=_(
             'This is a list, one per line, of regexps matching '
-            'addresses that are allowed to post to this mailing list without'
+            'addresses or other lists on this server whose members'
+            ' are allowed to post to this mailing list without'
             ' subscribing to the list.'
-            " Entries are regexps beginning with `^' and are matched against"
+            " Entries beginning with `^' are regexps and are matched against"
             ' the sender addresses in the message.'
+            " Entries beginning with `@' are other mailman lists on this"
+            ' server whose members will be matched.'
             ' While non-regexp addresses can be entered here, it is preferred'
             " to add the address as a nonmember and set the nonmember's "
             'Moderation to Default Processing.'
