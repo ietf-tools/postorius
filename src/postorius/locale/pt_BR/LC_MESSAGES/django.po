@@ -9,11 +9,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-07 18:11-0700\n"
+"POT-Creation-Date: 2024-09-21 14:59+0000\n"
 "PO-Revision-Date: 2024-06-08 17:23+0000\n"
 "Last-Translator: Wellington Terumi Uemura <wellingtonuemura@gmail.com>\n"
-"Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
-"gnu-mailman/postorius/pt_BR/>\n"
+"Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/gnu-"
+"mailman/postorius/pt_BR/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -180,7 +180,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Moderação"
 
-#: forms/fields.py:190 forms/list_forms.py:1300
+#: forms/fields.py:190 forms/list_forms.py:1303
 #: templatetags/membership_helpers.py:84
 msgid "List default"
 msgstr "Ação Default da Lista"
@@ -278,7 +278,7 @@ msgstr "Divulgar esta lista no índice de listas"
 msgid "Hide this list in list index"
 msgstr "Ocultar esta lista do índice de listas"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1139
+#: forms/list_forms.py:94 forms/list_forms.py:1142
 msgid "Short Description"
 msgstr "Breve descrição"
 
@@ -336,7 +336,7 @@ msgstr "Insira um endereço de e-mail válido."
 msgid "Your name (optional)"
 msgstr "Seu nome (opcional)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1427 views/list.py:546
+#: forms/list_forms.py:198 forms/list_forms.py:1430 views/list.py:546
 msgid "Primary Address ({})"
 msgstr "Endereço primário ({})"
 
@@ -398,7 +398,7 @@ msgstr ""
 "Confirmar, depois moderar: Primeiros a se inscreverem têm que confirmar, "
 "depois um moderador tem que autorizar."
 
-#: forms/list_forms.py:278 forms/list_forms.py:777
+#: forms/list_forms.py:278 forms/list_forms.py:780
 #: templates/postorius/lists/held_messages.html:31
 #: templates/postorius/lists/held_messages.html:122
 #: templates/postorius/lists/pending_confirmations.html:37
@@ -416,26 +416,26 @@ msgstr "Administrador do Sítio"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
-#: forms/list_forms.py:526 forms/list_forms.py:657 forms/list_forms.py:664
-#: forms/list_forms.py:717 forms/list_forms.py:807 forms/list_forms.py:818
-#: forms/list_forms.py:838 forms/list_forms.py:858 forms/list_forms.py:923
-#: forms/list_forms.py:962 forms/list_forms.py:979 forms/list_forms.py:1057
-#: forms/list_forms.py:1068 forms/list_forms.py:1082 forms/list_forms.py:1094
-#: forms/list_forms.py:1108 forms/list_forms.py:1131 forms/list_forms.py:1193
-#: forms/list_forms.py:1202 forms/list_forms.py:1226 forms/list_forms.py:1298
+#: forms/list_forms.py:526 forms/list_forms.py:660 forms/list_forms.py:667
+#: forms/list_forms.py:720 forms/list_forms.py:810 forms/list_forms.py:821
+#: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
+#: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
+#: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
+#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
+#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1301
 #: forms/user_forms.py:63
 msgid "Yes"
 msgstr "Sim"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
-#: forms/list_forms.py:526 forms/list_forms.py:657 forms/list_forms.py:664
-#: forms/list_forms.py:717 forms/list_forms.py:807 forms/list_forms.py:818
-#: forms/list_forms.py:838 forms/list_forms.py:858 forms/list_forms.py:923
-#: forms/list_forms.py:962 forms/list_forms.py:979 forms/list_forms.py:1057
-#: forms/list_forms.py:1068 forms/list_forms.py:1082 forms/list_forms.py:1094
-#: forms/list_forms.py:1108 forms/list_forms.py:1131 forms/list_forms.py:1193
-#: forms/list_forms.py:1202 forms/list_forms.py:1226 forms/list_forms.py:1299
+#: forms/list_forms.py:526 forms/list_forms.py:660 forms/list_forms.py:667
+#: forms/list_forms.py:720 forms/list_forms.py:810 forms/list_forms.py:821
+#: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
+#: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
+#: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
+#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
+#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1302
 #: forms/user_forms.py:63
 msgid "No"
 msgstr "Não"
@@ -754,13 +754,23 @@ msgid "Accept these non-members"
 msgstr "Aceitar estes não-membros"
 
 #: forms/list_forms.py:571
+#, fuzzy
+#| msgid ""
+#| "This is a list, one per line, of regexps matching addresses that are "
+#| "allowed to post to this mailing list without subscribing to the list. "
+#| "Entries are regexps beginning with `^' and are matched against the sender "
+#| "addresses in the message. While non-regexp addresses can be entered here, "
+#| "it is preferred to add the address as a nonmember and set the nonmember's "
+#| "Moderation to Default Processing."
 msgid ""
-"This is a list, one per line, of regexps matching addresses that are allowed "
-"to post to this mailing list without subscribing to the list. Entries are "
-"regexps beginning with `^' and are matched against the sender addresses in "
-"the message. While non-regexp addresses can be entered here, it is preferred "
-"to add the address as a nonmember and set the nonmember's Moderation to "
-"Default Processing."
+"This is a list, one per line, of regexps matching addresses or other lists "
+"on this server whose members are allowed to post to this mailing list "
+"without subscribing to the list. Entries beginning with `^' are regexps and "
+"are matched against the sender addresses in the message. Entries beginning "
+"with `@' are other mailman lists on this server whose members will be "
+"matched. While non-regexp addresses can be entered here, it is preferred to "
+"add the address as a nonmember and set the nonmember's Moderation to Default "
+"Processing."
 msgstr ""
 "Esta é uma lista, um por linha, de endereços correspondendo a expressões "
 "regulares que são autorizados a postar nesta lista de discussão sem se "
@@ -770,11 +780,11 @@ msgstr ""
 "adicionar o endereço como não-membro e definir a moderação de não-membro à "
 "opção Processamento padrão."
 
-#: forms/list_forms.py:583
+#: forms/list_forms.py:586
 msgid "Hold these non-members"
 msgstr "Reter estes não-membros"
 
-#: forms/list_forms.py:586
+#: forms/list_forms.py:589
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are held automatically. Entries are regexps beginning with `^' "
@@ -789,11 +799,11 @@ msgstr ""
 "sem expressão regular possam ser inseridos aqui, é preferível adicionar o "
 "endereço como um não-membro e definir a Moderação do não-membro para Reter."
 
-#: forms/list_forms.py:597
+#: forms/list_forms.py:600
 msgid "Reject these non-members"
 msgstr "Rejeitar estes não-membros"
 
-#: forms/list_forms.py:600
+#: forms/list_forms.py:603
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are rejected with notice to the sender. Entries are regexps "
@@ -809,11 +819,11 @@ msgstr ""
 "endereço como um não-membro e definir a Moderação do não-membro para "
 "Rejeitar."
 
-#: forms/list_forms.py:612
+#: forms/list_forms.py:615
 msgid "Discard these non-members"
 msgstr "Descartar estes não-membros"
 
-#: forms/list_forms.py:615
+#: forms/list_forms.py:618
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are discarded automatically. Entries are regexps beginning with "
@@ -829,36 +839,36 @@ msgstr ""
 "adicionar o endereço como um não-membro e definir a Moderação do não-membro "
 "para Descartar."
 
-#: forms/list_forms.py:639
+#: forms/list_forms.py:642
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Expressão regular de alias inválida: {}: {}"
 
-#: forms/list_forms.py:646
+#: forms/list_forms.py:649
 msgid "Invalid alias email: {}"
 msgstr "E-mail de alias inválido: {}"
 
-#: forms/list_forms.py:660
+#: forms/list_forms.py:663
 msgid "Enable Digests"
 msgstr "Habilitar resumos"
 
-#: forms/list_forms.py:661
+#: forms/list_forms.py:664
 msgid "Should Mailman enable digests for this MailingList?"
 msgstr ""
 "O Mailman deve habilitar resumos (\"digests\") para esta lista de discussão?"
 
-#: forms/list_forms.py:667
+#: forms/list_forms.py:670
 msgid "Send Digest Periodically"
 msgstr "Enviar resumo periodicamente"
 
-#: forms/list_forms.py:668
+#: forms/list_forms.py:671
 msgid "Should Mailman send out digests periodically?"
 msgstr "O Mailman deve enviar resumos periodicamente?"
 
-#: forms/list_forms.py:674
+#: forms/list_forms.py:677
 msgid "Digest Volume Frequency"
 msgstr "Frequência de volumes de resumos"
 
-#: forms/list_forms.py:676
+#: forms/list_forms.py:679
 msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
@@ -866,43 +876,43 @@ msgstr ""
 "Com qual frequência o Mailman deve incrementar o número do volume de resumo "
 "e redefinir o número da edição?"
 
-#: forms/list_forms.py:681
+#: forms/list_forms.py:684
 msgid "Digest size threshold"
 msgstr "Limite de tamanho dos resumos"
 
-#: forms/list_forms.py:683
+#: forms/list_forms.py:686
 msgid "How big in Kb should a digest be before it gets sent out?"
 msgstr "Quão grande em Kb deve ser um resumo antes de ser enviado para fora?"
 
-#: forms/list_forms.py:694
+#: forms/list_forms.py:697
 msgid "DMARC mitigation action"
 msgstr "Ação de mitigação de DMARC"
 
-#: forms/list_forms.py:698
+#: forms/list_forms.py:701
 msgid "Please choose a DMARC mitigation action."
 msgstr "Escolhe uma ação de mitigação de DMARC."
 
-#: forms/list_forms.py:701
+#: forms/list_forms.py:704
 msgid "No DMARC mitigations"
 msgstr "Sem mitigação DMARC"
 
-#: forms/list_forms.py:702
+#: forms/list_forms.py:705
 msgid "Replace From: with list address"
 msgstr "Substituir De: pelo endereço da lista"
 
-#: forms/list_forms.py:705
+#: forms/list_forms.py:708
 msgid "Wrap the message in an outer message From: the list."
 msgstr "Incluir a mensagem em outra mensagem com De: da lista."
 
-#: forms/list_forms.py:707
+#: forms/list_forms.py:710
 msgid "Reject the message"
 msgstr "Rejeitar a mensagem"
 
-#: forms/list_forms.py:708
+#: forms/list_forms.py:711
 msgid "Discard the message"
 msgstr "Descartar a mensagem"
 
-#: forms/list_forms.py:711
+#: forms/list_forms.py:714
 msgid ""
 "The action to apply to messages From: a domain publishing a DMARC policy of "
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
@@ -912,11 +922,11 @@ msgstr ""
 "DMARC de rejeição ou quarentena ou a todas as mensagens se o Mitigar DMARC "
 "incondicionalmente for True."
 
-#: forms/list_forms.py:720
+#: forms/list_forms.py:723
 msgid "DMARC Mitigate unconditionally"
 msgstr "Mitigar DMARC incondicionalmente"
 
-#: forms/list_forms.py:722
+#: forms/list_forms.py:725
 msgid ""
 "If DMARC mitigation action is munge_from or wrap_message, should it apply to "
 "all messages regardless of the DMARC policy of the From: domain."
@@ -925,11 +935,11 @@ msgstr ""
 "aplicar a todas as mensagens, independentemente da política DMARC do domínio "
 "De:."
 
-#: forms/list_forms.py:728
+#: forms/list_forms.py:731
 msgid "DMARC Addresses"
 msgstr "Endereços DMARC"
 
-#: forms/list_forms.py:731
+#: forms/list_forms.py:734
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
@@ -942,11 +952,11 @@ msgstr ""
 "que corresponda, sem distinção de casos, a um desses endereços ou padrões, "
 "independentemente da política DMARC do domínio From:."
 
-#: forms/list_forms.py:739
+#: forms/list_forms.py:742
 msgid "DMARC rejection notice"
 msgstr "Aviso de rejeição por DMARC"
 
-#: forms/list_forms.py:743
+#: forms/list_forms.py:746
 msgid ""
 "Text to replace the default reason in any rejection notice to be sent when "
 "DMARC mitigation action of reject applies."
@@ -954,11 +964,11 @@ msgstr ""
 "Texto para substituir o motivo padrão em qualquer aviso de rejeição a ser "
 "enviado quando a ação de mitigação de DMARC da rejeição se aplica."
 
-#: forms/list_forms.py:748
+#: forms/list_forms.py:751
 msgid "DMARC wrapped message text"
 msgstr "Texto de mensagem DMARC ajustada"
 
-#: forms/list_forms.py:752
+#: forms/list_forms.py:755
 msgid ""
 "Text to be added as a separate text/plain MIME part preceding the original "
 "message part in the wrapped message when DMARC mitigation action of wrap "
@@ -968,21 +978,21 @@ msgstr ""
 "precedendo a parte da mensagem original na mensagem ajustada quando a ação "
 "de mitigação de DMARC da mensagem ajustada se aplica."
 
-#: forms/list_forms.py:760 templates/postorius/lists/summary.html:146
+#: forms/list_forms.py:763 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
 #: templatetags/membership_helpers.py:78
 msgid "None"
 msgstr "Nenhuma"
 
-#: forms/list_forms.py:761
+#: forms/list_forms.py:764
 msgid "Individual"
 msgstr "Individual"
 
-#: forms/list_forms.py:762
+#: forms/list_forms.py:765
 msgid "Full"
 msgstr "Completa"
 
-#: forms/list_forms.py:766
+#: forms/list_forms.py:769
 msgid ""
 "\n"
 "    None: No personalization.\n"
@@ -1003,21 +1013,21 @@ msgstr ""
 "    Completa: Toda a personalização \"individual\" junto com a modificação\n"
 "          de cabeçalho do destinatário. "
 
-#: forms/list_forms.py:778 templates/postorius/lists/held_messages.html:30
+#: forms/list_forms.py:781 templates/postorius/lists/held_messages.html:30
 #: templates/postorius/lists/held_messages.html:121
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "Rejeitar"
 
-#: forms/list_forms.py:779
+#: forms/list_forms.py:782
 msgid "Forward"
 msgstr "Encaminhar"
 
-#: forms/list_forms.py:780
+#: forms/list_forms.py:783
 msgid "Preserve"
 msgstr "Preservar"
 
-#: forms/list_forms.py:784
+#: forms/list_forms.py:787
 msgid ""
 "Action to take on messages which have no content\n"
 "after filtering.\n"
@@ -1033,15 +1043,15 @@ msgstr ""
 "Avançar = encaminha a mensagem para o dono da(s) lista(s).\n"
 "Preservar = salva a mensagem em qfiles/bad.\n"
 
-#: forms/list_forms.py:803
+#: forms/list_forms.py:806
 msgid "Personalize"
 msgstr "Personalizar"
 
-#: forms/list_forms.py:810
+#: forms/list_forms.py:813
 msgid "Anonymous list"
 msgstr "Lista anônima"
 
-#: forms/list_forms.py:812
+#: forms/list_forms.py:815
 msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
@@ -1049,11 +1059,11 @@ msgstr ""
 "Ocultar o remetente de uma mensagem, substituindo-o pelo endereço da lista "
 "(Remove os campos De, Remetente e Responder para)"
 
-#: forms/list_forms.py:821
+#: forms/list_forms.py:824
 msgid "Include RFC2369 headers"
 msgstr "Incluir cabeçalhos RFC2369"
 
-#: forms/list_forms.py:823
+#: forms/list_forms.py:826
 msgid ""
 "Yes is highly recommended. RFC 2369 defines a set of List-* headers that are "
 "normally added to every message sent to the list membership. These greatly "
@@ -1079,11 +1089,11 @@ msgstr ""
 "cabeçalhos, mas isso não é recomendado (e, de fato, sua capacidade de "
 "desabilitar esses cabeçalhos pode eventualmente desaparecer)."
 
-#: forms/list_forms.py:841
+#: forms/list_forms.py:844
 msgid "Include the list post header"
 msgstr "Incluir o cabeçalho de postagem da lista"
 
-#: forms/list_forms.py:843
+#: forms/list_forms.py:846
 msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
@@ -1091,11 +1101,11 @@ msgstr ""
 "Isso pode ser definido como \"não\" para listas de anúncios que não desejam "
 "incluir o cabeçalho List-Post porque a postagem na lista é desencorajada."
 
-#: forms/list_forms.py:849
+#: forms/list_forms.py:852
 msgid "Explicit reply-to address"
 msgstr "Endereço de resposta (Reply-to) explícito"
 
-#: forms/list_forms.py:852
+#: forms/list_forms.py:855
 msgid ""
 "This option allows admins to set an explicit Reply-to address. It is only "
 "used if the reply-to is set to use an explicitly set header"
@@ -1104,11 +1114,11 @@ msgstr ""
 "resposta (\"Reply-To\"). Ele só é usado se a resposta for definida para usar "
 "um cabeçalho explicitamente definido"
 
-#: forms/list_forms.py:861
+#: forms/list_forms.py:864
 msgid "First strip Reply-To"
 msgstr "Primeira faixa Responder para"
 
-#: forms/list_forms.py:863
+#: forms/list_forms.py:866
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explict Reply-"
@@ -1118,27 +1128,27 @@ msgstr ""
 "ser descartado? Se assim for, isso será feito independentemente de um "
 "cabeçalho \"Reply-To:\" explícito ser adicionado pelo Mailman ou não."
 
-#: forms/list_forms.py:869 forms/list_forms.py:875
+#: forms/list_forms.py:872 forms/list_forms.py:878
 msgid "Reply goes to list"
 msgstr "Resposta vai para a lista"
 
-#: forms/list_forms.py:872
+#: forms/list_forms.py:875
 msgid "Please choose a reply-to action."
 msgstr "Escolha uma ação de reply-to."
 
-#: forms/list_forms.py:874
+#: forms/list_forms.py:877
 msgid "No Munging"
 msgstr "Não mascare o endereço de e-mail"
 
-#: forms/list_forms.py:876
+#: forms/list_forms.py:879
 msgid "Explicit Reply-to header set"
 msgstr "Adicione explicitamente o cabeçalho Reply-to"
 
-#: forms/list_forms.py:877
+#: forms/list_forms.py:880
 msgid "Explicit Reply-to set; no Cc added"
 msgstr "Reply-to Explicitamente adicionado; nenhum CC adicionado"
 
-#: forms/list_forms.py:880
+#: forms/list_forms.py:883
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1183,30 +1193,30 @@ msgstr ""
 "endereço de resposta válido. Uma outra razão é que ao modificar o \"Reply-To:"
 "\", fica muito mais difícil enviar respostas privadas. Veja <a href=\"http://"
 "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
-"Considered Harmful</a> para uma discussão deste problema. Veja <a "
-"href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
-"Munging Considered Useful</a> para uma opinião a favor deste recurso. "
-"Algumas lista de discussão possuem restrições das postagens, com uma lista "
-"em paralelo dedicada para discussões. Alguns exemplos são listas `patches' "
-"ou `checkin', onde as mudanças nos códigos são enviadas por um sistema de "
-"controle de versão mas a discussão sobre as mudanças ocorre em uma lista de "
+"Considered Harmful</a> para uma discussão deste problema. Veja <a href="
+"\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' Munging "
+"Considered Useful</a> para uma opinião a favor deste recurso. Algumas lista "
+"de discussão possuem restrições das postagens, com uma lista em paralelo "
+"dedicada para discussões. Alguns exemplos são listas `patches' ou `checkin', "
+"onde as mudanças nos códigos são enviadas por um sistema de controle de "
+"versão mas a discussão sobre as mudanças ocorre em uma lista de "
 "desenvolvimento. Para permitir este tipo de lista, selecione \"Responder "
 "Explicitamente\" e ajuste o endereço do campo Reply-To: para a lista em "
 "paralelo."
 
-#: forms/list_forms.py:914
+#: forms/list_forms.py:917
 msgid "Pipeline"
 msgstr "Cadeia de processamento"
 
-#: forms/list_forms.py:920
+#: forms/list_forms.py:923
 msgid "Type of pipeline you want to use for this mailing list"
 msgstr "Tipo de cadeira de processamento que você que para esta lista"
 
-#: forms/list_forms.py:926
+#: forms/list_forms.py:929
 msgid "Filter content"
 msgstr "Filtrar conteúdo"
 
-#: forms/list_forms.py:928
+#: forms/list_forms.py:931
 msgid ""
 "Should Mailman filter the content of list traffic according to the settings "
 "below?\n"
@@ -1216,11 +1226,11 @@ msgstr ""
 "configurações abaixo?\n"
 "<b>Nenhuma das configurações abaixo terá qualquer efeito se for Não.</b>"
 
-#: forms/list_forms.py:934
+#: forms/list_forms.py:937
 msgid "Filter types"
 msgstr "Filtrar tipos"
 
-#: forms/list_forms.py:937
+#: forms/list_forms.py:940
 msgid ""
 "MIME types to filter from the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1230,19 +1240,19 @@ msgstr ""
 "comuns pode ser encontrada <a href=\"https://developer.mozilla.org/pt-BR/"
 "docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types\">aqui</a>"
 
-#: forms/list_forms.py:943
+#: forms/list_forms.py:946
 msgid "Filter extensions"
 msgstr "Filtrar extensões"
 
-#: forms/list_forms.py:945
+#: forms/list_forms.py:948
 msgid "Extensions to filter from the incoming posts."
 msgstr "Extensões para filtrar a partir das postagens recebidas."
 
-#: forms/list_forms.py:948
+#: forms/list_forms.py:951
 msgid "Pass types"
 msgstr "Tipos habilitados"
 
-#: forms/list_forms.py:951
+#: forms/list_forms.py:954
 msgid ""
 "MIME types to allow in the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1252,34 +1262,34 @@ msgstr ""
 "pode ser encontrada <a href=\"https://developer.mozilla.org/pt-BR/docs/Web/"
 "HTTP/Basics_of_HTTP/MIME_types/Common_types\">aqui</a>"
 
-#: forms/list_forms.py:957
+#: forms/list_forms.py:960
 msgid "Pass extensions"
 msgstr "Extensões habilitadas"
 
-#: forms/list_forms.py:959
+#: forms/list_forms.py:962
 msgid "Extensions to allow in the incoming posts."
 msgstr "Extensões para permitir nas postagens recebidas."
 
-#: forms/list_forms.py:965
+#: forms/list_forms.py:968
 msgid "Collapse alternatives"
 msgstr "Recolher alternativas"
 
-#: forms/list_forms.py:967
+#: forms/list_forms.py:970
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr ""
 "O Mailman deve recolher várias partes/alternativas ao conteúdo da primeira "
 "parte?"
 
-#: forms/list_forms.py:975
+#: forms/list_forms.py:978
 msgid "Filter Action"
 msgstr "Ação de filtro"
 
-#: forms/list_forms.py:982
+#: forms/list_forms.py:985
 msgid "Convert html to plaintext"
 msgstr "Converter html em texto simples"
 
-#: forms/list_forms.py:984
+#: forms/list_forms.py:987
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
@@ -1287,62 +1297,62 @@ msgstr ""
 "O Mailman deve converter partes de texto/html em texto simples? Esta "
 "conversão acontece depois que os anexos MIME terem sido descartados."
 
-#: forms/list_forms.py:997
+#: forms/list_forms.py:1000
 msgid "Respond and continue processing"
 msgstr "Responder e continuar processando"
 
-#: forms/list_forms.py:998
+#: forms/list_forms.py:1001
 msgid "Respond and discard message"
 msgstr "Responder e descartar a mensagem"
 
-#: forms/list_forms.py:999
+#: forms/list_forms.py:1002
 msgid "No automatic response"
 msgstr "Sem resposta automática"
 
-#: forms/list_forms.py:1004
+#: forms/list_forms.py:1007
 msgid "Autorespond to list owner"
 msgstr "Responder automaticamente para o dono da lista"
 
-#: forms/list_forms.py:1006
+#: forms/list_forms.py:1009
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
 "O Mailman deve enviar uma resposta automática para mensagens enviadas para o "
 "endereço -owner?"
 
-#: forms/list_forms.py:1011
+#: forms/list_forms.py:1014
 msgid "Autoresponse owner text"
 msgstr "Texto da resposta automática ao dono"
 
-#: forms/list_forms.py:1014
+#: forms/list_forms.py:1017
 msgid "Auto-response text to send to -owner emails."
 msgstr "Texto da resposta automática ao endereço de e-mail do -owner."
 
-#: forms/list_forms.py:1019
+#: forms/list_forms.py:1022
 msgid "Autorespond postings"
 msgstr "Responder automaticamente as postagens"
 
-#: forms/list_forms.py:1021
+#: forms/list_forms.py:1024
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr ""
 "O Mailman deveria enviar uma resposta automática para os remetentes da lista "
 "de discussão?"
 
-#: forms/list_forms.py:1025
+#: forms/list_forms.py:1028
 msgid "Autoresponse postings text"
 msgstr "Texto da resposta automática das postagens"
 
-#: forms/list_forms.py:1028
+#: forms/list_forms.py:1031
 msgid "Auto-response text to send to mailing list posters."
 msgstr ""
 "Texto da resposta automática a ser enviada para o remetente da lista de "
 "discussão."
 
-#: forms/list_forms.py:1033
+#: forms/list_forms.py:1036
 msgid "Autorespond requests"
 msgstr "Responder automaticamente às solicitações"
 
-#: forms/list_forms.py:1035
+#: forms/list_forms.py:1038
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -request address? "
 "If you choose yes, decide whether you want Mailman to discard the original "
@@ -1353,20 +1363,20 @@ msgstr ""
 "descarte a mensagem original ou encaminhe para o sistema como uma mensagem "
 "de comando normal."
 
-#: forms/list_forms.py:1042
+#: forms/list_forms.py:1045
 msgid "Autoresponse request text"
 msgstr "Texto da resposta automática da solicitação"
 
-#: forms/list_forms.py:1045
+#: forms/list_forms.py:1048
 msgid "Auto-response text to send to -request emails."
 msgstr ""
 "Texto da resposta automática enviada para mensagens à \"lista\"-request."
 
-#: forms/list_forms.py:1048
+#: forms/list_forms.py:1051
 msgid "Autoresponse grace period"
 msgstr "Período de carência de resposta automática"
 
-#: forms/list_forms.py:1050
+#: forms/list_forms.py:1053
 msgid ""
 "Number of days between auto-responses to either the mailing list or -"
 "request/-owner address from the same poster. Set to zero (or negative) for "
@@ -1377,11 +1387,11 @@ msgstr ""
 "Para não ter período de carência (ex: todas as mensagens receberão uma nova "
 "resposta automática), defina como zero (ou negativo)."
 
-#: forms/list_forms.py:1060
+#: forms/list_forms.py:1063
 msgid "Notify users of held messages"
 msgstr "Notificar os usuários da retenção de mensagens"
 
-#: forms/list_forms.py:1062
+#: forms/list_forms.py:1065
 msgid ""
 "Should Mailman notify users about their messages held for approval. If you "
 "say 'No', no notifications will be sent to users about the pending approval "
@@ -1392,11 +1402,11 @@ msgstr ""
 "enviada para os usuários quando suas mensagens estiverem aguardando "
 "aprovação."
 
-#: forms/list_forms.py:1071 forms/list_forms.py:1305
+#: forms/list_forms.py:1074 forms/list_forms.py:1308
 msgid "Send welcome message"
 msgstr "Enviar mensagens de boas-vindas"
 
-#: forms/list_forms.py:1073
+#: forms/list_forms.py:1076
 msgid ""
 "Send welcome message to newly subscribed members? Turn this off only if you "
 "plan on subscribing people manually and don't want them to know that you did "
@@ -1410,11 +1420,11 @@ msgstr ""
 "transparente de um outro serviço de gestão de listas para o Mailman.\n"
 "O texto da mensagem de Boas-Vindas pode ser configurado pela aba de Modelos."
 
-#: forms/list_forms.py:1085
+#: forms/list_forms.py:1088
 msgid "Send goodbye message"
 msgstr "Envie mensagem de despedida"
 
-#: forms/list_forms.py:1087
+#: forms/list_forms.py:1090
 msgid ""
 "Send goodbye message to newly unsubscribed members? Turn this off only if "
 "you plan on unsubscribing people manually and don't want them to know that "
@@ -1426,11 +1436,11 @@ msgstr ""
 "quer avisá-los.\n"
 "O texto da mensagem de Despedida pode ser configurado pela aba de Modelos."
 
-#: forms/list_forms.py:1096
+#: forms/list_forms.py:1099
 msgid "Admin immed notify"
 msgstr "Notificação imediata do administrador"
 
-#: forms/list_forms.py:1098
+#: forms/list_forms.py:1101
 msgid ""
 "Should the list moderators get immediate notice of new requests, as well as "
 "daily notices about collected ones? List moderators (and list "
@@ -1447,35 +1457,35 @@ msgstr ""
 "faz com que os avisos sejam enviados imediatamente na chegada de novas "
 "solicitações. "
 
-#: forms/list_forms.py:1110
+#: forms/list_forms.py:1113
 msgid "Notify admin of membership changes"
 msgstr "Notificar o administrador sobre mudanças na composição"
 
-#: forms/list_forms.py:1112
+#: forms/list_forms.py:1115
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr "O administrador deve receber avisos de inscrições e cancelamentos?"
 
-#: forms/list_forms.py:1119
+#: forms/list_forms.py:1122
 msgid "Not Moderated"
 msgstr "Não Moderada"
 
-#: forms/list_forms.py:1120
+#: forms/list_forms.py:1123
 msgid "Moderated but allows for open posting"
 msgstr "Moderada, mas permite postagens de não-membros"
 
-#: forms/list_forms.py:1121
+#: forms/list_forms.py:1124
 msgid "Moderated"
 msgstr "Moderada"
 
-#: forms/list_forms.py:1133
+#: forms/list_forms.py:1136
 msgid "Show list on index page"
 msgstr "Mostrar Lista na página de índice"
 
-#: forms/list_forms.py:1135
+#: forms/list_forms.py:1138
 msgid "Choose whether to include this list on the list of all lists"
 msgstr "Escolha se deseja incluir esta lista na lista de todas as listas"
 
-#: forms/list_forms.py:1142
+#: forms/list_forms.py:1145
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1485,43 +1495,43 @@ msgstr ""
 "de e-mails ou em cabeçalhos e assim por diante. Deve ser o mais sucinta "
 "possível, ao mesmo tempo que identifica o que é a lista."
 
-#: forms/list_forms.py:1149
+#: forms/list_forms.py:1152
 msgid "Long Description"
 msgstr "Descrição longa"
 
-#: forms/list_forms.py:1150
+#: forms/list_forms.py:1153
 msgid "A longer description of this mailing list."
 msgstr "Uma descrição mais longa desta lista de discussão."
 
-#: forms/list_forms.py:1155
+#: forms/list_forms.py:1158
 msgid "Display name"
 msgstr "Nome de exibição"
 
-#: forms/list_forms.py:1157
+#: forms/list_forms.py:1160
 msgid "Display name is the name shown in the web interface."
 msgstr "O nome de exibição é o nome mostrado na interface da web."
 
-#: forms/list_forms.py:1160
+#: forms/list_forms.py:1163
 msgid "Subject prefix"
 msgstr "Prefixo de Assunto"
 
-#: forms/list_forms.py:1165
+#: forms/list_forms.py:1168
 msgid "Preferred Language"
 msgstr "Idioma Preferido"
 
-#: forms/list_forms.py:1171
+#: forms/list_forms.py:1174
 msgid "Members List Visibility"
 msgstr "Visibilidade dos membros da Lista"
 
-#: forms/list_forms.py:1176
+#: forms/list_forms.py:1179
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "Quem tem permissão para ver a lista de membros desta Lista?"
 
-#: forms/list_forms.py:1195
+#: forms/list_forms.py:1198
 msgid "Gateway to mail"
 msgstr "Gateway para e-mail"
 
-#: forms/list_forms.py:1197
+#: forms/list_forms.py:1200
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
@@ -1529,11 +1539,11 @@ msgstr ""
 "Opção que indica que as postagens para o grupo de notícias vinculado devem "
 "ser encaminhadas para esta lista"
 
-#: forms/list_forms.py:1204
+#: forms/list_forms.py:1207
 msgid "Gateway to news"
 msgstr "Acesso para as notícias"
 
-#: forms/list_forms.py:1206
+#: forms/list_forms.py:1209
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
@@ -1541,28 +1551,28 @@ msgstr ""
 "Opção que indica que postagens para a lista devem ser encaminhadas para o "
 "grupo de notícias."
 
-#: forms/list_forms.py:1211
+#: forms/list_forms.py:1214
 msgid "Linked Newsgroup"
 msgstr "Grupo de Notícias Vinculado"
 
-#: forms/list_forms.py:1213
+#: forms/list_forms.py:1216
 msgid "The name of the linked newsgroup."
 msgstr "Nome do grupo de notícias vinculado."
 
-#: forms/list_forms.py:1216
+#: forms/list_forms.py:1219
 msgid "Newsgroup moderation"
 msgstr "Moderação do grupo de notícias"
 
-#: forms/list_forms.py:1221
+#: forms/list_forms.py:1224
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr ""
 "A política de moderação para o grupo de notícias vinculado, se existir uma."
 
-#: forms/list_forms.py:1228
+#: forms/list_forms.py:1231
 msgid "NNTP Include subject prefix "
 msgstr "Prefixo no assunto incluído no NNTP "
 
-#: forms/list_forms.py:1230
+#: forms/list_forms.py:1233
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1570,11 +1580,11 @@ msgstr ""
 "Opção que indica se o \"Prefixo do Assunto\" da lista deve ser incluído nas "
 "postagens encaminhadas para o NNTP."
 
-#: forms/list_forms.py:1240
+#: forms/list_forms.py:1243
 msgid "Emails to mass subscribe"
 msgstr "Endereços de e-mail para inscrição em lote"
 
-#: forms/list_forms.py:1242
+#: forms/list_forms.py:1245
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1592,40 +1602,40 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "Use os últimos três para associar um nome de exibição ao endereço\n"
 
-#: forms/list_forms.py:1253
+#: forms/list_forms.py:1256
 msgid "Pre confirm"
 msgstr "Pré-confirmar"
 
-#: forms/list_forms.py:1257
+#: forms/list_forms.py:1260
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "Se marcada, os usuários não terão que confirmar sua inscrição."
 
-#: forms/list_forms.py:1263
+#: forms/list_forms.py:1266
 msgid "Pre approved"
 msgstr "Pré-aprovar"
 
-#: forms/list_forms.py:1267
+#: forms/list_forms.py:1270
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "Se marcada, os moderadores não terão que aprovar a solicitação de inscrição."
 
-#: forms/list_forms.py:1274
+#: forms/list_forms.py:1277
 msgid "Pre Verified"
 msgstr "Pré-verificar"
 
-#: forms/list_forms.py:1278
+#: forms/list_forms.py:1281
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "Se marcada, os usuários não terão que verificar se seu endereço de e-mail é "
 "válido."
 
-#: forms/list_forms.py:1285
+#: forms/list_forms.py:1288
 msgid "Invitation"
 msgstr "Convite"
 
-#: forms/list_forms.py:1289
+#: forms/list_forms.py:1292
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1634,7 +1644,7 @@ msgstr ""
 "receberão um convite para ingressar na lista e serão inscritos ao aceitar o "
 "mesmo."
 
-#: forms/list_forms.py:1307
+#: forms/list_forms.py:1310
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1644,70 +1654,70 @@ msgstr ""
 "send_welcome_message será ignorada para esses assinantes e uma mensagem de "
 "boas-vindas será enviada ou não com base na escolha."
 
-#: forms/list_forms.py:1328
+#: forms/list_forms.py:1331
 msgid "Emails to Unsubscribe"
 msgstr "Endereços para ter a inscrição cancelada"
 
-#: forms/list_forms.py:1329
+#: forms/list_forms.py:1332
 msgid "Add one email address on each line"
 msgstr "Adicione um endereço por linha"
 
-#: forms/list_forms.py:1345
+#: forms/list_forms.py:1348
 msgid "Default antispam action"
 msgstr "Ação anti spam default"
 
-#: forms/list_forms.py:1350
+#: forms/list_forms.py:1353
 msgid "Header"
 msgstr "Cabeçalho"
 
-#: forms/list_forms.py:1351
+#: forms/list_forms.py:1354
 msgid "Email header to filter on (case-insensitive)."
 msgstr ""
 "Cabeçalho de e-mail para filtrar (não diferencia maiúsculas de minúsculas)."
 
-#: forms/list_forms.py:1353
+#: forms/list_forms.py:1356
 msgid "Please enter a header."
 msgstr "Informe qual cabeçalho."
 
-#: forms/list_forms.py:1354
+#: forms/list_forms.py:1357
 msgid "Please enter a valid header."
 msgstr "Informe um cabeçalho válido."
 
-#: forms/list_forms.py:1358
+#: forms/list_forms.py:1361
 msgid "Pattern"
 msgstr "Expressão Regular"
 
-#: forms/list_forms.py:1360
+#: forms/list_forms.py:1363
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
 "Expressão regular correspondente ao valor do cabeçalho (sem distinção entre "
 "maiúsculas e minúsculas)."
 
-#: forms/list_forms.py:1364
+#: forms/list_forms.py:1367
 msgid "Please enter a pattern."
 msgstr "Informe a Expressão Regular (regexp)."
 
-#: forms/list_forms.py:1365
+#: forms/list_forms.py:1368
 msgid "Please enter a valid pattern."
 msgstr "Informe uma Expressão Regular válida."
 
-#: forms/list_forms.py:1369 templates/postorius/domain/index.html:26
+#: forms/list_forms.py:1372 templates/postorius/domain/index.html:26
 msgid "Action"
 msgstr "Ação"
 
-#: forms/list_forms.py:1370
+#: forms/list_forms.py:1373
 msgid "Please enter a valid action."
 msgstr "Informe uma Ação válida."
 
-#: forms/list_forms.py:1373
+#: forms/list_forms.py:1376
 msgid "Action to take when a header matches"
 msgstr "Ação a ser executada quando um cabeçalho corresponder"
 
-#: forms/list_forms.py:1408
+#: forms/list_forms.py:1411
 msgid "Select Email"
 msgstr "Selecionar e-mail"
 
-#: forms/list_forms.py:1434
+#: forms/list_forms.py:1437
 msgid "Data"
 msgstr "Dados"
 
@@ -2729,13 +2739,13 @@ msgstr "Você tem que se logar para visitar os arquivos desta lista."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Arquivos</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Arquivos</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2777,16 +2787,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Para se inscrever você pode enviar um e-mail com o assunto "
 "'subscribe' para\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                ou use o formulário abaixo:\n"
 "            "
 
