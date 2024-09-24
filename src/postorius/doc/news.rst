@@ -17,6 +17,18 @@ General Public License for more details.
 You should have received a copy of the GNU Lesser General Public License
 along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 
+
+.. _NEWS-1.3.14:
+
+1.3.14
+======
+
+(202?-??-??)
+
+* Add `POSTORIUS_DEFAULTS`` setting to allow setting default values for
+  Postorius settings. The first default value is for the Pre Verified
+  option in mass subscription form (Fixes #563)
+
 .. _NEWS-1.3.13:
 
 1.3.13
