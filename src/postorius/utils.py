@@ -19,6 +19,7 @@
 
 import logging
 
+from django.conf import settings
 from django.shortcuts import render
 from django.utils.translation import gettext_lazy as _
 
@@ -146,6 +147,23 @@ def filter_memberships_by_roles(memberships, roles):
     :rtype: List[mailmanclient.restobjects.Member]
     """
     return [member for member in memberships if member.role in roles]
+
+
+def get_postorius_default(key, default):
+    """
+    Retrieves the value associated with the given key from the
+    POSTORIUS_DEFAULTS dictionary. If the key is not found, returns the
+    provided default value.
+
+    Parameters:
+    - key (str): The key to retrieve the value for.
+    - default: The default value to return if the key is not found.
+
+    Returns:
+    - The value associated with the key if found, otherwise the default value.
+    """
+    postorius_defaults = getattr(settings, 'POSTORIUS_DEFAULTS', {})
+    return postorius_defaults.get(key, default)
 
 
 LANGUAGES = [

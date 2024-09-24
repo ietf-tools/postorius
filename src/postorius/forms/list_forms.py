@@ -36,7 +36,7 @@ from postorius.forms.fields import (
 )
 from postorius.forms.validators import validate_uuid_or_email
 from postorius.models import EmailTemplate, _email_template_help_text
-from postorius.utils import LANGUAGES
+from postorius.utils import LANGUAGES, get_postorius_default
 
 
 DIGEST_FREQUENCY_CHOICES = (
@@ -1275,7 +1275,6 @@ class ListMassSubscription(forms.Form):
 
     pre_verified = forms.BooleanField(
         label=_('Pre Verified'),
-        initial=False,
         required=False,
         help_text=_(
             'If checked, users will not have to verify that their '
@@ -1321,6 +1320,13 @@ class ListMassSubscription(forms.Form):
         # None implies this value is unset and isn't passed on to Core in API
         # call.
         return None
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields['pre_verified'].initial = get_postorius_default(
+            'mass_subscription_pre_verify',
+            False
+        )
 
 
 class ListMassRemoval(forms.Form):

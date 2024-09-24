@@ -18,7 +18,7 @@
 #
 import unittest
 
-from django.test import TestCase
+from django.test import TestCase, override_settings
 
 from postorius.forms.list_forms import (
     ArchiveSettingsForm,
@@ -449,6 +449,28 @@ jdoe@example.com (John Doe)"""
         form = ListMassSubscription({'email': '----'})
         self.assertFalse(form.is_valid())
         self.assertEqual(['This field is required.'], form.errors['emails'])
+
+    @override_settings(
+        POSTORIUS_DEFAULTS={'mass_subscription_pre_verify': True}
+    )
+    def test_pre_verified_scenarios_with_override(self):
+        # Test when setting is True
+        form = ListMassSubscription({'emails': "abc@example.com"})
+        self.assertTrue(form.fields['pre_verified'].initial)
+
+    @override_settings(
+        POSTORIUS_DEFAULTS={'mass_subscription_pre_verify': False}
+    )
+    def test_pre_verified_scenarios_with_override_false(self):
+        # Test when setting is False
+        form = ListMassSubscription({'emails': "abc@example.com"})
+        self.assertFalse(form.fields['pre_verified'].initial)
+
+    @override_settings(POSTORIUS_DEFAULTS={})
+    def test_pre_verified_scenarios_with_no_override(self):
+        # Test when setting is empty
+        form = ListMassSubscription({'emails': "abc@example.com"})
+        self.assertFalse(form.fields['pre_verified'].initial)
 
 
 class TestListMassRemoval(TestCase):
