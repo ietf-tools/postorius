@@ -112,7 +112,7 @@
                                   {% if user.is_poweruser %}
                                     <a href="{% url 'list_member_options' list.list_id member.email %}?role=member" title="Member options">
                                   {% endif %}
-                                    {% if member.preferences.hide_address and not user.is_list_moderator and not user.is_poweruser %}
+                                    {% if not user.is_list_moderator and not user.is_poweruser and member.preferences.hide_address %}
                                         {% trans 'Masked per the user request' %}
                                     {% else %}
                                       {% if member.display_name %}
