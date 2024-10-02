@@ -25,9 +25,11 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 
 (202?-??-??)
 
-* Add `POSTORIUS_DEFAULTS`` setting to allow setting default values for
+* Add ``POSTORIUS_DEFAULTS`` setting to allow setting default values for
   Postorius settings. The first default value is for the Pre Verified
   option in mass subscription form (Fixes #563)
+* Extend ``POSTORIUS_DEFAULTS`` to set defaults for ``pre_confirmed``,
+  ``pre_approved`` and ``invitation`` mass subscription form fields. See (!945)
 
 .. _NEWS-1.3.13:
 

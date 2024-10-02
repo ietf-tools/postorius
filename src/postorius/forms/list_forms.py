@@ -1254,7 +1254,6 @@ class ListMassSubscription(forms.Form):
 
     pre_confirmed = forms.BooleanField(
         label=_('Pre confirm'),
-        initial=True,
         required=False,
         help_text=_(
             'If checked, users will not have to confirm their subscription.'
@@ -1264,7 +1263,6 @@ class ListMassSubscription(forms.Form):
 
     pre_approved = forms.BooleanField(
         label=_('Pre approved'),
-        initial=True,
         required=False,
         help_text=_(
             'If checked, moderators will not have to approve the subscription'
@@ -1285,7 +1283,6 @@ class ListMassSubscription(forms.Form):
 
     invitation = forms.BooleanField(
         label=_('Invitation'),
-        initial=False,
         required=False,
         help_text=_(
             'If checked, the other checkboxes are ignored and the users will '
@@ -1323,8 +1320,20 @@ class ListMassSubscription(forms.Form):
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
+        self.fields['pre_confirmed'].initial = get_postorius_default(
+            'mass_subscription_pre_confirm',
+            True
+        )
+        self.fields['pre_approved'].initial = get_postorius_default(
+            'mass_subscription_pre_approve',
+            True
+        )
         self.fields['pre_verified'].initial = get_postorius_default(
             'mass_subscription_pre_verify',
+            False
+        )
+        self.fields['invitation'].initial = get_postorius_default(
+            'mass_subscription_invite',
             False
         )
 

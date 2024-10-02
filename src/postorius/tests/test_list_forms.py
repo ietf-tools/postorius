@@ -451,26 +451,45 @@ jdoe@example.com (John Doe)"""
         self.assertEqual(['This field is required.'], form.errors['emails'])
 
     @override_settings(
-        POSTORIUS_DEFAULTS={'mass_subscription_pre_verify': True}
+        POSTORIUS_DEFAULTS={
+            'mass_subscription_pre_confirm': True,
+            'mass_subscription_pre_approve': True,
+            'mass_subscription_pre_verify': True,
+            'mass_subscription_invite': True,
+        }
     )
     def test_pre_verified_scenarios_with_override(self):
         # Test when setting is True
         form = ListMassSubscription({'emails': "abc@example.com"})
+        self.assertTrue(form.fields['pre_confirmed'].initial)
+        self.assertTrue(form.fields['pre_approved'].initial)
         self.assertTrue(form.fields['pre_verified'].initial)
+        self.assertTrue(form.fields['invitation'].initial)
 
     @override_settings(
-        POSTORIUS_DEFAULTS={'mass_subscription_pre_verify': False}
+        POSTORIUS_DEFAULTS={
+            'mass_subscription_pre_confirm': False,
+            'mass_subscription_pre_approve': False,
+            'mass_subscription_pre_verify': False,
+            'mass_subscription_invite': False,
+        }
     )
     def test_pre_verified_scenarios_with_override_false(self):
         # Test when setting is False
         form = ListMassSubscription({'emails': "abc@example.com"})
+        self.assertFalse(form.fields['pre_confirmed'].initial)
+        self.assertFalse(form.fields['pre_approved'].initial)
         self.assertFalse(form.fields['pre_verified'].initial)
+        self.assertFalse(form.fields['invitation'].initial)
 
     @override_settings(POSTORIUS_DEFAULTS={})
     def test_pre_verified_scenarios_with_no_override(self):
         # Test when setting is empty
         form = ListMassSubscription({'emails': "abc@example.com"})
+        self.assertTrue(form.fields['pre_confirmed'].initial)
+        self.assertTrue(form.fields['pre_approved'].initial)
         self.assertFalse(form.fields['pre_verified'].initial)
+        self.assertFalse(form.fields['invitation'].initial)
 
 
 class TestListMassRemoval(TestCase):
