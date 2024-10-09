@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-09-21 14:59+0000\n"
-"PO-Revision-Date: 2024-09-24 09:04+0000\n"
+"PO-Revision-Date: 2024-10-09 07:55+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -1600,7 +1600,7 @@ msgstr "各行にメールアドレスを1つずつ追加します"
 
 #: forms/list_forms.py:1348
 msgid "Default antispam action"
-msgstr "デフォルトのアンチスパム処理"
+msgstr "デフォルトの迷惑メール処理"
 
 #: forms/list_forms.py:1353
 msgid "Header"
