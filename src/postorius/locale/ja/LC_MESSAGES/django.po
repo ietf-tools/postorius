@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-09-21 14:59+0000\n"
-"PO-Revision-Date: 2024-10-09 07:55+0000\n"
+"PO-Revision-Date: 2024-10-11 19:30+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -2787,17 +2787,17 @@ msgstr "入会申請"
 #: templates/postorius/menu/list_nav.html:19
 #: templates/postorius/menu/list_nav.html:30
 msgid "Pending Approval"
-msgstr "審査中の入会申請"
+msgstr "審査待ちの入会申請"
 
 #: templates/postorius/menu/list_nav.html:22
 #: templates/postorius/menu/list_nav.html:33
 msgid "Pending Confirmation"
-msgstr "確認中の申請"
+msgstr "確認待ちの申請"
 
 #: templates/postorius/menu/list_nav.html:25
 #: templates/postorius/menu/list_nav.html:36
 msgid "Unsubscription Requests"
-msgstr "審査中の退会申請"
+msgstr "審査待ちの退会申請"
 
 #: templates/postorius/menu/list_nav.html:54
 #: templates/postorius/menu/list_nav.html:60
@@ -3318,11 +3318,11 @@ msgstr "ユーザーの確認待ちの入会申請"
 
 #: views/list.py:1217
 msgid "Subscriptions pending approval"
-msgstr "審査中の入会申請"
+msgstr "審査待ちの入会申請"
 
 #: views/list.py:1230
 msgid "Un-subscriptions pending approval"
-msgstr "審査中の退会申請"
+msgstr "審査待ちの退会申請"
 
 #: views/list.py:1279
 msgid "The request has been accepted."
