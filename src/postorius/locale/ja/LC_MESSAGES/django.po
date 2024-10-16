@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-09-21 14:59+0000\n"
-"PO-Revision-Date: 2024-10-11 19:30+0000\n"
+"PO-Revision-Date: 2024-10-16 05:15+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.8-dev\n"
+"X-Generator: Weblate 5.8-rc\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -129,11 +129,11 @@ msgstr "破棄 (通知なし)"
 
 #: forms/fields.py:54
 msgid "Accept immediately (bypass other rules)"
-msgstr "即座に承認 (他のルールを無視)"
+msgstr "即座に承認 (他のチェックなし)"
 
 #: forms/fields.py:55
 msgid "Default processing"
-msgstr "デフォルト処理"
+msgstr "標準処理"
 
 #: forms/fields.py:138
 msgid "Make at least one selection"
@@ -151,12 +151,13 @@ msgid ""
 "digests are preferred, but if you have a problem reading them, select plain "
 "text digests. Summary Digests are currently equivalent to MIME Digests."
 msgstr ""
-"ダイジェストを選択した場合、それぞれの投稿が個別に送信されるかわりにまとめて"
-"配信されます (基本的に1日1通ですが投稿が多いリストの場合はそれ以上届く可能性"
-"があります)。使用しているメールリーダーによっては MIME ダイジェストに対応して"
-"いないことがあります。通常は MIME ダイジェストが推奨されますが、ダイジェスト"
-"を読めない場合、プレーンテキストダイジェストを選択してください。サマリーダイ"
-"ジェストは MIME ダイジェストと同じです。"
+"ダイジェストを選択した場合、"
+"それぞれの投稿が個別に送信されるかわりにまとめて配信されます (基本的に 1 日 "
+"1 通ですが投稿が多いリストの場合はそれ以上届く可能性があります)。"
+"使用しているメールリーダーによっては MIME "
+"ダイジェストに対応していないことがあります。通常は MIME ダイジェストが推奨さ"
+"れますが、ダイジェストを読めない場合、プレーンテキストダイジェストを選択して"
+"ください。サマリーダイジェストは MIME ダイジェストと同じです。"
 
 #: forms/fields.py:173 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
@@ -183,7 +184,7 @@ msgstr "審査設定"
 #: forms/fields.py:190 forms/list_forms.py:1303
 #: templatetags/membership_helpers.py:84
 msgid "List default"
-msgstr "リストのデフォルト"
+msgstr "リストのデフォルト処理設定"
 
 #: forms/fields.py:192
 msgid ""
@@ -198,15 +199,16 @@ msgid ""
 "Accept -- accepts any postings without any further checks. \n"
 "Default Processing -- run additional checks and accept the message. \n"
 msgstr ""
-"このメンバーがリストに投稿したときに実行されるデフォルトの処理。\n"
-"リストのデフォルト: リストのデフォルトのメンバー処理に従います。\n"
+"このメンバーがリストに投稿したときに適用する処理。\n"
+"リストのデフォルト処理: "
+"「リストに投稿したときのデフォルト処理」設定に従います。\n"
 "保留: リストのモデレーターによる審査のためにメッセージを保留します。\n"
 "拒否: 投稿者にバウンス通知を送ることで自動的にメッセージを拒否します。バウン"
-"ス通知の文面はテンプレートで設定できます。\n"
-"破棄: 単にメッセージを破棄し、投稿者には何も通知しません。\n"
+"ス通知の文面はテンプレートタブで設定できます。\n"
+"破棄: 単にメッセージを破棄します。投稿者に何も通知しません。\n"
 "承認: これ以上のチェックを行わずに投稿を承認します。\n"
-"デフォルト処理: 追加のチェックを実行し、その結果によりメッセージの扱いを判断"
-"します。 \n"
+"標準処理: ほかの投稿制限のチェックを実行し、その結果によりメッセージの扱いを"
+"判断します。 \n"
 
 #: forms/list_forms.py:43
 msgid "Daily"
@@ -452,9 +454,8 @@ msgid ""
 "This is the bounce score above which a member's subscription  will be "
 "automatically disabled. When the subscription is  re-enabled, their bounce "
 "score will be reset to zero."
-msgstr ""
-"メンバーへの配信が自動的に無効になるバウンススコアです。配信を再度有効にする"
-"と、バウンススコアはゼロにリセットされます。"
+msgstr "メンバーへの配信を自動的に無効化するバウンススコアです。配信を再度有効にする"
+"とバウンススコアはゼロにリセットされます。"
 
 #: forms/list_forms.py:305
 msgid "Bounce info stale after"
@@ -466,9 +467,9 @@ msgid ""
 "stale. If no new bounces have been received in the interim, the bounce score "
 "is reset to zero. This value must be an integer. "
 msgstr ""
-"バウンス情報が古いと判断される日数。この日数が経過しても新しいバウンスがない"
-"場合、バウンススコアはゼロにリセットされます。この値は整数でなければなりませ"
-"ん。 "
+"バウンス情報が古いと判断する日数。この日数が経過しても新しいバウンスがない場"
+"合、バウンススコアはゼロにリセットされます。この値は整数でなければなりません"
+"。 "
 
 #: forms/list_forms.py:318
 msgid "Notify owner on bounce increment"
@@ -519,9 +520,9 @@ msgid ""
 "List Admins: Send to the list owners and moderators\n"
 "Site Admin: Send to the site's configured site_owner"
 msgstr ""
-"破棄: 識別できないバウンスは破棄されます。\n"
-"リスト管理者: リストのオーナーとモデレーターに送信する。\n"
-"サイト管理者: 設定されたサイトのオーナーに送信する。"
+"破棄: 識別できないバウンスを破棄します。\n"
+"リスト管理者: リストのオーナーとモデレーターに送信します。\n"
+"サイト管理者: サイトオーナーに送信します。"
 
 #: forms/list_forms.py:360
 msgid "Bounce disabled warnings interval"
@@ -529,11 +530,11 @@ msgstr "バウンスによる無効化の警告間隔"
 
 #: forms/list_forms.py:362
 msgid "The number of days between each disabled notification."
-msgstr "無効にされた各通知の間の日数。"
+msgstr "無効化通知の送信間隔 (日数)。"
 
 #: forms/list_forms.py:367
 msgid "Bounce disable warnings"
-msgstr "バウンスによる無効化を警告"
+msgstr "バウンスによる無効化の警告回数"
 
 #: forms/list_forms.py:370
 msgid ""
@@ -542,9 +543,9 @@ msgid ""
 "an address from the list once their bounce score exceeds the threshold. This "
 "value must be an integer. "
 msgstr ""
-"無効化されたメンバーのアドレスがメーリングリストから退会されるまでの通知回"
-"数。これを 0 に設定すると、バウンススコアが基準値を超えると、そのアドレスは即"
-"座にメーリングリストから退会されます。この値は整数でなければなりません。 "
+"無効化されたメンバーのアドレスをメーリングリストから退会するまでの通知回数。"
+"これを 0 に設定すると、バウンススコアが基準値を超えると、そのアドレスは即座に"
+"メーリングリストから退会されます。この値は整数でなければなりません。 "
 
 #: forms/list_forms.py:387
 msgid "Public archives"
@@ -607,23 +608,22 @@ msgid ""
 "meaning they are anchored to the start of the string."
 msgstr ""
 "To:, Cc: のメールアドレスと照合するメールアドレス、または正規表現のリストです"
-"。「明示的な宛先設定」が有効な場合に、リストの投稿アドレスの別名として認識さ"
-"れます。行ごとにメールアドレスか正規表現を記述します。正規表現は行を「^」から"
-"記述することでメッセージの宛先アドレスごと照合されます。正規表現の照合は "
-"Python の re.match() "
+"。「明示的な宛先指定を要求」が有効な場合に、リストの投稿アドレスの別名として"
+"認識されます。行ごとにメールアドレスか正規表現を記述します。正規表現は行を「^"
+"」から記述することでメッセージの宛先アドレスごと照合されます。"
+"正規表現の照合は Python の re.match() "
 "関数で行われるため、メールアドレスの先頭から照合されます。"
 
 #: forms/list_forms.py:469
 msgid "Require Explicit Destination"
-msgstr "明示的な宛先設定"
+msgstr "明示的な宛先指定を要求"
 
 #: forms/list_forms.py:471
 msgid ""
 "This checks to ensure that the list posting address or an acceptable alias "
 "explicitly appears in a To: or Cc: header in the post."
-msgstr ""
-"投稿の To: または Cc: ヘッダーに、リストの投稿アドレスまたは使用可能なエイリ"
-"アスが明示的に指定されていることを確認します。"
+msgstr "投稿の To: または Cc: ヘッダーに、リストの投稿アドレスまたは使用可能なエイリ"
+"アスが明示的に指定されているかどうかチェックします。"
 
 #: forms/list_forms.py:479
 msgid "Administrivia"
@@ -658,14 +658,14 @@ msgid ""
 "Accept: accepts any postings without any further checks.\n"
 "Default Processing: run additional checks and accept the message."
 msgstr ""
-"メンバーがリストに投稿したときのデフォルト処理。\n"
+"メンバーがリストに投稿したときの適用する処理。\n"
 "保留: リストのモデレーターによる審査のためにメッセージを保留します。\n"
 "拒否: 投稿者にバウンス通知を送ることで自動的にメッセージを拒否します。バウン"
-"ス通知の文面はテンプレートで設定できます。\n"
-"破棄: 単にメッセージを破棄し、投稿者には何も通知しません。\n"
+"ス通知の文面はテンプレートタブで設定できます。\n"
+"破棄: 単にメッセージを破棄します。投稿者に何も通知しません。\n"
 "承認: これ以上のチェックを行わずに投稿を承認します。\n"
-"デフォルト処理: 追加のチェックを実行し、その結果によりメッセージの扱いを判断"
-"します。"
+"標準処理: ほかの投稿制限のチェックを実行し、その結果によりメッセージの扱いを"
+"判断します。"
 
 #: forms/list_forms.py:512
 msgid "Default action to take when a non-member posts to the list"
@@ -937,8 +937,8 @@ msgid ""
 "message applies."
 msgstr ""
 "DMARC の緩和処理であるメール内添付が適用される場合、添付されたメッセージのオ"
-"リジナルメッセージ部分の前に、別の text/plain MIME パートとして追加されるテキ"
-"スト。"
+"リジナルメッセージ部分の前に、別の text/plain 形式の MIME "
+"パートとして追加する文面。"
 
 #: forms/list_forms.py:763 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
@@ -996,10 +996,10 @@ msgid ""
 " Preserve = save the message in qfiles/bad.\n"
 msgstr ""
 "フィルター処理後、内容が完全に空になったメッセージに取るべき処理。\n"
-" 破棄: 静かにメッセージを破棄する。\n"
-" 拒否: メッセージを破棄し、送信者に通知する。\n"
-" 転送: メッセージをリストのオーナーに転送する。\n"
-" 保存: メッセージを qfiles/bad に保存する。\n"
+" 破棄: 静かにメッセージを破棄します。\n"
+" 拒否: メッセージを破棄して投稿者に通知する。\n"
+" 転送: メッセージをリストのオーナーに転送します。\n"
+" 保存: メッセージを bad キューディレクトリに保存します。\n"
 
 #: forms/list_forms.py:806
 msgid "Personalize"
@@ -1019,7 +1019,7 @@ msgstr ""
 
 #: forms/list_forms.py:824
 msgid "Include RFC2369 headers"
-msgstr "RFC 2369 ヘッダーを含める"
+msgstr "RFC 2369 ヘッダーを追加"
 
 #: forms/list_forms.py:826
 msgid ""
@@ -1037,17 +1037,17 @@ msgstr ""
 "「はい」を推奨します。RFC 2369 は List-*: ヘッダー群を定義しており、リストメ"
 "ンバーに送られるすべてのメッセージに追加することを想定しています。これらは標"
 "準に準拠したメールソフトを使っているエンドユーザーを大いに助けるものです。通"
-"常は常に有効にしておくべきです。しかし、まだすべてのメールソフトが標準に準拠"
-"しているわけではありませんし、非準拠のメールソフトを使っているメンバーが多数"
-"いる場合は、これらのヘッダーに悩まされるかもしれません。まず、これらのヘッ"
-"ダーがなぜ存在するのか、メールソフトでどのように非表示にするのかについて、メ"
-"ンバーを教育する努力をすべきです。最後の手段として、これらのヘッダーを無効に"
-"することもできますが、これは推奨されません (実際、これらのヘッダーを無効にす"
-"る機能はいずれなくなるかもしれません)。"
+"常は常に有効にしておくべきです。しかし、すべてのメールソフトが標準に準拠して"
+"いるわけではありませんし、非準拠のメールソフトを使っているメンバーが多数いる"
+"場合は、これらのヘッダーに悩まされるかもしれません。まず、これらのヘッダーが"
+"なぜ存在するのか、メールソフトでどのように非表示にするのかについて、メンバー"
+"を教育する努力をすべきです。最後の手段として、これらのヘッダーを無効にするこ"
+"ともできますが、これは推奨されません "
+"(実際、これらのヘッダーを無効にする機能はいずれなくなるかもしれません)。"
 
 #: forms/list_forms.py:844
 msgid "Include the list post header"
-msgstr "List-Post: ヘッダーを含める"
+msgstr "List-Post: ヘッダーを追加"
 
 #: forms/list_forms.py:846
 msgid ""
@@ -1067,9 +1067,10 @@ msgid ""
 "This option allows admins to set an explicit Reply-to address. It is only "
 "used if the reply-to is set to use an explicitly set header"
 msgstr ""
-"このオプションにより、管理者は明示的な Reply-To: アドレスを設定できます。これ"
-"は Reply-To: が明示的に設定されたヘッダーを使うように設定されている場合にのみ"
-"使われます"
+"このオプションにより管理者は明示的な Reply-To: "
+"アドレスを設定できます。これは「メーリングリストへの返信設定」を「明示的に "
+"Reply-To: アドレスを指定」か「明示的に Reply-To: アドレスを指定 (Cc: "
+"に追加しない)」に設定したときにのみ使われます"
 
 #: forms/list_forms.py:864
 msgid "First strip Reply-To"
@@ -1098,7 +1099,7 @@ msgstr "返信設定を変更しない"
 
 #: forms/list_forms.py:879
 msgid "Explicit Reply-to header set"
-msgstr "明示的に Reply-To: ヘッダーを設定"
+msgstr "明示的に Reply-To: アドレスを指定"
 
 #: forms/list_forms.py:880
 msgid "Explicit Reply-to set; no Cc added"
@@ -1279,7 +1280,7 @@ msgstr "オーナーから自動応答する文章"
 
 #: forms/list_forms.py:1017
 msgid "Auto-response text to send to -owner emails."
-msgstr "-owner アドレスへの送信者に返す自動応答に含めるテキスト。"
+msgstr "-owner アドレスへの送信者に返す自動応答に含める文面。"
 
 #: forms/list_forms.py:1022
 msgid "Autorespond postings"
@@ -1295,7 +1296,7 @@ msgstr "投稿者へ自動応答する文章"
 
 #: forms/list_forms.py:1031
 msgid "Auto-response text to send to mailing list posters."
-msgstr "メーリングリスト投稿者に返す自動応答に含めるテキスト。"
+msgstr "メーリングリスト投稿者に返す自動応答に含める文面。"
 
 #: forms/list_forms.py:1036
 msgid "Autorespond requests"
@@ -1317,7 +1318,7 @@ msgstr "申請者へ自動応答する文章"
 
 #: forms/list_forms.py:1048
 msgid "Auto-response text to send to -request emails."
-msgstr "-request アドレスへの申請者に返す自動応答に含めるテキスト。"
+msgstr "-request アドレスへの申請者に返す自動応答に含める文面。"
 
 #: forms/list_forms.py:1051
 msgid "Autoresponse grace period"
@@ -1359,14 +1360,14 @@ msgid ""
 "The text of Welcome message can be set via the Templates tab."
 msgstr ""
 "新規入会メンバーに挨拶のメッセージを送信しますか? 手動で入会されたことをメン"
-"バーに通知したくないときは「いいえ」にしてください。「いいえ」の設定は、他の"
-"メーリングリストマネージャーから Mailman へメーリングリストを透過的に移行する"
-"場合に便利です。\n"
-"挨拶のメッセージのテキストはテンプレートタブで設定できます。"
+"バーに通知したくないときは「いいえ」にしてください。「いいえ」の設定は、"
+"他のメーリングリストマネージャーから Mailman "
+"へメーリングリストを透過的に移行する場合に便利です。\n"
+"挨拶のメッセージの文面はテンプレートタブで設定できます。"
 
 #: forms/list_forms.py:1088
 msgid "Send goodbye message"
-msgstr "お別れのメッセージを送る"
+msgstr "お別れのメッセージを送信"
 
 #: forms/list_forms.py:1090
 msgid ""
@@ -1377,7 +1378,7 @@ msgid ""
 msgstr ""
 "新しく退会したメンバーにお別れのメッセージを送りますか? 手動で退会されたこと"
 "をメンバーに通知したくないときは「いいえ」にしてください。\n"
-"お別れのメッセージのテキストはテンプレートタブで設定できます。"
+"お別れのメッセージの文面はテンプレートタブで設定できます。"
 
 #: forms/list_forms.py:1099
 msgid "Admin immed notify"
@@ -1508,15 +1509,14 @@ msgstr "関連するニュースグループの審査ポリシーがある場合
 
 #: forms/list_forms.py:1231
 msgid "NNTP Include subject prefix "
-msgstr "NNTPに件名プレフィックスを適用 "
+msgstr "NNTP に件名プレフィックスを適用 "
 
 #: forms/list_forms.py:1233
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
-msgstr ""
-"Usenet に転送する投稿にリストの「件名プレフィックス」を含めるかどうかを指定し"
-"ます。"
+msgstr "Usenet に転送する投稿にリストの「件名プレフィックス」を追加するかどうかを指定"
+"します。"
 
 #: forms/list_forms.py:1243
 msgid "Emails to mass subscribe"
@@ -1674,8 +1674,8 @@ msgstr "ブロックを追加"
 msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
-msgstr "単一のメールアドレスをブロックすることも、正規表現を記述して類似するメールア"
-"ドレスと照合してブロックすることもできます。"
+msgstr "単一のメールアドレスをブロックしたり、正規表現を記述して類似するメールアドレ"
+"スと照合してブロックすることもできます。"
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
@@ -1709,8 +1709,8 @@ msgid ""
 "membership roster, select Yes for this option."
 msgstr ""
 "他のメンバーがメンバー一覧の閲覧を許可した場合、通常はあなたのメールアドレス"
-"が表示されます。メールアドレスを一覧に表示させたくない場合は、「はい」を選択"
-"してください。"
+"が表示されます。メールアドレスを一覧に表示させたくない場合は「はい」を選択し"
+"てください。"
 
 #: forms/user_forms.py:99
 msgid "Receive list copies (possible duplicates)"
@@ -1780,25 +1780,25 @@ msgid ""
 "mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
 "html#templated-texts\">this doc</a> \n"
 msgstr ""
-"注意: テンプレートは一般に公開されるため、テンプレート内に秘密のコンテンツを"
-"追加しないでください。\n"
+"注意: テンプレートは一般に公開されるため、テンプレート内に機密情報を記載しな"
+"いでください。\n"
 "テンプレートでは以下の変数を使用できます。\n"
-"$hyperkitty_url: Hyperkitty のアーカイブメッセージへのリンク (list:member:"
-"regular:footer、list:member:regular:header 内のみ)\n"
+"$hyperkitty_url: Hyperkitty のアーカイブメッセージへのリンク "
+"(list:member:regular:footer、list:member:regular:header 内のみ)\n"
 "$listname: メーリングリストの名前 (例: ant@example.com)\n"
-"$list_id: List-IDヘッダー (例: ant.example.com)\n"
+"$list_id: List-ID: ヘッダー (例: ant.example.com)\n"
 "$display_name: メーリングリストの表示名 (例: Ant)\n"
 "$short_listname: リスト名のローカル部分 (例: ant)\n"
 "$domain: リスト名のドメイン部分 (例: example.com)\n"
 "$description: メーリングリストの簡易説明文\n"
-"$info: メーリングリストの説明テキスト \n"
+"$info: メーリングリストの説明文 \n"
 "$request_email: 申請用のメールアドレス \n"
 "$owner_email: オーナーのメールアドレス \n"
 "$site_email: サイトのオーナーに連絡するためのメールアドレス \n"
 "$language: メーリングリストの優先言語の2文字の言語コード (例: fr、en、de) \n"
 "いくつかのテンプレートはほかの変数も使用可能です。<a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">こちらの文書を参照</a>。 \n"
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates.html"
+"#templated-texts\">こちらの文書を参照</a>。 \n"
 
 #: models.py:80
 msgid "owner"
@@ -1877,8 +1877,7 @@ msgstr "メンバーのバウンススコアが上昇したときに、リスト
 msgid ""
 "Sent to the list administrators to notify them when a member's delivery is "
 "disabled due to excessive bounces."
-msgstr ""
-"バウンスが多すぎるためにメンバーの配信が無効になった場合に、リスト管理者に通"
+msgstr "バウンススコア超過のためメンバーへの配信を無効化したときに、リスト管理者に通"
 "知するために送信されます。"
 
 #: template_list.py:76
@@ -2318,14 +2317,13 @@ msgid ""
 "Click to <a href=\"?all-lists\"> see all lists</a>."
 msgstr ""
 "ここには、あなたがオーナー、モデレーター、またはメンバーであるリストのみが表"
-"示されます。クリックして <a href=\"?all-lists\"> すべてのリストを表示</a>しま"
-"す。"
+"示されます。<a href=\"?all-lists\""
+">ここクリックしてすべてのリストを表示</a>できます。"
 
 #: templates/postorius/index.html:114
 msgid "Only admins see unadvertised lists in the list index."
-msgstr ""
-"管理者だけがメーリングリスト一覧で非公開のメーリングリストを見ることができま"
-"す。"
+msgstr "サイト管理者だけがメーリングリスト一覧で非公開メーリングリストを表示できます"
+"。"
 
 #: templates/postorius/index.html:120
 msgid "There are currently no mailing lists."
@@ -2883,7 +2881,7 @@ msgstr ""
 
 #: templates/postorius/user/address_preferences.html:20
 msgid "Each email address can have specific Mailman preferences."
-msgstr "各メールアドレスは特定の Mailman 設定を持つことができます。"
+msgstr "各メールアドレスは個別の Mailman 設定を持つことができます。"
 
 #: templates/postorius/user/address_preferences.html:21
 msgid ""
@@ -3009,7 +3007,7 @@ msgstr "パスワードを変更"
 
 #: templates/postorius/user/subscription_preferences.html:21
 msgid "Each list subscription can have specific Mailman preferences."
-msgstr "各リスト入会は特定のMailman設定を持つことができます。"
+msgstr "各リスト入会は個別のMailman設定を持つことができます。"
 
 #: templates/postorius/user/subscription_preferences.html:32
 msgid "Subscription"
