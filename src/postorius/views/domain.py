@@ -151,13 +151,13 @@ def domain_delete(request, domain):
             domain_obj.delete()
             MailDomain.objects.filter(mail_domain=domain).delete()
             messages.success(
-                request, _('The domain %s has been deleted.' % domain)
+                request, _('The domain %s has been deleted.') % domain
             )
             domain_deleted.send(sender=Domain, mail_host=domain)
             return redirect('domain_index')
         except HTTPError as e:
             messages.error(
-                request, _('The domain could not be deleted: %s' % e.msg)
+                request, _('The domain could not be deleted: %s') % e.msg
             )
             return redirect('domain_index')
     domain_lists_page = domain_obj.get_list_page(count=10)
