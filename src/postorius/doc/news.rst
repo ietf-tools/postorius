@@ -30,6 +30,7 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
   option in mass subscription form (Fixes #563)
 * Extend ``POSTORIUS_DEFAULTS`` to set defaults for ``pre_confirmed``,
   ``pre_approved`` and ``invitation`` mass subscription form fields. See (!945)
+* Fixed an issue where certain messages were not translated.  See (!954)
 
 .. _NEWS-1.3.13:
 
