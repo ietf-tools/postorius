@@ -203,10 +203,8 @@ class ListMembersViews(UserShowListMembersMixin, MailingListView):
                 )
                 messages.success(
                     request,
-                    _(
-                        '{email} has been added with the role {role}'.format(
-                            email=member_form.cleaned_data['email'], role=role
-                        )
+                    _('{email} has been added with the role {role}').format(
+                        email=member_form.cleaned_data['email'], role=role
                     ),
                 )
             except HTTPError as e:
@@ -824,10 +822,10 @@ class ListMassRemovalView(MailingListView):
                     request,
                     _(
                         'These addresses {address} have been'
-                        ' unsubscribed from {list}.'.format(
-                            address=', '.join(valid_emails),
-                            list=self.mailing_list.fqdn_listname,
-                        )
+                        ' unsubscribed from {list}.'
+                    ).format(
+                        address=', '.join(valid_emails),
+                        list=self.mailing_list.fqdn_listname,
                     ),
                 )
             except (HTTPError, ValueError) as e:
@@ -925,15 +923,15 @@ def moderate_held_message(request, list_id):
             messages.success(
                 request,
                 _(
-                    'Moderation action for {} set to {}'.format(
-                        member, moderation_choices[moderation_choice]
-                    )
+                    'Moderation action for {} set to {}'
+                ).format(
+                    member, moderation_choices[moderation_choice]
                 ),
             )
         else:
             messages.error(
                 request,
-                _('Failed to set moderation action for {}'.format(msg.sender)),
+                _('Failed to set moderation action for {}').format(msg.sender),
             )
     return redirect('list_held_messages', list_id)
 
