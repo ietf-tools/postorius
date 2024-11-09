@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-09-21 14:59+0000\n"
-"PO-Revision-Date: 2024-10-18 06:02+0000\n"
+"PO-Revision-Date: 2024-11-09 10:00+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.8-rc\n"
+"X-Generator: Weblate 5.8.2\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -880,8 +880,9 @@ msgid ""
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
 "True."
 msgstr ""
-"From: のドメインの DMARC ポリシーが reject または quarantine だった場合、また"
-"は「DMARC 対策を無条件に実施」が「はい」に設定されている場合の動作。"
+"From: のドメインの DMARC ポリシーが拒否 (reject)または隔離 (quarantine) "
+"だった場合、または「DMARC "
+"対策を無条件に実施」が「はい」に設定されている場合の動作。"
 
 #: forms/list_forms.py:723
 msgid "DMARC Mitigate unconditionally"
@@ -1930,9 +1931,7 @@ msgstr "メーリングリストから退会する際にメンバーに送られ
 msgid ""
 "The notice sent to a poster when their message is being held for moderator "
 "approval."
-msgstr ""
-"メッセージがモデレーターの審査のために保留されているときに、投稿者に送られる"
-"通知。"
+msgstr "メッセージがモデレーターの審査のため保留されたときに投稿者に送られる通知。"
 
 #: template_list.py:128
 msgid ""
