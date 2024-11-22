@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# Ecron <ecron_89@hotmail.com>, 2021, 2023.
+# Ecron <ecron_89@hotmail.com>, 2021, 2023, 2024.
 # Ivan Fustero <ifustero@gmail.com>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-09-21 14:59+0000\n"
-"PO-Revision-Date: 2023-07-09 17:17+0000\n"
+"PO-Revision-Date: 2024-11-22 03:50+0000\n"
 "Last-Translator: Ecron <ecron_89@hotmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ca/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.0-dev\n"
+"X-Generator: Weblate 5.9-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2606,10 +2606,8 @@ msgid "Settings"
 msgstr "Configuració"
 
 #: templates/postorius/lists/subscription_requests.html:22
-#, fuzzy
-#| msgid "Hold Date"
 msgid "Date"
-msgstr "Data de retenció"
+msgstr "Data"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
