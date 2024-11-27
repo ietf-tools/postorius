@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-09-21 14:59+0000\n"
-"PO-Revision-Date: 2024-11-09 10:00+0000\n"
+"PO-Revision-Date: 2024-11-26 20:46+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.8.2\n"
+"X-Generator: Weblate 5.9-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -880,8 +880,8 @@ msgid ""
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
 "True."
 msgstr ""
-"From: のドメインの DMARC ポリシーが拒否 (reject)または隔離 (quarantine) "
-"だった場合、または「DMARC "
+"From: のドメインの DMARC ポリシーが拒否 (reject) または隔離 (quarantine) "
+"だった場合、もしくは「DMARC "
 "対策を無条件に実施」が「はい」に設定されている場合の動作。"
 
 #: forms/list_forms.py:723
