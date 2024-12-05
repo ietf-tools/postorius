@@ -2,7 +2,7 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # balping <balping314@gmail.com>, 2020.
-# Peter Donka <peter.donka@gmail.com>, 2021, 2022, 2023.
+# Peter Donka <peter.donka@gmail.com>, 2021, 2022, 2023, 2024.
 # -- <eneremen@gmail.com>, 2021.
 # f3rr31 <5920873@disroot.org>, 2021.
 msgid ""
@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-09-21 14:59+0000\n"
-"PO-Revision-Date: 2023-12-30 10:09+0000\n"
+"PO-Revision-Date: 2024-12-05 14:00+0000\n"
 "Last-Translator: Peter Donka <peter.donka@gmail.com>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/hu/>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.9-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -748,14 +748,6 @@ msgid "Accept these non-members"
 msgstr "Az alábbi külsős beküldők elfogadása"
 
 #: forms/list_forms.py:571
-#, fuzzy
-#| msgid ""
-#| "This is a list, one per line, of regexps matching addresses that are "
-#| "allowed to post to this mailing list without subscribing to the list. "
-#| "Entries are regexps beginning with `^' and are matched against the sender "
-#| "addresses in the message. While non-regexp addresses can be entered here, "
-#| "it is preferred to add the address as a nonmember and set the nonmember's "
-#| "Moderation to Default Processing."
 msgid ""
 "This is a list, one per line, of regexps matching addresses or other lists "
 "on this server whose members are allowed to post to this mailing list "
@@ -766,11 +758,16 @@ msgid ""
 "add the address as a nonmember and set the nonmember's Moderation to Default "
 "Processing."
 msgstr ""
-"Ez egy lista, soronként egy, olyan regexp-ekről amelyek címekre "
-"illeszkednek, melyek megadják kik írhatnak a listára feliratkozás nélkül is. "
-"A bejegyzések amelyek `^' karakterrel kezdődnek illeszkednek a beküldő email "
-"címére. Nem regexp cím is megadható de javasolt ilyen esetben a címet külsős "
-"beküldőként hozzáadni a külsős beküldő moderálási feldolgozáshoz."
+"Ez egy lista, ahol minden sor egy reguláris kifejezést (regexp) tartalmaz, "
+"amelyek a szerveren található címekre vagy más listákra illeszkednek. Ezek "
+"tagjai anélkül küldhetnek üzeneteket erre a levelezőlistára, hogy előzetesen "
+"fel kellene iratkozniuk a listára. Azok a bejegyzések, amelyek ^ jellel "
+"kezdődnek, reguláris kifejezések, és az üzenet feladó címei ellen kerülnek "
+"összehasonlításra. Azok a bejegyzések, amelyek @ jellel kezdődnek, a "
+"szerveren található más Mailman listákra utalnak, és ezek tagjait veszik "
+"figyelembe. Bár nem reguláris kifejezéseket is lehet itt megadni, előnyösebb "
+"az ilyen címeket nem tagként hozzáadni, és a nem tagok moderálási "
+"beállítását az Alapértelmezett Feldolgozásra állítani."
 
 #: forms/list_forms.py:586
 msgid "Hold these non-members"
@@ -1104,7 +1101,7 @@ msgstr ""
 
 #: forms/list_forms.py:864
 msgid "First strip Reply-To"
-msgstr ""
+msgstr "Először eltávolítandó: Reply-To"
 
 #: forms/list_forms.py:866
 msgid ""
@@ -2539,7 +2536,7 @@ msgstr "Ok"
 
 #: templates/postorius/lists/held_messages.html:44
 msgid "Size"
-msgstr ""
+msgstr "Méret"
 
 #: templates/postorius/lists/held_messages.html:45
 msgid "Hold Date"
@@ -2683,10 +2680,8 @@ msgid "Settings"
 msgstr "Beállítások"
 
 #: templates/postorius/lists/subscription_requests.html:22
-#, fuzzy
-#| msgid "Hold Date"
 msgid "Date"
-msgstr "Visszatartás dátuma"
+msgstr "Dátum"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
@@ -2795,11 +2790,11 @@ msgid ""
 "        "
 msgstr ""
 "\n"
-"        Ahhoz, hogy feliratkozzon vagy lemondjon a listáról, először írjon "
-"alá.\n"
-"Ha korábban nem írta alá, előfordulhat, hogy fiókot kell létrehoznia\n"
-"megfelelő e-mail címmel.\n"
-".\n"
+"        A lista feliratkozásához vagy leiratkozásához először jelentkezzen "
+"be.\n"
+"\t\tHa korábban még nem jelentkezett be, előfordulhat, hogy létre kell "
+"hoznia\n"
+"\t\tegy fiókot a megfelelő e-mail címmel.\n"
 "        "
 
 #: templates/postorius/lists/summary.html:116
@@ -2810,9 +2805,8 @@ msgid ""
 "          "
 msgstr ""
 "\n"
-"          Feliratkozhat fiók létrehozása nélkül is.\n"
-"Ha ezt akarod, használd az alábbi formát.\n"
-".\n"
+"          Feliratkozhat fiók létrehozása nélkül is. Ha ezt szeretné,\n"
+"\t\t\tkérjük, használja az alábbi űrlapot.\n"
 "          "
 
 #: templates/postorius/lists/summary.html:134
@@ -3042,16 +3036,12 @@ msgid "User has no subscriptions."
 msgstr "A felhasználónak nincs feliratkozása."
 
 #: templates/postorius/user/manage.html:88
-#, fuzzy
-#| msgid "Owners"
 msgid "Ownerships"
-msgstr "Tulajdonosok"
+msgstr "Tulajdonjogok"
 
 #: templates/postorius/user/manage.html:111
-#, fuzzy
-#| msgid "User has no subscriptions."
 msgid "User has no ownerships."
-msgstr "A felhasználónak nincs feliratkozása."
+msgstr "A felhasználónak nincs tulajdonjoga."
 
 #: templates/postorius/user/manage.html:115
 msgid "Web Account"
@@ -3459,10 +3449,8 @@ msgid "Bounce Processing"
 msgstr "Visszapattanások feldolgozása"
 
 #: views/list.py:1329
-#, fuzzy
-#| msgid "Newsgroup moderation"
 msgid "Newsgroup Gateway"
-msgstr "Hírcsoport moderálása"
+msgstr "Hírcsoport-átjáró"
 
 #: views/list.py:1397
 msgid "The settings have been updated."
