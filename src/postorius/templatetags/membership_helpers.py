@@ -23,7 +23,10 @@ from django.utils.translation import gettext_lazy as _
 from mailmanclient import MailingList
 
 from postorius.auth.utils import user_is_in_list_roster
-from postorius.forms.fields import DELIVERY_MODE_CHOICES
+from postorius.forms.fields import (
+    DELIVERY_MODE_CHOICES,
+    DELIVERY_STATUS_CHOICES,
+)
 from postorius.forms.list_forms import ACTION_CHOICES
 from postorius.models import List
 
@@ -70,6 +73,12 @@ def owner_repr(owner):
     name = owner.display_name or ''
     address = owner.addresses[0].original_email
     return '{} {}'.format(name, address)
+
+
+@register.filter
+def delivery_status(value):
+    """Convert the delivery_status value into translated value."""
+    return dict(DELIVERY_STATUS_CHOICES).get(value, _('None'))
 
 
 @register.filter

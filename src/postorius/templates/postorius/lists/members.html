@@ -79,6 +79,9 @@
                             </th>
                             {% if role == 'member' or role == 'nonmember' %}
                             <th>
+                              {% trans 'Delivery Status' %}
+                            </th>
+                            <th>
                               {% trans 'Delivery Mode' %}
                             </th>
                             <th>
@@ -125,7 +128,10 @@
                                     </a>
                                   {% endif %}
                                   </label>
-                                  </td>
+                                </td>
+                                <td>
+                                  {{ member.delivery_status | delivery_status }}
+                                </td>
                                 <td>
                                   {{ member.delivery_mode | delivery_mode }}
                                 </td>
@@ -148,6 +154,9 @@
                                   {% if user.is_poweruser %}
                                   </a>
                                   {% endif %}
+                                </td>
+                                <td>
+                                  {{ member.delivery_status | delivery_status }}
                                 </td>
                                 <td>
                                   {{ member.delivery_mode | delivery_mode }}
