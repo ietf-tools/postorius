@@ -31,6 +31,7 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 * Extend ``POSTORIUS_DEFAULTS`` to set defaults for ``pre_confirmed``,
   ``pre_approved`` and ``invitation`` mass subscription form fields. See (!945)
 * Fixed an issue where certain messages were not translated.  See (!954)
+* List Members: Add ``Delivery Status`` column. (See !953)
 * Enhance overview page of lists: Add columns for count of ``Members``,
   ``Held messages`` and pending ``Subscription requests``, if
   owner/moderator role or superuser is logged in. (See !952)

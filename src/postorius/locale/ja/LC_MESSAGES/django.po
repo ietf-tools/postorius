@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-09-21 14:59+0000\n"
+"POT-Creation-Date: 2024-12-08 13:36+0100\n"
 "PO-Revision-Date: 2024-11-26 20:46+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -151,13 +151,12 @@ msgid ""
 "digests are preferred, but if you have a problem reading them, select plain "
 "text digests. Summary Digests are currently equivalent to MIME Digests."
 msgstr ""
-"ダイジェストを選択した場合、"
-"それぞれの投稿が個別に送信されるかわりにまとめて配信されます (基本的に 1 日 "
-"1 通ですが投稿が多いリストの場合はそれ以上届く可能性があります)。"
-"使用しているメールクライアントによっては MIME "
-"ダイジェストに対応していないことがあります。通常は MIME ダイジェストが推奨さ"
-"れますが、問題がある場合はプレーンテキストダイジェストを選択してください。現"
-"在、サマリーダイジェストは MIME ダイジェストと同じです。"
+"ダイジェストを選択した場合、それぞれの投稿が個別に送信されるかわりにまとめて"
+"配信されます (基本的に 1 日 1 通ですが投稿が多いリストの場合はそれ以上届く可"
+"能性があります)。使用しているメールクライアントによっては MIME ダイジェストに"
+"対応していないことがあります。通常は MIME ダイジェストが推奨されますが、問題"
+"がある場合はプレーンテキストダイジェストを選択してください。現在、サマリーダ"
+"イジェストは MIME ダイジェストと同じです。"
 
 #: forms/fields.py:173 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
@@ -181,8 +180,8 @@ msgstr ""
 msgid "Moderation"
 msgstr "審査設定"
 
-#: forms/fields.py:190 forms/list_forms.py:1303
-#: templatetags/membership_helpers.py:84
+#: forms/fields.py:190 forms/list_forms.py:1299
+#: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "リストのデフォルト処理設定"
 
@@ -200,8 +199,8 @@ msgid ""
 "Default Processing -- run additional checks and accept the message. \n"
 msgstr ""
 "このメンバーがリストに投稿したときに適用する処理。\n"
-"リストのデフォルト処理: "
-"「リストに投稿したときのデフォルト処理」設定に従います。\n"
+"リストのデフォルト処理: 「リストに投稿したときのデフォルト処理」設定に従いま"
+"す。\n"
 "保留: リストのモデレーターによる審査のためにメッセージを保留します。\n"
 "拒否: 投稿者にバウンス通知を送ることで自動的にメッセージを拒否します。バウン"
 "ス通知の文面はテンプレートタブで設定できます。\n"
@@ -335,7 +334,7 @@ msgstr "正しいメールアドレスを入力してください。"
 msgid "Your name (optional)"
 msgstr "あなたの名前 (任意)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1430 views/list.py:546
+#: forms/list_forms.py:198 forms/list_forms.py:1445 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "{} (メインメールアドレス)"
 
@@ -418,7 +417,7 @@ msgstr "サイト管理者"
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
 #: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1301
+#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1297
 #: forms/user_forms.py:63
 msgid "Yes"
 msgstr "はい"
@@ -431,7 +430,7 @@ msgstr "はい"
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
 #: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1302
+#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1298
 #: forms/user_forms.py:63
 msgid "No"
 msgstr "いいえ"
@@ -454,7 +453,8 @@ msgid ""
 "This is the bounce score above which a member's subscription  will be "
 "automatically disabled. When the subscription is  re-enabled, their bounce "
 "score will be reset to zero."
-msgstr "メンバーへの配信を自動的に無効化するバウンススコアです。配信を再度有効にする"
+msgstr ""
+"メンバーへの配信を自動的に無効化するバウンススコアです。配信を再度有効にする"
 "とバウンススコアはゼロにリセットされます。"
 
 #: forms/list_forms.py:305
@@ -468,8 +468,8 @@ msgid ""
 "is reset to zero. This value must be an integer. "
 msgstr ""
 "バウンス情報が古いと判断する日数。この日数が経過しても新しいバウンスがない場"
-"合、バウンススコアはゼロにリセットされます。この値は整数でなければなりません"
-"。 "
+"合、バウンススコアはゼロにリセットされます。この値は整数でなければなりませ"
+"ん。 "
 
 #: forms/list_forms.py:318
 msgid "Notify owner on bounce increment"
@@ -607,12 +607,12 @@ msgid ""
 "message. The matching is performed with Python's re.match() function, "
 "meaning they are anchored to the start of the string."
 msgstr ""
-"To:, Cc: のメールアドレスと照合するメールアドレス、または正規表現のリストです"
-"。「明示的な宛先指定を要求」が有効な場合に、リストの投稿アドレスの別名として"
-"認識されます。行ごとにメールアドレスか正規表現を記述します。正規表現は行を「^"
-"」から記述することでメッセージの宛先アドレスごと照合されます。"
-"正規表現の照合は Python の re.match() "
-"関数で行われるため、メールアドレスの先頭から照合されます。"
+"To:, Cc: のメールアドレスと照合するメールアドレス、または正規表現のリストで"
+"す。「明示的な宛先指定を要求」が有効な場合に、リストの投稿アドレスの別名とし"
+"て認識されます。行ごとにメールアドレスか正規表現を記述します。正規表現は行を"
+"「^」から記述することでメッセージの宛先アドレスごと照合されます。正規表現の照"
+"合は Python の re.match() 関数で行われるため、メールアドレスの先頭から照合さ"
+"れます。"
 
 #: forms/list_forms.py:469
 msgid "Require Explicit Destination"
@@ -622,7 +622,8 @@ msgstr "明示的な宛先指定を要求"
 msgid ""
 "This checks to ensure that the list posting address or an acceptable alias "
 "explicitly appears in a To: or Cc: header in the post."
-msgstr "投稿の To: または Cc: ヘッダーに、リストの投稿アドレスまたは使用可能なエイリ"
+msgstr ""
+"投稿の To: または Cc: ヘッダーに、リストの投稿アドレスまたは使用可能なエイリ"
 "アスが明示的に指定されているかどうかチェックします。"
 
 #: forms/list_forms.py:479
@@ -782,8 +783,8 @@ msgstr ""
 "的に拒否され、送信者に通知されます。行に「^」で始まる正規表現を記述すると、投"
 "稿メッセージの送信者アドレスと照合されます。正規表現でなく直接メールアドレス"
 "そのものを記述することもできますが、非メンバーリストにメールアドレスを登録し"
-"て非メンバーの「審査設定」オプションを「拒否 "
-"(通知あり)」に設定することを推奨します。"
+"て非メンバーの「審査設定」オプションを「拒否 (通知あり)」に設定することを推奨"
+"します。"
 
 #: forms/list_forms.py:615
 msgid "Discard these non-members"
@@ -880,9 +881,9 @@ msgid ""
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
 "True."
 msgstr ""
-"From: のドメインの DMARC ポリシーが拒否 (reject) または隔離 (quarantine) "
-"だった場合、もしくは「DMARC "
-"対策を無条件に実施」が「はい」に設定されている場合の動作。"
+"From: のドメインの DMARC ポリシーが拒否 (reject) または隔離 (quarantine) だっ"
+"た場合、もしくは「DMARC 対策を無条件に実施」が「はい」に設定されている場合の"
+"動作。"
 
 #: forms/list_forms.py:723
 msgid "DMARC Mitigate unconditionally"
@@ -908,12 +909,11 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
-"メールアドレスと、メールアドレスと照合する正規表現を 1 行に 1 "
-"つずつ記載してください。正規表現は「^.*@example\\."
-"com」のように「^」で始めます。DMARC の緩和処理は、From: ドメインの DMARC "
-"ポリシーに関係なく、大文字・"
-"小文字を区別せずにこれらのアドレスまたはパターンに一致する From: "
-"アドレスの投稿に適用されます。"
+"メールアドレスと、メールアドレスと照合する正規表現を 1 行に 1 つずつ記載して"
+"ください。正規表現は「^.*@example\\.com」のように「^」で始めます。DMARC の緩"
+"和処理は、From: ドメインの DMARC ポリシーに関係なく、大文字・小文字を区別せず"
+"にこれらのアドレスまたはパターンに一致する From: アドレスの投稿に適用されま"
+"す。"
 
 #: forms/list_forms.py:742
 msgid "DMARC rejection notice"
@@ -938,12 +938,12 @@ msgid ""
 "message applies."
 msgstr ""
 "DMARC の緩和処理であるメール内添付が適用される場合、添付されたメッセージのオ"
-"リジナルメッセージ部分の前に、別の text/plain 形式の MIME "
-"パートとして追加する文面。"
+"リジナルメッセージ部分の前に、別の text/plain 形式の MIME パートとして追加す"
+"る文面。"
 
 #: forms/list_forms.py:763 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
-#: templatetags/membership_helpers.py:78
+#: templatetags/membership_helpers.py:81 templatetags/membership_helpers.py:87
 msgid "None"
 msgstr "なし"
 
@@ -1043,8 +1043,8 @@ msgstr ""
 "場合は、これらのヘッダーに悩まされるかもしれません。まず、これらのヘッダーが"
 "なぜ存在するのか、メールソフトでどのように非表示にするのかについて、メンバー"
 "を教育する努力をすべきです。最後の手段として、これらのヘッダーを無効にするこ"
-"ともできますが、これは推奨されません "
-"(実際、これらのヘッダーを無効にする機能はいずれなくなるかもしれません)。"
+"ともできますが、これは推奨されません (実際、これらのヘッダーを無効にする機能"
+"はいずれなくなるかもしれません)。"
 
 #: forms/list_forms.py:844
 msgid "Include the list post header"
@@ -1068,10 +1068,10 @@ msgid ""
 "This option allows admins to set an explicit Reply-to address. It is only "
 "used if the reply-to is set to use an explicitly set header"
 msgstr ""
-"このオプションにより管理者は明示的な Reply-To: "
-"アドレスを設定できます。これは「メーリングリストへの返信設定」を「明示的に "
-"Reply-To: アドレスを指定」か「明示的に Reply-To: アドレスを指定 (Cc: "
-"に追加しない)」に設定したときにのみ使われます"
+"このオプションにより管理者は明示的な Reply-To: アドレスを設定できます。これは"
+"「メーリングリストへの返信設定」を「明示的に Reply-To: アドレスを指定」か「明"
+"示的に Reply-To: アドレスを指定 (Cc: に追加しない)」に設定したときにのみ使わ"
+"れます"
 
 #: forms/list_forms.py:864
 msgid "First strip Reply-To"
@@ -1150,11 +1150,11 @@ msgstr ""
 "ると個人的な返信が 面倒になるという理由もあります。「<a href=\"http://marc."
 "merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging Considered "
 "Harmful</a>」でこの件に関する総括的な議論を読むことができます。これに対する反"
-"論は「 <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-"\">Reply-To Munging Considered Useful</a>」にありますので参考にしてください。"
-"メーリングリストによっては投稿を制限し、別に議論用の リストを設置することもあ"
-"ります。例としては「patches」や「checkin」リスト があります。これらのリスト"
-"は、ソフトウェアの変更がリビジョン管理システム (RCS) から投稿されます。しか"
+"論は「 <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
+"html\">Reply-To Munging Considered Useful</a>」にありますので参考にしてくださ"
+"い。メーリングリストによっては投稿を制限し、別に議論用の リストを設置すること"
+"もあります。例としては「patches」や「checkin」リスト があります。これらのリス"
+"トは、ソフトウェアの変更がリビジョン管理システム (RCS) から投稿されます。しか"
 "し、変更についての議論は別の開発者メーリングリストで行われます。このような"
 "メーリングリストの運用ならば「明示的に Reply-To: ヘッダーを設定」を設定し、"
 "「明示的な Reply-To: アドレス」に議論用のメーリングリストの投稿アドレスを設定"
@@ -1348,7 +1348,7 @@ msgstr ""
 "投稿メッセージが保留 (審査待ち) されたときに投稿者に通知しますか?「いいえ」に"
 "設定すると、審査待ちを知らせるメッセージはユーザーに送られません。"
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1308
+#: forms/list_forms.py:1074 forms/list_forms.py:1304
 msgid "Send welcome message"
 msgstr "挨拶メッセージを送信"
 
@@ -1361,9 +1361,9 @@ msgid ""
 "The text of Welcome message can be set via the Templates tab."
 msgstr ""
 "新規入会メンバーに挨拶のメッセージを送信しますか? 手動で入会されたことをメン"
-"バーに通知したくないときは「いいえ」にしてください。「いいえ」の設定は、"
-"他のメーリングリストマネージャーから Mailman "
-"へメーリングリストを透過的に移行する場合に便利です。\n"
+"バーに通知したくないときは「いいえ」にしてください。「いいえ」の設定は、他の"
+"メーリングリストマネージャーから Mailman へメーリングリストを透過的に移行する"
+"場合に便利です。\n"
 "挨拶のメッセージの文面はテンプレートタブで設定できます。"
 
 #: forms/list_forms.py:1088
@@ -1516,7 +1516,8 @@ msgstr "NNTP に件名プレフィックスを適用 "
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
-msgstr "Usenet に転送する投稿にリストの「件名プレフィックス」を追加するかどうかを指定"
+msgstr ""
+"Usenet に転送する投稿にリストの「件名プレフィックス」を追加するかどうかを指定"
 "します。"
 
 #: forms/list_forms.py:1243
@@ -1545,36 +1546,36 @@ msgstr ""
 msgid "Pre confirm"
 msgstr "事前確認済み"
 
-#: forms/list_forms.py:1260
+#: forms/list_forms.py:1259
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "チェックした場合、ユーザーが入会するかを確認する必要がなくなります。"
 
-#: forms/list_forms.py:1266
+#: forms/list_forms.py:1265
 msgid "Pre approved"
 msgstr "事前承認済み"
 
-#: forms/list_forms.py:1270
+#: forms/list_forms.py:1268
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "チェックした場合、モデレーターが入会申請を承認手続する必要がなくなります。"
 
-#: forms/list_forms.py:1277
+#: forms/list_forms.py:1275
 msgid "Pre Verified"
 msgstr "事前検証済み"
 
-#: forms/list_forms.py:1281
+#: forms/list_forms.py:1278
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "チェックした場合、ユーザーが自分のメールアドレスが有効かどうかを確認する必要"
 "がなくなります。"
 
-#: forms/list_forms.py:1288
+#: forms/list_forms.py:1285
 msgid "Invitation"
 msgstr "招待"
 
-#: forms/list_forms.py:1292
+#: forms/list_forms.py:1288
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1582,7 +1583,7 @@ msgstr ""
 "チェックした場合、他のチェックボックスは無視され、ユーザーにはメーリングリス"
 "トへの招待メールが送られ、それを承諾した時点でメンバーに登録されます。"
 
-#: forms/list_forms.py:1310
+#: forms/list_forms.py:1306
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1591,67 +1592,67 @@ msgstr ""
 "「はい」または「いいえ」に設定するとそれに従い、リストのデフォルト (「挨拶"
 "メッセージを送信」設定) は無視されます。"
 
-#: forms/list_forms.py:1331
+#: forms/list_forms.py:1346
 msgid "Emails to Unsubscribe"
 msgstr "退会するメールアドレス"
 
-#: forms/list_forms.py:1332
+#: forms/list_forms.py:1347
 msgid "Add one email address on each line"
 msgstr "各行にメールアドレスを1つずつ追加します"
 
-#: forms/list_forms.py:1348
+#: forms/list_forms.py:1363
 msgid "Default antispam action"
 msgstr "デフォルトの迷惑メール処理"
 
-#: forms/list_forms.py:1353
+#: forms/list_forms.py:1368
 msgid "Header"
 msgstr "ヘッダー"
 
-#: forms/list_forms.py:1354
+#: forms/list_forms.py:1369
 msgid "Email header to filter on (case-insensitive)."
 msgstr "フィルターするメールヘッダー (大文字・小文字の区別なし)。"
 
-#: forms/list_forms.py:1356
+#: forms/list_forms.py:1371
 msgid "Please enter a header."
 msgstr "ヘッダーを入力してください。"
 
-#: forms/list_forms.py:1357
+#: forms/list_forms.py:1372
 msgid "Please enter a valid header."
 msgstr "有効なヘッダーを入力してください。"
 
-#: forms/list_forms.py:1361
+#: forms/list_forms.py:1376
 msgid "Pattern"
 msgstr "パターン"
 
-#: forms/list_forms.py:1363
+#: forms/list_forms.py:1378
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "ヘッダーの値と照合する正規表現 (大文字・小文字の区別なし)。"
 
-#: forms/list_forms.py:1367
+#: forms/list_forms.py:1382
 msgid "Please enter a pattern."
 msgstr "パターンを入力してください。"
 
-#: forms/list_forms.py:1368
+#: forms/list_forms.py:1383
 msgid "Please enter a valid pattern."
 msgstr "有効なパターンを入力してください。"
 
-#: forms/list_forms.py:1372 templates/postorius/domain/index.html:26
+#: forms/list_forms.py:1387 templates/postorius/domain/index.html:26
 msgid "Action"
 msgstr "処理"
 
-#: forms/list_forms.py:1373
+#: forms/list_forms.py:1388
 msgid "Please enter a valid action."
 msgstr "有効な処理を入力してください。"
 
-#: forms/list_forms.py:1376
+#: forms/list_forms.py:1391
 msgid "Action to take when a header matches"
 msgstr "ヘッダーが一致した場合に取るべき処理"
 
-#: forms/list_forms.py:1411
+#: forms/list_forms.py:1426
 msgid "Select Email"
 msgstr "メールアドレスを選択"
 
-#: forms/list_forms.py:1437
+#: forms/list_forms.py:1452
 msgid "Data"
 msgstr "データ"
 
@@ -1675,7 +1676,8 @@ msgstr "ブロックを追加"
 msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
-msgstr "単一のメールアドレスをブロックしたり、正規表現を記述して類似するメールアドレ"
+msgstr ""
+"単一のメールアドレスをブロックしたり、正規表現を記述して類似するメールアドレ"
 "スと照合してブロックすることもできます。"
 
 #: forms/user_forms.py:70
@@ -1784,8 +1786,8 @@ msgstr ""
 "注意: テンプレートは一般に公開されるため、テンプレート内に機密情報を記載しな"
 "いでください。\n"
 "テンプレートでは以下の変数を使用できます。\n"
-"$hyperkitty_url: Hyperkitty のアーカイブメッセージへのリンク "
-"(list:member:regular:footer、list:member:regular:header 内のみ)\n"
+"$hyperkitty_url: Hyperkitty のアーカイブメッセージへのリンク (list:member:"
+"regular:footer、list:member:regular:header 内のみ)\n"
 "$listname: メーリングリストの名前 (例: ant@example.com)\n"
 "$list_id: List-ID: ヘッダー (例: ant.example.com)\n"
 "$display_name: メーリングリストの表示名 (例: Ant)\n"
@@ -1798,8 +1800,8 @@ msgstr ""
 "$site_email: サイトのオーナーに連絡するためのメールアドレス \n"
 "$language: メーリングリストの優先言語の2文字の言語コード (例: fr、en、de) \n"
 "いくつかのテンプレートはほかの変数も使用可能です。<a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates.html"
-"#templated-texts\">こちらの文書を参照</a>。 \n"
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">こちらの文書を参照</a>。 \n"
 
 #: models.py:80
 msgid "owner"
@@ -1878,7 +1880,8 @@ msgstr "メンバーのバウンススコアが上昇したときに、リスト
 msgid ""
 "Sent to the list administrators to notify them when a member's delivery is "
 "disabled due to excessive bounces."
-msgstr "バウンススコア超過のためメンバーへの配信を無効化したときに、リスト管理者に通"
+msgstr ""
+"バウンススコア超過のためメンバーへの配信を無効化したときに、リスト管理者に通"
 "知するために送信されます。"
 
 #: template_list.py:76
@@ -1931,7 +1934,8 @@ msgstr "メーリングリストから退会する際にメンバーに送られ
 msgid ""
 "The notice sent to a poster when their message is being held for moderator "
 "approval."
-msgstr "メッセージがモデレーターの審査のため保留されたときに投稿者に送られる通知。"
+msgstr ""
+"メッセージがモデレーターの審査のため保留されたときに投稿者に送られる通知。"
 
 #: template_list.py:128
 msgid ""
@@ -2099,8 +2103,8 @@ msgstr ""
 #: templates/postorius/domain/index.html:59
 #: templates/postorius/domain/template_index.html:35
 #: templates/postorius/lists/confirm_delete.html:5
-#: templates/postorius/lists/members.html:159
-#: templates/postorius/lists/members.html:170
+#: templates/postorius/lists/members.html:168
+#: templates/postorius/lists/members.html:179
 #: templates/postorius/lists/template_list.html:33
 #: templates/postorius/menu/list_nav.html:89
 msgid "Delete"
@@ -2316,13 +2320,14 @@ msgid ""
 "Click to <a href=\"?all-lists\"> see all lists</a>."
 msgstr ""
 "ここには、あなたがオーナー、モデレーター、またはメンバーであるリストのみが表"
-"示されます。<a href=\"?all-lists\""
-">ここクリックしてすべてのリストを表示</a>できます。"
+"示されます。<a href=\"?all-lists\">ここクリックしてすべてのリストを表示</a>で"
+"きます。"
 
 #: templates/postorius/index.html:114
 msgid "Only admins see unadvertised lists in the list index."
-msgstr "サイト管理者だけがメーリングリスト一覧で非公開メーリングリストを表示できます"
-"。"
+msgstr ""
+"サイト管理者だけがメーリングリスト一覧で非公開メーリングリストを表示できま"
+"す。"
 
 #: templates/postorius/index.html:120
 msgid "There are currently no mailing lists."
@@ -2569,19 +2574,25 @@ msgid "Address"
 msgstr "メールアドレス"
 
 #: templates/postorius/lists/members.html:82
+#, fuzzy
+#| msgid "Delivery status"
+msgid "Delivery Status"
+msgstr "配信ステータス"
+
+#: templates/postorius/lists/members.html:85
 #: templates/postorius/user/subscriptions.html:24
 msgid "Delivery Mode"
 msgstr "配信形式"
 
-#: templates/postorius/lists/members.html:85
+#: templates/postorius/lists/members.html:88
 msgid "Moderation Action"
 msgstr "審査処理"
 
-#: templates/postorius/lists/members.html:90
+#: templates/postorius/lists/members.html:93
 msgid "Bounce Score"
 msgstr "バウンススコア"
 
-#: templates/postorius/lists/members.html:116
+#: templates/postorius/lists/members.html:119
 msgid "Masked per the user request"
 msgstr "ユーザーリクエストごとにマスク"
 
@@ -2644,8 +2655,8 @@ msgstr "このリストのアーカイブを見るにはログインが必要で
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
@@ -2692,15 +2703,15 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                リストに入会するには件名に「subscribe」と書いたメールを\n"
-"                  <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                  <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                  に送信するか、あるいは下のフォームを使ってください:\n"
 "            "
 
@@ -3072,7 +3083,7 @@ msgstr "入会の設定"
 msgid "Global Settings"
 msgstr "全体設定"
 
-#: utils.py:41
+#: utils.py:42
 msgid "Mailman REST API not available. Please start Mailman core."
 msgstr "Mailman REST APIが利用できません。Mailman coreを起動してください。"
 
@@ -3085,7 +3096,7 @@ msgstr "新しいドメインを登録しました"
 msgid "Domain %s updated"
 msgstr "ドメイン %s を更新しました"
 
-#: views/domain.py:130 views/list.py:1032
+#: views/domain.py:130 views/list.py:1030
 msgid "Please check the errors below"
 msgstr "以下のエラーを確認してください"
 
@@ -3115,7 +3126,7 @@ msgstr "オーナー {} をドメイン {} から削除しました"
 msgid "The email {} has been banned."
 msgstr "メールアドレス {} をブロックしました。"
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1574
+#: views/generic.py:122 views/generic.py:137 views/list.py:1572
 #, python-format
 msgid "An error occurred: %s"
 msgstr "エラーが発生しました: %s"
@@ -3149,93 +3160,93 @@ msgstr "リストには{}がありません"
 msgid "The selected members have been unsubscribed"
 msgstr "選択したメンバーを退会しました"
 
-#: views/list.py:207
+#: views/list.py:206
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
 msgstr "{email} を役割 {role} で追加しました"
 
-#: views/list.py:257
+#: views/list.py:255
 msgid "Member does not exist"
 msgstr "メンバーが存在しません"
 
-#: views/list.py:283
+#: views/list.py:281
 msgid "The member's preferences have been updated."
 msgstr "メンバーのオプションを更新しました。"
 
-#: views/list.py:293
+#: views/list.py:291
 msgid "No change to the member's moderation."
 msgstr "メンバーの審査設定に変更はありません。"
 
-#: views/list.py:309
+#: views/list.py:307
 msgid "The member's moderation settings have been updated."
 msgstr "メンバーの審査設定を更新しました。"
 
-#: views/list.py:524
+#: views/list.py:522
 msgid "You are not subscribed to {}."
 msgstr "{} は入会していません。"
 
-#: views/list.py:539
+#: views/list.py:537
 msgid "You are already subscribed"
 msgstr "すでに入会済みです"
 
-#: views/list.py:551
+#: views/list.py:549
 msgid "Subscription changed to {}"
 msgstr "入会を {} に変更しました"
 
-#: views/list.py:556
+#: views/list.py:554
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "何かエラーが発生しました。もう一度お試しください。{} {}"
 
-#: views/list.py:610
+#: views/list.py:608
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "入会申請が送信され、モデレーターの審査待ちとなっています。"
 
-#: views/list.py:618
+#: views/list.py:616
 #, python-format
 msgid "You are subscribed to %s."
 msgstr "あなたは %s に入会しています。"
 
-#: views/list.py:623 views/list.py:659
+#: views/list.py:621 views/list.py:657
 msgid "Something went wrong. Please try again."
 msgstr "何かエラーが発生しました。もう一度お試しください。"
 
-#: views/list.py:655
+#: views/list.py:653
 msgid "Please check your inbox for further instructions"
 msgstr "詳細はメール受信箱をご確認ください"
 
-#: views/list.py:679
+#: views/list.py:677
 msgid "You can only unsubscribe yourself."
 msgstr "退会は自分自身でのみ行えます。"
 
-#: views/list.py:685
+#: views/list.py:683
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr "モデレーターの審査待ちの退会申請があります。"
 
-#: views/list.py:696
+#: views/list.py:694
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "退会申請が送信され、モデレーターの審査待ちとなっています。"
 
-#: views/list.py:704
+#: views/list.py:702
 #, python-format
 msgid "%s has been unsubscribed from this list."
 msgstr "%s をこのメーリングリストから退会しました。"
 
-#: views/list.py:741
+#: views/list.py:739
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
 msgstr "メールアドレス %(address)s を %(list)s に招待しました。"
 
-#: views/list.py:746
+#: views/list.py:744
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
 msgstr "メールアドレス %(address)s が %(list)s に入会しました。"
 
-#: views/list.py:751
+#: views/list.py:749
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
@@ -3243,202 +3254,202 @@ msgstr ""
 " 入会申請は、メールアドレスの検証と入会の確認待ち、または審査待ちになる場合が"
 "あります。"
 
-#: views/list.py:769 views/list.py:839
+#: views/list.py:767 views/list.py:837
 #, python-format
 msgid "The email address %s is not valid."
 msgstr "メールアドレス %s は正しくありません。"
 
-#: views/list.py:808
+#: views/list.py:806
 msgid "Please fill out the form correctly."
 msgstr "フォームに正しくご記入ください。"
 
-#: views/list.py:826
+#: views/list.py:824
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr "メールアドレス {address} を {list} から退会しました。"
 
-#: views/list.py:861
+#: views/list.py:859
 msgid "The selected messages were accepted"
 msgstr "選択したメッセージを受理しました"
 
-#: views/list.py:866
+#: views/list.py:864
 msgid "The selected messages were rejected"
 msgstr "選択したメッセージを拒否しました"
 
-#: views/list.py:871
+#: views/list.py:869
 msgid "The selected messages were discarded"
 msgstr "選択したメッセージを破棄しました"
 
-#: views/list.py:874
+#: views/list.py:872
 msgid "Message could not be found"
 msgstr "メッセージが見つかりません"
 
-#: views/list.py:905
+#: views/list.py:903
 msgid "The message was accepted"
 msgstr "メッセージを承認しました"
 
-#: views/list.py:908
+#: views/list.py:906
 msgid "The message was rejected"
 msgstr "メッセージを拒否しました"
 
-#: views/list.py:911
+#: views/list.py:909
 msgid "The message was discarded"
 msgstr "メッセージを破棄しました"
 
-#: views/list.py:914
+#: views/list.py:912
 msgid "Held message was not found."
 msgstr "保留されたメッセージは見つかりませんでした。"
 
-#: views/list.py:928
+#: views/list.py:926
 msgid "Moderation action for {} set to {}"
 msgstr "{} の審査処理を {} に設定しました"
 
-#: views/list.py:936
+#: views/list.py:934
 msgid "Failed to set moderation action for {}"
 msgstr "{} の審査処理を設定できませんでした"
 
-#: views/list.py:988
+#: views/list.py:986
 msgid "Choose a Domain"
 msgstr "ドメインを選択"
 
-#: views/list.py:1012
+#: views/list.py:1010
 msgid "List created"
 msgstr "メーリングリストを作成しました"
 
-#: views/list.py:1024
+#: views/list.py:1022
 msgid "Mailing List already exists."
 msgstr "メーリングリストが既に存在します。"
 
-#: views/list.py:1204
+#: views/list.py:1202
 msgid "Subscriptions pending user confirmation"
 msgstr "ユーザーの確認待ちの入会申請"
 
-#: views/list.py:1217
+#: views/list.py:1215
 msgid "Subscriptions pending approval"
 msgstr "審査待ちの入会申請"
 
-#: views/list.py:1230
+#: views/list.py:1228
 msgid "Un-subscriptions pending approval"
 msgstr "審査待ちの退会申請"
 
-#: views/list.py:1279
+#: views/list.py:1277
 msgid "The request has been accepted."
 msgstr "申請を承認しました。"
 
-#: views/list.py:1280
+#: views/list.py:1278
 msgid "The request has been rejected."
 msgstr "申請を拒否しました。"
 
-#: views/list.py:1281
+#: views/list.py:1279
 msgid "The request has been discarded."
 msgstr "申請を破棄しました。"
 
-#: views/list.py:1282
+#: views/list.py:1280
 msgid "The request has been defered."
 msgstr "申請を保留しました。"
 
-#: views/list.py:1302
+#: views/list.py:1300
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "申請はすでに処理済みです: %s"
 
-#: views/list.py:1306
+#: views/list.py:1304
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "申請を処理できませんでした: %s"
 
-#: views/list.py:1320
+#: views/list.py:1318
 msgid "List Identity"
 msgstr "リスト識別設定"
 
-#: views/list.py:1321
+#: views/list.py:1319
 msgid "Automatic Responses"
 msgstr "自動応答設定"
 
-#: views/list.py:1322
+#: views/list.py:1320
 msgid "Alter Messages"
 msgstr "メッセージ変更"
 
-#: views/list.py:1323
+#: views/list.py:1321
 msgid "DMARC Mitigations"
 msgstr "DMARC 対策"
 
-#: views/list.py:1324
+#: views/list.py:1322
 msgid "Digest"
 msgstr "ダイジェスト"
 
-#: views/list.py:1325
+#: views/list.py:1323
 msgid "Message Acceptance"
 msgstr "メッセージ受付"
 
-#: views/list.py:1326
+#: views/list.py:1324
 msgid "Archiving"
 msgstr "アーカイブ設定"
 
-#: views/list.py:1327
+#: views/list.py:1325
 msgid "Member Policy"
 msgstr "入退会ポリシー"
 
-#: views/list.py:1328
+#: views/list.py:1326
 msgid "Bounce Processing"
 msgstr "バウンス処理"
 
-#: views/list.py:1329
+#: views/list.py:1327
 msgid "Newsgroup Gateway"
 msgstr "ニュースグループゲートウェイ"
 
-#: views/list.py:1397
+#: views/list.py:1395
 msgid "The settings have been updated."
 msgstr "設定を更新しました。"
 
-#: views/list.py:1400
+#: views/list.py:1398
 msgid "An error occurred: "
 msgstr "エラーが発生しました: "
 
-#: views/list.py:1434
+#: views/list.py:1432
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "ユーザー %(email)s は %(role)s グループに属していません"
 
-#: views/list.py:1441
+#: views/list.py:1439
 msgid "Removing the last owner is impossible"
 msgstr "最後のオーナーを削除することはできません"
 
-#: views/list.py:1459
+#: views/list.py:1457
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "ユーザーを削除できませんでした: %(msg)s"
 
-#: views/list.py:1465
+#: views/list.py:1463
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "ユーザー %(address)s を %(role)s グループから削除しました。"
 
-#: views/list.py:1486
+#: views/list.py:1484
 msgid "No member is subscribed to the list currently."
 msgstr "現在、メーリングリストに入会しているメンバーはいません。"
 
-#: views/list.py:1499
+#: views/list.py:1497
 msgid "All members have been unsubscribed from the list."
 msgstr "全メンバーがリストから退会しました。"
 
-#: views/list.py:1578
+#: views/list.py:1576
 msgid "The header matches were successfully modified."
 msgstr "ヘッダーの条件を変更しました。"
 
-#: views/list.py:1585
+#: views/list.py:1583
 msgid "New header"
 msgstr "新しいヘッダー"
 
-#: views/list.py:1586
+#: views/list.py:1584
 msgid "New pattern"
 msgstr "新しいパターン"
 
-#: views/list.py:1618
+#: views/list.py:1616
 msgid "Invalid confirmation token"
 msgstr "無効な確認トークン"
 
-#: views/list.py:1628 views/list.py:1644
+#: views/list.py:1626 views/list.py:1642
 msgid "Token expired or invalid."
 msgstr "トークンの有効期限が切れているか、無効です。"
 
