@@ -84,6 +84,12 @@
                         <th>{% trans 'List name' %}</th>
                         <th>{% trans 'Post address' %}</th>
                         <th>{% trans 'Description' %}</th>
+                        {% if user.is_superuser or role == 'moderator' or role == 'owner' %}
+                            <th>{% trans 'Members' %}</th>
+                            <th>{% trans 'Held messages' %}</th>
+                            <th>{% trans 'Subscription requests' %}</th>
+                        {% endif %}
+
                     </tr>
                 </thead>
                 <tbody>
@@ -99,6 +105,30 @@
                             </td>
                             <td>{{ list.fqdn_listname }}</td>
                             <td>{{ list.description }}</td>
+                            {% if user.is_superuser or role == 'moderator' or role == 'owner' %}
+                                <td class="text-center">
+                                    <a class="badge rounded-4 bg-primary text-decoration-none" href="{% url 'list_members' list.list_id 'member' %}">{{ list.member_count }}</a>
+                                </td>
+                                <td class="text-center">
+                                    {% if list.held|length > 0 %}
+                                        <a class="badge rounded-4 bg-warning text-decoration-none" href="{% url 'list_held_messages' list.list_id %}">{{ list.held|length }} <span class="fa fa-envelope"></span> </a>
+                                    {% else %}
+                                        -
+                                    {% endif %}
+                                </td>
+                                <td class="text-center">
+                                    {% if list.requests|length > 0 or list.unsubscription_requests|length > 0 %}
+                                        {% if list.requests|length > 0 %}
+                                            <a class="badge rounded-4 bg-warning text-decoration-none" href="{% url 'list_subscription_requests' list.list_id %}">{{ list.requests|length }} <span class="fa fa-sign-in"></span> </a>
+                                        {% endif %}
+                                        {% if list.unsubscription_requests|length > 0 %}
+                                            <a class="badge rounded-4 bg-warning text-decoration-none" href="{% url 'list_unsubscription_requests' list.list_id %}">{{ list.unsubscription_requests|length }} <span class="fa fa-sign-out"></span> </a>
+                                        {% endif %}
+                                    {% else %}
+                                        -
+                                    {% endif %}
+                                </td>
+                            {% endif %}
                         </tr>
                     {% endfor %}
                 </tbody>
