@@ -100,7 +100,7 @@ logger = logging.getLogger(__name__)
 
 
 #: DeliveryStatus field values that an admin cannot set.
-DISABLED_DELIVERY_STATUS_CHOICES_ADMIN = ['by_bounces']
+DISABLED_DELIVERY_STATUS_CHOICES_ADMIN = ['by_bounces', 'unknown']
 
 DELIVERY_MODE_DICT = dict(DELIVERY_MODE_CHOICES)
 DELIVERY_STATUS_DICT = dict(DELIVERY_STATUS_CHOICES)

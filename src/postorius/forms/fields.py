@@ -45,6 +45,7 @@ DELIVERY_STATUS_CHOICES = (
     ('by_user', _('Disabled')),
     ('by_moderator', _('Disabled by Owner')),
     ('by_bounces', _('Disabled by Bounces')),
+    ('unknown', _('Disabled from MM<2.1')),
 )
 
 ACTION_CHOICES = (
