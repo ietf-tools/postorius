@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-08 13:37+0100\n"
+"POT-Creation-Date: 2024-12-08 21:16-0800\n"
 "PO-Revision-Date: 2024-09-22 19:16+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -113,35 +113,39 @@ msgstr "Sahibi Tarafından Devre Dışı Bırakıldı"
 msgid "Disabled by Bounces"
 msgstr "Geri Dönmeler Nedeniyle Devre Dışı Bırakıldı"
 
-#: forms/fields.py:51
+#: forms/fields.py:48
+msgid "Disabled from MM<2.1"
+msgstr ""
+
+#: forms/fields.py:52
 msgid "Hold for moderation"
 msgstr "Denetim için beklet"
 
-#: forms/fields.py:52
+#: forms/fields.py:53
 msgid "Reject (with notification)"
 msgstr "Reddet (bildirimle birlikte)"
 
-#: forms/fields.py:53
+#: forms/fields.py:54
 msgid "Discard (no notification)"
 msgstr "At (bildirim yok)"
 
-#: forms/fields.py:54
+#: forms/fields.py:55
 msgid "Accept immediately (bypass other rules)"
 msgstr "Hemen kabul et (diğer kuralları atla)"
 
-#: forms/fields.py:55
+#: forms/fields.py:56
 msgid "Default processing"
 msgstr "Öntanımlı işleme"
 
-#: forms/fields.py:138
+#: forms/fields.py:139
 msgid "Make at least one selection"
 msgstr "En az bir seçim yapın"
 
-#: forms/fields.py:149 templates/postorius/lists/summary.html:54
+#: forms/fields.py:150 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
 msgstr "Teslimat modu"
 
-#: forms/fields.py:151
+#: forms/fields.py:152
 msgid ""
 "If you select digests , you'll get posts bundled together (usually one per "
 "day but possibly more on busy lists), instead of singly when they're sent. "
@@ -156,11 +160,11 @@ msgstr ""
 "okumakta sorun yaşıyorsanız düz metin özetleri seçin. Genel Özetler şu anda "
 "MIME Özetlerine eş değerdir."
 
-#: forms/fields.py:173 templates/postorius/lists/summary.html:53
+#: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
 msgstr "Teslimat durumu"
 
-#: forms/fields.py:175
+#: forms/fields.py:176
 msgid ""
 "Set this option to Enabled to receive messages posted to this mailing list. "
 "Set it to Disabled if you want to stay subscribed, but don't want mail "
@@ -175,16 +179,16 @@ msgstr ""
 "döndüğünüzde tekrar etkinleştirmeyi unutmayın; otomatik olarak yeniden "
 "etkinleştirilmeyecektir."
 
-#: forms/fields.py:188
+#: forms/fields.py:189
 msgid "Moderation"
 msgstr "Denetim"
 
-#: forms/fields.py:190 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1299
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Liste öntanımlı değeri"
 
-#: forms/fields.py:192
+#: forms/fields.py:193
 msgid ""
 "Default action to take when this member posts to the list. \n"
 "List default -- follow the list's default member action. \n"
@@ -1835,9 +1839,9 @@ msgstr ""
 "$site_email: Site sahiplerine ulaşmak için kullanılan e-posta adresi\n"
 "$language: Listenin tercih edilen dili için iki harfli dil kodu, örn. fr, "
 "en, de \n"
-"Bazı şablonlar ek değişkenler kabul eder. Daha fazla bilgi için <a "
-"href=\"https://docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/"
-"docs/templates.html#templated-texts\">bu sayfayı</a> inceleyin. \n"
+"Bazı şablonlar ek değişkenler kabul eder. Daha fazla bilgi için <a href="
+"\"https://docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">bu sayfayı</a> inceleyin. \n"
 
 #: models.py:80
 msgid "owner"
@@ -2365,11 +2369,27 @@ msgstr "Liste adı"
 msgid "Post address"
 msgstr "Posta adresi"
 
-#: templates/postorius/index.html:98
+#: templates/postorius/index.html:90 templates/postorius/menu/list_nav.html:54
+#: templates/postorius/menu/list_nav.html:60
+#: templates/postorius/menu/list_nav.html:67
+msgid "Members"
+msgstr "Üyeler"
+
+#: templates/postorius/index.html:91
+#: templates/postorius/lists/held_messages.html:11
+#: templates/postorius/menu/list_nav.html:42
+msgid "Held messages"
+msgstr "Bekletilen mesajlar"
+
+#: templates/postorius/index.html:92 templates/postorius/menu/list_nav.html:14
+msgid "Subscription requests"
+msgstr "Abonelik istekleri"
+
+#: templates/postorius/index.html:104
 msgid "unadvertised"
 msgstr "tanıtılmayan"
 
-#: templates/postorius/index.html:110
+#: templates/postorius/index.html:140
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
@@ -2378,11 +2398,11 @@ msgstr ""
 "gösterilmektedir. Tüm listeleri görmek için <a href=\"?all-lists\">tıklayın</"
 "a>."
 
-#: templates/postorius/index.html:114
+#: templates/postorius/index.html:144
 msgid "Only admins see unadvertised lists in the list index."
 msgstr "Yalnızca yöneticiler liste dizininde tanıtılmayan listeleri görür."
 
-#: templates/postorius/index.html:120
+#: templates/postorius/index.html:150
 msgid "There are currently no mailing lists."
 msgstr "Şu anda posta listesi yok."
 
@@ -2498,11 +2518,6 @@ msgstr "Değişiklikleri kaydet"
 #: templates/postorius/lists/header_matches.html:70
 msgid "Changes pending, click on the button to save them."
 msgstr "Bekleyen değişiklikler var, kaydetmek için düğmeye tıklayın."
-
-#: templates/postorius/lists/held_messages.html:11
-#: templates/postorius/menu/list_nav.html:42
-msgid "Held messages"
-msgstr "Bekletilen mesajlar"
 
 #: templates/postorius/lists/held_messages.html:27
 msgid "Perform action on selected messages"
@@ -2707,13 +2722,13 @@ msgstr "Bu listenin arşivlerini ziyaret etmek için oturum açmanız gerekir."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Arşivler</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Arşivler</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2755,8 +2770,8 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
@@ -2841,10 +2856,6 @@ msgstr ""
 "     istediğinizden emin misiniz?\n"
 "     "
 
-#: templates/postorius/menu/list_nav.html:14
-msgid "Subscription requests"
-msgstr "Abonelik istekleri"
-
 #: templates/postorius/menu/list_nav.html:19
 #: templates/postorius/menu/list_nav.html:30
 msgid "Pending Approval"
@@ -2859,12 +2870,6 @@ msgstr "Doğrulama Bekliyor"
 #: templates/postorius/menu/list_nav.html:36
 msgid "Unsubscription Requests"
 msgstr "Abonelikten Çıkma İstekleri"
-
-#: templates/postorius/menu/list_nav.html:54
-#: templates/postorius/menu/list_nav.html:60
-#: templates/postorius/menu/list_nav.html:67
-msgid "Members"
-msgstr "Üyeler"
 
 #: templates/postorius/menu/list_nav.html:55
 #: templates/postorius/menu/list_nav.html:61
@@ -3605,8 +3610,8 @@ msgstr "Hesap başarıyla silindi"
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a "
-#~ "href=\"%(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a href="
+#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-08 13:36+0100\n"
+"POT-Creation-Date: 2024-12-08 21:16-0800\n"
 "PO-Revision-Date: 2021-09-24 14:39+0000\n"
 "Last-Translator: Leonardo Robol <leo@robol.it>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -29,8 +29,8 @@ msgid ""
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
 "Il dominio per l'interfaccia grafica. Questo può essere un nome diverso dal "
-"server della posta. Puoi modificare la lista dei server disponibili <a "
-"href=\"%s\">qui</a>."
+"server della posta. Puoi modificare la lista dei server disponibili <a href="
+"\"%s\">qui</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -116,35 +116,39 @@ msgstr "Disabilitato dal Proprietario"
 msgid "Disabled by Bounces"
 msgstr "Disabilitato"
 
-#: forms/fields.py:51
+#: forms/fields.py:48
+msgid "Disabled from MM<2.1"
+msgstr ""
+
+#: forms/fields.py:52
 msgid "Hold for moderation"
 msgstr "Trattieni per moderazione"
 
-#: forms/fields.py:52
+#: forms/fields.py:53
 msgid "Reject (with notification)"
 msgstr "Rifiuta (con notifica)"
 
-#: forms/fields.py:53
+#: forms/fields.py:54
 msgid "Discard (no notification)"
 msgstr "Scarta (senza notifica)"
 
-#: forms/fields.py:54
+#: forms/fields.py:55
 msgid "Accept immediately (bypass other rules)"
 msgstr "Accetta immediatamente (scavalcando altre regole)"
 
-#: forms/fields.py:55
+#: forms/fields.py:56
 msgid "Default processing"
 msgstr "Processamento predefinito"
 
-#: forms/fields.py:138
+#: forms/fields.py:139
 msgid "Make at least one selection"
 msgstr "Fai almeno una selezione"
 
-#: forms/fields.py:149 templates/postorius/lists/summary.html:54
+#: forms/fields.py:150 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
 msgstr "Modo di consegna"
 
-#: forms/fields.py:151
+#: forms/fields.py:152
 #, fuzzy
 #| msgid ""
 #| "If you select summary digests , you'll get posts bundled together "
@@ -164,11 +168,11 @@ msgstr ""
 "ricezione immediata del singolo messaggio. Se il tuo programma di posta "
 "elettronica lo supporta, selezione il formato MIME."
 
-#: forms/fields.py:173 templates/postorius/lists/summary.html:53
+#: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
 msgstr "Stato della consegna"
 
-#: forms/fields.py:175
+#: forms/fields.py:176
 msgid ""
 "Set this option to Enabled to receive messages posted to this mailing list. "
 "Set it to Disabled if you want to stay subscribed, but don't want mail "
@@ -183,16 +187,16 @@ msgstr ""
 "non dimenticare di riabilitarla quando torni; non verrà riattivato "
 "automaticamente."
 
-#: forms/fields.py:188
+#: forms/fields.py:189
 msgid "Moderation"
 msgstr "Moderazione"
 
-#: forms/fields.py:190 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1299
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Lista predefinita"
 
-#: forms/fields.py:192
+#: forms/fields.py:193
 msgid ""
 "Default action to take when this member posts to the list. \n"
 "List default -- follow the list's default member action. \n"
@@ -2489,11 +2493,27 @@ msgstr "Nome lista"
 msgid "Post address"
 msgstr "Indirizzo dei messaggi"
 
-#: templates/postorius/index.html:98
+#: templates/postorius/index.html:90 templates/postorius/menu/list_nav.html:54
+#: templates/postorius/menu/list_nav.html:60
+#: templates/postorius/menu/list_nav.html:67
+msgid "Members"
+msgstr "Membri"
+
+#: templates/postorius/index.html:91
+#: templates/postorius/lists/held_messages.html:11
+#: templates/postorius/menu/list_nav.html:42
+msgid "Held messages"
+msgstr "Messaggi trattenuti"
+
+#: templates/postorius/index.html:92 templates/postorius/menu/list_nav.html:14
+msgid "Subscription requests"
+msgstr "Richiesta di iscrizione"
+
+#: templates/postorius/index.html:104
 msgid "unadvertised"
 msgstr "non pubblicizzato"
 
-#: templates/postorius/index.html:110
+#: templates/postorius/index.html:140
 #, fuzzy
 #| msgid ""
 #| "Only lists that you are owner, moderator or subscriber for are shown here."
@@ -2504,13 +2524,13 @@ msgstr ""
 "Qui sono mostrate solo le liste per le quali sei proprietario, moderatore o "
 "iscritto."
 
-#: templates/postorius/index.html:114
+#: templates/postorius/index.html:144
 msgid "Only admins see unadvertised lists in the list index."
 msgstr ""
 "Solo gli amministratori possono vedere le liste non pubblicizzate "
 "nell'indice delle liste."
 
-#: templates/postorius/index.html:120
+#: templates/postorius/index.html:150
 msgid "There are currently no mailing lists."
 msgstr "Non ci sono liste."
 
@@ -2640,11 +2660,6 @@ msgstr "Salva cambiamenti"
 #: templates/postorius/lists/header_matches.html:70
 msgid "Changes pending, click on the button to save them."
 msgstr "Cambiamenti pendenti, clicca il pulsante per salvarli."
-
-#: templates/postorius/lists/held_messages.html:11
-#: templates/postorius/menu/list_nav.html:42
-msgid "Held messages"
-msgstr "Messaggi trattenuti"
 
 #: templates/postorius/lists/held_messages.html:27
 msgid "Perform action on selected messages"
@@ -2857,13 +2872,13 @@ msgstr "Devi accedere per visitare gli archivi della lista."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archivi</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archivi</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2905,24 +2920,24 @@ msgstr "Iscriviti a a questa lista"
 #| "\n"
 #| "                  To subscribe you can send an email with 'subscribe' in "
 #| "the subject to\n"
-#| "                  <a href=\"mailto:%(address)s?"
-#| "subject=Subscribe\">%(address)s</a>\n"
+#| "                  <a href=\"mailto:%(address)s?subject=Subscribe\">"
+#| "%(address)s</a>\n"
 #| "                  or use the form below:\n"
 #| "              "
 msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                  Per iscriverti invia un e-mail con la parola 'subscribe' "
 "nell'oggetto a\n"
-"                  <a href=\"mailto:%(address)s?"
-"subject=subscribe\">%(address)s</a>\n"
+"                  <a href=\"mailto:%(address)s?subject=subscribe\">"
+"%(address)s</a>\n"
 "                  o usa il seguente formulario:\n"
 "              "
 
@@ -3015,10 +3030,6 @@ msgstr ""
 "     dalla lista \"%(identifier)s\"?\n"
 "     "
 
-#: templates/postorius/menu/list_nav.html:14
-msgid "Subscription requests"
-msgstr "Richiesta di iscrizione"
-
 #: templates/postorius/menu/list_nav.html:19
 #: templates/postorius/menu/list_nav.html:30
 msgid "Pending Approval"
@@ -3033,12 +3044,6 @@ msgstr "In attesa di conferma"
 #: templates/postorius/menu/list_nav.html:36
 msgid "Unsubscription Requests"
 msgstr "Richieste di disiscrizione"
-
-#: templates/postorius/menu/list_nav.html:54
-#: templates/postorius/menu/list_nav.html:60
-#: templates/postorius/menu/list_nav.html:67
-msgid "Members"
-msgstr "Membri"
 
 #: templates/postorius/menu/list_nav.html:55
 #: templates/postorius/menu/list_nav.html:61
@@ -3826,13 +3831,13 @@ msgstr "Indirizzi attualmente preclusi"
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a "
-#~ "href=\"%(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a href="
+#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"
-#~ "                Gestisci le iscrizioni a <a "
-#~ "href=\"%(user_list_options_url)s\">pagina delle opzioni</a>\n"
+#~ "                Gestisci le iscrizioni a <a href="
+#~ "\"%(user_list_options_url)s\">pagina delle opzioni</a>\n"
 #~ "              "
 
 #~ msgid ""

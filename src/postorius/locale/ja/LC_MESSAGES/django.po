@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-08 13:36+0100\n"
+"POT-Creation-Date: 2024-12-08 21:16-0800\n"
 "PO-Revision-Date: 2024-11-26 20:46+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -115,35 +115,39 @@ msgstr "オーナーによって無効"
 msgid "Disabled by Bounces"
 msgstr "バウンスによって無効"
 
-#: forms/fields.py:51
+#: forms/fields.py:48
+msgid "Disabled from MM<2.1"
+msgstr ""
+
+#: forms/fields.py:52
 msgid "Hold for moderation"
 msgstr "保留 (審査待ち)"
 
-#: forms/fields.py:52
+#: forms/fields.py:53
 msgid "Reject (with notification)"
 msgstr "拒否 (通知あり)"
 
-#: forms/fields.py:53
+#: forms/fields.py:54
 msgid "Discard (no notification)"
 msgstr "破棄 (通知なし)"
 
-#: forms/fields.py:54
+#: forms/fields.py:55
 msgid "Accept immediately (bypass other rules)"
 msgstr "即座に承認 (他のチェックなし)"
 
-#: forms/fields.py:55
+#: forms/fields.py:56
 msgid "Default processing"
 msgstr "標準処理"
 
-#: forms/fields.py:138
+#: forms/fields.py:139
 msgid "Make at least one selection"
 msgstr "どれかひとつは選択してください"
 
-#: forms/fields.py:149 templates/postorius/lists/summary.html:54
+#: forms/fields.py:150 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
 msgstr "配信形式"
 
-#: forms/fields.py:151
+#: forms/fields.py:152
 msgid ""
 "If you select digests , you'll get posts bundled together (usually one per "
 "day but possibly more on busy lists), instead of singly when they're sent. "
@@ -158,11 +162,11 @@ msgstr ""
 "がある場合はプレーンテキストダイジェストを選択してください。現在、サマリーダ"
 "イジェストは MIME ダイジェストと同じです。"
 
-#: forms/fields.py:173 templates/postorius/lists/summary.html:53
+#: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
 msgstr "配信ステータス"
 
-#: forms/fields.py:175
+#: forms/fields.py:176
 msgid ""
 "Set this option to Enabled to receive messages posted to this mailing list. "
 "Set it to Disabled if you want to stay subscribed, but don't want mail "
@@ -176,16 +180,16 @@ msgstr ""
 "メールを受け取るには再度有効にする必要があるので注意してください。自動で有効"
 "になることはありません。"
 
-#: forms/fields.py:188
+#: forms/fields.py:189
 msgid "Moderation"
 msgstr "審査設定"
 
-#: forms/fields.py:190 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1299
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "リストのデフォルト処理設定"
 
-#: forms/fields.py:192
+#: forms/fields.py:193
 msgid ""
 "Default action to take when this member posts to the list. \n"
 "List default -- follow the list's default member action. \n"
@@ -1150,11 +1154,11 @@ msgstr ""
 "ると個人的な返信が 面倒になるという理由もあります。「<a href=\"http://marc."
 "merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging Considered "
 "Harmful</a>」でこの件に関する総括的な議論を読むことができます。これに対する反"
-"論は「 <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
-"html\">Reply-To Munging Considered Useful</a>」にありますので参考にしてくださ"
-"い。メーリングリストによっては投稿を制限し、別に議論用の リストを設置すること"
-"もあります。例としては「patches」や「checkin」リスト があります。これらのリス"
-"トは、ソフトウェアの変更がリビジョン管理システム (RCS) から投稿されます。しか"
+"論は「 <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
+"\">Reply-To Munging Considered Useful</a>」にありますので参考にしてください。"
+"メーリングリストによっては投稿を制限し、別に議論用の リストを設置することもあ"
+"ります。例としては「patches」や「checkin」リスト があります。これらのリスト"
+"は、ソフトウェアの変更がリビジョン管理システム (RCS) から投稿されます。しか"
 "し、変更についての議論は別の開発者メーリングリストで行われます。このような"
 "メーリングリストの運用ならば「明示的に Reply-To: ヘッダーを設定」を設定し、"
 "「明示的な Reply-To: アドレス」に議論用のメーリングリストの投稿アドレスを設定"
@@ -2310,11 +2314,27 @@ msgstr "リスト名"
 msgid "Post address"
 msgstr "投稿アドレス"
 
-#: templates/postorius/index.html:98
+#: templates/postorius/index.html:90 templates/postorius/menu/list_nav.html:54
+#: templates/postorius/menu/list_nav.html:60
+#: templates/postorius/menu/list_nav.html:67
+msgid "Members"
+msgstr "メンバー"
+
+#: templates/postorius/index.html:91
+#: templates/postorius/lists/held_messages.html:11
+#: templates/postorius/menu/list_nav.html:42
+msgid "Held messages"
+msgstr "保留メッセージ"
+
+#: templates/postorius/index.html:92 templates/postorius/menu/list_nav.html:14
+msgid "Subscription requests"
+msgstr "入会申請"
+
+#: templates/postorius/index.html:104
 msgid "unadvertised"
 msgstr "非公開"
 
-#: templates/postorius/index.html:110
+#: templates/postorius/index.html:140
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
@@ -2323,13 +2343,13 @@ msgstr ""
 "示されます。<a href=\"?all-lists\">ここクリックしてすべてのリストを表示</a>で"
 "きます。"
 
-#: templates/postorius/index.html:114
+#: templates/postorius/index.html:144
 msgid "Only admins see unadvertised lists in the list index."
 msgstr ""
 "サイト管理者だけがメーリングリスト一覧で非公開メーリングリストを表示できま"
 "す。"
 
-#: templates/postorius/index.html:120
+#: templates/postorius/index.html:150
 msgid "There are currently no mailing lists."
 msgstr "現在メーリングリストは存在しません。"
 
@@ -2446,11 +2466,6 @@ msgstr "変更を保存する"
 msgid "Changes pending, click on the button to save them."
 msgstr ""
 "変更はまだ保存されていません、ボタンをクリックすると変更が保存されます。"
-
-#: templates/postorius/lists/held_messages.html:11
-#: templates/postorius/menu/list_nav.html:42
-msgid "Held messages"
-msgstr "保留メッセージ"
 
 #: templates/postorius/lists/held_messages.html:27
 msgid "Perform action on selected messages"
@@ -2655,8 +2670,8 @@ msgstr "このリストのアーカイブを見るにはログインが必要で
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
@@ -2703,15 +2718,15 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                リストに入会するには件名に「subscribe」と書いたメールを\n"
-"                  <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                  <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                  に送信するか、あるいは下のフォームを使ってください:\n"
 "            "
 
@@ -2788,10 +2803,6 @@ msgstr ""
 "      テンプレートを削除しますか?\n"
 "     "
 
-#: templates/postorius/menu/list_nav.html:14
-msgid "Subscription requests"
-msgstr "入会申請"
-
 #: templates/postorius/menu/list_nav.html:19
 #: templates/postorius/menu/list_nav.html:30
 msgid "Pending Approval"
@@ -2806,12 +2817,6 @@ msgstr "確認待ちの申請"
 #: templates/postorius/menu/list_nav.html:36
 msgid "Unsubscription Requests"
 msgstr "審査待ちの退会申請"
-
-#: templates/postorius/menu/list_nav.html:54
-#: templates/postorius/menu/list_nav.html:60
-#: templates/postorius/menu/list_nav.html:67
-msgid "Members"
-msgstr "メンバー"
 
 #: templates/postorius/menu/list_nav.html:55
 #: templates/postorius/menu/list_nav.html:61

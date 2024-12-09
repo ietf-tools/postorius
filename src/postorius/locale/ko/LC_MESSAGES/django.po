@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-08 13:36+0100\n"
+"POT-Creation-Date: 2024-12-08 21:16-0800\n"
 "PO-Revision-Date: 2023-12-06 02:08+0000\n"
 "Last-Translator: MyoungHyun Kim <company@nya.kr>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -114,35 +114,39 @@ msgstr "소유자에 의해 비활성화된"
 msgid "Disabled by Bounces"
 msgstr "바운스에 의해 비활성화됨"
 
-#: forms/fields.py:51
+#: forms/fields.py:48
+msgid "Disabled from MM<2.1"
+msgstr ""
+
+#: forms/fields.py:52
 msgid "Hold for moderation"
 msgstr "절제함"
 
-#: forms/fields.py:52
+#: forms/fields.py:53
 msgid "Reject (with notification)"
 msgstr "거부(통보 포함)"
 
-#: forms/fields.py:53
+#: forms/fields.py:54
 msgid "Discard (no notification)"
 msgstr "폐기(알림 없음)"
 
-#: forms/fields.py:54
+#: forms/fields.py:55
 msgid "Accept immediately (bypass other rules)"
 msgstr "즉시 수락(다른 규칙 무시)"
 
-#: forms/fields.py:55
+#: forms/fields.py:56
 msgid "Default processing"
 msgstr "기본 처리"
 
-#: forms/fields.py:138
+#: forms/fields.py:139
 msgid "Make at least one selection"
 msgstr "최소한 하나를 선택해주세요"
 
-#: forms/fields.py:149 templates/postorius/lists/summary.html:54
+#: forms/fields.py:150 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
 msgstr "배달 모드"
 
-#: forms/fields.py:151
+#: forms/fields.py:152
 #, fuzzy
 #| msgid ""
 #| "If you select summary digests , you'll get posts bundled together "
@@ -163,11 +167,11 @@ msgstr ""
 "니다. 일반적으로 MIME 다이제스트가 선호되지만, 읽기에 문제가 있는 경우 일반 "
 "텍스트 다이제스트를 선택하십시오."
 
-#: forms/fields.py:173 templates/postorius/lists/summary.html:53
+#: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
 msgstr "수신 여부"
 
-#: forms/fields.py:175
+#: forms/fields.py:176
 msgid ""
 "Set this option to Enabled to receive messages posted to this mailing list. "
 "Set it to Disabled if you want to stay subscribed, but don't want mail "
@@ -180,16 +184,16 @@ msgstr ""
 "이 배달되는 것을 원하지 마십시오. 메일 배달이 비활성화된 경우, 돌아올 때 다"
 "시 활성화하는 것을 잊지 마십시오. 자동으로 다시 활성화되지는 않을 겁니다."
 
-#: forms/fields.py:188
+#: forms/fields.py:189
 msgid "Moderation"
 msgstr "관리 조정"
 
-#: forms/fields.py:190 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1299
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "기본값 나열"
 
-#: forms/fields.py:192
+#: forms/fields.py:193
 msgid ""
 "Default action to take when this member posts to the list. \n"
 "List default -- follow the list's default member action. \n"
@@ -2433,11 +2437,27 @@ msgstr "리스트 이름"
 msgid "Post address"
 msgstr "우편 주소"
 
-#: templates/postorius/index.html:98
+#: templates/postorius/index.html:90 templates/postorius/menu/list_nav.html:54
+#: templates/postorius/menu/list_nav.html:60
+#: templates/postorius/menu/list_nav.html:67
+msgid "Members"
+msgstr "회원들"
+
+#: templates/postorius/index.html:91
+#: templates/postorius/lists/held_messages.html:11
+#: templates/postorius/menu/list_nav.html:42
+msgid "Held messages"
+msgstr "고정된 메시지"
+
+#: templates/postorius/index.html:92 templates/postorius/menu/list_nav.html:14
+msgid "Subscription requests"
+msgstr "구독 요청"
+
+#: templates/postorius/index.html:104
 msgid "unadvertised"
 msgstr "광고가 없는"
 
-#: templates/postorius/index.html:110
+#: templates/postorius/index.html:140
 #, fuzzy
 #| msgid ""
 #| "Only lists that you are owner, moderator or subscriber for are shown here."
@@ -2446,11 +2466,11 @@ msgid ""
 "Click to <a href=\"?all-lists\"> see all lists</a>."
 msgstr "사용자가 소유자, 모더레이터 또는 구독자인 목록만 여기에 표시됩니다."
 
-#: templates/postorius/index.html:114
+#: templates/postorius/index.html:144
 msgid "Only admins see unadvertised lists in the list index."
 msgstr "관리자만 목록 색인에서 광고되지 않은 목록을 볼 수 있다."
 
-#: templates/postorius/index.html:120
+#: templates/postorius/index.html:150
 msgid "There are currently no mailing lists."
 msgstr "현재 우편물 발송 목록이 없다."
 
@@ -2571,11 +2591,6 @@ msgstr "변경 사항 저장"
 #: templates/postorius/lists/header_matches.html:70
 msgid "Changes pending, click on the button to save them."
 msgstr "보류 중인 변경 사항을 저장하려면 버튼을 클릭하십시오."
-
-#: templates/postorius/lists/held_messages.html:11
-#: templates/postorius/menu/list_nav.html:42
-msgid "Held messages"
-msgstr "고정된 메시지"
 
 #: templates/postorius/lists/held_messages.html:27
 msgid "Perform action on selected messages"
@@ -2792,8 +2807,8 @@ msgstr "이 목록의 보관소를 방문하려면 로그인해야 한다."
 #| "          "
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
@@ -2844,16 +2859,16 @@ msgstr "이 목록에 가입"
 #| "\n"
 #| "                  To subscribe you can send an email with 'subscribe' in "
 #| "the subject to\n"
-#| "                  <a href=\"mailto:%(address)s?"
-#| "subject=Subscribe\">%(address)s</a>\n"
+#| "                  <a href=\"mailto:%(address)s?subject=Subscribe\">"
+#| "%(address)s</a>\n"
 #| "                  or use the form below:\n"
 #| "              "
 msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
@@ -2950,10 +2965,6 @@ msgstr ""
 "     %(identifier)s로부터 %(name)s 템플릿 삭제하시겠습니까?\n"
 "     "
 
-#: templates/postorius/menu/list_nav.html:14
-msgid "Subscription requests"
-msgstr "구독 요청"
-
 #: templates/postorius/menu/list_nav.html:19
 #: templates/postorius/menu/list_nav.html:30
 msgid "Pending Approval"
@@ -2970,12 +2981,6 @@ msgstr "확인 보류 중"
 #| msgid "Subscription requests"
 msgid "Unsubscription Requests"
 msgstr "구독 요청"
-
-#: templates/postorius/menu/list_nav.html:54
-#: templates/postorius/menu/list_nav.html:60
-#: templates/postorius/menu/list_nav.html:67
-msgid "Members"
-msgstr "회원들"
 
 #: templates/postorius/menu/list_nav.html:55
 #: templates/postorius/menu/list_nav.html:61
@@ -3776,8 +3781,8 @@ msgstr "현재 금지된 주소"
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a "
-#~ "href=\"%(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a href="
+#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"

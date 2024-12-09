@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-08 13:37+0100\n"
+"POT-Creation-Date: 2024-12-08 21:16-0800\n"
 "PO-Revision-Date: 2024-10-30 15:07+0000\n"
 "Last-Translator: Serhii Horichenko <m@sgg.im>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -19,8 +19,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 5.8.2-dev\n"
 
 #: forms/domain_forms.py:34
@@ -118,35 +118,39 @@ msgstr "Вимкнено власником"
 msgid "Disabled by Bounces"
 msgstr "Вимкнено поверненнями"
 
-#: forms/fields.py:51
+#: forms/fields.py:48
+msgid "Disabled from MM<2.1"
+msgstr ""
+
+#: forms/fields.py:52
 msgid "Hold for moderation"
 msgstr "Затримати на модерацію"
 
-#: forms/fields.py:52
+#: forms/fields.py:53
 msgid "Reject (with notification)"
 msgstr "Відхилити (зі сповіщенням)"
 
-#: forms/fields.py:53
+#: forms/fields.py:54
 msgid "Discard (no notification)"
 msgstr "Відкинути (без сповіщення)"
 
-#: forms/fields.py:54
+#: forms/fields.py:55
 msgid "Accept immediately (bypass other rules)"
 msgstr "Прийняти негайно (обійти інші правила)"
 
-#: forms/fields.py:55
+#: forms/fields.py:56
 msgid "Default processing"
 msgstr "Типова обробка"
 
-#: forms/fields.py:138
+#: forms/fields.py:139
 msgid "Make at least one selection"
 msgstr "Оберіть хоча б одне"
 
-#: forms/fields.py:149 templates/postorius/lists/summary.html:54
+#: forms/fields.py:150 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
 msgstr "Режим доставки"
 
-#: forms/fields.py:151
+#: forms/fields.py:152
 msgid ""
 "If you select digests , you'll get posts bundled together (usually one per "
 "day but possibly more on busy lists), instead of singly when they're sent. "
@@ -161,11 +165,11 @@ msgstr ""
 "ускладнення з їх читанням, оберіть дайджести звичайним текстом. Підсумкові "
 "дайджести наразі є еквівалентом до MIME-дайджестів."
 
-#: forms/fields.py:173 templates/postorius/lists/summary.html:53
+#: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
 msgstr "Статус доставки"
 
-#: forms/fields.py:175
+#: forms/fields.py:176
 msgid ""
 "Set this option to Enabled to receive messages posted to this mailing list. "
 "Set it to Disabled if you want to stay subscribed, but don't want mail "
@@ -179,16 +183,16 @@ msgstr ""
 "вимикаєте доставку листів, не забудьте увімкнути її знову, коли повернетеся; "
 "вона не вмикається автоматично."
 
-#: forms/fields.py:188
+#: forms/fields.py:189
 msgid "Moderation"
 msgstr "Модерація"
 
-#: forms/fields.py:190 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1299
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Типові налаштування списку"
 
-#: forms/fields.py:192
+#: forms/fields.py:193
 msgid ""
 "Default action to take when this member posts to the list. \n"
 "List default -- follow the list's default member action. \n"
@@ -2371,11 +2375,27 @@ msgstr "Назва списку"
 msgid "Post address"
 msgstr "Поштова адреса"
 
-#: templates/postorius/index.html:98
+#: templates/postorius/index.html:90 templates/postorius/menu/list_nav.html:54
+#: templates/postorius/menu/list_nav.html:60
+#: templates/postorius/menu/list_nav.html:67
+msgid "Members"
+msgstr "Учасники"
+
+#: templates/postorius/index.html:91
+#: templates/postorius/lists/held_messages.html:11
+#: templates/postorius/menu/list_nav.html:42
+msgid "Held messages"
+msgstr "Затримані повідомлення"
+
+#: templates/postorius/index.html:92 templates/postorius/menu/list_nav.html:14
+msgid "Subscription requests"
+msgstr "Запити на підписку"
+
+#: templates/postorius/index.html:104
 msgid "unadvertised"
 msgstr "не опубліковано"
 
-#: templates/postorius/index.html:110
+#: templates/postorius/index.html:140
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
@@ -2383,11 +2403,11 @@ msgstr ""
 "Тут відбражаються лише ті списки, де Ви є власником, модератором чи "
 "підписником. Клацніть для <a href=\"?all-lists\"> перегляду усіх списків</a>."
 
-#: templates/postorius/index.html:114
+#: templates/postorius/index.html:144
 msgid "Only admins see unadvertised lists in the list index."
 msgstr "Неопубліковані списки в індексі списків бачать лише адміністратори."
 
-#: templates/postorius/index.html:120
+#: templates/postorius/index.html:150
 msgid "There are currently no mailing lists."
 msgstr "Наразі списків розсилки немає."
 
@@ -2503,11 +2523,6 @@ msgstr "Зберегти зміни"
 #: templates/postorius/lists/header_matches.html:70
 msgid "Changes pending, click on the button to save them."
 msgstr "Зміни не виконані. Натисніть кнопку для їх збереження."
-
-#: templates/postorius/lists/held_messages.html:11
-#: templates/postorius/menu/list_nav.html:42
-msgid "Held messages"
-msgstr "Затримані повідомлення"
 
 #: templates/postorius/lists/held_messages.html:27
 msgid "Perform action on selected messages"
@@ -2711,13 +2726,13 @@ msgstr "Для перегляду архівів цього списку Вам 
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Архіви</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Архіви</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2759,16 +2774,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Для того щоби підписатися Ви можете надіслати ел.листа з "
 "темою \"Subscribe\"\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                або скористатися цією формою:\n"
 "            "
 
@@ -2847,10 +2862,6 @@ msgstr ""
 "     зі списку \"%(identifier)s\"?\n"
 "     "
 
-#: templates/postorius/menu/list_nav.html:14
-msgid "Subscription requests"
-msgstr "Запити на підписку"
-
 #: templates/postorius/menu/list_nav.html:19
 #: templates/postorius/menu/list_nav.html:30
 msgid "Pending Approval"
@@ -2865,12 +2876,6 @@ msgstr "В очікуванні на схвалення"
 #: templates/postorius/menu/list_nav.html:36
 msgid "Unsubscription Requests"
 msgstr "Запити на скасування підписки"
-
-#: templates/postorius/menu/list_nav.html:54
-#: templates/postorius/menu/list_nav.html:60
-#: templates/postorius/menu/list_nav.html:67
-msgid "Members"
-msgstr "Учасники"
 
 #: templates/postorius/menu/list_nav.html:55
 #: templates/postorius/menu/list_nav.html:61
