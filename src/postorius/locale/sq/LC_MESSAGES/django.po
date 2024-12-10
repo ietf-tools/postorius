@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-08 21:16-0800\n"
-"PO-Revision-Date: 2024-11-22 03:50+0000\n"
+"PO-Revision-Date: 2024-12-10 07:06+0000\n"
 "Last-Translator: Besnik Bleta <besnik@programeshqip.org>\n"
 "Language-Team: Albanian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/sq/>\n"
@@ -114,7 +114,7 @@ msgstr "Çaktivizuar nga Kthime"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "Çaktivizuar nga MM<2.1"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
@@ -2656,10 +2656,8 @@ msgid "Address"
 msgstr "Adresë"
 
 #: templates/postorius/lists/members.html:82
-#, fuzzy
-#| msgid "Delivery status"
 msgid "Delivery Status"
-msgstr "Gjendje dërgimi"
+msgstr "Gjendje Dërgimi"
 
 #: templates/postorius/lists/members.html:85
 #: templates/postorius/user/subscriptions.html:24
