@@ -11,18 +11,29 @@
     {% if user.is_superuser or user.is_list_owner or user.is_list_moderator %}
     <li  class="dropdown nav-item">
       <a href="#" class="{% nav_active_class current 'list_subscription_requests' %} nav-link dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
-        {% trans 'Subscription requests' %}<span class="ms-2 badge rounded-4 bg-warning">{{ list|pending_subscriptions }}</span>
+        {% trans 'Subscription requests' %}
+        {% if list|pending_subscription_requests_count > 0 %}
+          <span class="ms-2 badge rounded-4 bg-warning">
+            {{ list|pending_subscription_requests_count }}
+          </span>
+        {% endif %}
         <span class="caret"></span>
       </a>
       <ul class="dropdown-menu">
         <li><a href="{% url 'list_subscription_requests' list.list_id %}" class="dropdown-item">
             {% trans 'Pending Approval' %}
+            {% if list|pending_subscriptions_count > 0 %}
+              <span class="ms-2 badge rounded-4 bg-warning">{{ list|pending_subscriptions_count }} </span>
+            {% endif %}
         </a></li>
         <li><a href="{% url 'list_pending_confirmation' list.list_id %}" class="dropdown-item">
             {% trans 'Pending Confirmation' %}
         </a></li>
         <li><a href="{% url 'list_unsubscription_requests' list.list_id %}" class="dropdown-item">
             {% trans 'Unsubscription Requests' %}
+            {% if list|pending_unsubscriptions_count > 0 %}
+              <span class="ms-2 badge rounded-4 bg-warning">{{ list|pending_unsubscriptions_count }} </span>
+            {% endif %}
         </a></li>
       </ul>
       <noscript>
@@ -39,7 +50,10 @@
     </li>
     <li  class="nav-item">
       <a href="{% url 'list_held_messages' list.list_id %}" class="{% nav_active_class current 'list_held_messages' %} nav-link">
-        {% trans 'Held messages' %}<span class="badge rounded-4 bg-warning ms-2"> {{ list|held_count }}</span>
+        {% trans 'Held messages' %}
+        {% if list|held_count > 0 %}
+          <span class="badge rounded-4 bg-warning ms-2">{{ list|held_count }}</span>
+        {% endif %}
       </a>
     </li>
     {% endif %}

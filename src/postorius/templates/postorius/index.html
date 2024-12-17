@@ -1,6 +1,7 @@
 {% extends "postorius/base.html" %}
 {% load i18n %}
 {% load pagination %}
+{% load nav_helpers %}
 
 {% block head_title %}
 {% trans 'List Index' %} - {{ block.super }}
@@ -110,19 +111,19 @@
                                     <a class="badge rounded-4 bg-primary text-decoration-none" href="{% url 'list_members' list.list_id 'member' %}">{{ list.member_count }}</a>
                                 </td>
                                 <td class="text-center">
-                                    {% if list.held|length > 0 %}
-                                        <a class="badge rounded-4 bg-warning text-decoration-none" href="{% url 'list_held_messages' list.list_id %}">{{ list.held|length }} <span class="fa fa-envelope"></span> </a>
+                                    {% if list|held_count > 0 %}
+                                        <a class="badge rounded-4 bg-warning text-decoration-none" href="{% url 'list_held_messages' list.list_id %}">{{ list|held_count }} <span class="fa fa-envelope"></span> </a>
                                     {% else %}
                                         -
                                     {% endif %}
                                 </td>
                                 <td class="text-center">
-                                    {% if list.requests|length > 0 or list.unsubscription_requests|length > 0 %}
-                                        {% if list.requests|length > 0 %}
-                                            <a class="badge rounded-4 bg-warning text-decoration-none" href="{% url 'list_subscription_requests' list.list_id %}">{{ list.requests|length }} <span class="fa fa-sign-in"></span> </a>
+                                    {% if list|pending_subscriptions_count > 0 or list|pending_unsubscriptions_count > 0 %}
+                                        {% if list|pending_subscriptions_count > 0 %}
+                                            <a class="badge rounded-4 bg-warning text-decoration-none" href="{% url 'list_subscription_requests' list.list_id %}">{{ list|pending_subscriptions_count }} <span class="fa fa-sign-in"></span> </a>
                                         {% endif %}
-                                        {% if list.unsubscription_requests|length > 0 %}
-                                            <a class="badge rounded-4 bg-warning text-decoration-none" href="{% url 'list_unsubscription_requests' list.list_id %}">{{ list.unsubscription_requests|length }} <span class="fa fa-sign-out"></span> </a>
+                                        {% if list|pending_unsubscriptions_count > 0 %}
+                                            <a class="badge rounded-4 bg-warning text-decoration-none" href="{% url 'list_unsubscription_requests' list.list_id %}">{{ list|pending_unsubscriptions_count }} <span class="fa fa-sign-out"></span> </a>
                                         {% endif %}
                                     {% else %}
                                         -

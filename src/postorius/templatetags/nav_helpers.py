@@ -81,6 +81,33 @@ def held_count(mlist):
     return mlist.get_held_count()
 
 
+# DEPRECATED
 @register.filter
 def pending_subscriptions(mlist):
     return mlist.get_requests_count(token_owner='moderator')
+
+
+@register.filter
+def pending_subscriptions_count(mlist):
+    return len(
+        mlist.get_requests(
+            token_owner='moderator',
+            request_type='subscription'
+        )
+    )
+
+
+@register.filter
+def pending_unsubscriptions_count(mlist):
+    return len(
+        mlist.get_requests(
+            token_owner='moderator',
+            request_type='unsubscription'
+        )
+    )
+
+
+@register.filter
+def pending_subscription_requests_count(mlist):
+    return (pending_subscriptions_count(mlist) +
+            pending_unsubscriptions_count(mlist))
