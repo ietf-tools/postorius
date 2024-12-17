@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-08 21:15-0800\n"
-"PO-Revision-Date: 2024-09-28 13:16+0000\n"
+"PO-Revision-Date: 2024-12-17 18:06+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/he/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 5.8-dev\n"
+"X-Generator: Weblate 5.9.2-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -112,7 +112,7 @@ msgstr "הושבת על ידי החזרות"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "מושבת החל מ־MM‏<2.1"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
@@ -2538,8 +2538,6 @@ msgid "Address"
 msgstr "כתובת"
 
 #: templates/postorius/lists/members.html:82
-#, fuzzy
-#| msgid "Delivery status"
 msgid "Delivery Status"
 msgstr "מצב שליחה"
 
