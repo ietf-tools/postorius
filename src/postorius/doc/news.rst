@@ -34,7 +34,9 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 * List Members: Add ``Delivery Status`` column. (See !953)
 * Enhance overview page of lists: Add columns for count of ``Members``,
   ``Held messages`` and pending ``Subscription requests``, if
-  owner/moderator role or superuser is logged in. (See !952)
+  owner/moderator role or superuser is logged in. (See !952, updated by !962)
+* List overview page: Alerts now include unsubsciption requests and
+  empty alerts are no longer displayed. (See !962)
 
 .. _NEWS-1.3.13:
 
