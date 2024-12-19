@@ -4,13 +4,14 @@
 # Lens0021 <lorentz0021@gmail.com>, 2021.
 # 이정희 <daemul72@gmail.com>, 2022.
 # MyoungHyun Kim <company@nya.kr>, 2023.
+# Sejun Oh <stou0623@ajou.ac.kr>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-08 21:16-0800\n"
-"PO-Revision-Date: 2023-12-06 02:08+0000\n"
-"Last-Translator: MyoungHyun Kim <company@nya.kr>\n"
+"PO-Revision-Date: 2024-12-19 18:21+0000\n"
+"Last-Translator: Sejun Oh <stou0623@ajou.ac.kr>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ko/>\n"
 "Language: ko\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.3-dev\n"
+"X-Generator: Weblate 5.9.2-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -116,11 +117,11 @@ msgstr "바운스에 의해 비활성화됨"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "MM<2.1부터 비활성화됨"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
-msgstr "절제함"
+msgstr "관리 조정을 위해 보류됨"
 
 #: forms/fields.py:53
 msgid "Reject (with notification)"
@@ -237,18 +238,16 @@ msgid "Yearly"
 msgstr "연간"
 
 #: forms/list_forms.py:51
-#, fuzzy
-#| msgid "Only mailinglist moderators"
 msgid "Only mailinglist administrators"
-msgstr "메일링리스트 진행자만"
+msgstr "메일링 목록 관리자만"
 
 #: forms/list_forms.py:52
 msgid "Mailinglist administrators and members"
-msgstr ""
+msgstr "메일링 목록 관리자와 맴버"
 
 #: forms/list_forms.py:53
 msgid "Anyone"
-msgstr "아무도"
+msgstr "아무나"
 
 #: forms/list_forms.py:68 templates/postorius/user/subscriptions.html:22
 msgid "List Name"
@@ -287,10 +286,8 @@ msgid "Hide this list in list index"
 msgstr "목록 색인에 이 목록 숨기기"
 
 #: forms/list_forms.py:94 forms/list_forms.py:1142
-#, fuzzy
-#| msgid "Description"
 msgid "Short Description"
-msgstr "설명"
+msgstr "짧은 설명"
 
 #: forms/list_forms.py:104
 msgid "Choose an existing Domain."
@@ -3410,7 +3407,7 @@ msgstr "%s에 가입하셨습니다."
 
 #: views/list.py:621 views/list.py:657
 msgid "Something went wrong. Please try again."
-msgstr "뭔가 잘못됐다. 다시 시도해보십시오."
+msgstr "무언가 잘못되었습니다. 다시 시도해 주세요."
 
 #: views/list.py:653
 msgid "Please check your inbox for further instructions"
