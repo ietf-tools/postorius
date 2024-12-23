@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-08 21:16-0800\n"
-"PO-Revision-Date: 2024-12-10 07:06+0000\n"
+"PO-Revision-Date: 2024-12-23 17:43+0000\n"
 "Last-Translator: Besnik Bleta <besnik@programeshqip.org>\n"
 "Language-Team: Albanian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/sq/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9-dev\n"
+"X-Generator: Weblate 5.10-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -282,7 +282,7 @@ msgstr "Fshihe këtë listë te treguesi i listave"
 
 #: forms/list_forms.py:94 forms/list_forms.py:1142
 msgid "Short Description"
-msgstr "Përshkrim i SHkurtër"
+msgstr "Përshkrim i Shkurtër"
 
 #: forms/list_forms.py:104
 msgid "Choose an existing Domain."
@@ -477,8 +477,8 @@ msgid ""
 "is reset to zero. This value must be an integer. "
 msgstr ""
 "Numri i ditëve pas të cilave të dhënat për kthime mbrapsht konsiderohen si "
-"të vjetra. Nëse ndërkohë nuk merren kthime të reja mbapsht, vlera për kthime "
-"mbrapsht vendoset zero. Kjo vlerë duhet të jetë numër i plotë. "
+"të vjetra. Nëse ndërkohë nuk merren kthime të reja mbrapsht, vlera për "
+"kthime mbrapsht vendoset zero. Kjo vlerë duhet të jetë numër i plotë. "
 
 #: forms/list_forms.py:318
 msgid "Notify owner on bounce increment"
@@ -1228,7 +1228,7 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"Lloje MiMe për t’u filtruar nga postime ardhëse. Një listë e llojeve të "
+"Lloje MiMe për t’u filtruar prej postimeve ardhëse. Një listë e llojeve të "
 "zakonshëm mund të gjendet <a href=\"https://developer.mozilla.org/en-US/docs/"
 "Web/HTTP/Basics_of_HTTP/MIME_types/Common_types\">këtu </a>"
 
@@ -1238,7 +1238,7 @@ msgstr "Zgjerime filtrimi"
 
 #: forms/list_forms.py:948
 msgid "Extensions to filter from the incoming posts."
-msgstr "Zgjerime për t’u filtruar nga postimet ardhëse."
+msgstr "Zgjerime për t’u filtruar prej postimeve ardhëse."
 
 #: forms/list_forms.py:951
 msgid "Pass types"
@@ -1593,7 +1593,7 @@ msgstr ""
 
 #: forms/list_forms.py:1256
 msgid "Pre confirm"
-msgstr "Pararipohoni"
+msgstr "Pararipohojeni"
 
 #: forms/list_forms.py:1259
 msgid "If checked, users will not have to confirm their subscription."
@@ -1665,7 +1665,7 @@ msgstr "Krye"
 #: forms/list_forms.py:1369
 msgid "Email header to filter on (case-insensitive)."
 msgstr ""
-"Krye email-i për t’u flitruar (shkrimi me të mëdha a të vogla s’ndryshon "
+"Krye email-i për t’u filtruar (shkrimi me të mëdha a të vogla s’ndryshon "
 "gjë)."
 
 #: forms/list_forms.py:1371
@@ -2193,7 +2193,7 @@ msgstr "Fshije"
 #: templates/postorius/lists/template_delete.html:25
 #: templates/postorius/user/confirm_delete.html:23
 msgid "Cancel"
-msgstr "Anulloje"
+msgstr "Anuloje"
 
 #: templates/postorius/domain/edit.html:6
 #: templates/postorius/domain/edit.html:12
@@ -2323,7 +2323,7 @@ msgstr "Diç shkoi ters"
 
 #: templates/postorius/fragments/bans.html:14
 msgid "Ban email"
-msgstr "Dëboni emai"
+msgstr "Dëboni email"
 
 #: templates/postorius/fragments/bans.html:22
 msgid "Currently banned addresses"
@@ -2720,7 +2720,7 @@ msgstr "Arsye hedhjeje tej"
 #: templates/postorius/lists/summary.html:10
 #: templates/postorius/menu/list_nav.html:10
 msgid "Info"
-msgstr "Info"
+msgstr "Hollësi"
 
 #: templates/postorius/lists/summary.html:23
 msgid "To contact the list owners, use the following email address:"
@@ -3297,7 +3297,7 @@ msgstr "Mund të shpajtoni vetëm veten."
 #: views/list.py:683
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
-msgstr "Keni një shpajtim pezull në pritje të miratimitn nga moderatorë."
+msgstr "Keni një shpajtim pezull në pritje të miratimit nga moderatorë."
 
 #: views/list.py:694
 msgid ""
