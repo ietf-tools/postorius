@@ -2,13 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # srkrishna <srkrishna412@gmail.com>, 2022.
+# தமிழ்நேரம் <anishprabu.t@gmail.com>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-08 21:16-0800\n"
-"PO-Revision-Date: 2022-10-06 10:18+0000\n"
-"Last-Translator: srkrishna <srkrishna412@gmail.com>\n"
+"PO-Revision-Date: 2024-12-30 02:00+0000\n"
+"Last-Translator: தமிழ்நேரம் <anishprabu.t@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ta/>\n"
 "Language: ta\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.14.1\n"
+"X-Generator: Weblate 5.10-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -25,25 +26,30 @@ msgid ""
 "same or different from the Mail Host. You can edit the list of available web "
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
+"வலை இடைமுகம் இலிருந்து வழங்கப்பட வேண்டும் என்று நீங்கள் விரும்பும் டொமைன். இது அஞ்சல் "
+"ஓச்டிலிருந்து ஒரே மாதிரியாக அல்லது வேறுபட்டதாக இருக்கலாம். கிடைக்கக்கூடிய வலை ஓச்ட்களின்"
+" பட்டியலை நீங்கள் திருத்தலாம் <a href = \"%s\"> இங்கே </a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
 msgid "Mail Host"
-msgstr ""
+msgstr "அஞ்சல் புரவலன்"
 
 #: forms/domain_forms.py:48 forms/domain_forms.py:69
 msgid "Please enter a domain name"
-msgstr ""
+msgstr "தயவுசெய்து ஒரு டொமைன் பெயரை உள்ளிடவும்"
 
 #: forms/domain_forms.py:49 forms/domain_forms.py:70
 msgid "Please enter a valid domain name."
-msgstr ""
+msgstr "செல்லுபடியாகும் டொமைன் பெயரை உள்ளிடவும்."
 
 #: forms/domain_forms.py:53
 msgid ""
 "The domain for your mailing lists. For example when you want lists like "
 "testing@example.com, enter example.com here."
 msgstr ""
+"உங்கள் அஞ்சல் பட்டியல்களுக்கான டொமைன். எடுத்துக்காட்டாக, testing@example.com போன்ற "
+"பட்டியல்களை நீங்கள் விரும்பும் போது, எடுத்துக்காட்டு.காம் இங்கே உள்ளிடவும்."
 
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
 #: templates/postorius/index.html:88
@@ -52,91 +58,93 @@ msgstr ""
 
 #: forms/domain_forms.py:59 templates/postorius/domain/index.html:23
 msgid "Alias Domain"
-msgstr ""
+msgstr "மாற்றுப்பெயர் டொமைன்"
 
 #: forms/domain_forms.py:61 forms/domain_forms.py:93
 msgid "Please enter a valid domain name or nothing."
-msgstr ""
+msgstr "செல்லுபடியாகும் டொமைன் பெயர் அல்லது எதுவும் உள்ளிடவும்."
 
 #: forms/domain_forms.py:64
 msgid "Normally empty.  Used only for unusual Postfix configs."
 msgstr ""
+"பொதுவாக காலியாக உள்ளது. அசாதாரண போச்ட்ஃபிக்ச் உள்ளமைவுகளுக்கு மட்டுமே "
+"பயன்படுத்தப்படுகிறது."
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Web Host"
-msgstr ""
+msgstr "வலை புரவலன்"
 
 #: forms/domain_forms.py:83
 msgid "Please enter a valid domain name"
-msgstr ""
+msgstr "செல்லுபடியாகும் டொமைன் பெயரை உள்ளிடவும்"
 
 #: forms/domain_forms.py:111
 msgid "Owner's Email"
-msgstr ""
+msgstr "உரிமையாளரின் மின்னஞ்சல்"
 
 #: forms/fields.py:36
 msgid "Regular"
-msgstr ""
+msgstr "வழக்கமான"
 
 #: forms/fields.py:37
 msgid "Plain Text Digests"
-msgstr ""
+msgstr "எளிய உரை செரிமானங்கள்"
 
 #: forms/fields.py:38
 msgid "MIME Digests"
-msgstr ""
+msgstr "மைம் செரிமானங்கள்"
 
 #: forms/fields.py:39
 msgid "Summary Digests"
-msgstr ""
+msgstr "சுருக்கம் செரிமானங்கள்"
 
 #: forms/fields.py:44 forms/list_forms.py:164
 msgid "Enabled"
-msgstr ""
+msgstr "இயக்கப்பட்டது"
 
 #: forms/fields.py:45 forms/list_forms.py:165
 msgid "Disabled"
-msgstr ""
+msgstr "முடக்கப்பட்டது"
 
 #: forms/fields.py:46
 msgid "Disabled by Owner"
-msgstr ""
+msgstr "உரிமையாளரால் முடக்கப்பட்டது"
 
 #: forms/fields.py:47
 msgid "Disabled by Bounces"
-msgstr ""
+msgstr "பவுன்ச் மூலம் முடக்கப்பட்டது"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "மிமீ <2.1 இலிருந்து முடக்கப்பட்டது"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
-msgstr ""
+msgstr "மிதமானதாக வைத்திருங்கள்"
 
 #: forms/fields.py:53
 msgid "Reject (with notification)"
-msgstr ""
+msgstr "நிராகரிக்கவும் (அறிவிப்புடன்)"
 
 #: forms/fields.py:54
 msgid "Discard (no notification)"
-msgstr ""
+msgstr "நிராகரிக்கவும் (அறிவிப்பு இல்லை)"
 
 #: forms/fields.py:55
 msgid "Accept immediately (bypass other rules)"
-msgstr ""
+msgstr "உடனடியாக ஏற்றுக்கொள் (பிற விதிகளைத் தவிர்த்து விடுங்கள்)"
 
 #: forms/fields.py:56
 msgid "Default processing"
-msgstr ""
+msgstr "இயல்புநிலை செயலாக்கம்"
 
 #: forms/fields.py:139
 msgid "Make at least one selection"
-msgstr ""
+msgstr "குறைந்தது ஒரு தேர்வையாவது செய்யுங்கள்"
 
 #: forms/fields.py:150 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
-msgstr ""
+msgstr "விநியோக முறை"
 
 #: forms/fields.py:152
 msgid ""
@@ -146,10 +154,16 @@ msgid ""
 "digests are preferred, but if you have a problem reading them, select plain "
 "text digests. Summary Digests are currently equivalent to MIME Digests."
 msgstr ""
+"நீங்கள் செரிமானங்களைத் தேர்ந்தெடுத்தால், அவர்கள் அனுப்பப்படும்போது தனித்தனியாக பதிலாக, "
+"இடுகைகளை ஒன்றாக தொகுக்கலாம் (வழக்கமாக ஒரு நாளைக்கு ஒன்று ஆனால் பிசியான பட்டியல்களில் "
+"அதிகமாக இருக்கலாம்). உங்கள் அஞ்சல் வாசகர் மைம் செரிமானங்களை ஆதரிக்கலாம் அல்லது "
+"ஆதரிக்கக்கூடாது. பொதுவாக MIME செரிமானங்கள் விரும்பப்படுகின்றன, ஆனால் அவற்றைப் படிப்பதில் "
+"சிக்கல் இருந்தால், எளிய உரை செரிமானங்களைத் தேர்ந்தெடுக்கவும். சுருக்கம் செரிமானங்கள் தற்போது"
+" மைம் செரிமானங்களுக்கு சமமானவை."
 
 #: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
-msgstr ""
+msgstr "விநியோக நிலை"
 
 #: forms/fields.py:176
 msgid ""
@@ -159,15 +173,20 @@ msgid ""
 "mail delivery, don't forget to re-enable it when you come back; it will not "
 "be automatically re-enabled."
 msgstr ""
+"இந்த அஞ்சல் பட்டியலில் இடுகையிடப்பட்ட செய்திகளைப் பெற இந்த விருப்பத்தை அமைக்கவும். நீங்கள் "
+"சந்தா செலுத்த விரும்பினால் அதை முடக்குவதற்கு அமைக்கவும், ஆனால் அஞ்சலை சிறிது நேரம் "
+"உங்களுக்கு வழங்க விரும்பவில்லை (எ.கா. நீங்கள் விடுமுறையில் செல்கிறீர்கள்). நீங்கள் அஞ்சல் "
+"விநியோகத்தை முடக்கினால், நீங்கள் திரும்பி வரும்போது அதை மீண்டும் இயக்க மறக்காதீர்கள்; இது "
+"தானாக மீண்டும் இயக்கப்படாது."
 
 #: forms/fields.py:189
 msgid "Moderation"
-msgstr ""
+msgstr "மிதமான"
 
 #: forms/fields.py:191 forms/list_forms.py:1299
 #: templatetags/membership_helpers.py:93
 msgid "List default"
-msgstr ""
+msgstr "இயல்புநிலை பட்டியல்"
 
 #: forms/fields.py:193
 msgid ""
@@ -182,138 +201,149 @@ msgid ""
 "Accept -- accepts any postings without any further checks. \n"
 "Default Processing -- run additional checks and accept the message. \n"
 msgstr ""
+"இந்த உறுப்பினர் பட்டியலில் இடுகையிடும்போது எடுக்க வேண்டிய இயல்புநிலை நடவடிக்கை.\n"
+" பட்டியல் இயல்புநிலை - பட்டியலின் இயல்புநிலை உறுப்பினர் செயலைப் பின்பற்றவும்.\n"
+" ஓல்ட் - இது பட்டியல் மதிப்பீட்டாளர்களின் ஒப்புதலுக்கான செய்தியை வைத்திருக்கிறது.\n"
+" நிராகரிக்கவும் - இது இடுகையின் ஆசிரியருக்கு ஒரு பவுன்ச் அறிவிப்பை அனுப்புவதன் மூலம் "
+"செய்தியை தானாக நிராகரிக்கிறது. பவுன்ச் அறிவிப்பின் உரையை நீங்கள் கட்டமைக்க முடியும்.\n"
+" நிராகரிக்கவும் - இது இடுகையின் ஆசிரியருக்கு எந்த அறிவிப்பும் அனுப்பாமல் செய்தியை "
+"நிராகரிக்கிறது.\n"
+" ஏற்றுக்கொள் - மேலும் சோதனைகள் இல்லாமல் எந்த இடுகைகளையும் ஏற்றுக்கொள்கிறது.\n"
+" இயல்புநிலை செயலாக்கம் - கூடுதல் காசோலைகளை இயக்கி செய்தியை ஏற்றுக்கொள்ளுங்கள். \n"
 
 #: forms/list_forms.py:43
 msgid "Daily"
-msgstr ""
+msgstr "நாள்தோறும்"
 
 #: forms/list_forms.py:44
 msgid "Weekly"
-msgstr ""
+msgstr "வாராந்திர"
 
 #: forms/list_forms.py:45
 msgid "Quarterly"
-msgstr ""
+msgstr "காலாண்டு"
 
 #: forms/list_forms.py:46
 msgid "Monthly"
-msgstr ""
+msgstr "மாதாந்திர"
 
 #: forms/list_forms.py:47
 msgid "Yearly"
-msgstr ""
+msgstr "ஆண்டு"
 
 #: forms/list_forms.py:51
 msgid "Only mailinglist administrators"
-msgstr ""
+msgstr "அஞ்சல் பட்டியல் நிர்வாகிகள் மட்டுமே"
 
 #: forms/list_forms.py:52
 msgid "Mailinglist administrators and members"
-msgstr ""
+msgstr "அஞ்சல் பட்டியல் நிர்வாகிகள் மற்றும் உறுப்பினர்கள்"
 
 #: forms/list_forms.py:53
 msgid "Anyone"
-msgstr ""
+msgstr "யாரும்"
 
 #: forms/list_forms.py:68 templates/postorius/user/subscriptions.html:22
 msgid "List Name"
-msgstr ""
+msgstr "பட்டியல் பெயர்"
 
 #: forms/list_forms.py:71
 msgid "Please enter a name for your list."
-msgstr ""
+msgstr "உங்கள் பட்டியலுக்கு ஒரு பெயரை உள்ளிடவும்."
 
 #: forms/list_forms.py:72
 msgid "Please enter a valid list name."
-msgstr ""
+msgstr "சரியான பட்டியல் பெயரை உள்ளிடவும்."
 
 #: forms/list_forms.py:77
 msgid "Initial list owner address"
-msgstr ""
+msgstr "ஆரம்ப பட்டியல் உரிமையாளர் முகவரி"
 
 #: forms/list_forms.py:79
 msgid "Please enter the list owner's email address."
-msgstr ""
+msgstr "பட்டியல் உரிமையாளரின் மின்னஞ்சல் முகவரியை உள்ளிடவும்."
 
 #: forms/list_forms.py:85
 msgid "Advertise this list?"
-msgstr ""
+msgstr "இந்த பட்டியலை விளம்பரம் செய்யவா?"
 
 #: forms/list_forms.py:86
 msgid "Please choose a list type."
-msgstr ""
+msgstr "பட்டியல் வகையைத் தேர்வுசெய்க."
 
 #: forms/list_forms.py:89
 msgid "Advertise this list in list index"
-msgstr ""
+msgstr "இந்த பட்டியலை பட்டியல் குறியீட்டில் விளம்பரம் செய்யுங்கள்"
 
 #: forms/list_forms.py:90
 msgid "Hide this list in list index"
-msgstr ""
+msgstr "இந்த பட்டியலை பட்டியல் குறியீட்டில் மறைக்கவும்"
 
 #: forms/list_forms.py:94 forms/list_forms.py:1142
 msgid "Short Description"
-msgstr ""
+msgstr "குறுகிய விளக்கம்"
 
 #: forms/list_forms.py:104
 msgid "Choose an existing Domain."
-msgstr ""
+msgstr "ஏற்கனவே உள்ள டொமைனைத் தேர்வுசெய்க."
 
 #: forms/list_forms.py:105
 msgid "Choose a valid Mail Host"
-msgstr ""
+msgstr "செல்லுபடியாகும் அஞ்சல் ஓச்டைத் தேர்வுசெய்க"
 
 #: forms/list_forms.py:110
 msgid "List Style"
-msgstr ""
+msgstr "பட்டியல் நடை"
 
 #: forms/list_forms.py:114
 msgid "Choose a List Style."
-msgstr ""
+msgstr "பட்டியல் பாணியைத் தேர்வுசெய்க."
 
 #: forms/list_forms.py:115
 msgid "Choose a valid List Style."
-msgstr ""
+msgstr "செல்லுபடியாகும் பட்டியல் பாணியைத் தேர்வுசெய்க."
 
 #: forms/list_forms.py:120
 msgid "Site admin has not created any domains"
-msgstr ""
+msgstr "தள நிர்வாகி எந்த களங்களையும் உருவாக்கவில்லை"
 
 #: forms/list_forms.py:134
 msgid "Please enter a valid listname"
-msgstr ""
+msgstr "சரியான பட்டியல் பெயரை உள்ளிடவும்"
 
 #: forms/list_forms.py:169 forms/list_forms.py:207
 msgid "Your email address"
-msgstr ""
+msgstr "உங்கள் மின்னஞ்சல் முகவரி"
 
 #: forms/list_forms.py:175
 msgid ""
 "Subscribing via \"Primary Address\" will change subscription address when "
 "you change your primary address."
 msgstr ""
+"உங்கள் முதன்மை முகவரியை மாற்றும்போது \"முதன்மை முகவரி\" வழியாக சந்தா சந்தா முகவரியை "
+"மாற்றும்."
 
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
 #: forms/system.py:38
 msgid "Please enter an email address."
-msgstr ""
+msgstr "மின்னஞ்சல் முகவரியை உள்ளிடவும்."
 
 #: forms/list_forms.py:180 forms/list_forms.py:211 forms/member_forms.py:31
 #: forms/system.py:39
 msgid "Please enter a valid email address."
-msgstr ""
+msgstr "சரியான மின்னஞ்சல் முகவரியை உள்ளிடவும்."
 
 #: forms/list_forms.py:185 forms/list_forms.py:216
 msgid "Your name (optional)"
-msgstr ""
+msgstr "உங்கள் பெயர் (விரும்பினால்)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1445 views/list.py:544
 msgid "Primary Address ({})"
-msgstr ""
+msgstr "முதன்மை முகவரி ({})"
 
 #: forms/list_forms.py:233
 msgid "Open"
-msgstr ""
+msgstr "திற"
 
 #: forms/list_forms.py:234 templates/postorius/domain/template_delete.html:27
 #: templates/postorius/lists/template_delete.html:24
@@ -322,15 +352,15 @@ msgstr ""
 
 #: forms/list_forms.py:235
 msgid "Moderate"
-msgstr ""
+msgstr "மிதமான"
 
 #: forms/list_forms.py:236
 msgid "Confirm, then moderate"
-msgstr ""
+msgstr "உறுதிப்படுத்தவும், பின்னர் மிதமானதாகவும்"
 
 #: forms/list_forms.py:246
 msgid "Subscription Policy"
-msgstr ""
+msgstr "சந்தா கொள்கை"
 
 #: forms/list_forms.py:249
 msgid ""
@@ -341,10 +371,16 @@ msgid ""
 "Confirm then Moderate: First subscribers have to confirm, then a moderator "
 "needs to authorize."
 msgstr ""
+"திறந்த: சந்தாக்கள் தானாக சேர்க்கப்படும்\n"
+" உறுதிப்படுத்தவும்: சந்தாதாரர்கள் அவர்களுக்கு அனுப்பப்பட்ட மின்னஞ்சலைப் பயன்படுத்தி சந்தாவை "
+"உறுதிப்படுத்த வேண்டும்\n"
+" மிதமான: மதிப்பீட்டாளர்கள் ஒவ்வொரு சந்தாவையும் கைமுறையாக அங்கீகரிக்க வேண்டும்.\n"
+" மிதமானதை உறுதிப்படுத்தவும்: முதல் சந்தாதாரர்கள் உறுதிப்படுத்த வேண்டும், பின்னர் ஒரு "
+"மதிப்பீட்டாளர் அங்கீகரிக்க வேண்டும்."
 
 #: forms/list_forms.py:260
 msgid "Un-Subscription Policy"
-msgstr ""
+msgstr "Un-subscription கொள்கை"
 
 #: forms/list_forms.py:263
 msgid ""
@@ -355,6 +391,11 @@ msgid ""
 "Confirm then Moderate: First subscribers have to confirm, then a moderator "
 "needs to authorize."
 msgstr ""
+"திறந்திருக்கும்: ஐ.நா.\n"
+" உறுதிப்படுத்தவும்: சந்தாதாரர்கள் தங்களுக்கு அனுப்பப்பட்ட மின்னஞ்சலைப் பயன்படுத்தி ஐ.நா.\n"
+" மிதமான: மதிப்பீட்டாளர்கள் ஒவ்வொரு சந்ததியினருக்கும் கைமுறையாக அங்கீகரிக்க வேண்டும்.\n"
+" மிதமானதை உறுதிப்படுத்தவும்: முதல் சந்தாதாரர்கள் உறுதிப்படுத்த வேண்டும், பின்னர் ஒரு "
+"மதிப்பீட்டாளர் அங்கீகரிக்க வேண்டும்."
 
 #: forms/list_forms.py:278 forms/list_forms.py:780
 #: templates/postorius/lists/held_messages.html:31
@@ -362,15 +403,15 @@ msgstr ""
 #: templates/postorius/lists/pending_confirmations.html:37
 #: templates/postorius/lists/subscription_requests.html:43
 msgid "Discard"
-msgstr ""
+msgstr "நிராகரிக்கவும்"
 
 #: forms/list_forms.py:279
 msgid "List Admins"
-msgstr ""
+msgstr "பட்டியல் நிர்வாகிகள்"
 
 #: forms/list_forms.py:280
 msgid "Site Admin"
-msgstr ""
+msgstr "தள நிர்வாகி"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
@@ -383,7 +424,7 @@ msgstr ""
 #: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1297
 #: forms/user_forms.py:63
 msgid "Yes"
-msgstr ""
+msgstr "ஆம்"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
@@ -396,20 +437,22 @@ msgstr ""
 #: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1298
 #: forms/user_forms.py:63
 msgid "No"
-msgstr ""
+msgstr "இல்லை"
 
 #: forms/list_forms.py:286
 msgid "Process Bounces"
-msgstr ""
+msgstr "செயல்முறை பவுன்ச்"
 
 #: forms/list_forms.py:288
 msgid ""
 "Specifies whether or not this list should do automatic bounce processing."
 msgstr ""
+"இந்த பட்டியல் தானியங்கி பவுன்ச் செயலாக்கத்தை செய்ய வேண்டுமா இல்லையா என்பதைக் "
+"குறிப்பிடுகிறது."
 
 #: forms/list_forms.py:295
 msgid "Bounce score threshold"
-msgstr ""
+msgstr "பவுன்ச் ச்கோர் வாசல்"
 
 #: forms/list_forms.py:298
 msgid ""
@@ -417,10 +460,12 @@ msgid ""
 "automatically disabled. When the subscription is  re-enabled, their bounce "
 "score will be reset to zero."
 msgstr ""
+"இது ஒரு உறுப்பினரின் சந்தா தானாக முடக்கப்படும் பவுன்ச் மதிப்பெண். சந்தா மீண்டும் இயக்கப்பட்டால்"
+", அவற்றின் பவுன்ச் மதிப்பெண் பூச்சியத்திற்கு மீட்டமைக்கப்படும்."
 
 #: forms/list_forms.py:305
 msgid "Bounce info stale after"
-msgstr ""
+msgstr "செய்தி பவுன்ச் செய்தி"
 
 #: forms/list_forms.py:308
 msgid ""
@@ -428,10 +473,13 @@ msgid ""
 "stale. If no new bounces have been received in the interim, the bounce score "
 "is reset to zero. This value must be an integer. "
 msgstr ""
+"ஒரு உறுப்பினரின் பவுன்ச் செய்தி பழையதாகக் கருதப்படும் நாட்களின் எண்ணிக்கை. இடைக்காலத்தில் "
+"புதிய பவுன்ச் எதுவும் பெறப்படவில்லை என்றால், பவுன்ச் மதிப்பெண் பூச்சியத்திற்கு "
+"மீட்டமைக்கப்படுகிறது. இந்த மதிப்பு ஒரு முழு எண்ணாக இருக்க வேண்டும். "
 
 #: forms/list_forms.py:318
 msgid "Notify owner on bounce increment"
-msgstr ""
+msgstr "பவுன்ச் அதிகரிப்பு குறித்து உரிமையாளருக்கு அறிவிக்கவும்"
 
 #: forms/list_forms.py:320
 msgid ""
@@ -439,10 +487,13 @@ msgid ""
 "member's bounce score is incremented, but to a value less than their bounce "
 "threshold. "
 msgstr ""
+"உறுப்பினரின் பவுன்ச் மதிப்பெண் அதிகரிக்கப்படும்போது பட்டியல் உரிமையாளருக்கு "
+"அறிவிக்கப்படுகிறதா இல்லையா என்பதை இந்த விருப்பம் கட்டுப்படுத்துகிறது, ஆனால் அவற்றின் பவுன்ச்"
+" வாசலை விடக் குறைவான மதிப்புக்கு. "
 
 #: forms/list_forms.py:329
 msgid "Notify owner on disable"
-msgstr ""
+msgstr "முடக்குவதற்கு உரிமையாளருக்கு அறிவிக்கவும்"
 
 #: forms/list_forms.py:331
 msgid ""
@@ -450,10 +501,12 @@ msgid ""
 "member's subscription is automatically disabled due to their bounce "
 "threshold being reached. "
 msgstr ""
+"உறுப்பினரின் சந்தா தானாகவே முடக்கப்பட்டிருக்கும் போது பட்டியல் உரிமையாளருக்கு "
+"அறிவிக்கப்படுகிறதா இல்லையா என்பதை இந்த விருப்பம் கட்டுப்படுத்துகிறது. "
 
 #: forms/list_forms.py:340
 msgid "Notify owner on removal"
-msgstr ""
+msgstr "நீக்குதல் குறித்து உரிமையாளருக்கு அறிவிக்கவும்"
 
 #: forms/list_forms.py:342
 msgid ""
@@ -461,10 +514,13 @@ msgid ""
 "is removed from the list after their disabled notifications have been "
 "exhausted. "
 msgstr ""
+"முடக்கப்பட்ட அறிவிப்புகள் தீர்ந்துவிட்ட பிறகு, ஒரு உறுப்பினர் பட்டியலில் இருந்து "
+"அகற்றப்படும்போது பட்டியல் உரிமையாளருக்கு அறிவிக்கப்படுகிறதா இல்லையா என்பதை இந்த விருப்பம் "
+"கட்டுப்படுத்துகிறது. "
 
 #: forms/list_forms.py:351
 msgid "Forward unrecognized bounces"
-msgstr ""
+msgstr "முன்னோக்கி அங்கீகரிக்கப்படாத பவுன்ச்"
 
 #: forms/list_forms.py:353
 msgid ""
@@ -472,18 +528,21 @@ msgid ""
 "List Admins: Send to the list owners and moderators\n"
 "Site Admin: Send to the site's configured site_owner"
 msgstr ""
+"நிராகரிக்கவும்: அங்கீகரிக்கப்படாத பவுன்ச் நிராகரிக்கப்படும்\n"
+" பட்டியல் நிர்வாகிகள்: பட்டியல் உரிமையாளர்கள் மற்றும் மதிப்பீட்டாளர்களுக்கு அனுப்புங்கள்\n"
+" தள நிர்வாகி: தளத்தின் கட்டமைக்கப்பட்ட தள_வருக்கு அனுப்பவும்"
 
 #: forms/list_forms.py:360
 msgid "Bounce disabled warnings interval"
-msgstr ""
+msgstr "ஊனமுற்ற எச்சரிக்கைகள் இடைவெளி"
 
 #: forms/list_forms.py:362
 msgid "The number of days between each disabled notification."
-msgstr ""
+msgstr "ஒவ்வொரு ஊனமுற்ற அறிவிப்பிற்கும் இடையிலான நாட்களின் எண்ணிக்கை."
 
 #: forms/list_forms.py:367
 msgid "Bounce disable warnings"
-msgstr ""
+msgstr "பவுன்ச் எச்சரிக்கைகளை முடக்கு"
 
 #: forms/list_forms.py:370
 msgid ""
@@ -492,18 +551,22 @@ msgid ""
 "an address from the list once their bounce score exceeds the threshold. This "
 "value must be an integer. "
 msgstr ""
+"ஒரு ஊனமுற்ற உறுப்பினர் அஞ்சல் பட்டியலின் பட்டியலிலிருந்து தங்கள் முகவரி அகற்றப்படுவதற்கு "
+"முன்பு பெறும் அறிவிப்புகளின் எண்ணிக்கை. அவற்றின் பவுன்ச் மதிப்பெண் வாசலை மீறிவிட்டால், "
+"பட்டியலில் இருந்து உடனடியாக ஒரு முகவரியை அகற்ற இதை 0 ஆக அமைக்கவும். இந்த மதிப்பு ஒரு "
+"முழு எண்ணாக இருக்க வேண்டும். "
 
 #: forms/list_forms.py:387
 msgid "Public archives"
-msgstr ""
+msgstr "பொது காப்பகங்கள்"
 
 #: forms/list_forms.py:388
 msgid "Private archives"
-msgstr ""
+msgstr "தனியார் காப்பகங்கள்"
 
 #: forms/list_forms.py:389
 msgid "Do not archive this list"
-msgstr ""
+msgstr "இந்த பட்டியலை காப்பகப்படுத்த வேண்டாம்"
 
 #: forms/list_forms.py:393
 msgid "Plain text"
@@ -511,23 +574,23 @@ msgstr ""
 
 #: forms/list_forms.py:394
 msgid "Markdown text"
-msgstr ""
+msgstr "மார்க் பேரூர் உரை"
 
 #: forms/list_forms.py:400
 msgid "Archive policy"
-msgstr ""
+msgstr "காப்பக கொள்கை"
 
 #: forms/list_forms.py:401
 msgid "Policy for archiving messages for this list"
-msgstr ""
+msgstr "இந்த பட்டியலுக்கான செய்திகளை காப்பகப்படுத்துவதற்கான கொள்கை"
 
 #: forms/list_forms.py:406
 msgid "Active archivers"
-msgstr ""
+msgstr "செயலில் உள்ள காப்பகங்கள்"
 
 #: forms/list_forms.py:414
 msgid "Archive Rendering mode"
-msgstr ""
+msgstr "காப்பக வழங்குதல் பயன்முறை"
 
 #: forms/list_forms.py:416
 msgid ""
@@ -535,10 +598,13 @@ msgid ""
 "formatting based on markup in the email.\n"
 "Currently, this option is only supported by Hyperkitty."
 msgstr ""
+"இந்த விருப்பம், காப்பகத்தில் மின்னஞ்சல்களை வழங்குவதற்கு மின்னஞ்சலில் மார்க்அப்பை அடிப்படையாகக் "
+"கொண்ட வடிவமைப்பைக் கொண்டு பணக்கார உரையாக மாற்ற உதவுகிறது.\n"
+" தற்போது, இந்த விருப்பத்தை ஐபர்கிட்டியால் மட்டுமே ஆதரிக்கிறது."
 
 #: forms/list_forms.py:453
 msgid "Acceptable aliases"
-msgstr ""
+msgstr "ஏற்றுக்கொள்ளக்கூடிய மாற்றுப்பெயர்கள்"
 
 #: forms/list_forms.py:456
 msgid ""
@@ -550,20 +616,30 @@ msgid ""
 "message. The matching is performed with Python's re.match() function, "
 "meaning they are anchored to the start of the string."
 msgstr ""
+"இது ஏற்றுக்கொள்ளக்கூடிய ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, முகவரிகள் மற்றும் வழக்கவெளி "
+"பொருந்தும் முகவரிகள் இதற்கு ஏற்றுக்கொள்ளத்தக்கவை: அல்லது சி.சி: "
+"`தேவையான_எக்ச்ஃப்ளிபிட்_ச்டெச்டினேசன் 'இயக்கப்பட்டிருக்கும் போது பட்டியல் இடுகையிடும் "
+"முகவரிக்கு பதிலாக. உள்ளீடுகள் மின்னஞ்சல் முகவரிகள் அல்லது REGEXPS பொருந்தும் மின்னஞ்சல் "
+"முகவரிகள். Regexps என்பது `^'உடன் தொடங்கி உள்ளீடுகள் மற்றும் செய்தியில் உள்ள ஒவ்வொரு "
+"பெறுநரின் முகவரியுக்கும் பொருந்தும். பொருந்தக்கூடியது பைதானின் மறுமலர்ச்சி () "
+"செயல்பாட்டுடன் செய்யப்படுகிறது, அதாவது அவை சரத்தின் தொடக்கத்திற்கு தொகுக்கப்பட்டுள்ளன."
 
 #: forms/list_forms.py:469
 msgid "Require Explicit Destination"
-msgstr ""
+msgstr "வெளிப்படையான இலக்கு தேவை"
 
 #: forms/list_forms.py:471
 msgid ""
 "This checks to ensure that the list posting address or an acceptable alias "
 "explicitly appears in a To: or Cc: header in the post."
 msgstr ""
+"பட்டியல் இடுகையிடும் முகவரி அல்லது ஏற்றுக்கொள்ளக்கூடிய மாற்றுப்பெயர் வெளிப்படையாக A க்கு "
+"வெளிப்படையாக தோன்றும் என்பதை உறுதிப்படுத்த இது சரிபார்க்கிறது: அல்லது CC: இடுகையில் "
+"தலைப்பு."
 
 #: forms/list_forms.py:479
 msgid "Administrivia"
-msgstr ""
+msgstr "நிர்வாகி"
 
 #: forms/list_forms.py:481
 msgid ""
@@ -572,14 +648,17 @@ msgid ""
 "it to the administrative requests queue, notifying the administrator of the "
 "new request, in the process."
 msgstr ""
+"நிர்வாக சோதனைகள் இது ஒரு நிர்வாகக் கோரிக்கையாக (குழுசேர், குழுவிலகுவது போன்றவை) என்று"
+" அர்த்தமா என்பதைப் பார்க்க இடுகைகளைச் சரிபார்க்கும், மேலும் அதை நிர்வாக கோரிக்கைகள் "
+"வரிசையில் சேர்க்கும், புதிய கோரிக்கையின் நிர்வாகிக்கு அறிவிக்கும்."
 
 #: forms/list_forms.py:490
 msgid "Default action to take when a member posts to the list"
-msgstr ""
+msgstr "ஒரு உறுப்பினர் பட்டியலில் இடுகையிடும்போது எடுக்க இயல்புநிலை நடவடிக்கை"
 
 #: forms/list_forms.py:492
 msgid "Please choose a default member action."
-msgstr ""
+msgstr "இயல்புநிலை உறுப்பினர் நடவடிக்கையைத் தேர்வுசெய்க."
 
 #: forms/list_forms.py:497
 msgid ""
@@ -592,14 +671,23 @@ msgid ""
 "Accept: accepts any postings without any further checks.\n"
 "Default Processing: run additional checks and accept the message."
 msgstr ""
+"ஒரு உறுப்பினர் பட்டியலில் இடுகையிடும்போது எடுக்க இயல்புநிலை நடவடிக்கை.\n"
+" ஓல்ட்: இது பட்டியல் மதிப்பீட்டாளர்களின் ஒப்புதலுக்கான செய்தியை வைத்திருக்கிறது.\n"
+" நிராகரிக்கவும்: இது இடுகையின் ஆசிரியருக்கு ஒரு பவுன்ச் அறிவிப்பை அனுப்புவதன் மூலம் "
+"செய்தியை தானாக நிராகரிக்கிறது. பவுன்ச் அறிவிப்பின் உரையை நீங்கள் கட்டமைக்க முடியும்.\n"
+" நிராகரிக்கவும்: இது செய்தியை நிராகரிக்கிறது, பதவியின் ஆசிரியருக்கு எந்த அறிவிப்பும் "
+"அனுப்பப்படவில்லை.\n"
+" ஏற்றுக்கொள்: மேலும் சோதனைகள் இல்லாமல் எந்த இடுகைகளையும் ஏற்றுக்கொள்கிறது.\n"
+" இயல்புநிலை செயலாக்கம்: கூடுதல் காசோலைகளை இயக்கி செய்தியை ஏற்றுக்கொள்ளுங்கள்."
 
 #: forms/list_forms.py:512
 msgid "Default action to take when a non-member posts to the list"
 msgstr ""
+"உறுப்பினர் அல்லாதவர்கள் பட்டியலில் இடுகையிடும்போது எடுக்க இயல்புநிலை நடவடிக்கை"
 
 #: forms/list_forms.py:514
 msgid "Please choose a default non-member action."
-msgstr ""
+msgstr "இயல்புநிலை உறுப்பினர் அல்லாத செயலைத் தேர்வுசெய்க."
 
 #: forms/list_forms.py:519
 msgid ""
@@ -607,10 +695,14 @@ msgid ""
 "against the list of explicitly accepted, held, rejected (bounced), and "
 "discarded addresses. If no match is found, then this action is taken."
 msgstr ""
+"உறுப்பினர் அல்லாதவர்களிடமிருந்து ஒரு இடுகை பெறப்படும்போது, செய்தியின் அனுப்புநர் "
+"வெளிப்படையாக ஏற்றுக்கொள்ளப்பட்ட, நடைபெற்ற, நிராகரிக்கப்பட்ட (பவுன்ச்) மற்றும் நிராகரிக்கப்பட்"
+"ட முகவரிகளின் பட்டியலுடன் பொருந்துகிறார். எந்த போட்டியும் கிடைக்கவில்லை என்றால், இந்த "
+"நடவடிக்கை எடுக்கப்படுகிறது."
 
 #: forms/list_forms.py:528
 msgid "Emergency Moderation"
-msgstr ""
+msgstr "அவசர மிதமான"
 
 #: forms/list_forms.py:530
 msgid ""
@@ -618,20 +710,25 @@ msgid ""
 "held for moderation. Turn this option on when your list is experiencing a "
 "flamewar and you want a cooling off period. "
 msgstr ""
+"இந்த விருப்பம் இயக்கப்பட்டால், அனைத்து பட்டியல் போக்குவரத்தும் அவசரகாலமாக உள்ளது, அதாவது "
+"மிதமானதாக நடத்தப்படுகிறது. உங்கள் பட்டியல் ஒரு ஃபிளேம்வாரை அனுபவிக்கும் போது இந்த "
+"விருப்பத்தை இயக்கவும், நீங்கள் குளிரூட்டும் காலத்தை விரும்புகிறீர்கள். "
 
 #: forms/list_forms.py:538
 msgid "Maximum message size"
-msgstr ""
+msgstr "அதிகபட்ச செய்தி அளவு"
 
 #: forms/list_forms.py:541
 msgid ""
 "The maximum allowed message size in KB. This can be used to prevent emails "
 "with large attachments. A size of 0 disables the check."
 msgstr ""
+"KB இல் அதிகபட்சமாக அனுமதிக்கப்பட்ட செய்தி அளவு. பெரிய இணைப்புகளைக் கொண்ட மின்னஞ்சல்களைத் "
+"தடுக்க இதைப் பயன்படுத்தலாம். 0 இன் அளவு காசோலையை முடக்குகிறது."
 
 #: forms/list_forms.py:548
 msgid "Maximum number of recipients"
-msgstr ""
+msgstr "பெறுநர்களின் அதிகபட்ச எண்ணிக்கை"
 
 #: forms/list_forms.py:551
 msgid ""
@@ -639,10 +736,13 @@ msgid ""
 "will be held for moderation. This can be used to prevent mass mailings from "
 "being accepted. A value of 0 disables the check."
 msgstr ""
+"ஒரு இடுகையில் இந்த பல அல்லது அதற்கு மேற்பட்ட வெளிப்படையான பெறுநர்கள் இருந்தால் (க்கு: "
+"மற்றும் சி.சி :), இடுகை மிதமானதாக இருக்கும். வெகுசன அஞ்சல்கள் ஏற்றுக்கொள்ளப்படுவதைத் தடுக்"
+"க இதைப் பயன்படுத்தலாம். 0 இன் மதிப்பு காசோலையை முடக்குகிறது."
 
 #: forms/list_forms.py:568
 msgid "Accept these non-members"
-msgstr ""
+msgstr "இந்த உறுப்பினர்கள் அல்லாதவர்கள் ஏற்றுக்கொள்ளுங்கள்"
 
 #: forms/list_forms.py:571
 msgid ""
@@ -655,10 +755,17 @@ msgid ""
 "add the address as a nonmember and set the nonmember's Moderation to Default "
 "Processing."
 msgstr ""
+"இது ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, REGEXPS பொருந்தும் முகவரிகள் அல்லது இந்த "
+"சேவையகத்தில் உள்ள பிற பட்டியல்கள், அதன் உறுப்பினர்கள் பட்டியலில் குழுசேராமல் இந்த அஞ்சல் "
+"பட்டியலில் இடுகையிட அனுமதிக்கப்படுகிறார்கள். `^'உடன் தொடங்கும் உள்ளீடுகள் Regexps மற்றும் "
+"செய்தியில் அனுப்புநர் முகவரிகளுக்கு எதிராக பொருந்துகின்றன. `@'உடன் தொடங்கும் உள்ளீடுகள் இந்"
+"த சேவையகத்தில் உள்ள மற்ற மெயில்மேன் பட்டியல்கள், அதன் உறுப்பினர்கள் பொருந்தும். REGEXP அல்லா"
+"த முகவரிகளை இங்கே உள்ளிடலாம் என்றாலும், முகவரியை ஒரு அல்லாததல்ல என சேர்க்கவும், இயல்பான "
+"செயலாக்கத்திற்கு nonmember இன் மிதமான தன்மையை அமைக்கவும் விரும்பப்படுகிறது."
 
 #: forms/list_forms.py:586
 msgid "Hold these non-members"
-msgstr ""
+msgstr "இந்த உறுப்பினர்கள் அல்லாதவர்களை வைத்திருங்கள்"
 
 #: forms/list_forms.py:589
 msgid ""
@@ -668,10 +775,15 @@ msgid ""
 "regexp addresses can be entered here, it is preferred to add the address as "
 "a nonmember and set the nonmember's Moderation to Hold."
 msgstr ""
+"இது ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, ரீசெக்ச்ப்ச் பொருந்தக்கூடிய அல்லாத முகவரிகள், இடுகைகள்"
+" தானாகவே வைக்கப்படுகின்றன. உள்ளீடுகள் `^'உடன் தொடங்கி REGEXP கள் மற்றும் செய்தியில் "
+"அனுப்புநர் முகவரிகளுக்கு எதிராக பொருந்துகின்றன. REGEXP அல்லாத முகவரிகளை இங்கே உள்ளிட "
+"முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் சேர்ப்பது மற்றும் உறுப்பினரின் மிதமான "
+"தன்மையை வைத்திருக்க விரும்பப்படுகிறது."
 
 #: forms/list_forms.py:600
 msgid "Reject these non-members"
-msgstr ""
+msgstr "இந்த உறுப்பினர்கள் அல்லாதவர்களை நிராகரிக்கவும்"
 
 #: forms/list_forms.py:603
 msgid ""
@@ -681,10 +793,15 @@ msgid ""
 "message. While non-regexp addresses can be entered here, it is preferred to "
 "add the address as a nonmember and set the nonmember's Moderation to Reject."
 msgstr ""
+"இது ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, ரீசெக்ச்ப்ச் பொருந்தக்கூடிய அல்லாத முகவரிகள், "
+"அனுப்புநருக்கு அறிவிப்புடன் நிராகரிக்கப்பட்ட இடுகைகள். உள்ளீடுகள் `^'உடன் தொடங்கி REGEXP "
+"கள் மற்றும் செய்தியில் அனுப்புநர் முகவரிகளுக்கு எதிராக பொருந்துகின்றன. REGEXP அல்லாத "
+"முகவரிகளை இங்கே உள்ளிட முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் சேர்ப்பது மற்றும்"
+" நிராகரிக்கப்படாத மிதமான தன்மையை அமைக்க விரும்பப்படுகிறது."
 
 #: forms/list_forms.py:615
 msgid "Discard these non-members"
-msgstr ""
+msgstr "இந்த உறுப்பினர்கள் அல்லாதவர்களை நிராகரிக்கவும்"
 
 #: forms/list_forms.py:618
 msgid ""
@@ -694,76 +811,84 @@ msgid ""
 "regexp addresses can be entered here, it is preferred to add the address as "
 "a nonmember and set the nonmember's Moderation to Discard."
 msgstr ""
+"இது ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, ரீசெக்ச்ப்ச் பொருந்தக்கூடிய அல்லாத முகவரிகள், இடுகைகள்"
+" தானாக நிராகரிக்கப்படுகின்றன. உள்ளீடுகள் `^'உடன் தொடங்கி REGEXP கள் மற்றும் செய்தியில் "
+"அனுப்புநர் முகவரிகளுக்கு எதிராக பொருந்துகின்றன. REGEXP அல்லாத முகவரிகளை இங்கே உள்ளிட "
+"முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் சேர்ப்பது மற்றும் நிராகரிக்கப்படாத மிதமா"
+"ன தன்மையை நிர்ணயிக்க விரும்பப்படுகிறது."
 
 #: forms/list_forms.py:642
 msgid "Invalid alias regexp: {}: {}"
-msgstr ""
+msgstr "தவறான அல்லது regexp: {}: {}"
 
 #: forms/list_forms.py:649
 msgid "Invalid alias email: {}"
-msgstr ""
+msgstr "தவறான மாற்றுப்பெயர் மின்னஞ்சல்: {}"
 
 #: forms/list_forms.py:663
 msgid "Enable Digests"
-msgstr ""
+msgstr "செரிமானங்களை இயக்கவும்"
 
 #: forms/list_forms.py:664
 msgid "Should Mailman enable digests for this MailingList?"
-msgstr ""
+msgstr "இந்த அஞ்சல் பட்டியலில் மெயில்மேன் செரிமானங்களை இயக்க வேண்டுமா?"
 
 #: forms/list_forms.py:670
 msgid "Send Digest Periodically"
-msgstr ""
+msgstr "டைசெச்டை அவ்வப்போது அனுப்பவும்"
 
 #: forms/list_forms.py:671
 msgid "Should Mailman send out digests periodically?"
-msgstr ""
+msgstr "மெயில்மேன் அவ்வப்போது செரிமானங்களை அனுப்ப வேண்டுமா?"
 
 #: forms/list_forms.py:677
 msgid "Digest Volume Frequency"
-msgstr ""
+msgstr "தொகுதி அதிர்வெண்ணை சீரணிக்கவும்"
 
 #: forms/list_forms.py:679
 msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
 msgstr ""
+"எந்த அதிர்வெண்ணில் மெயில்மேன் டைசச்ட் தொகுதி எண்ணை அதிகரிக்க வேண்டும் மற்றும் வெளியீட்டு எண்ணை"
+" மீட்டமைக்க வேண்டும்?"
 
 #: forms/list_forms.py:684
 msgid "Digest size threshold"
-msgstr ""
+msgstr "அளவு வாசலை சீரணிக்கவும்"
 
 #: forms/list_forms.py:686
 msgid "How big in Kb should a digest be before it gets sent out?"
 msgstr ""
+"KB இல் ஒரு டைசச்ட் வெளியே அனுப்பப்படுவதற்கு முன்பு எவ்வளவு பெரியதாக இருக்க வேண்டும்?"
 
 #: forms/list_forms.py:697
 msgid "DMARC mitigation action"
-msgstr ""
+msgstr "DMARC தணிப்பு நடவடிக்கை"
 
 #: forms/list_forms.py:701
 msgid "Please choose a DMARC mitigation action."
-msgstr ""
+msgstr "தயவுசெய்து ஒரு DMARC தணிப்பு நடவடிக்கையைத் தேர்வுசெய்க."
 
 #: forms/list_forms.py:704
 msgid "No DMARC mitigations"
-msgstr ""
+msgstr "DMARC தணிப்புகள் இல்லை"
 
 #: forms/list_forms.py:705
 msgid "Replace From: with list address"
-msgstr ""
+msgstr "மாற்றவும்: பட்டியல் முகவரியுடன்"
 
 #: forms/list_forms.py:708
 msgid "Wrap the message in an outer message From: the list."
-msgstr ""
+msgstr "வெளிப்புற செய்தியில் செய்தியை மடிக்கவும்: பட்டியல்."
 
 #: forms/list_forms.py:710
 msgid "Reject the message"
-msgstr ""
+msgstr "செய்தியை நிராகரிக்கவும்"
 
 #: forms/list_forms.py:711
 msgid "Discard the message"
-msgstr ""
+msgstr "செய்தியை நிராகரிக்கவும்"
 
 #: forms/list_forms.py:714
 msgid ""
@@ -771,20 +896,25 @@ msgid ""
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
 "True."
 msgstr ""
+"செய்திகளுக்கு விண்ணப்பிப்பதற்கான செயல்: ஒரு டொமைன் நிராகரிக்கும் அல்லது தனிமைப்படுத்தப்பட்ட "
+"ஒரு DMARC கொள்கையை வெளியிடுகிறது அல்லது அனைத்து செய்திகளுக்கும் DMARC நிபந்தனையின்றி "
+"தணித்தால் உண்மை."
 
 #: forms/list_forms.py:723
 msgid "DMARC Mitigate unconditionally"
-msgstr ""
+msgstr "DMARC நிபந்தனையின்றி தணிக்கும்"
 
 #: forms/list_forms.py:725
 msgid ""
 "If DMARC mitigation action is munge_from or wrap_message, should it apply to "
 "all messages regardless of the DMARC policy of the From: domain."
 msgstr ""
+"DMARC குறைப்பு நடவடிக்கை Munge_from அல்லது rap_message எனில், இருந்து: டொமைனின் "
+"DMARC கொள்கையைப் பொருட்படுத்தாமல் அனைத்து செய்திகளுக்கும் இது பொருந்த வேண்டும்."
 
 #: forms/list_forms.py:731
 msgid "DMARC Addresses"
-msgstr ""
+msgstr "DMARC முகவரிகள்"
 
 #: forms/list_forms.py:734
 msgid ""
@@ -793,20 +923,26 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
+"மின்னஞ்சல் முகவரிகள் மற்றும் Regexps பொருந்தும் மின்னஞ்சல் முகவரிகள், ஒரு வரிக்கு ஒன்று. "
+"Regexps '^' இல் '^' உடன் தொடங்குகிறது.*@எடுத்துக்காட்டு \\ .com '. இதிலிருந்து "
+"இடுகைகளுக்கு DMARC தணிப்பு நடவடிக்கை பொருந்தும்: ஒரு முகவரி பொருத்தம், வழக்கு "
+"உதவிக்குறிப்பு, இந்த முகவரிகள் அல்லது வடிவங்களில் ஒன்று இருந்து: டொமைனின் DMARC கொள்கை."
 
 #: forms/list_forms.py:742
 msgid "DMARC rejection notice"
-msgstr ""
+msgstr "DMARC நிராகரிப்பு அறிவிப்பு"
 
 #: forms/list_forms.py:746
 msgid ""
 "Text to replace the default reason in any rejection notice to be sent when "
 "DMARC mitigation action of reject applies."
 msgstr ""
+"நிராகரிப்பதற்கான எந்தவொரு நிராகரிப்பு அறிவிப்பிலும் இயல்புநிலை காரணத்தை மாற்றுவதற்கான "
+"உரை, நிராகரிப்பதற்கான DMARC தணிப்பு நடவடிக்கை பொருந்தும் போது அனுப்பப்படும்."
 
 #: forms/list_forms.py:751
 msgid "DMARC wrapped message text"
-msgstr ""
+msgstr "DMARC போர்த்தப்பட்ட செய்தி உரை"
 
 #: forms/list_forms.py:755
 msgid ""
@@ -814,20 +950,22 @@ msgid ""
 "message part in the wrapped message when DMARC mitigation action of wrap "
 "message applies."
 msgstr ""
+"மடக்கு செய்தியின் DMARC குறைப்பு நடவடிக்கை பொருந்தும் போது போர்த்தப்பட்ட செய்தியின் அசல் "
+"செய்தி பகுதியை முன்னதாக ஒரு தனி உரை/எளிய MIME பகுதியாக சேர்க்க வேண்டிய உரை."
 
 #: forms/list_forms.py:763 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
 #: templatetags/membership_helpers.py:81 templatetags/membership_helpers.py:87
 msgid "None"
-msgstr ""
+msgstr "எதுவுமில்லை"
 
 #: forms/list_forms.py:764
 msgid "Individual"
-msgstr ""
+msgstr "தனிப்பட்ட"
 
 #: forms/list_forms.py:765
 msgid "Full"
-msgstr ""
+msgstr "முழு"
 
 #: forms/list_forms.py:769
 msgid ""
@@ -840,20 +978,27 @@ msgid ""
 "    Full: All of the 'individual' personalization plus recipient "
 "header           modification. "
 msgstr ""
+"\n"
+"    எதுவுமில்லை: தனிப்பயனாக்கம் இல்லை.\n"
+"\n"
+" தனிநபர்: ஒவ்வொருவரும் செய்தியின் தனித்துவமான நகலைப் பெறுகிறார்கள், மேலும் சில மாற்று "
+"மாறிகள் உள்ளன, ஆனால் தலைப்புகள் எதுவும் மாற்றப்படவில்லை.\n"
+"\n"
+" முழு: 'தனிப்பட்ட' தனிப்பயனாக்கம் மற்றும் பெறுநரின் தலைப்பு மாற்றங்கள் அனைத்தும். "
 
 #: forms/list_forms.py:781 templates/postorius/lists/held_messages.html:30
 #: templates/postorius/lists/held_messages.html:121
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
-msgstr ""
+msgstr "நிராகரிக்கவும்"
 
 #: forms/list_forms.py:782
 msgid "Forward"
-msgstr ""
+msgstr "முன்னோக்கி"
 
 #: forms/list_forms.py:783
 msgid "Preserve"
-msgstr ""
+msgstr "பாதுகாக்கவும்"
 
 #: forms/list_forms.py:787
 msgid ""
@@ -864,24 +1009,32 @@ msgid ""
 " Forward = forward the message to the list owner(s).\n"
 " Preserve = save the message in qfiles/bad.\n"
 msgstr ""
+"உள்ளடக்கம் இல்லாத செய்திகளை எடுக்க நடவடிக்கை\n"
+" வடிகட்டிய பின்.\n"
+" நிராகரி = செய்தியை அமைதியாக நிராகரிக்கவும்.\n"
+" நிராகரிக்க = செய்தியை நிராகரிக்கவும், அனுப்புநருக்கு அறிவிக்கவும்.\n"
+" முன்னோக்கி = பட்டியல் உரிமையாளருக்கு (கள்) செய்தியை அனுப்பவும்.\n"
+" பாதுகாக்க = QFILES/BAD இல் செய்தியைச் சேமிக்கவும்.\n"
 
 #: forms/list_forms.py:806
 msgid "Personalize"
-msgstr ""
+msgstr "தனிப்பயனாக்கு"
 
 #: forms/list_forms.py:813
 msgid "Anonymous list"
-msgstr ""
+msgstr "அநாமதேய பட்டியல்"
 
 #: forms/list_forms.py:815
 msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
 msgstr ""
+"ஒரு செய்தியை அனுப்புநரை மறைக்கவும், அதை பட்டியல் முகவரியுடன் மாற்றவும் (அனுப்புநர் மற்றும்"
+" பதில்-புலங்கள் ஆகியவற்றிலிருந்து நீக்குகிறது)"
 
 #: forms/list_forms.py:824
 msgid "Include RFC2369 headers"
-msgstr ""
+msgstr "RFC2369 தலைப்புகள் அடங்கும்"
 
 #: forms/list_forms.py:826
 msgid ""
@@ -896,30 +1049,45 @@ msgid ""
 "headers, but this is not recommended (and in fact, your ability to disable "
 "these headers may eventually go away)."
 msgstr ""
+"ஆம் மிகவும் பரிந்துரைக்கப்படுகிறது. RFC 2369 பட்டியல் உறுப்பினருக்கு அனுப்பப்படும் ஒவ்வொரு"
+" செய்தியிலும் பொதுவாக சேர்க்கப்படும் பட்டியல்-* தலைப்புகளின் தொகுப்பை வரையறுக்கிறது. "
+"தரங்களை இணக்கமான அஞ்சல் வாசகர்களைப் பயன்படுத்தும் இறுதி பயனர்களுக்கு இந்த பெரிதும் "
+"உதவுகிறது. அவை பொதுவாக எப்போதும் இயக்கப்பட வேண்டும். இருப்பினும், எல்லா அஞ்சல் வாசகர்களும்"
+" இன்னும் இணக்கமானவர்கள் அல்ல, மேலும் இணக்கமற்ற அஞ்சல் வாசகர்களைப் பயன்படுத்தும் ஏராளமான "
+"உறுப்பினர்கள் உங்களிடம் இருந்தால், அவர்கள் இந்த தலைப்புகளில் கோபப்படக்கூடும். இந்த தலைப்புகள் "
+"ஏன் உள்ளன, அவற்றை தங்கள் அஞ்சல் வாடிக்கையாளர்களில் எவ்வாறு மறைப்பது என்பதைப் பற்றி உங்கள் "
+"உறுப்பினர்களுக்கு முதலில் கல்வி கற்பிக்க முயற்சிக்க வேண்டும். கடைசி முயற்சியாக நீங்கள் இந்த "
+"தலைப்புகளை முடக்கலாம், ஆனால் இது பரிந்துரைக்கப்படவில்லை (உண்மையில், இந்த தலைப்புகளை "
+"முடக்குவதற்கான உங்கள் திறன் இறுதியில் போகக்கூடும்)."
 
 #: forms/list_forms.py:844
 msgid "Include the list post header"
-msgstr ""
+msgstr "பட்டியல் இடுகை தலைப்பு சேர்க்கவும்"
 
 #: forms/list_forms.py:846
 msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
 msgstr ""
+"பட்டியல்-போச்ட் தலைப்பை சேர்க்க விரும்பாத அறிவிப்பு பட்டியல்களுக்கு இதை அமைக்கலாம், ஏனெனில் "
+"பட்டியலில் இடுகையிடுவது ஊக்கமளிக்கிறது."
 
 #: forms/list_forms.py:852
 msgid "Explicit reply-to address"
-msgstr ""
+msgstr "வெளிப்படையான பதில்-முகவரி"
 
 #: forms/list_forms.py:855
 msgid ""
 "This option allows admins to set an explicit Reply-to address. It is only "
 "used if the reply-to is set to use an explicitly set header"
 msgstr ""
+"இந்த விருப்பம் நிர்வாகிகளை வெளிப்படையான பதிலை அமைக்க அனுமதிக்கிறது. பதில்-க்கு "
+"வெளிப்படையாக அமைக்கப்பட்ட தலைப்பைப் பயன்படுத்த அமைக்கப்பட்டால் மட்டுமே இது "
+"பயன்படுத்தப்படுகிறது"
 
 #: forms/list_forms.py:864
 msgid "First strip Reply-To"
-msgstr ""
+msgstr "முதல் துண்டு பதில்"
 
 #: forms/list_forms.py:866
 msgid ""
@@ -927,26 +1095,29 @@ msgid ""
 "stripped? If so, this will be done regardless of whether an explict Reply-"
 "To: header is added by Mailman or not."
 msgstr ""
+"தற்போதுள்ள ஏதேனும் பதில் இருக்க வேண்டுமா: அசல் செய்தியில் காணப்படும் தலைப்பு அகற்றப்பட "
+"வேண்டுமா? அப்படியானால், ஒரு விளக்கமளிக்கும் பதிலைப் பொருட்படுத்தாமல் இது செய்யப்படும்: "
+"தலைப்பு மெயில்மேன் சேர்க்கப்பட்டதா இல்லையா."
 
 #: forms/list_forms.py:872 forms/list_forms.py:878
 msgid "Reply goes to list"
-msgstr ""
+msgstr "பதில் பட்டியலுக்கு செல்கிறது"
 
 #: forms/list_forms.py:875
 msgid "Please choose a reply-to action."
-msgstr ""
+msgstr "தயவுசெய்து ஒரு பதிலைத் தேர்வுசெய்க."
 
 #: forms/list_forms.py:877
 msgid "No Munging"
-msgstr ""
+msgstr "முங்கிங் இல்லை"
 
 #: forms/list_forms.py:879
 msgid "Explicit Reply-to header set"
-msgstr ""
+msgstr "வெளிப்படையான பதில்-தலைப்பு தொகுப்பு"
 
 #: forms/list_forms.py:880
 msgid "Explicit Reply-to set; no Cc added"
-msgstr ""
+msgstr "வெளிப்படையான பதில்-அமைக்க; சிசி எதுவும் சேர்க்கப்படவில்லை"
 
 #: forms/list_forms.py:883
 msgid ""
@@ -975,18 +1146,43 @@ msgid ""
 "list. To support these types of mailing lists, select Explicit Reply and set "
 "the Reply-To: address option to point to the parallel list."
 msgstr ""
+"பட்டியல் செய்திகளுக்கான பதில்கள் எங்கே? பெரும்பாலான அஞ்சல் பட்டியல்களுக்கு எந்த "
+"முணுமுணுப்பும் கடுமையாக பரிந்துரைக்கப்படவில்லை.\n"
+" இந்த விருப்பம் பதிலுக்கு மெயில்மேன் என்ன செய்கிறார் என்பதைக் கட்டுப்படுத்துகிறது: இந்த அஞ்சல்"
+" பட்டியல் மூலம் பாயும் செய்திகளில் தலைப்பு. எந்த முணுமுணுப்புக்கும் அமைக்கும்போது, பதில் "
+"இல்லை: தலைப்பு மெயில்மேன் சேர்க்கப்படுகிறது, இருப்பினும் அசல் செய்தியில் ஒருவர் இருந்தால், "
+"அது அகற்றப்படாது. இந்த மதிப்பை பட்டியலுக்கு பதிலளிக்க, வெளிப்படையான பதில் அல்லது பதில் "
+"மட்டுமே மெயில்மேன் ஒரு குறிப்பிட்ட பதிலைச் செருகுவதற்கு காரணமாகிறது: எல்லா "
+"செய்திகளிலும் தலைப்பு, தேவைப்பட்டால் அசல் செய்தியில் தலைப்பை மீறுகிறது (வெளிப்படையான பதில்"
+" Reply_TO_ADDRESS இன் மதிப்பைச் செருகுகிறது). வெளிப்படையான பதில்-அமைக்க; பட்டியல் "
+"முகவரிக்கு யாராவது பதிலளிப்பதைத் தவிர்க்க விரும்பும் எந்தவொரு சி.சி சேர்க்கும் பயனுள்ள "
+"முன்னறிவிப்பு-மட்டும் பட்டியல்கள். பதிலை அறிமுகப்படுத்தவோ அல்லது மேலெழுதவோ கூடாது "
+"என்பதற்கு பல காரணங்கள் உள்ளன: தலைப்பு. ஒன்று, சில சுவரொட்டிகள் தங்கள் சொந்த பதிலைப் "
+"பொறுத்தது: அவர்களின் சரியான வருவாய் முகவரியை தெரிவிக்க அமைப்புகள். மற்றொன்று, பதிலை "
+"மாற்றியமைப்பது: தனிப்பட்ட பதில்களை அனுப்புவது மிகவும் கடினம். <A href = "
+"\"http://marc.merlins.org/netrants/reply-to-to-harmful.html\"> `பதில்-to "
+"'மங்கிங் தீங்கு விளைவிப்பதாகக் கருதப்படுகிறது </a> இந்த பிரச்சினையின் பொதுவான "
+"கலந்துரையாடலுக்கு. <A href = "
+"\"http://marc.merlins.org/netrants/reply-to-useful.html\"> `பதில்-க்கு "
+"'சுறுசுறுப்பாக கருதப்படுகிறது </a> ஒரு கருத்து வேறுபாடுக்கு. சில அஞ்சல் பட்டியல்கள் "
+"விவாதங்களுக்கு அர்ப்பணிக்கப்பட்ட ஒரு இணையான பட்டியலுடன், இடுகையிடும் சலுகைகளை தடை "
+"செய்துள்ளன. எடுத்துக்காட்டுகள் `திட்டுகள் 'அல்லது` செக்கின்' பட்டியல்கள், அங்கு மென்பொருள் "
+"மாற்றங்கள் திருத்தக் கட்டுப்பாட்டு அமைப்பு மூலம் வெளியிடப்படுகின்றன, ஆனால் உருவாக்குபவர்கள் "
+"அஞ்சல் பட்டியலில் மாற்றங்கள் குறித்த விவாதம் நிகழ்கிறது. இந்த வகை அஞ்சல் பட்டியல்களை ஆதரிக்"
+"க, வெளிப்படையான பதிலைத் தேர்ந்தெடுத்து, பதிலை அமைக்கவும்: இணையான பட்டியலை சுட்டிக்காட்ட "
+"முகவரி விருப்பத்தை."
 
 #: forms/list_forms.py:917
 msgid "Pipeline"
-msgstr ""
+msgstr "குழாய்"
 
 #: forms/list_forms.py:923
 msgid "Type of pipeline you want to use for this mailing list"
-msgstr ""
+msgstr "இந்த அஞ்சல் பட்டியலுக்கு நீங்கள் பயன்படுத்த விரும்பும் குழாய் வகை"
 
 #: forms/list_forms.py:929
 msgid "Filter content"
-msgstr ""
+msgstr "உள்ளடக்கத்தை வடிகட்டவும்"
 
 #: forms/list_forms.py:931
 msgid ""
@@ -994,10 +1190,13 @@ msgid ""
 "below?\n"
 "<b>None of the settings below have any effect if this is No.</b>"
 msgstr ""
+"கீழே உள்ள அமைப்புகளுக்கு ஏற்ப பட்டியல் போக்குவரத்தின் உள்ளடக்கத்தை மெயில்மேன் வடிகட்ட "
+"வேண்டுமா?\n"
+" <b> இது இல்லையென்றால் கீழே உள்ள அமைப்புகள் எதுவும் எந்த விளைவையும் ஏற்படுத்தாது. </b>"
 
 #: forms/list_forms.py:937
 msgid "Filter types"
-msgstr ""
+msgstr "வடிகட்டி வகைகள்"
 
 #: forms/list_forms.py:940
 msgid ""
@@ -1005,18 +1204,20 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
+"உள்வரும் இடுகைகளிலிருந்து வடிகட்ட மைம் வகைகள். பொதுவான வகைகளின் பட்டியலைக் காணலாம் <a "
+"href = \""
 
 #: forms/list_forms.py:946
 msgid "Filter extensions"
-msgstr ""
+msgstr "நீட்டிப்புகளை வடிகட்டவும்"
 
 #: forms/list_forms.py:948
 msgid "Extensions to filter from the incoming posts."
-msgstr ""
+msgstr "உள்வரும் இடுகைகளிலிருந்து வடிகட்ட நீட்டிப்புகள்."
 
 #: forms/list_forms.py:951
 msgid "Pass types"
-msgstr ""
+msgstr "பாச் வகைகள்"
 
 #: forms/list_forms.py:954
 msgid ""
@@ -1024,86 +1225,94 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
+"உள்வரும் இடுகைகளில் அனுமதிக்க MIME வகைகள். பொதுவான வகைகளின் பட்டியலைக் காணலாம் <a "
+"href = \""
 
 #: forms/list_forms.py:960
 msgid "Pass extensions"
-msgstr ""
+msgstr "நீட்டிப்புகளை கடந்து செல்லுங்கள்"
 
 #: forms/list_forms.py:962
 msgid "Extensions to allow in the incoming posts."
-msgstr ""
+msgstr "உள்வரும் இடுகைகளில் அனுமதிக்க நீட்டிப்புகள்."
 
 #: forms/list_forms.py:968
 msgid "Collapse alternatives"
-msgstr ""
+msgstr "மாற்று வழிகளை வீழ்த்துங்கள்"
 
 #: forms/list_forms.py:970
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr ""
+"மெயில்மேன் அதன் முதல் பகுதி உள்ளடக்கத்திற்கு மல்டிபார்ட்/மாற்றீட்டை வீழ்த்த வேண்டுமா?"
 
 #: forms/list_forms.py:978
 msgid "Filter Action"
-msgstr ""
+msgstr "வடிகட்டி செயல்"
 
 #: forms/list_forms.py:985
 msgid "Convert html to plaintext"
-msgstr ""
+msgstr "உஉகுமொ ஐ எளிய உரையாக மாற்றவும்"
 
 #: forms/list_forms.py:987
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
 msgstr ""
+"மெயில்மேன் உரை/HTML பகுதிகளை எளிய உரையாக மாற்ற வேண்டுமா? மைம் இணைப்புகள் அகற்றப்பட்ட "
+"பிறகு இந்த மாற்றம் நிகழ்கிறது."
 
 #: forms/list_forms.py:1000
 msgid "Respond and continue processing"
-msgstr ""
+msgstr "பதிலளித்து செயலாக்கத்தைத் தொடரவும்"
 
 #: forms/list_forms.py:1001
 msgid "Respond and discard message"
-msgstr ""
+msgstr "செய்திக்கு பதிலளிக்கவும் நிராகரிக்கவும்"
 
 #: forms/list_forms.py:1002
 msgid "No automatic response"
-msgstr ""
+msgstr "தானியங்கி பதில் இல்லை"
 
 #: forms/list_forms.py:1007
 msgid "Autorespond to list owner"
-msgstr ""
+msgstr "பட்டியல் உரிமையாளருக்கு தானே"
 
 #: forms/list_forms.py:1009
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
+"-உரிமையாளர் முகவரிக்கு அனுப்பப்பட்ட மின்னஞ்சல்களுக்கு மெயில்மேன் தானாக பதிலை அனுப்ப "
+"வேண்டுமா?"
 
 #: forms/list_forms.py:1014
 msgid "Autoresponse owner text"
-msgstr ""
+msgstr "AutoreSponse உரிமையாளர் உரை"
 
 #: forms/list_forms.py:1017
 msgid "Auto-response text to send to -owner emails."
-msgstr ""
+msgstr "-உரிமையாளர் மின்னஞ்சல்களுக்கு அனுப்ப தானாக மறுமொழி உரை."
 
 #: forms/list_forms.py:1022
 msgid "Autorespond postings"
-msgstr ""
+msgstr "Autorspond Potals"
 
 #: forms/list_forms.py:1024
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr ""
+"அஞ்சல் பட்டியல் சுவரொட்டிகளுக்கு மெயில்மேன் தானாக மறுமொழி அனுப்ப வேண்டுமா?"
 
 #: forms/list_forms.py:1028
 msgid "Autoresponse postings text"
-msgstr ""
+msgstr "ஆட்டோ மறுமொழி இடுகை உரை"
 
 #: forms/list_forms.py:1031
 msgid "Auto-response text to send to mailing list posters."
-msgstr ""
+msgstr "அஞ்சல் பட்டியல் சுவரொட்டிகளுக்கு அனுப்ப தானாக மறுமொழி உரை."
 
 #: forms/list_forms.py:1036
 msgid "Autorespond requests"
-msgstr ""
+msgstr "Autorospent கோரிக்கைகள்"
 
 #: forms/list_forms.py:1038
 msgid ""
@@ -1111,18 +1320,21 @@ msgid ""
 "If you choose yes, decide whether you want Mailman to discard the original "
 "email, or forward it on to the system as a normal mail command."
 msgstr ""
+"மெயில்மேன் -நான் முகவரிக்கு அனுப்பப்பட்ட மின்னஞ்சல்களுக்கு தானாக பதிலை அனுப்ப வேண்டுமா? ஆம்"
+" என்பதை நீங்கள் தேர்வுசெய்தால், அசல் மின்னஞ்சலை நிராகரிக்க மெயில்மேன் விரும்புகிறீர்களா அல்லது"
+" சாதாரண அஞ்சல் கட்டளையாக கணினியில் அனுப்ப விரும்புகிறீர்களா என்பதை முடிவு செய்யுங்கள்."
 
 #: forms/list_forms.py:1045
 msgid "Autoresponse request text"
-msgstr ""
+msgstr "AutoreSponse கோரிக்கை உரை"
 
 #: forms/list_forms.py:1048
 msgid "Auto-response text to send to -request emails."
-msgstr ""
+msgstr "மின்னஞ்சல்களுக்கு அனுப்ப தானாக மறுமொழி உரை."
 
 #: forms/list_forms.py:1051
 msgid "Autoresponse grace period"
-msgstr ""
+msgstr "ஆட்டார்ச்போன்ச் கிரேச் காலம்"
 
 #: forms/list_forms.py:1053
 msgid ""
@@ -1130,10 +1342,13 @@ msgid ""
 "request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
+"அதே சுவரொட்டியிலிருந்து அஞ்சல் பட்டியல் அல்லது -ரொக்வெச்ட்/-விலர் முகவரிக்கு தானாக "
+"பதில்களுக்கு இடையிலான நாட்கள் எண்ணிக்கை. எந்த சலுகைக் காலத்திற்கும் பூச்சியமாக (அல்லது "
+"எதிர்மறை) அமைக்கவும் (அதாவது ஒவ்வொரு செய்திக்கும் தானாக பதிலளிக்கவும்)."
 
 #: forms/list_forms.py:1063
 msgid "Notify users of held messages"
-msgstr ""
+msgstr "வைத்திருக்கும் செய்திகளின் பயனர்களுக்கு அறிவிக்கவும்"
 
 #: forms/list_forms.py:1065
 msgid ""
@@ -1141,10 +1356,13 @@ msgid ""
 "say 'No', no notifications will be sent to users about the pending approval "
 "on their messages."
 msgstr ""
+"ஒப்புதலுக்காக வைத்திருக்கும் செய்திகளைப் பற்றி மெயில்மேன் பயனர்களுக்கு அறிவிக்க வேண்டுமா? "
+"'இல்லை' என்று நீங்கள் சொன்னால், பயனர்கள் தங்கள் செய்திகளில் நிலுவையில் உள்ள ஒப்புதல் குறித்து "
+"எந்த அறிவிப்புகளும் அனுப்பப்படாது."
 
 #: forms/list_forms.py:1074 forms/list_forms.py:1304
 msgid "Send welcome message"
-msgstr ""
+msgstr "வரவேற்பு செய்தியை அனுப்பவும்"
 
 #: forms/list_forms.py:1076
 msgid ""
@@ -1154,10 +1372,15 @@ msgid ""
 "some other mailing list manager to Mailman.\n"
 "The text of Welcome message can be set via the Templates tab."
 msgstr ""
+"புதிதாக சந்தா உறுப்பினர்களுக்கு வரவேற்பு செய்தியை அனுப்பவா? மக்களை கைமுறையாக சந்தா "
+"செலுத்த திட்டமிட்டால் மட்டுமே இதை அணைக்கவும், நீங்கள் அவ்வாறு செய்தீர்கள் என்பதை அவர்கள் அறிந்து"
+" கொள்ள விரும்பவில்லை. இதை இல்லை க்கு அமைப்பது வேறு சில அஞ்சல் பட்டியல் மேலாளரிடமிருந்து "
+"மெயில்மேனுக்கு வெளிப்படையாக இடம்பெயர மிகவும் பயனுள்ளதாக இருக்கும்.\n"
+" வரவேற்பு செய்தியின் உரையை வார்ப்புருக்கள் தாவல் வழியாக அமைக்கலாம்."
 
 #: forms/list_forms.py:1088
 msgid "Send goodbye message"
-msgstr ""
+msgstr "விடைபெறும் செய்தியை அனுப்பவும்"
 
 #: forms/list_forms.py:1090
 msgid ""
@@ -1166,10 +1389,14 @@ msgid ""
 "you did so.\n"
 "The text of Goodbye message can be set via the Templates tab."
 msgstr ""
+"புதிதாக குழுவிலகப்படாத உறுப்பினர்களுக்கு விடைபெறும் செய்தியை அனுப்பவா? மக்களை "
+"கைமுறையாக குழுவிலக நீங்கள் திட்டமிட்டால் மட்டுமே இதை அணைக்கவும், நீங்கள் அவ்வாறு செய்தீர்கள் "
+"என்பதை அவர்கள் அறிந்து கொள்ள விரும்பவில்லை.\n"
+" குட்பை செய்தியின் உரையை வார்ப்புருக்கள் தாவல் வழியாக அமைக்கலாம்."
 
 #: forms/list_forms.py:1099
 msgid "Admin immed notify"
-msgstr ""
+msgstr "நிர்வாகி உடனடி அறிவிப்பு"
 
 #: forms/list_forms.py:1101
 msgid ""
@@ -1180,34 +1407,42 @@ msgid ""
 "reason or another. Setting this option causes notices to be sent immediately "
 "on the arrival of new requests as well. "
 msgstr ""
+"பட்டியல் மதிப்பீட்டாளர்கள் புதிய கோரிக்கைகளை உடனடியாக அறிவிக்கவும், சேகரிக்கப்பட்டவற்றைப் "
+"பற்றிய நாள்தோறும் அறிவிப்புகளையும் பெற வேண்டுமா? பட்டியல் மதிப்பீட்டாளர்கள் (மற்றும் பட்டியல் "
+"நிர்வாகிகள்) ஒரு மிதமான பட்டியலுக்கான சந்தாக்கள் அல்லது ஒரு காரணத்திற்காக அல்லது இன்னொரு "
+"காரணத்திற்காக நடத்தப்படும் இடுகைகள் போன்ற ஒப்புதல் நிலுவையில் உள்ள கோரிக்கைகளின் நாள்தோறும் "
+"நினைவூட்டல்களை அனுப்புகின்றன. இந்த விருப்பத்தை அமைப்பது புதிய கோரிக்கைகளின் வருகையின் "
+"போது உடனடியாக அறிவிப்புகளை அனுப்புகிறது. "
 
 #: forms/list_forms.py:1113
 msgid "Notify admin of membership changes"
-msgstr ""
+msgstr "உறுப்பினர் மாற்றங்களை நிர்வாகிக்கு அறிவிக்கவும்"
 
 #: forms/list_forms.py:1115
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr ""
+"நிர்வாகி சந்தாதாரர்கள் மற்றும் குழுவிலகங்களின் அறிவிப்பைப் பெற வேண்டுமா?"
 
 #: forms/list_forms.py:1122
 msgid "Not Moderated"
-msgstr ""
+msgstr "மிதமானதாக இல்லை"
 
 #: forms/list_forms.py:1123
 msgid "Moderated but allows for open posting"
-msgstr ""
+msgstr "மிதமான ஆனால் திறந்த இடுகையை அனுமதிக்கிறது"
 
 #: forms/list_forms.py:1124
 msgid "Moderated"
-msgstr ""
+msgstr "மிதமான"
 
 #: forms/list_forms.py:1136
 msgid "Show list on index page"
-msgstr ""
+msgstr "குறியீட்டு பக்கத்தில் பட்டியலைக் காட்டு"
 
 #: forms/list_forms.py:1138
 msgid "Choose whether to include this list on the list of all lists"
 msgstr ""
+"இந்த பட்டியலை அனைத்து பட்டியல்களின் பட்டியலிலும் சேர்க்க வேண்டுமா என்பதைத் தேர்வுசெய்க"
 
 #: forms/list_forms.py:1145
 msgid ""
@@ -1215,88 +1450,97 @@ msgid ""
 "lists, or in headers, and so forth. It should be as succinct as you can get "
 "it, while still identifying what the list is."
 msgstr ""
+"அஞ்சல் பட்டியல் மற்ற அஞ்சல் பட்டியல்களுடன் அல்லது தலைப்புகளில் பட்டியலிடப்படும்போது இந்த "
+"விளக்கம் பயன்படுத்தப்படுகிறது. பட்டியல் என்ன என்பதை அடையாளம் காணும் அதே வேளையில், நீங்கள் "
+"அதைப் பெறக்கூடிய அளவுக்கு சுருக்கமாக இருக்க வேண்டும்."
 
 #: forms/list_forms.py:1152
 msgid "Long Description"
-msgstr ""
+msgstr "நீண்ட விளக்கம்"
 
 #: forms/list_forms.py:1153
 msgid "A longer description of this mailing list."
-msgstr ""
+msgstr "இந்த அஞ்சல் பட்டியலின் நீண்ட விளக்கம்."
 
 #: forms/list_forms.py:1158
 msgid "Display name"
-msgstr ""
+msgstr "காட்சி பெயர்"
 
 #: forms/list_forms.py:1160
 msgid "Display name is the name shown in the web interface."
-msgstr ""
+msgstr "காட்சி பெயர் என்பது வலை இடைமுகத்தில் காட்டப்பட்டுள்ள பெயர்."
 
 #: forms/list_forms.py:1163
 msgid "Subject prefix"
-msgstr ""
+msgstr "பொருள் முன்னொட்டு"
 
 #: forms/list_forms.py:1168
 msgid "Preferred Language"
-msgstr ""
+msgstr "விருப்பமான மொழி"
 
 #: forms/list_forms.py:1174
 msgid "Members List Visibility"
-msgstr ""
+msgstr "உறுப்பினர்கள் பட்டியல் தெரிவுநிலை"
 
 #: forms/list_forms.py:1179
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr ""
+"இந்த அஞ்சல் பட்டியலுக்கான உறுப்பினர்கள் பட்டியலைப் பார்க்க யார் அனுமதிக்கப்படுகிறார்கள்?"
 
 #: forms/list_forms.py:1198
 msgid "Gateway to mail"
-msgstr ""
+msgstr "அஞ்சலுக்கான நுழைவாயில்"
 
 #: forms/list_forms.py:1200
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
+"இணைக்கப்பட்ட செய்திக்குழுவுடன் இடுகைகள் பட்டியலுக்கு வர வேண்டும் என்பதைக் குறிக்கும் கொடி"
 
 #: forms/list_forms.py:1207
 msgid "Gateway to news"
-msgstr ""
+msgstr "செய்திக்கு நுழைவாயில்"
 
 #: forms/list_forms.py:1209
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
+"பட்டியலுக்கான இடுகைகள் இணைக்கப்பட்ட செய்திக்குழுவுடன் பெறப்பட வேண்டும் என்பதைக் குறிக்கும் "
+"கொடி."
 
 #: forms/list_forms.py:1214
 msgid "Linked Newsgroup"
-msgstr ""
+msgstr "இணைக்கப்பட்ட செய்திக்குழு"
 
 #: forms/list_forms.py:1216
 msgid "The name of the linked newsgroup."
-msgstr ""
+msgstr "இணைக்கப்பட்ட செய்திக்குழுவின் பெயர்."
 
 #: forms/list_forms.py:1219
 msgid "Newsgroup moderation"
-msgstr ""
+msgstr "செய்திக்குழு மிதமான"
 
 #: forms/list_forms.py:1224
 msgid "The moderation policy for the linked newsgroup, if there is one."
-msgstr ""
+msgstr "ஒன்று இருந்தால், இணைக்கப்பட்ட செய்திக்குழுவிற்கான மிதமான கொள்கை."
 
 #: forms/list_forms.py:1231
 msgid "NNTP Include subject prefix "
-msgstr ""
+msgstr "என்.என்.டி.பி பொருள் முன்னொட்டு அடங்கும் "
 
 #: forms/list_forms.py:1233
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr ""
+"பட்டியலின் \"பொருள் முன்னொட்டு\" பயனற்ற இடுகைகளில் சேர்க்கப்பட வேண்டுமா என்பதைக் குறிக்கும் "
+"கொடி."
 
 #: forms/list_forms.py:1243
 msgid "Emails to mass subscribe"
-msgstr ""
+msgstr "வெகுசன குழுசேர மின்னஞ்சல்கள்"
 
 #: forms/list_forms.py:1245
 msgid ""
@@ -1308,42 +1552,55 @@ msgid ""
 "jdoe@example.com (John Doe)\n"
 "Use the last three to associate a display name with the address\n"
 msgstr ""
+"பின்வரும் வடிவங்கள் ஏற்றுக்கொள்ளப்படுகின்றன:\n"
+" jdoe@example.com\n"
+" & lt; jdoe@example.com&gt;\n"
+" சான் டோ & lt; jdoe@example.com&gt;\n"
+" \"சான் டோ\" & lt; jdoe@example.com&gt;\n"
+" jdoe@example.com (சான் டோ)\n"
+" காட்சி பெயரை முகவரியுடன் இணைக்க கடைசி மூன்று பயன்படுத்தவும்\n"
 
 #: forms/list_forms.py:1256
 msgid "Pre confirm"
-msgstr ""
+msgstr "முன் உறுதிப்படுத்தவும்"
 
 #: forms/list_forms.py:1259
 msgid "If checked, users will not have to confirm their subscription."
 msgstr ""
+"சரிபார்க்கப்பட்டால், பயனர்கள் தங்கள் சந்தாவை உறுதிப்படுத்த வேண்டியதில்லை."
 
 #: forms/list_forms.py:1265
 msgid "Pre approved"
-msgstr ""
+msgstr "முன் அங்கீகரிக்கப்பட்டது"
 
 #: forms/list_forms.py:1268
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
+"சரிபார்க்கப்பட்டால், மதிப்பீட்டாளர்கள் சந்தா கோரிக்கையை அங்கீகரிக்க வேண்டியதில்லை."
 
 #: forms/list_forms.py:1275
 msgid "Pre Verified"
-msgstr ""
+msgstr "முன் சரிபார்க்கப்பட்டது"
 
 #: forms/list_forms.py:1278
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
+"சரிபார்க்கப்பட்டால், பயனர்கள் தங்கள் மின்னஞ்சல் முகவரி செல்லுபடியாகும் என்பதை சரிபார்க்க "
+"வேண்டியதில்லை."
 
 #: forms/list_forms.py:1285
 msgid "Invitation"
-msgstr ""
+msgstr "அழைப்பு"
 
 #: forms/list_forms.py:1288
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
 msgstr ""
+"சரிபார்க்கப்பட்டால், மற்ற தேர்வுப்பெட்டிகள் புறக்கணிக்கப்பட்டு பயனர்களுக்கு பட்டியலில் சேர "
+"அழைப்பு அனுப்பப்படும், அதை ஏற்றுக்கொண்டவுடன் சந்தா செலுத்தப்படும்."
 
 #: forms/list_forms.py:1306
 msgid ""
@@ -1351,114 +1608,123 @@ msgid ""
 "will be ignored for these subscribers and a welcome message will be sent or "
 "not sent based on the choice."
 msgstr ""
+"\"ஆம்\" அல்லது \"இல்லை\" என அமைக்கப்பட்டால், இந்த சந்தாதாரர்களுக்கு வரவேற்பு செய்தியின் "
+"இயல்புநிலை அமைப்பு புறக்கணிக்கப்படும், மேலும் வரவேற்பு செய்தி அனுப்பப்படும் அல்லது தேர்வின் "
+"அடிப்படையில் அனுப்பப்படாது."
 
 #: forms/list_forms.py:1346
 msgid "Emails to Unsubscribe"
-msgstr ""
+msgstr "குழுவிலகுவதற்கான மின்னஞ்சல்கள்"
 
 #: forms/list_forms.py:1347
 msgid "Add one email address on each line"
-msgstr ""
+msgstr "ஒவ்வொரு வரியிலும் ஒரு மின்னஞ்சல் முகவரியைச் சேர்க்கவும்"
 
 #: forms/list_forms.py:1363
 msgid "Default antispam action"
-msgstr ""
+msgstr "இயல்புநிலை ஆண்டிச்பாம் செயல்"
 
 #: forms/list_forms.py:1368
 msgid "Header"
-msgstr ""
+msgstr "தலைப்பி"
 
 #: forms/list_forms.py:1369
 msgid "Email header to filter on (case-insensitive)."
-msgstr ""
+msgstr "வடிகட்ட மின்னஞ்சல் தலைப்பு (வழக்கு-உணர்திறன்)."
 
 #: forms/list_forms.py:1371
 msgid "Please enter a header."
-msgstr ""
+msgstr "தயவுசெய்து ஒரு தலைப்பை உள்ளிடவும்."
 
 #: forms/list_forms.py:1372
 msgid "Please enter a valid header."
-msgstr ""
+msgstr "சரியான தலைப்பை உள்ளிடவும்."
 
 #: forms/list_forms.py:1376
 msgid "Pattern"
-msgstr ""
+msgstr "முறை"
 
 #: forms/list_forms.py:1378
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
+"தலைப்பின் மதிப்புடன் பொருந்தக்கூடிய வழக்கமான வெளிப்பாடு (வழக்கு-உணர்வற்றது)."
 
 #: forms/list_forms.py:1382
 msgid "Please enter a pattern."
-msgstr ""
+msgstr "தயவுசெய்து ஒரு வடிவத்தை உள்ளிடவும்."
 
 #: forms/list_forms.py:1383
 msgid "Please enter a valid pattern."
-msgstr ""
+msgstr "சரியான வடிவத்தை உள்ளிடவும்."
 
 #: forms/list_forms.py:1387 templates/postorius/domain/index.html:26
 msgid "Action"
-msgstr ""
+msgstr "செயல்"
 
 #: forms/list_forms.py:1388
 msgid "Please enter a valid action."
-msgstr ""
+msgstr "சரியான செயலை உள்ளிடவும்."
 
 #: forms/list_forms.py:1391
 msgid "Action to take when a header matches"
-msgstr ""
+msgstr "ஒரு தலைப்பு பொருந்தும்போது எடுக்க நடவடிக்கை"
 
 #: forms/list_forms.py:1426
 msgid "Select Email"
-msgstr ""
+msgstr "மின்னஞ்சலைத் தேர்ந்தெடுக்கவும்"
 
 #: forms/list_forms.py:1452
 msgid "Data"
-msgstr ""
+msgstr "தகவல்கள்"
 
 #: forms/member_forms.py:28
 msgid "Email Address"
-msgstr ""
+msgstr "மின்னஞ்சல் முகவரி"
 
 #: forms/member_forms.py:35 forms/user_forms.py:341
 msgid "Display Name"
-msgstr ""
+msgstr "காட்சி பெயர்"
 
 #: forms/member_forms.py:37
 msgid "Please enter a display name."
-msgstr ""
+msgstr "காட்சி பெயரை உள்ளிடவும்."
 
 #: forms/system.py:32
 msgid "Add ban"
-msgstr ""
+msgstr "சேர்"
 
 #: forms/system.py:34
 msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
 msgstr ""
+"நீங்கள் ஒரு மின்னஞ்சல் முகவரியை தடை செய்யலாம் அல்லது ஒத்த மின்னஞ்சல் முகவரிகளை பொருத்த "
+"வழக்கமான வெளிப்பாட்டைப் பயன்படுத்தலாம்."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
-msgstr ""
+msgstr "சொந்த இடுகைகளைப் பெறுங்கள்"
 
 #: forms/user_forms.py:72
 msgid ""
 "Ordinarily, you will get a copy of every message you post to the list. If "
 "you don't want to receive this copy, set this option to No."
 msgstr ""
+"பொதுவாக, நீங்கள் இடுகையிடும் ஒவ்வொரு செய்தியின் நகலையும் பட்டியலில் பெறுவீர்கள். இந்த நகலைப்"
+" பெற நீங்கள் விரும்பவில்லை என்றால், இந்த விருப்பத்தை இல்லை."
 
 #: forms/user_forms.py:80
 msgid "Acknowledge posts"
-msgstr ""
+msgstr "இடுகைகளை ஒப்புக் கொள்ளுங்கள்"
 
 #: forms/user_forms.py:82
 msgid "Receive acknowledgement mail when you send mail to the list?"
 msgstr ""
+"நீங்கள் பட்டியலுக்கு அஞ்சலை அனுப்பும்போது ஒப்புதல் அஞ்சலைப் பெறுகிறீர்களா?"
 
 #: forms/user_forms.py:88
 msgid "Hide address"
-msgstr ""
+msgstr "முகவரியை மறைக்கவும்"
 
 #: forms/user_forms.py:90
 msgid ""
@@ -1466,10 +1732,13 @@ msgid ""
 "is normally shown. If you do not want your email address to show up on this "
 "membership roster, select Yes for this option."
 msgstr ""
+"பிற உறுப்பினர்கள் பட்டியல் உறுப்பினர்களைக் காண அனுமதிக்கும்போது, உங்கள் மின்னஞ்சல் முகவரி "
+"பொதுவாக காட்டப்படும். இந்த உறுப்பினர் பட்டியலில் உங்கள் மின்னஞ்சல் முகவரி காண்பிக்கப்படுவதை "
+"நீங்கள் விரும்பவில்லை என்றால், இந்த விருப்பத்திற்கு ஆம் என்பதைத் தேர்ந்தெடுக்கவும்."
 
 #: forms/user_forms.py:99
 msgid "Receive list copies (possible duplicates)"
-msgstr ""
+msgstr "பட்டியல் நகல்களைப் பெறுங்கள் (சாத்தியமான நகல்கள்)"
 
 #: forms/user_forms.py:101
 msgid ""
@@ -1477,10 +1746,14 @@ msgid ""
 "you can opt to not receive another copy from the mailing list. Select Yes to "
 "receive copies. Select No to avoid receiving copies from the mailing list"
 msgstr ""
+"நீங்கள் வெளிப்படையாக பட்டியலிடப்படும்போது: அல்லது சி.சி: பட்டியல் செய்தியின் தலைப்புகள், "
+"அஞ்சல் பட்டியலிலிருந்து மற்றொரு நகலைப் பெற வேண்டாம் என்று நீங்கள் தேர்வு செய்யலாம். நகல்களைப் "
+"பெற ஆம் என்பதைத் தேர்ந்தெடுக்கவும். அஞ்சல் பட்டியலிலிருந்து நகல்களைப் பெறுவதைத் தவிர்க்க "
+"வேண்டாம் என்பதைத் தேர்ந்தெடுக்கவும்"
 
 #: forms/user_forms.py:112
 msgid "Preferred language"
-msgstr ""
+msgstr "விருப்பமான மொழி"
 
 #: forms/user_forms.py:114
 msgid ""
@@ -1488,10 +1761,13 @@ msgid ""
 "will override the MailingList's preferred language. This affects which "
 "language is used for your email notifications and such."
 msgstr ""
+"மெயில்மேனுடனான உங்கள் தொடர்புகளுக்கு விருப்பமான மொழி. இது அமைக்கப்பட்டால், அது அஞ்சல் "
+"பட்டியலின் விருப்பமான மொழியை மேலெழுதும். இது உங்கள் மின்னஞ்சல் அறிவிப்புகளுக்கு எந்த மொழி"
+" பயன்படுத்தப்படுகிறது என்பதை பாதிக்கிறது."
 
 #: forms/user_forms.py:170
 msgid "Cannot set delivery_status to {}"
-msgstr ""
+msgstr "டெலிவரி_ச்டேட்டசை {to ஆக அமைக்க முடியாது"
 
 #: forms/user_forms.py:268
 msgid "Verified"
@@ -1500,11 +1776,12 @@ msgstr "சரிபார்க்கப்பட்டது"
 #: forms/user_forms.py:269
 msgid "Specifies whether or not this email address is verified"
 msgstr ""
+"இந்த மின்னஞ்சல் முகவரி சரிபார்க்கப்பட்டதா இல்லையா என்பதைக் குறிப்பிடுகிறது"
 
 #: forms/validators.py:39
 #, python-brace-format
 msgid "Invalid: \"{0}\" should be either email or UUID"
-msgstr ""
+msgstr "தவறானது: \"{0}\" மின்னஞ்சல் அல்லது uuid ஆக இருக்க வேண்டும்"
 
 #: models.py:43
 msgid ""
@@ -1529,197 +1806,253 @@ msgid ""
 "mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
 "html#templated-texts\">this doc</a> \n"
 msgstr ""
+"குறிப்பு: எந்தவொரு ரகசிய உள்ளடக்கத்தையும் வார்ப்புருக்கள் பகிரங்கமாக அணுகக்கூடியதால் அவற்றை"
+" சேர்க்க வேண்டாம்.\n"
+" இந்த மாறிகள் வார்ப்புருக்களில் பயன்படுத்தலாம்.\n"
+" $ ஐபர்கிட்டி_ஆர்ல்: ஐபர்கிட்டியில் காப்பகப்படுத்தப்பட்ட செய்திக்கு பெர்மாலின்க் - பட்டியலில் "
+"மட்டும்: உறுப்பினர்: வழக்கமான: அடிக்குறிப்பு மற்றும் பட்டியல்: உறுப்பினர்: வழக்கமான: தலைப்பு"
+"\n"
+" $ பட்டியல் பெயர்: அஞ்சல் பட்டியலின் பெயர் எ.கா. ant@example.com\n"
+" $ list_id: பட்டியல்-ஐடி தலைப்பு எ.கா. ant.example.com\n"
+" $ display_name: அஞ்சல் பட்டியலின் காட்சி பெயர் எ.கா. எறும்பு\n"
+" $ short_listname: பட்டியலின் உள்ளக பகுதி எ.கா. எறும்பு\n"
+" $ டொமைன்: பட்டியல் பெயரின் டொமைன் பகுதி எ.கா. எடுத்துக்காட்டு.காம்\n"
+" $ விளக்கம்: அஞ்சல் பட்டியலின் குறுகிய விளக்க உரை\n"
+" $ தகவல்: அஞ்சல் பட்டியலின் நீண்ட விளக்க உரை\n"
+" $ request_email: -request முகவரிக்கான மின்னஞ்சல் முகவரி\n"
+" $ உரிமையாளர்_மெயில்: -owner முகவரியுக்கான மின்னஞ்சல் முகவரி\n"
+" $ site_email: தளத்தின் உரிமையாளர்களை அடைய மின்னஞ்சல் முகவரி\n"
+" $ மொழி: பட்டியலின் விருப்பமான மொழிக்கான இரண்டு கடித மொழி குறியீடு எ.கா. fr, en, "
+"de\n"
+" சில வார்ப்புருக்கள் கூடுதல் மாறிகளை ஏற்றுக்கொள்கின்றன. <A href = \"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\"> இந்த ஆவணம் </a> \n"
 
 #: models.py:80
 msgid "owner"
-msgstr ""
+msgstr "உரிமையாளர்"
 
 #: models.py:81
 msgid "member"
-msgstr ""
+msgstr "உறுப்பினர்"
 
 #: models.py:82
 msgid "nonmember"
-msgstr ""
+msgstr "nonmember"
 
 #: models.py:83
 msgid "moderator"
-msgstr ""
+msgstr "மதிப்பீட்டாளர்"
 
 #: models.py:261
 msgid "Choose the template you want to customize."
-msgstr ""
+msgstr "நீங்கள் தனிப்பயனாக்க விரும்பும் வார்ப்புருவைத் தேர்வுசெய்க."
 
 #: models.py:271
 msgid ""
 "Language for the template, this should be the list's preferred language."
 msgstr ""
+"பாடல் வார்ப்புருவுக்கான மொழி, இது பட்டியலின் விருப்பமான மொழியாக இருக்க வேண்டும்."
 
 #: template_list.py:28
 msgid ""
 "Sent to the list administrators when moderator approval for a posting is "
 "required."
 msgstr ""
+"இடுகைக்கு மதிப்பீட்டாளர் ஒப்புதல் தேவைப்படும்போது பட்டியல் நிர்வாகிகளுக்கு அனுப்பப்பட்டது."
 
 #: template_list.py:34
 msgid ""
 "Sent to the list administrators when moderator approval for a subscription "
 "request is required."
 msgstr ""
+"சந்தா கோரிக்கைக்கான மதிப்பீட்டாளர் ஒப்புதல் தேவைப்படும்போது பட்டியல் நிர்வாகிகளுக்கு "
+"அனுப்பப்பட்டது."
 
 #: template_list.py:40
 msgid ""
 "Sent to the list administrators when moderator approval for an "
 "unsubscription request is required."
 msgstr ""
+"ஒரு குழுவிலகப்பட்ட கோரிக்கைக்கான மதிப்பீட்டாளர் ஒப்புதல் தேவைப்படும்போது பட்டியல் "
+"நிர்வாகிகளுக்கு அனுப்பப்பட்டது."
 
 #: template_list.py:46
 msgid ""
 "Sent to the list administrators to notify them when a new member has been "
 "subscribed."
 msgstr ""
+"ஒரு புதிய உறுப்பினர் சந்தா செலுத்தும்போது அவர்களுக்கு அறிவிக்க பட்டியல் நிர்வாகிகளுக்கு "
+"அனுப்பப்பட்டது."
 
 #: template_list.py:52
 msgid ""
 "Sent to the list administrators when a bounce message in an unrecognized "
 "format has been received."
 msgstr ""
+"அங்கீகரிக்கப்படாத வடிவத்தில் ஒரு பவுன்ச் செய்தி பெறப்பட்டபோது பட்டியல் நிர்வாகிகளுக்கு "
+"அனுப்பப்பட்டது."
 
 #: template_list.py:58
 msgid "Sent to the list administrators from the 'mailman notify' command."
 msgstr ""
+"'மெயில்மேன் அறிவிப்பு' கட்டளையிலிருந்து பட்டியல் நிர்வாகிகளுக்கு அனுப்பப்பட்டது."
 
 #: template_list.py:64
 msgid ""
 "Sent to the list administrators to notify them when a member's bounce score "
 "is incremented."
 msgstr ""
+"ஒரு உறுப்பினரின் பவுன்ச் மதிப்பெண் அதிகரிக்கப்படும்போது அவர்களுக்கு அறிவிக்க பட்டியல் "
+"நிர்வாகிகளுக்கு அனுப்பப்பட்டது."
 
 #: template_list.py:70
 msgid ""
 "Sent to the list administrators to notify them when a member's delivery is "
 "disabled due to excessive bounces."
 msgstr ""
+"அதிகப்படியான பவுன்ச் காரணமாக ஒரு உறுப்பினரின் டெலிவரி முடக்கப்பட்டிருக்கும் போது "
+"அவர்களுக்கு அறிவிக்க பட்டியல் நிர்வாகிகளுக்கு அனுப்பப்பட்டது."
 
 #: template_list.py:76
 msgid ""
 "Sent to the list administrators to notify them when a member has been "
 "unsubscribed."
 msgstr ""
+"ஒரு உறுப்பினர் குழுவிலகப்பட்டபோது அவர்களுக்கு அறிவிக்க பட்டியல் நிர்வாகிகளுக்கு "
+"அனுப்பப்பட்டது."
 
 #: template_list.py:79
 msgid "The footer for a digest message."
-msgstr ""
+msgstr "டைசச்ட் செய்திக்கான அடிக்குறிப்பு."
 
 #: template_list.py:80
 msgid "The header for a digest message."
-msgstr ""
+msgstr "டைசச்ட் செய்திக்கான தலைப்பு."
 
 #: template_list.py:84
 msgid ""
 "The digest “masthead”; i.e. a common introduction for all digest messages."
 msgstr ""
+"டைசச்ட் “மாச்ட்எட்”; அதாவது அனைத்து டைசச்ட் செய்திகளுக்கும் பொதுவான அறிமுகம்."
 
 #: template_list.py:89
 msgid "The footer for a regular (non-digest) message."
-msgstr ""
+msgstr "வழக்கமான (செரிமான அல்லாத) செய்திக்கான அடிக்குறிப்பு."
 
 #: template_list.py:93
 msgid "The header for a regular (non-digest) message."
-msgstr ""
+msgstr "வழக்கமான (செரிமான அல்லாத) செய்திக்கான தலைப்பு."
 
 #: template_list.py:98
 msgid ""
 "The message sent to subscribers when a subscription confirmation is required."
 msgstr ""
+"சந்தா உறுதிப்படுத்தல் தேவைப்படும்போது சந்தாதாரர்களுக்கு அனுப்பப்படும் செய்தி."
 
 #: template_list.py:104
 msgid ""
 "The message sent to subscribers when an unsubscription confirmation is "
 "required."
 msgstr ""
+"ஒரு குழுவிலக்கிற்கு உறுதிப்படுத்தல் தேவைப்படும்போது சந்தாதாரர்களுக்கு அனுப்பப்படும் செய்தி."
 
 #: template_list.py:110
 msgid "The message sent to subscribers when they are invited to join a list."
 msgstr ""
+"ஒரு பட்டியலில் சேர அழைக்கப்படும்போது சந்தாதாரர்களுக்கு அனுப்பப்பட்ட செய்தி."
 
 #: template_list.py:116
 msgid "The notice sent to a member when they unsubscribe from a mailing list."
 msgstr ""
+"ஒரு அஞ்சல் பட்டியலில் இருந்து குழுவிலகும்போது உறுப்பினருக்கு அனுப்பப்பட்ட அறிவிப்பு."
 
 #: template_list.py:122
 msgid ""
 "The notice sent to a poster when their message is being held for moderator "
 "approval."
 msgstr ""
+"மதிப்பீட்டாளர் ஒப்புதலுக்காக அவர்களின் செய்தி வைக்கப்படும் போது ஒரு சுவரொட்டிக்கு "
+"அனுப்பப்படும் அறிவிப்பு."
 
 #: template_list.py:128
 msgid ""
 "Sent to a user when the maximum number of autoresponses has been reached for "
 "that day."
 msgstr ""
+"ஒரு பயனருக்கு அனுப்பப்பட்டது, அந்த நாளில் அதிகபட்ச ஆட்டார்ச்பான்ச்கள் எட்டப்பட்டால்."
 
 #: template_list.py:134
 msgid ""
 "Notice sent to a poster when their message has been received by the mailing "
 "list."
 msgstr ""
+"அஞ்சல் பட்டியல் மூலம் அவர்களின் செய்தி பெறப்பட்டபோது ஒரு சுவரொட்டிக்கு அனுப்பப்பட்ட "
+"அறிவிப்பு."
 
 #: template_list.py:140
 msgid ""
 "A bounce probe sent to a member when their subscription has been disabled "
 "due to bounces."
 msgstr ""
+"ஒரு உறுப்பினருக்கு பவுன்ச் காரணமாக அவர்களின் சந்தா முடக்கப்பட்டிருக்கும் போது ஒரு பவுன்ச் "
+"ஆய்வு அனுப்பப்படுகிறது."
 
 #: template_list.py:146
 msgid ""
 "Notice sent to a poster when their message has been rejected by the list’s "
 "moderator."
 msgstr ""
+"பட்டியலின் மதிப்பீட்டாளரால் அவர்களின் செய்தி நிராகரிக்கப்பட்டபோது ஒரு சுவரொட்டிக்கு "
+"அனுப்பப்பட்ட அறிவிப்பு."
 
 #: template_list.py:152
 msgid ""
 "Notice sent to a poster when their message has been rejected automatically."
 msgstr ""
+"அவர்களின் செய்தி தானாக நிராகரிக்கப்பட்டபோது ஒரு சுவரொட்டிக்கு அனுப்பப்பட்ட அறிவிப்பு."
 
 #: template_list.py:158
 msgid ""
 "The notice sent to a member when they are subscribed to the mailing list."
 msgstr ""
+"ஒரு உறுப்பினர் அஞ்சல் பட்டியலில் குழுசேர்ந்தபோது அவர்கள் அனுப்பிய அறிவிப்பு."
 
 #: template_list.py:164
 msgid ""
 "The notice sent to a member when their membership has been disabled due to "
 "excessive bounces."
 msgstr ""
+"ஒரு உறுப்பினருக்கு அதிகப்படியான துள்ளல் காரணமாக அவர்களின் உறுப்பினர் முடக்கப்பட்டிருக்கும் "
+"போது அறிவிப்பு அனுப்பப்பட்டது."
 
 #: templates/403.html:5
 msgid "Forbidden"
-msgstr ""
+msgstr "தடைசெய்யப்பட்டுள்ளது"
 
 #: templates/404.html:5
 msgid "Page not found"
-msgstr ""
+msgstr "பக்கம் கிடைக்கவில்லை"
 
 #: templates/404.html:6
 msgid "This page either doesn't exist, or it moved somewhere else."
-msgstr ""
+msgstr "இந்த பக்கம் இல்லை, அல்லது அது வேறு எங்காவது நகர்ந்தது."
 
 #: templates/500.html:18
 msgid "Server error"
-msgstr ""
+msgstr "சேவையக பிழை"
 
 #: templates/500.html:19
 msgid "An error occurred while processing your request."
-msgstr ""
+msgstr "உங்கள் கோரிக்கையை செயலாக்கும்போது பிழை ஏற்பட்டது."
 
 #: templates/postorius/bans.html:5 templates/postorius/bans.html:10
 msgid "Global Bans"
-msgstr ""
+msgstr "உலகளாவிய தடைகள்"
 
 #: templates/postorius/base.html:28
 msgid "Mailman logo"
-msgstr ""
+msgstr "மெயில்மேன் லோகோ"
 
 #: templates/postorius/base.html:34 templates/postorius/base.html:117
 #: templates/postorius/lists/summary.html:110
@@ -1753,53 +2086,53 @@ msgstr ""
 
 #: templates/postorius/base.html:78
 msgid "Lists"
-msgstr ""
+msgstr "பட்டியல்கள்"
 
 #: templates/postorius/base.html:84 templates/postorius/domain/index.html:5
 #: templates/postorius/domain/index.html:11
 msgid "Domains"
-msgstr ""
+msgstr "களங்கள்"
 
 #: templates/postorius/base.html:90
 msgid "Bans"
-msgstr ""
+msgstr "தடைகள்"
 
 #: templates/postorius/base.html:96
 msgid "System Information"
-msgstr ""
+msgstr "கணினி செய்தி"
 
 #: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:51
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
 msgid "Users"
-msgstr ""
+msgstr "பயனர்கள்"
 
 #: templates/postorius/base.html:109 templates/postorius/lists/summary.html:33
 msgid "Archives"
-msgstr ""
+msgstr "காப்பகங்கள்"
 
 #: templates/postorius/base.html:197
 msgid "Postorius Documentation"
-msgstr ""
+msgstr "போச்டோரியச் ஆவணம்"
 
 #: templates/postorius/base.html:201
 msgid "Postorius Version"
-msgstr ""
+msgstr "போச்டோரியச் பதிப்பு"
 
 #: templates/postorius/base.html:204
 msgid "Happy Mailman Day!"
-msgstr ""
+msgstr "மகிழ்ச்சியான அஞ்சல் நாள்!"
 
 #: templates/postorius/domain/confirm_delete.html:5
 msgid "Confirm domain removal"
-msgstr ""
+msgstr "டொமைன் அகற்றலை உறுதிப்படுத்தவும்"
 
 #: templates/postorius/domain/confirm_delete.html:13
 msgid "Confirm deletion"
-msgstr ""
+msgstr "நீக்குதலை உறுதிப்படுத்தவும்"
 
 #: templates/postorius/domain/confirm_delete.html:17
 msgid "Are you sure you want to permanently delete"
-msgstr ""
+msgstr "நீங்கள் நிரந்தரமாக நீக்க விரும்புகிறீர்களா?"
 
 #: templates/postorius/domain/confirm_delete.html:21
 #, python-format
@@ -1808,6 +2141,9 @@ msgid ""
 "        This would delete %(size)s lists, some of which are:\n"
 "      "
 msgstr ""
+"\n"
+"        இது %(அளவு) பட்டியல்களை நீக்கும், அவற்றில் சில:\n"
+"      "
 
 #: templates/postorius/domain/confirm_delete.html:33
 #: templates/postorius/domain/index.html:59
@@ -1828,12 +2164,12 @@ msgstr ""
 #: templates/postorius/lists/template_delete.html:25
 #: templates/postorius/user/confirm_delete.html:23
 msgid "Cancel"
-msgstr ""
+msgstr "ரத்துசெய்"
 
 #: templates/postorius/domain/edit.html:6
 #: templates/postorius/domain/edit.html:12
 msgid "Edit domain"
-msgstr ""
+msgstr "டொமைனைத் திருத்து"
 
 #: templates/postorius/domain/edit.html:17
 #: templates/postorius/lists/template_update.html:20
@@ -1845,24 +2181,24 @@ msgstr ""
 
 #: templates/postorius/domain/index.html:14
 msgid "Add Domain"
-msgstr ""
+msgstr "டொமைனைச் சேர்க்கவும்"
 
 #: templates/postorius/domain/index.html:25
 #: templates/postorius/menu/list_nav.html:57
 #: templates/postorius/menu/list_nav.html:63
 msgid "Owners"
-msgstr ""
+msgstr "உரிமையாளர்கள்"
 
 #: templates/postorius/domain/index.html:38
 #: templates/postorius/domain/index.html:58
 #: templates/postorius/domain/template_index.html:34
 #: templates/postorius/lists/template_list.html:32
 msgid "Edit"
-msgstr ""
+msgstr "தொகு"
 
 #: templates/postorius/domain/index.html:50
 msgid "remove"
-msgstr ""
+msgstr "அகற்று"
 
 #: templates/postorius/domain/index.html:54
 msgid "Add"
@@ -1879,31 +2215,31 @@ msgstr ""
 #: templates/postorius/lists/template_update.html:7
 #: templates/postorius/menu/list_nav.html:71 templatetags/nav_helpers.py:39
 msgid "Templates"
-msgstr ""
+msgstr "வார்ப்புருக்கள்"
 
 #: templates/postorius/domain/index.html:67
 msgid "No domains yet."
-msgstr ""
+msgstr "இன்னும் களங்கள் இல்லை."
 
 #: templates/postorius/domain/new.html:6
 msgid "Add domain"
-msgstr ""
+msgstr "டொமைனைச் சேர்க்கவும்"
 
 #: templates/postorius/domain/new.html:12
 msgid "Add a new domain"
-msgstr ""
+msgstr "புதிய டொமைனைச் சேர்க்கவும்"
 
 #: templates/postorius/domain/new.html:17
 msgid "Create domain"
-msgstr ""
+msgstr "டொமைனை உருவாக்கவும்"
 
 #: templates/postorius/domain/owners.html:6
 msgid "Add domain owner "
-msgstr ""
+msgstr "டொமைன் உரிமையாளரைச் சேர்க்கவும் "
 
 #: templates/postorius/domain/owners.html:12
 msgid "Add a new owner to"
-msgstr ""
+msgstr "புதிய உரிமையாளரைச் சேர்க்கவும்"
 
 #: templates/postorius/domain/template_add.html:17
 #: templates/postorius/domain/template_delete.html:16
@@ -1911,18 +2247,18 @@ msgstr ""
 #: templates/postorius/lists/template_update.html:13
 #, python-format
 msgid "Template '%(name)s'"
-msgstr ""
+msgstr "வார்ப்புரு '%(name)s'"
 
 #: templates/postorius/domain/template_add.html:25
 #: templates/postorius/lists/template_add.html:16
 #: templates/postorius/user/address_preferences.html:64
 #: templates/postorius/user/subscription_preferences.html:75
 msgid "Save"
-msgstr ""
+msgstr "சேமி"
 
 #: templates/postorius/domain/template_delete.html:11
 msgid "Delete Template"
-msgstr ""
+msgstr "வார்ப்புருவை நீக்கு"
 
 #: templates/postorius/domain/template_delete.html:22
 #, python-format
@@ -1932,135 +2268,143 @@ msgid ""
 "           for domain \"%(identifier)s\"?\n"
 "           "
 msgstr ""
+"\n"
+"           \"%(name)s\" வார்ப்புருவை நீக்க விரும்புகிறீர்களா என்பது உறுதி\n"
+" டொமைன் \"%(identifier)s\"?\n"
+"           "
 
 #: templates/postorius/domain/template_index.html:16
 #: templates/postorius/lists/template_list.html:15
 msgid "New Template"
-msgstr ""
+msgstr "புதிய வார்ப்புரு"
 
 #: templates/postorius/domain/template_index.html:25
 #: templates/postorius/lists/template_list.html:24
 msgid "Template Name"
-msgstr ""
+msgstr "வார்ப்புரு பெயர்"
 
 #: templates/postorius/domain/template_index.html:45
 #: templates/postorius/lists/template_list.html:41
 msgid "No Templates."
-msgstr ""
+msgstr "வார்ப்புருக்கள் இல்லை."
 
 #: templates/postorius/errors/generic.html:5
 msgid "Something went wrong"
-msgstr ""
+msgstr "ஏதோ தவறு நடந்தது"
 
 #: templates/postorius/fragments/bans.html:14
 msgid "Ban email"
-msgstr ""
+msgstr "மின் -மெயில்"
 
 #: templates/postorius/fragments/bans.html:22
 msgid "Currently banned addresses"
-msgstr ""
+msgstr "தற்போது தடைசெய்யப்பட்ட முகவரிகள்"
 
 #: templates/postorius/fragments/bans.html:35
 msgid "Un-ban this address"
-msgstr ""
+msgstr "இந்த முகவரி அன்-பான்"
 
 #: templates/postorius/fragments/bans.html:46
 msgid "No addresses are currently banned."
-msgstr ""
+msgstr "முகவரிகள் தற்போது தடை செய்யப்படவில்லை."
 
 #: templates/postorius/index.html:6
 msgid "List Index"
-msgstr ""
+msgstr "பட்டியல் அட்டவணை"
 
 #: templates/postorius/index.html:12
 msgid "Mailing Lists"
-msgstr ""
+msgstr "அஞ்சல் பட்டியல்கள்"
 
 #: templates/postorius/index.html:20
 msgid "Role: "
-msgstr ""
+msgstr "பங்கு: "
 
 #: templates/postorius/index.html:41
 msgid "Owner"
-msgstr ""
+msgstr "உரிமையாளர்"
 
 #: templates/postorius/index.html:46
 msgid "Moderator"
-msgstr ""
+msgstr "மதிப்பீட்டாளர்"
 
 #: templates/postorius/index.html:51
 msgid "Member"
-msgstr ""
+msgstr "உறுப்பினர்"
 
 #: templates/postorius/index.html:56
 msgid "Non-member"
-msgstr ""
+msgstr "உறுப்பினர் அல்லாதவர்"
 
 #: templates/postorius/index.html:59
 msgid "All"
-msgstr ""
+msgstr "அனைத்தும்"
 
 #: templates/postorius/index.html:72
 msgid "Create New Domain"
-msgstr ""
+msgstr "புதிய களத்தை உருவாக்கவும்"
 
 #: templates/postorius/index.html:74
 msgid "Create New List"
-msgstr ""
+msgstr "புதிய பட்டியலை உருவாக்கவும்"
 
 #: templates/postorius/index.html:86
 msgid "List name"
-msgstr ""
+msgstr "பட்டியல் பெயர்"
 
 #: templates/postorius/index.html:87
 msgid "Post address"
-msgstr ""
+msgstr "முகவரி முகவரி"
 
 #: templates/postorius/index.html:90 templates/postorius/menu/list_nav.html:54
 #: templates/postorius/menu/list_nav.html:60
 #: templates/postorius/menu/list_nav.html:67
 msgid "Members"
-msgstr ""
+msgstr "உறுப்பினர்கள்"
 
 #: templates/postorius/index.html:91
 #: templates/postorius/lists/held_messages.html:11
 #: templates/postorius/menu/list_nav.html:42
 msgid "Held messages"
-msgstr ""
+msgstr "செய்திகள்"
 
 #: templates/postorius/index.html:92 templates/postorius/menu/list_nav.html:14
 msgid "Subscription requests"
-msgstr ""
+msgstr "சந்தா கோரிக்கைகள்"
 
 #: templates/postorius/index.html:104
 msgid "unadvertised"
-msgstr ""
+msgstr "ஏற்றுக்கொள்ளப்படாதது"
 
 #: templates/postorius/index.html:140
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
 msgstr ""
+"நீங்கள் உரிமையாளர், மதிப்பீட்டாளர் அல்லது சந்தாதாரர் என்று பட்டியல்கள் மட்டுமே இங்கே "
+"காட்டப்பட்டுள்ளன. <A href = \"? அனைத்து பட்டியல்களுக்கும்” என்பதைக் சொடுக்கு செய்க> எல்லா "
+"பட்டியல்களையும் காண்க </a>."
 
 #: templates/postorius/index.html:144
 msgid "Only admins see unadvertised lists in the list index."
 msgstr ""
+"பட்டியல் குறியீட்டில் சேர்க்கப்படாத பட்டியல்களை நிர்வாகிகள் மட்டுமே காண்கின்றனர்."
 
 #: templates/postorius/index.html:150
 msgid "There are currently no mailing lists."
-msgstr ""
+msgstr "தற்போது அஞ்சல் பட்டியல்கள் எதுவும் இல்லை."
 
 #: templates/postorius/lists/bans.html:8
 msgid "Banned addresses"
-msgstr ""
+msgstr "தடைசெய்யப்பட்ட முகவரிகள்"
 
 #: templates/postorius/lists/confirm_delete.html:13
 msgid "Are you sure you want to permanently delete this list?"
-msgstr ""
+msgstr "இந்த பட்டியலை நிரந்தரமாக நீக்க விரும்புகிறீர்களா?"
 
 #: templates/postorius/lists/confirm_delete.html:14
 msgid "All settings and membership data will be lost!"
-msgstr ""
+msgstr "அனைத்து அமைப்புகளும் உறுப்பினர் தரவுகளும் இழக்கப்படும்!"
 
 #: templates/postorius/lists/confirm_delete.html:20
 #, python-format
@@ -2069,28 +2413,31 @@ msgid ""
 "                Delete %(listname)s\n"
 "                "
 msgstr ""
+"\n"
+"                நீக்கு %(பட்டியல் பெயர்) கள்\n"
+"                "
 
 #: templates/postorius/lists/confirm_remove_role.html:5
 msgid "Confirm remove role"
-msgstr ""
+msgstr "அகற்றும் பாத்திரத்தை உறுதிப்படுத்தவும்"
 
 #: templates/postorius/lists/confirm_remove_role.html:15
 #, python-format
 msgid "Remove %(address)s as %(role_translated)s?"
-msgstr ""
+msgstr "%(address)s %(role_translated)s என அகற்று?"
 
 #: templates/postorius/lists/confirm_remove_role.html:19
 msgid "Are you sure?"
-msgstr ""
+msgstr "நீங்கள் உறுதியாக இருக்கிறீர்களா?"
 
 #: templates/postorius/lists/confirm_remove_role.html:22
 #, python-format
 msgid " Remove %(role_translated)s"
-msgstr ""
+msgstr " %ஐ அகற்று (Real_translated) கள்"
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:6
 msgid "Unsubscribe all members"
-msgstr ""
+msgstr "அனைத்து உறுப்பினர்களையும் குழுவிலகவும்"
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:14
 #, python-format
@@ -2099,12 +2446,15 @@ msgid ""
 "        Warning! This will remove every member from %(listname)s!\n"
 "    "
 msgstr ""
+"\n"
+"        எச்சரிக்கை! இது ஒவ்வொரு உறுப்பினரையும் %(பட்டியல் பெயர்) இருந்து அகற்றும்!\n"
+"    "
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:21
 #: templates/postorius/lists/mass_removal.html:17
 #: templates/postorius/lists/members.html:63
 msgid "Remove ALL members"
-msgstr ""
+msgstr "அனைத்து உறுப்பினர்களையும் அகற்று"
 
 #: templates/postorius/lists/confirm_token.html:12
 #, python-format
@@ -2113,6 +2463,9 @@ msgid ""
 "    Confirm subscription of %(addr)s to %(name)s(%(listid)s):\n"
 "    "
 msgstr ""
+"\n"
+"    %(ஏ.டி.டி.ஆர்) எச் முதல் %(addr)s ( %(name)s) சந்தாவை உறுதிப்படுத்தவும்:\n"
+"    "
 
 #: templates/postorius/lists/confirm_token.html:16
 #, python-format
@@ -2121,6 +2474,10 @@ msgid ""
 "    Confirm unsubscription of %(addr)s from %(name)s(%(listid)s):\n"
 "    "
 msgstr ""
+"\n"
+"    %(addr)s ( %(name)s) இலிருந்து %(ஏ.டி.டி.ஆர்) கள் குழுவிலக்கிற்கானவை என்பதை "
+"உறுதிப்படுத்தவும்:\n"
+"    "
 
 #: templates/postorius/lists/confirm_token.html:20
 #, python-format
@@ -2129,11 +2486,14 @@ msgid ""
 "    Confirm token %(token)s:\n"
 "    "
 msgstr ""
+"\n"
+"    கிள்ளாக்கு %(token)s உறுதிப்படுத்தவும்:\n"
+"    "
 
 #: templates/postorius/lists/header_matches.html:7
 #: templates/postorius/menu/list_nav.html:88
 msgid "Header filters"
-msgstr ""
+msgstr "தலைப்பு வடிப்பான்கள்"
 
 #: templates/postorius/lists/header_matches.html:68
 #: templates/postorius/lists/memberoptions.html:20
@@ -2142,25 +2502,26 @@ msgstr ""
 #: templates/postorius/user/list_options.html:28
 #: templates/postorius/user/mailman_settings.html:23
 msgid "Save changes"
-msgstr ""
+msgstr "மாற்றங்களைச் சேமிக்கவும்"
 
 #: templates/postorius/lists/header_matches.html:70
 msgid "Changes pending, click on the button to save them."
 msgstr ""
+"மாற்றங்கள் நிலுவையில் உள்ளன, அவற்றைச் சேமிக்க பொத்தானைக் சொடுக்கு செய்க."
 
 #: templates/postorius/lists/held_messages.html:27
 msgid "Perform action on selected messages"
-msgstr ""
+msgstr "தேர்ந்தெடுக்கப்பட்ட செய்திகளில் செயலைச் செய்யுங்கள்"
 
 #: templates/postorius/lists/held_messages.html:29
 #: templates/postorius/lists/held_messages.html:120
 #: templates/postorius/lists/subscription_requests.html:42
 msgid "Accept"
-msgstr ""
+msgstr "ஏற்றுக்கொள்"
 
 #: templates/postorius/lists/held_messages.html:34
 msgid "Click the message's subject for more options."
-msgstr ""
+msgstr "மேலும் விருப்பங்களுக்கு செய்தியின் விசயத்தைக் சொடுக்கு செய்க."
 
 #: templates/postorius/lists/held_messages.html:41
 msgid "Subject"
@@ -2168,158 +2529,160 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:42
 msgid "Sender"
-msgstr ""
+msgstr "அனுப்புநர்"
 
 #: templates/postorius/lists/held_messages.html:43
 msgid "Reason"
-msgstr ""
+msgstr "காரணம்"
 
 #: templates/postorius/lists/held_messages.html:44
 msgid "Size"
-msgstr ""
+msgstr "அளவு"
 
 #: templates/postorius/lists/held_messages.html:45
 msgid "Hold Date"
-msgstr ""
+msgstr "தேதி வைத்திருங்கள்"
 
 #: templates/postorius/lists/held_messages.html:57
 #: templates/postorius/lists/held_messages.html:65
 msgid "No Subject"
-msgstr ""
+msgstr "பொருள் இல்லை"
 
 #: templates/postorius/lists/held_messages.html:95
 msgid "Attachments"
-msgstr ""
+msgstr "இணைப்புகள்"
 
 #: templates/postorius/lists/held_messages.html:106
 msgid "Set member moderation"
-msgstr ""
+msgstr "உறுப்பினர் மிதமான தன்மையை அமைக்கவும்"
 
 #: templates/postorius/lists/held_messages.html:112
 msgid "Rejection reason:"
-msgstr ""
+msgstr "நிராகரிப்பு காரணம்:"
 
 #: templates/postorius/lists/held_messages.html:115
 msgid ""
 "Reason sent to the sender for message rejection. For other actions, this is "
 "ignored."
 msgstr ""
+"செய்தி நிராகரிப்புக்காக அனுப்புநருக்கு அனுப்பப்பட்ட காரணம். மற்ற செயல்களுக்கு, இது "
+"புறக்கணிக்கப்படுகிறது."
 
 #: templates/postorius/lists/held_messages.html:129
 msgid "Show Headers"
-msgstr ""
+msgstr "தலைப்புகளைக் காட்டு"
 
 #: templates/postorius/lists/held_messages.html:137
 msgid "There are currently no held messages."
-msgstr ""
+msgstr "தற்போது வைத்திருக்கும் செய்திகள் எதுவும் இல்லை."
 
 #: templates/postorius/lists/held_messages.html:144
 msgid "Message could not be retrieved"
-msgstr ""
+msgstr "செய்தியை மீட்டெடுக்க முடியவில்லை"
 
 #: templates/postorius/lists/mass_removal.html:14
 msgid "Remove listed users"
-msgstr ""
+msgstr "பட்டியலிடப்பட்ட பயனர்களை அகற்று"
 
 #: templates/postorius/lists/mass_subscribe.html:7
 #: templates/postorius/menu/list_nav.html:79
 #: templates/postorius/menu/list_nav.html:83
 msgid "Mass subscribe"
-msgstr ""
+msgstr "வெகுசன குழு"
 
 #: templates/postorius/lists/mass_subscribe.html:16
 msgid "Subscribe users"
-msgstr ""
+msgstr "பயனர்களுக்கு குழுசேரவும்"
 
 #: templates/postorius/lists/memberoptions.html:7
 #: templates/postorius/user/list_options.html:7
 msgid "Member options"
-msgstr ""
+msgstr "உறுப்பினர் விருப்பங்கள்"
 
 #: templates/postorius/lists/memberoptions.html:15
 msgid "No Preferences Available"
-msgstr ""
+msgstr "விருப்பத்தேர்வுகள் எதுவும் கிடைக்கவில்லை"
 
 #: templates/postorius/lists/memberoptions.html:16
 msgid "You are not the owner for this list"
-msgstr ""
+msgstr "இந்த பட்டியலுக்கு நீங்கள் உரிமையாளர் அல்ல"
 
 #: templates/postorius/lists/members.html:8
 msgid "List members"
-msgstr ""
+msgstr "உறுப்பினர்களை பட்டியலிடுங்கள்"
 
 #: templates/postorius/lists/members.html:44
 msgid "Search members..."
-msgstr ""
+msgstr "தேடல் உறுப்பினர்கள் ..."
 
 #: templates/postorius/lists/members.html:60
 msgid "CSV Export"
-msgstr ""
+msgstr "சி.எச்.வி ஏற்றுமதி"
 
 #: templates/postorius/lists/members.html:62
 msgid "Remove Selected"
-msgstr ""
+msgstr "தேர்ந்தெடுக்கப்பட்டதை அகற்று"
 
 #: templates/postorius/lists/members.html:78
 #: templates/postorius/user/address_preferences.html:32
 #: templates/postorius/user/manage.html:61
 #: templates/postorius/user/manage.html:97
 msgid "Address"
-msgstr ""
+msgstr "முகவரி"
 
 #: templates/postorius/lists/members.html:82
 msgid "Delivery Status"
-msgstr ""
+msgstr "விநியோக நிலை"
 
 #: templates/postorius/lists/members.html:85
 #: templates/postorius/user/subscriptions.html:24
 msgid "Delivery Mode"
-msgstr ""
+msgstr "விநியோக முறை"
 
 #: templates/postorius/lists/members.html:88
 msgid "Moderation Action"
-msgstr ""
+msgstr "மிதமான நடவடிக்கை"
 
 #: templates/postorius/lists/members.html:93
 msgid "Bounce Score"
-msgstr ""
+msgstr "பவுன்ச் ச்கோர்"
 
 #: templates/postorius/lists/members.html:119
 msgid "Masked per the user request"
-msgstr ""
+msgstr "பயனர் கோரிக்கையின் படி மறைக்கப்பட்டது"
 
 #: templates/postorius/lists/new.html:6 templates/postorius/lists/new.html:17
 msgid "Create list"
-msgstr ""
+msgstr "பட்டியலை உருவாக்கு"
 
 #: templates/postorius/lists/new.html:12
 msgid "Create a new list"
-msgstr ""
+msgstr "புதிய பட்டியலை உருவாக்கவும்"
 
 #: templates/postorius/lists/pending_confirmations.html:19
 #: templates/postorius/lists/subscription_requests.html:21
 msgid "E-Mail Address"
-msgstr ""
+msgstr "மின்னஞ்சல் முகவரி"
 
 #: templates/postorius/lists/pending_confirmations.html:20
 #: templates/postorius/lists/subscription_requests.html:23
 msgid "Actions"
-msgstr ""
+msgstr "செயல்கள்"
 
 #: templates/postorius/lists/pending_confirmations.html:38
 #: templates/postorius/lists/subscription_requests.html:44
 msgid "Ban"
-msgstr ""
+msgstr "தடை"
 
 #: templates/postorius/lists/pending_confirmations.html:48
 #: templates/postorius/lists/subscription_requests.html:57
 msgid "There are currently no subscription requests for this list."
-msgstr ""
+msgstr "இந்த பட்டியலுக்கு தற்போது சந்தா கோரிக்கைகள் எதுவும் இல்லை."
 
 #: templates/postorius/lists/settings.html:7
 #: templates/postorius/menu/list_nav.html:72
 msgid "Settings"
-msgstr ""
+msgstr "அமைப்புகள்"
 
 #: templates/postorius/lists/subscription_requests.html:22
 msgid "Date"
@@ -2327,20 +2690,21 @@ msgstr ""
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
-msgstr ""
+msgstr "நிராகரிப்பு காரணம்"
 
 #: templates/postorius/lists/summary.html:10
 #: templates/postorius/menu/list_nav.html:10
 msgid "Info"
-msgstr ""
+msgstr "தகவல்"
 
 #: templates/postorius/lists/summary.html:23
 msgid "To contact the list owners, use the following email address:"
 msgstr ""
+"பட்டியல் உரிமையாளர்களைத் தொடர்பு கொள்ள, பின்வரும் மின்னஞ்சல் முகவரியைப் பயன்படுத்தவும்:"
 
 #: templates/postorius/lists/summary.html:29
 msgid "You have to sign in to visit the archives of this list."
-msgstr ""
+msgstr "இந்த பட்டியலின் காப்பகங்களைப் பார்வையிட நீங்கள் உள்நுழைய வேண்டும்."
 
 #: templates/postorius/lists/summary.html:35
 #, python-format
@@ -2350,39 +2714,43 @@ msgid ""
 "\">Archives</a>\n"
 "          "
 msgstr ""
+"\n"
+"            <a வகுப்பு = \"btn btn-primary\" href = "
+"\"%(hyperkitty_list_url)s\"> காப்பகங்கள் </a>\n"
+"          "
 
 #: templates/postorius/lists/summary.html:47
 #: templates/postorius/lists/summary.html:104
 msgid "Subscription / Unsubscription"
-msgstr ""
+msgstr "சந்தா / குழுவிலகப்பட்டது"
 
 #: templates/postorius/lists/summary.html:52
 #: templates/postorius/user/subscriptions.html:23
 msgid "Subscription Address"
-msgstr ""
+msgstr "சந்தா முகவரி"
 
 #: templates/postorius/lists/summary.html:55
 #: templates/postorius/user/all.html:37
 msgid "Manage"
-msgstr ""
+msgstr "நிர்வகிக்கவும்"
 
 #: templates/postorius/lists/summary.html:56
 #: templates/postorius/lists/summary.html:77
 msgid "Unsubscribe"
-msgstr ""
+msgstr "குழுவிலகவும்"
 
 #: templates/postorius/lists/summary.html:63
 #: templates/postorius/user/subscription_preferences.html:49
 msgid "Primary Address"
-msgstr ""
+msgstr "முதன்மை முகவரி"
 
 #: templates/postorius/lists/summary.html:71
 msgid "Manage Subscription"
-msgstr ""
+msgstr "சந்தாவை நிர்வகிக்கவும்"
 
 #: templates/postorius/lists/summary.html:86
 msgid "Subscribe to this list"
-msgstr ""
+msgstr "இந்த பட்டியலுக்கு குழுசேரவும்"
 
 #: templates/postorius/lists/summary.html:88
 #, python-format
@@ -2395,17 +2763,24 @@ msgid ""
 "                or use the form below:\n"
 "            "
 msgstr ""
+"\n"
+"                குழுசேர நீங்கள் பொருள் 'குழுசேர்' உடன் மின்னஞ்சலை அனுப்பலாம்\n"
+" <a href = \"mailto:%(address)s? பொருள் = குழுசேர்\">%(address)s </a>\n"
+" அல்லது கீழே உள்ள படிவத்தைப் பயன்படுத்தவும்:\n"
+"            "
 
 #: templates/postorius/lists/summary.html:96
 #: templates/postorius/lists/summary.html:124
 msgid "Subscribe"
-msgstr ""
+msgstr "குழுசேர்"
 
 #: templates/postorius/lists/summary.html:100
 msgid ""
 "You have a subscription request pending. If you don't hear back soon, please "
 "contact the list owners."
 msgstr ""
+"உங்களிடம் சந்தா கோரிக்கை நிலுவையில் உள்ளது. நீங்கள் விரைவில் கேட்கவில்லை என்றால், தயவுசெய்து"
+" பட்டியல் உரிமையாளர்களைத் தொடர்பு கொள்ளவும்."
 
 #: templates/postorius/lists/summary.html:105
 msgid ""
@@ -2416,6 +2791,11 @@ msgid ""
 "        with the appropriate email address.\n"
 "        "
 msgstr ""
+"\n"
+"        இந்த பட்டியலிலிருந்து குழுசேர அல்லது குழுவிலக, முதலில் உள்நுழைக.\n"
+" நீங்கள் முன்பு உள்நுழையவில்லை என்றால், நீங்கள் ஒரு கணக்கை அமைக்க வேண்டியிருக்கலாம்\n"
+" பொருத்தமான மின்னஞ்சல் முகவரியுடன்.\n"
+"        "
 
 #: templates/postorius/lists/summary.html:116
 msgid ""
@@ -2424,26 +2804,30 @@ msgid ""
 "          If you wish to do so, please use the form below.\n"
 "          "
 msgstr ""
+"\n"
+"          கணக்கை உருவாக்காமல் நீங்கள் குழுசேரலாம்.\n"
+" நீங்கள் அவ்வாறு செய்ய விரும்பினால், தயவுசெய்து கீழே உள்ள படிவத்தைப் பயன்படுத்தவும்.\n"
+"          "
 
 #: templates/postorius/lists/summary.html:134
 msgid "List metrics"
-msgstr ""
+msgstr "அளவீடுகளை பட்டியலிடுங்கள்"
 
 #: templates/postorius/lists/summary.html:136
 msgid "Created at"
-msgstr ""
+msgstr "உருவாக்கப்பட்டது"
 
 #: templates/postorius/lists/summary.html:141
 msgid "Last post at"
-msgstr ""
+msgstr "கடைசி இடுகை"
 
 #: templates/postorius/lists/summary.html:150
 msgid "Digest last sent at"
-msgstr ""
+msgstr "கடைசியாக அனுப்பப்பட்ட டைசச்ட்"
 
 #: templates/postorius/lists/summary.html:159
 msgid "Volume"
-msgstr ""
+msgstr "தொகுதி"
 
 #: templates/postorius/lists/template_delete.html:19
 #, python-format
@@ -2453,48 +2837,52 @@ msgid ""
 "     from list \"%(identifier)s\"?\n"
 "     "
 msgstr ""
+"\n"
+"     \"%(name)s\" வார்ப்புருவை நீக்க விரும்புகிறீர்களா என்பது உறுதி\n"
+" \"%(identifier)s\" பட்டியலிலிருந்து?\n"
+"     "
 
 #: templates/postorius/menu/list_nav.html:19
 #: templates/postorius/menu/list_nav.html:30
 msgid "Pending Approval"
-msgstr ""
+msgstr "ஒப்புதல் நிலுவையில் உள்ளது"
 
 #: templates/postorius/menu/list_nav.html:22
 #: templates/postorius/menu/list_nav.html:33
 msgid "Pending Confirmation"
-msgstr ""
+msgstr "உறுதிப்படுத்தல் நிலுவையில் உள்ளது"
 
 #: templates/postorius/menu/list_nav.html:25
 #: templates/postorius/menu/list_nav.html:36
 msgid "Unsubscription Requests"
-msgstr ""
+msgstr "குழுவிலகும் கோரிக்கைகள்"
 
 #: templates/postorius/menu/list_nav.html:55
 #: templates/postorius/menu/list_nav.html:61
 msgid "Non-Members"
-msgstr ""
+msgstr "உறுப்பினர்கள் அல்லாதவர்கள்"
 
 #: templates/postorius/menu/list_nav.html:56
 #: templates/postorius/menu/list_nav.html:62
 msgid "Moderators"
-msgstr ""
+msgstr "மதிப்பீட்டாளர்கள்"
 
 #: templates/postorius/menu/list_nav.html:76
 msgid "Mass operations"
-msgstr ""
+msgstr "வெகுசன நடவடிக்கைகள்"
 
 #: templates/postorius/menu/list_nav.html:80
 #: templates/postorius/menu/list_nav.html:84
 msgid "Mass removal"
-msgstr ""
+msgstr "வெகுசன அகற்றுதல்"
 
 #: templates/postorius/menu/list_nav.html:87
 msgid "Ban List"
-msgstr ""
+msgstr "பட்டியல்"
 
 #: templates/postorius/menu/user_nav.html:4
 msgid "Mailman Settings"
-msgstr ""
+msgstr "அஞ்சல் அமைப்புகள்"
 
 #: templates/postorius/menu/user_nav.html:7
 #: templates/postorius/user/manage.html:49
@@ -2504,38 +2892,38 @@ msgstr ""
 
 #: templates/postorius/menu/user_nav.html:8
 msgid "Global Mailman preferences"
-msgstr ""
+msgstr "உலகளாவிய மெயில்மேன் விருப்பத்தேர்வுகள்"
 
 #: templates/postorius/menu/user_nav.html:9
 msgid "Address-based preferences"
-msgstr ""
+msgstr "முகவரி அடிப்படையிலான விருப்பத்தேர்வுகள்"
 
 #: templates/postorius/menu/user_nav.html:10
 msgid "List-based preferences"
-msgstr ""
+msgstr "பட்டியல் அடிப்படையிலான விருப்பத்தேர்வுகள்"
 
 #: templates/postorius/system_information.html:6
 msgid "System Configuration"
-msgstr ""
+msgstr "கணினி உள்ளமைவு"
 
 #: templates/postorius/system_information.html:11
 msgid "Mailman System"
-msgstr ""
+msgstr "மெயில்மேன் அமைப்பு"
 
 #: templates/postorius/system_information.html:23
 msgid "Queues"
-msgstr ""
+msgstr "வால்கள்"
 
 #: templates/postorius/user/address_preferences.html:8
 #: templates/postorius/user/subscription_preferences.html:7
 msgid "Subscription preferences"
-msgstr ""
+msgstr "சந்தா விருப்பத்தேர்வுகள்"
 
 #: templates/postorius/user/address_preferences.html:17
 #: templates/postorius/user/mailman_settings.html:17
 #: templates/postorius/user/subscription_preferences.html:17
 msgid "No preferences available"
-msgstr ""
+msgstr "விருப்பத்தேர்வுகள் எதுவும் கிடைக்கவில்லை"
 
 #: templates/postorius/user/address_preferences.html:18
 #: templates/postorius/user/mailman_settings.html:19
@@ -2543,16 +2931,21 @@ msgstr ""
 msgid ""
 "You are not yet subscribed to any lists, so you have no Mailman preferences."
 msgstr ""
+"நீங்கள் இன்னும் எந்த பட்டியலுக்கும் சந்தா செலுத்தவில்லை, எனவே உங்களுக்கு மெயில்மேன் "
+"விருப்பத்தேர்வுகள் இல்லை."
 
 #: templates/postorius/user/address_preferences.html:20
 msgid "Each email address can have specific Mailman preferences."
 msgstr ""
+"ஒவ்வொரு மின்னஞ்சல் முகவரியிலும் குறிப்பிட்ட மெயில்மேன் விருப்பத்தேர்வுகள் இருக்கலாம்."
 
 #: templates/postorius/user/address_preferences.html:21
 msgid ""
 "Any options showing as not set here inherit at runtime from your global "
 "preferences (viewable on other tab)"
 msgstr ""
+"இங்கே அமைக்கப்படாத எந்தவொரு விருப்பங்களும் உங்கள் உலகளாவிய விருப்பங்களிலிருந்து இயக்க "
+"நேரத்தில் மரபுரிமையாகும் (பிற தாவலில் காணக்கூடியவை)"
 
 #: templates/postorius/user/all.html:20
 msgid "Search"
@@ -2560,11 +2953,11 @@ msgstr ""
 
 #: templates/postorius/user/all.html:35
 msgid "User"
-msgstr ""
+msgstr "பயனர்"
 
 #: templates/postorius/user/all.html:36
 msgid "Created"
-msgstr ""
+msgstr "உருவாக்கப்பட்டது"
 
 #: templates/postorius/user/confirm_delete.html:9
 #: templates/postorius/user/confirm_delete.html:13
@@ -2579,10 +2972,11 @@ msgid ""
 "Are you sure you want to delete this account? This will remove the account "
 "along with all its subscriptions."
 msgstr ""
+"இந்த கணக்கை நீக்க விரும்புகிறீர்களா? இது அதன் அனைத்து சந்தாக்களுடன் கணக்கையும் அகற்றும்."
 
 #: templates/postorius/user/list_options.html:14
 msgid "Subscription options for"
-msgstr ""
+msgstr "சந்தா விருப்பங்கள்"
 
 #: templates/postorius/user/list_options.html:15
 #: templates/postorius/user/subscription_preferences.html:22
@@ -2590,30 +2984,33 @@ msgid ""
 "Any options showing as not set inherit at runtime from your global or "
 "address specific preferences (viewable on other tabs)"
 msgstr ""
+"உங்கள் உலகளாவிய அல்லது குறிப்பிட்ட விருப்பங்களிலிருந்து இயக்க நேரத்தில் மரபுரிமையை "
+"அமைக்காத எந்தவொரு விருப்பங்களும் (பிற தாவல்களில் காணக்கூடியவை)"
 
 #: templates/postorius/user/list_options.html:19
 msgid "Use this form to change the email used for this subscription"
 msgstr ""
+"இந்த சந்தாவிற்கு பயன்படுத்தப்படும் மின்னஞ்சலை மாற்ற இந்த படிவத்தைப் பயன்படுத்தவும்"
 
 #: templates/postorius/user/list_options.html:23
 msgid "Change email used for subscription"
-msgstr ""
+msgstr "சந்தாவுக்குப் பயன்படுத்தப்படும் மின்னஞ்சலை மாற்றவும்"
 
 #: templates/postorius/user/mailman_settings.html:7
 msgid "Subscription settings"
-msgstr ""
+msgstr "சந்தா அமைப்புகள்"
 
 #: templates/postorius/user/manage.html:8
 msgid "Manage user"
-msgstr ""
+msgstr "பயனரை நிர்வகிக்கவும்"
 
 #: templates/postorius/user/manage.html:18
 msgid "Addresses"
-msgstr ""
+msgstr "முகவரிகள்"
 
 #: templates/postorius/user/manage.html:28
 msgid "Email"
-msgstr ""
+msgstr "மின்னஞ்சல்"
 
 #: templates/postorius/user/manage.html:60
 #: templates/postorius/user/manage.html:96
@@ -2624,23 +3021,23 @@ msgstr ""
 #: templates/postorius/user/manage.html:98
 #: templates/postorius/user/subscriptions.html:25
 msgid "Role"
-msgstr ""
+msgstr "பங்கு"
 
 #: templates/postorius/user/manage.html:85
 msgid "User has no subscriptions."
-msgstr ""
+msgstr "பயனருக்கு சந்தாக்கள் இல்லை."
 
 #: templates/postorius/user/manage.html:88
 msgid "Ownerships"
-msgstr ""
+msgstr "உரிமை"
 
 #: templates/postorius/user/manage.html:111
 msgid "User has no ownerships."
-msgstr ""
+msgstr "பயனருக்கு உரிமை இல்லை."
 
 #: templates/postorius/user/manage.html:115
 msgid "Web Account"
-msgstr ""
+msgstr "வலை கணக்கு"
 
 #: templates/postorius/user/manage.html:118
 msgid "Username"
@@ -2648,504 +3045,513 @@ msgstr "பயனர் பெயர்"
 
 #: templates/postorius/user/manage.html:122
 msgid "Superuser"
-msgstr ""
+msgstr "சூப்பர் யூசர்"
 
 #: templates/postorius/user/manage.html:126
 msgid "Last login"
-msgstr ""
+msgstr "கடைசி உள்நுழைவு"
 
 #: templates/postorius/user/manage.html:130
 msgid "Date joined"
-msgstr ""
+msgstr "தேதி இணைந்தது"
 
 #: templates/postorius/user/manage.html:135
 #: templates/postorius/user/manage.html:138
 msgid "Change password"
-msgstr ""
+msgstr "கடவுச்சொல்லை மாற்றவும்"
 
 #: templates/postorius/user/subscription_preferences.html:21
 msgid "Each list subscription can have specific Mailman preferences."
 msgstr ""
+"ஒவ்வொரு பட்டியல் சந்தாவிலும் குறிப்பிட்ட மெயில்மேன் விருப்பத்தேர்வுகள் இருக்கலாம்."
 
 #: templates/postorius/user/subscription_preferences.html:32
 msgid "Subscription"
-msgstr ""
+msgstr "சந்தா"
 
 #: templates/postorius/user/subscriptions.html:17
 msgid "You are subscribed to the following mailing lists:"
-msgstr ""
+msgstr "பின்வரும் அஞ்சல் பட்டியல்களுக்கு நீங்கள் சந்தா செலுத்தியுள்ளீர்கள்:"
 
 #: templates/postorius/user/subscriptions.html:41
 msgid "You are not yet subscribed to any lists."
-msgstr ""
+msgstr "நீங்கள் இன்னும் எந்த பட்டியலுக்கும் சந்தா செலுத்தவில்லை."
 
 #: templatetags/nav_helpers.py:27
 msgid "Header Filters"
-msgstr ""
+msgstr "தலைப்பு வடிப்பான்கள்"
 
 #: templatetags/nav_helpers.py:28
 msgid "Banned Addresses"
-msgstr ""
+msgstr "தடைசெய்யப்பட்ட முகவரிகள்"
 
 #: templatetags/nav_helpers.py:29
 msgid "Delete List"
-msgstr ""
+msgstr "பட்டியலை நீக்கு"
 
 #: templatetags/nav_helpers.py:30
 msgid "Held Messages"
-msgstr ""
+msgstr "செய்திகள்"
 
 #: templatetags/nav_helpers.py:31
 msgid "Mass Removal"
-msgstr ""
+msgstr "வெகுசன அகற்றுதல்"
 
 #: templatetags/nav_helpers.py:32
 msgid "Mass Subscription"
-msgstr ""
+msgstr "வெகுசன சந்தா"
 
 #: templatetags/nav_helpers.py:33
 msgid "Subscription Options"
-msgstr ""
+msgstr "சந்தா விருப்பங்கள்"
 
 #: templatetags/nav_helpers.py:34
 msgid "List Settings"
-msgstr ""
+msgstr "பட்டியல் அமைப்புகள்"
 
 #: templatetags/nav_helpers.py:35
 msgid "Summary"
-msgstr ""
+msgstr "சுருக்கம்"
 
 #: templatetags/nav_helpers.py:37
 msgid "Confirm Removal of All Members"
-msgstr ""
+msgstr "அனைத்து உறுப்பினர்களையும் அகற்றுவதை உறுதிப்படுத்தவும்"
 
 #: templatetags/nav_helpers.py:40
 msgid "Address-based Settings"
-msgstr ""
+msgstr "முகவரி அடிப்படையிலான அமைப்புகள்"
 
 #: templatetags/nav_helpers.py:41
 msgid "Subscription Settings"
-msgstr ""
+msgstr "சந்தா அமைப்புகள்"
 
 #: templatetags/nav_helpers.py:42
 msgid "Global Settings"
-msgstr ""
+msgstr "உலகளாவிய அமைப்புகள்"
 
 #: utils.py:42
 msgid "Mailman REST API not available. Please start Mailman core."
 msgstr ""
+"மெயில்மேன் ரெச்ட் பநிஇ கிடைக்கவில்லை. தயவுசெய்து மெயில்மேன் கோர் தொடங்கவும்."
 
 #: views/domain.py:86
 msgid "New Domain registered"
-msgstr ""
+msgstr "புதிய டொமைன் பதிவு செய்யப்பட்டுள்ளது"
 
 #: views/domain.py:127
 #, python-format
 msgid "Domain %s updated"
-msgstr ""
+msgstr "டொமைன் %s புதுப்பிக்கப்பட்டன"
 
 #: views/domain.py:130 views/list.py:1030
 msgid "Please check the errors below"
-msgstr ""
+msgstr "கீழே உள்ள பிழைகளை சரிபார்க்கவும்"
 
 #: views/domain.py:154
 #, python-format
 msgid "The domain %s has been deleted."
-msgstr ""
+msgstr "டொமைன் %s நீக்கப்பட்டுள்ளன."
 
 #: views/domain.py:160
 #, python-format
 msgid "The domain could not be deleted: %s"
-msgstr ""
+msgstr "டொமைனை நீக்க முடியவில்லை: %s"
 
 #: views/domain.py:182
 msgid "Added {} as an owner for {}"
-msgstr ""
+msgstr "{To க்கு உரிமையாளராக {} சேர்க்கப்பட்டது"
 
 #: views/domain.py:217
 msgid "{} is not an owner for {}"
-msgstr ""
+msgstr "{} {for க்கு உரிமையாளர் அல்ல"
 
 #: views/domain.py:227
 msgid "Removed {} as an owner for {}"
-msgstr ""
+msgstr "{} க்கு க்கு உரிமையாளராக {} அகற்றப்பட்டது"
 
 #: views/generic.py:116
 msgid "The email {} has been banned."
-msgstr ""
+msgstr "மின்னஞ்சல்}} தடைசெய்யப்பட்டுள்ளது."
 
 #: views/generic.py:122 views/generic.py:137 views/list.py:1572
 #, python-format
 msgid "An error occurred: %s"
-msgstr ""
+msgstr "பிழை ஏற்பட்டது: %s"
 
 #: views/generic.py:125 views/generic.py:139
 #, python-format
 msgid "Invalid data: %s"
-msgstr ""
+msgstr "தவறான தரவு: %s"
 
 #: views/generic.py:132
 msgid "The email {} has been un-banned"
-msgstr ""
+msgstr "மின்னஞ்சல்} ban தடை செய்யப்படவில்லை"
 
 #: views/list.py:151
 msgid "List {}s"
-msgstr ""
+msgstr "பட்டியல்}} கள்"
 
 #: views/list.py:168
 msgid "Add {}"
-msgstr ""
+msgstr "{} சேர்க்கவும்"
 
 #: views/list.py:171
 msgid "No {}s were found matching the search."
-msgstr ""
+msgstr "தேடலுடன் பொருந்தவில்லை."
 
 #: views/list.py:174
 msgid "List has no {}s"
-msgstr ""
+msgstr "பட்டியலில் {} கள் இல்லை"
 
 #: views/list.py:186
 msgid "The selected members have been unsubscribed"
-msgstr ""
+msgstr "தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள் குழுவிலகப்பட்டனர்"
 
 #: views/list.py:206
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
-msgstr ""
+msgstr "{மின்னஞ்சல் the பாத்திரத்துடன் சேர்க்கப்பட்டுள்ளது {email}"
 
 #: views/list.py:255
 msgid "Member does not exist"
-msgstr ""
+msgstr "உறுப்பினர் இல்லை"
 
 #: views/list.py:281
 msgid "The member's preferences have been updated."
-msgstr ""
+msgstr "உறுப்பினரின் விருப்பத்தேர்வுகள் புதுப்பிக்கப்பட்டுள்ளன."
 
 #: views/list.py:291
 msgid "No change to the member's moderation."
-msgstr ""
+msgstr "உறுப்பினரின் மிதமான எந்த மாற்றமும் இல்லை."
 
 #: views/list.py:307
 msgid "The member's moderation settings have been updated."
-msgstr ""
+msgstr "உறுப்பினரின் மிதமான அமைப்புகள் புதுப்பிக்கப்பட்டுள்ளன."
 
 #: views/list.py:522
 msgid "You are not subscribed to {}."
-msgstr ""
+msgstr "நீங்கள் {for க்கு குழுசேரவில்லை."
 
 #: views/list.py:537
 msgid "You are already subscribed"
-msgstr ""
+msgstr "நீங்கள் ஏற்கனவே சந்தா செலுத்தியுள்ளீர்கள்"
 
 #: views/list.py:549
 msgid "Subscription changed to {}"
-msgstr ""
+msgstr "சந்தா {to ஆக மாற்றப்பட்டது"
 
 #: views/list.py:554
 msgid "Something went wrong. Please try again. {} {}"
-msgstr ""
+msgstr "ஏதோ தவறு நடந்தது. மீண்டும் முயற்சிக்கவும். {} {}"
 
 #: views/list.py:608
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr ""
+"உங்கள் சந்தா கோரிக்கை சமர்ப்பிக்கப்பட்டு மதிப்பீட்டாளர் ஒப்புதலுக்காக காத்திருக்கிறது."
 
 #: views/list.py:616
 #, python-format
 msgid "You are subscribed to %s."
-msgstr ""
+msgstr "நீங்கள் %s க்கு குழுசேர்ந்தீர்கள்."
 
 #: views/list.py:621 views/list.py:657
 msgid "Something went wrong. Please try again."
-msgstr ""
+msgstr "ஏதோ தவறு நடந்தது. மீண்டும் முயற்சிக்கவும்."
 
 #: views/list.py:653
 msgid "Please check your inbox for further instructions"
-msgstr ""
+msgstr "மேலதிக வழிமுறைகளுக்கு உங்கள் இன்பாக்சை சரிபார்க்கவும்"
 
 #: views/list.py:677
 msgid "You can only unsubscribe yourself."
-msgstr ""
+msgstr "நீங்களே குழுவிலக முடியும்."
 
 #: views/list.py:683
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr ""
+"மதிப்பீட்டாளர் ஒப்புதலுக்காகக் காத்திருக்கும் நிலுவையில் உள்ள குழுவிலகும் கோரிக்கை உங்களிடம் "
+"உள்ளது."
 
 #: views/list.py:694
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr ""
+"உங்கள் குழுவிலகும் கோரிக்கை சமர்ப்பிக்கப்பட்டு மதிப்பீட்டாளர் ஒப்புதலுக்காக காத்திருக்கிறது."
 
 #: views/list.py:702
 #, python-format
 msgid "%s has been unsubscribed from this list."
-msgstr ""
+msgstr "இந்த பட்டியலிலிருந்து %s குழுவிலகப்படவில்லை."
 
 #: views/list.py:739
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
-msgstr ""
+msgstr "முகவரி %(address)s %(list)s அழைக்கப்பட்டுள்ளன."
 
 #: views/list.py:744
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
-msgstr ""
+msgstr "முகவரி %(address)s %(list)s சந்தா செலுத்தியுள்ளன."
 
 #: views/list.py:749
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
 msgstr ""
+" சந்தா முகவரி சரிபார்ப்பு, உறுதிப்படுத்தல் அல்லது ஒப்புதல் பொருத்தமானதாக நிலுவையில் "
+"இருக்கலாம்."
 
 #: views/list.py:767 views/list.py:837
 #, python-format
 msgid "The email address %s is not valid."
-msgstr ""
+msgstr "மின்னஞ்சல் முகவரி %s செல்லுபடியாகாது."
 
 #: views/list.py:806
 msgid "Please fill out the form correctly."
-msgstr ""
+msgstr "படிவத்தை சரியாக நிரப்பவும்."
 
 #: views/list.py:824
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr ""
+"இந்த முகவரிகள் {address} {பட்டியல் இருந்து இலிருந்து குழுவிலகப்பட்டுள்ளன."
 
 #: views/list.py:859
 msgid "The selected messages were accepted"
-msgstr ""
+msgstr "தேர்ந்தெடுக்கப்பட்ட செய்திகள் ஏற்றுக்கொள்ளப்பட்டன"
 
 #: views/list.py:864
 msgid "The selected messages were rejected"
-msgstr ""
+msgstr "தேர்ந்தெடுக்கப்பட்ட செய்திகள் நிராகரிக்கப்பட்டன"
 
 #: views/list.py:869
 msgid "The selected messages were discarded"
-msgstr ""
+msgstr "தேர்ந்தெடுக்கப்பட்ட செய்திகள் நிராகரிக்கப்பட்டன"
 
 #: views/list.py:872
 msgid "Message could not be found"
-msgstr ""
+msgstr "செய்தியைக் கண்டுபிடிக்க முடியவில்லை"
 
 #: views/list.py:903
 msgid "The message was accepted"
-msgstr ""
+msgstr "செய்தி ஏற்றுக்கொள்ளப்பட்டது"
 
 #: views/list.py:906
 msgid "The message was rejected"
-msgstr ""
+msgstr "செய்தி நிராகரிக்கப்பட்டது"
 
 #: views/list.py:909
 msgid "The message was discarded"
-msgstr ""
+msgstr "செய்தி நிராகரிக்கப்பட்டது"
 
 #: views/list.py:912
 msgid "Held message was not found."
-msgstr ""
+msgstr "வைத்திருந்த செய்தி கிடைக்கவில்லை."
 
 #: views/list.py:926
 msgid "Moderation action for {} set to {}"
-msgstr ""
+msgstr "{} க்கான மிதமான செயல் {}"
 
 #: views/list.py:934
 msgid "Failed to set moderation action for {}"
-msgstr ""
+msgstr "{For க்கு மிதமான செயலை அமைப்பதில் தோல்வி"
 
 #: views/list.py:986
 msgid "Choose a Domain"
-msgstr ""
+msgstr "ஒரு டொமைனைத் தேர்வுசெய்க"
 
 #: views/list.py:1010
 msgid "List created"
-msgstr ""
+msgstr "பட்டியல் உருவாக்கப்பட்டது"
 
 #: views/list.py:1022
 msgid "Mailing List already exists."
-msgstr ""
+msgstr "அஞ்சல் பட்டியல் ஏற்கனவே உள்ளது."
 
 #: views/list.py:1202
 msgid "Subscriptions pending user confirmation"
-msgstr ""
+msgstr "சந்தாக்கள் பயனர் உறுதிப்படுத்தல் நிலுவையில் உள்ளன"
 
 #: views/list.py:1215
 msgid "Subscriptions pending approval"
-msgstr ""
+msgstr "சந்தாக்கள் ஒப்புதல் நிலுவையில் உள்ளன"
 
 #: views/list.py:1228
 msgid "Un-subscriptions pending approval"
-msgstr ""
+msgstr "ஒப்புதல் நிலுவையில் உள்ளது"
 
 #: views/list.py:1277
 msgid "The request has been accepted."
-msgstr ""
+msgstr "கோரிக்கை ஏற்றுக்கொள்ளப்பட்டுள்ளது."
 
 #: views/list.py:1278
 msgid "The request has been rejected."
-msgstr ""
+msgstr "கோரிக்கை நிராகரிக்கப்பட்டுள்ளது."
 
 #: views/list.py:1279
 msgid "The request has been discarded."
-msgstr ""
+msgstr "கோரிக்கை நிராகரிக்கப்பட்டுள்ளது."
 
 #: views/list.py:1280
 msgid "The request has been defered."
-msgstr ""
+msgstr "கோரிக்கை ஒத்திவைக்கப்பட்டுள்ளது."
 
 #: views/list.py:1300
 #, python-format
 msgid "The request was already moderated: %s"
-msgstr ""
+msgstr "கோரிக்கை ஏற்கனவே மிதமானதாக இருந்தது: %s"
 
 #: views/list.py:1304
 #, python-format
 msgid "The request could not be moderated: %s"
-msgstr ""
+msgstr "கோரிக்கையை மிதப்படுத்த முடியவில்லை: %s"
 
 #: views/list.py:1318
 msgid "List Identity"
-msgstr ""
+msgstr "அடையாள அடையாளத்தை பட்டியலிடுங்கள்"
 
 #: views/list.py:1319
 msgid "Automatic Responses"
-msgstr ""
+msgstr "தானியங்கி பதில்கள்"
 
 #: views/list.py:1320
 msgid "Alter Messages"
-msgstr ""
+msgstr "செய்திகளை மாற்றவும்"
 
 #: views/list.py:1321
 msgid "DMARC Mitigations"
-msgstr ""
+msgstr "Dmarc தணிப்புகள்"
 
 #: views/list.py:1322
 msgid "Digest"
-msgstr ""
+msgstr "செரிமானம்"
 
 #: views/list.py:1323
 msgid "Message Acceptance"
-msgstr ""
+msgstr "செய்தி ஏற்றுக்கொள்ளல்"
 
 #: views/list.py:1324
 msgid "Archiving"
-msgstr ""
+msgstr "காப்பகப்படுத்துதல்"
 
 #: views/list.py:1325
 msgid "Member Policy"
-msgstr ""
+msgstr "உறுப்பினர் கொள்கை"
 
 #: views/list.py:1326
 msgid "Bounce Processing"
-msgstr ""
+msgstr "பவுன்ச் செயலாக்கம்"
 
 #: views/list.py:1327
 msgid "Newsgroup Gateway"
-msgstr ""
+msgstr "செய்திக்குழு நுழைவாயில்"
 
 #: views/list.py:1395
 msgid "The settings have been updated."
-msgstr ""
+msgstr "அமைப்புகள் புதுப்பிக்கப்பட்டுள்ளன."
 
 #: views/list.py:1398
 msgid "An error occurred: "
-msgstr ""
+msgstr "பிழை ஏற்பட்டது: "
 
 #: views/list.py:1432
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
-msgstr ""
+msgstr "பயனர் %(email)s %(role)sுழுவில் இல்லை"
 
 #: views/list.py:1439
 msgid "Removing the last owner is impossible"
-msgstr ""
+msgstr "கடைசி உரிமையாளரை நீக்குவது சாத்தியமற்றது"
 
 #: views/list.py:1457
 #, python-format
 msgid "The user could not be removed: %(msg)s"
-msgstr ""
+msgstr "பயனரை அகற்ற முடியவில்லை: %(msg)s"
 
 #: views/list.py:1463
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
-msgstr ""
+msgstr "பயனர் %(address)s %(role)sுழுவிலிருந்து அகற்றப்பட்டுள்ளன."
 
 #: views/list.py:1484
 msgid "No member is subscribed to the list currently."
-msgstr ""
+msgstr "எந்தவொரு உறுப்பினரும் தற்போது பட்டியலில் குழுசேரவில்லை."
 
 #: views/list.py:1497
 msgid "All members have been unsubscribed from the list."
-msgstr ""
+msgstr "அனைத்து உறுப்பினர்களும் பட்டியலில் இருந்து குழுவிலகப்பட்டுள்ளனர்."
 
 #: views/list.py:1576
 msgid "The header matches were successfully modified."
-msgstr ""
+msgstr "தலைப்பு போட்டிகள் வெற்றிகரமாக மாற்றப்பட்டன."
 
 #: views/list.py:1583
 msgid "New header"
-msgstr ""
+msgstr "புதிய தலைப்பு"
 
 #: views/list.py:1584
 msgid "New pattern"
-msgstr ""
+msgstr "புதிய முறை"
 
 #: views/list.py:1616
 msgid "Invalid confirmation token"
-msgstr ""
+msgstr "தவறான உறுதிப்படுத்தல் கிள்ளாக்கு"
 
 #: views/list.py:1626 views/list.py:1642
 msgid "Token expired or invalid."
-msgstr ""
+msgstr "கிள்ளாக்கு காலாவதியானது அல்லது தவறானது."
 
 #: views/rest.py:59
 msgid "Message does not exist"
-msgstr ""
+msgstr "செய்தி இல்லை"
 
 #: views/rest.py:106
 msgid "Attachment does not exist"
-msgstr ""
+msgstr "இணைப்பு இல்லை"
 
 #: views/system.py:31
 msgid "Mailman Core Version"
-msgstr ""
+msgstr "மெயில்மேன் கோர் பதிப்பு"
 
 #: views/system.py:32
 msgid "Mailman Core API Version"
-msgstr ""
+msgstr "மெயில்மேன் கோர் பநிஇ பதிப்பு"
 
 #: views/system.py:33
 msgid "Mailman Core Python Version"
-msgstr ""
+msgstr "மெயில்மேன் கோர் பைதான் பதிப்பு"
 
 #: views/user.py:103
 msgid "Your preferences have been updated."
-msgstr ""
+msgstr "உங்கள் விருப்பத்தேர்வுகள் புதுப்பிக்கப்பட்டுள்ளன."
 
 #: views/user.py:106
 msgid "Your preferences did not change."
-msgstr ""
+msgstr "உங்கள் விருப்பத்தேர்வுகள் மாறவில்லை."
 
 #: views/user.py:229
 msgid "Subscription does not exist"
-msgstr ""
+msgstr "சந்தா இல்லை"
 
 #: views/user.py:457
 msgid "Successfully updated addresses {}"
-msgstr ""
+msgstr "வெற்றிகரமாக புதுப்பிக்கப்பட்ட முகவரிகள் {}"
 
 #: views/user.py:471
 msgid "Successfully updated memberships for {}"
-msgstr ""
+msgstr "{For க்கான உறுப்பினர்களை வெற்றிகரமாக புதுப்பிக்கப்பட்டது"
 
 #: views/user.py:480
 msgid "Successfully updated user."
-msgstr ""
+msgstr "வெற்றிகரமாக புதுப்பிக்கப்பட்ட பயனர்."
 
 #: views/user.py:490
 msgid "Password updated successfully"
-msgstr ""
+msgstr "கடவுச்சொல் வெற்றிகரமாக புதுப்பிக்கப்பட்டது"
 
 #: views/user.py:528
 msgid "Successfully deleted account"
