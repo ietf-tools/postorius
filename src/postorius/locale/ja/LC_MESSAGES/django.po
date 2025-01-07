@@ -5,13 +5,13 @@
 # Shuuji TAKAHASHI (shuuji3) <shuuji3@gmail.com>, 2020.
 # Matsubara <matsubara.cc@mie-u.ac.jp>, 2023, 2024.
 # 総情バイト <cc-staff1.cc@mie-u.ac.jp>, 2023.
-# SATOH Fumiyasu <fumiyas@osstech.co.jp>, 2024.
+# SATOH Fumiyasu <fumiyas@osstech.co.jp>, 2024, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-08 21:16-0800\n"
-"PO-Revision-Date: 2024-11-26 20:46+0000\n"
+"PO-Revision-Date: 2025-01-07 22:02+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.9-dev\n"
+"X-Generator: Weblate 5.10-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1909,11 +1909,11 @@ msgstr "ダイジェストメッセージに共通する紹介文。"
 
 #: template_list.py:89
 msgid "The footer for a regular (non-digest) message."
-msgstr "通常の(ダイジェストでない)メッセージのフッター。"
+msgstr "通常の (ダイジェストでない) メッセージのフッター。"
 
 #: template_list.py:93
 msgid "The header for a regular (non-digest) message."
-msgstr "通常の(non-digest)メッセージのヘッダー。"
+msgstr "通常の (ダイジェストでない) メッセージのヘッダー。"
 
 #: template_list.py:98
 msgid ""
