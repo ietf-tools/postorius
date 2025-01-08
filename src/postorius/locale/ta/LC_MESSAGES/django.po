@@ -2142,7 +2142,7 @@ msgid ""
 "      "
 msgstr ""
 "\n"
-"        இது %(அளவு) பட்டியல்களை நீக்கும், அவற்றில் சில:\n"
+"        இது %(size)s பட்டியல்களை நீக்கும், அவற்றில் சில:\n"
 "      "
 
 #: templates/postorius/domain/confirm_delete.html:33
@@ -2414,7 +2414,7 @@ msgid ""
 "                "
 msgstr ""
 "\n"
-"                நீக்கு %(பட்டியல் பெயர்) கள்\n"
+"                நீக்கு %(listname) கள்\n"
 "                "
 
 #: templates/postorius/lists/confirm_remove_role.html:5
@@ -2433,7 +2433,7 @@ msgstr "நீங்கள் உறுதியாக இருக்கிற�
 #: templates/postorius/lists/confirm_remove_role.html:22
 #, python-format
 msgid " Remove %(role_translated)s"
-msgstr " %ஐ அகற்று (Real_translated) கள்"
+msgstr " ஐ அகற்று %(role_translated)s கள்"
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:6
 msgid "Unsubscribe all members"
@@ -2447,7 +2447,7 @@ msgid ""
 "    "
 msgstr ""
 "\n"
-"        எச்சரிக்கை! இது ஒவ்வொரு உறுப்பினரையும் %(பட்டியல் பெயர்) இருந்து அகற்றும்!\n"
+"        எச்சரிக்கை! இது ஒவ்வொரு உறுப்ப(னரையும் %(listname)s இருந்து அகம்!\n"
 "    "
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:21
@@ -2464,7 +2464,7 @@ msgid ""
 "    "
 msgstr ""
 "\n"
-"    %(ஏ.டி.டி.ஆர்) எச் முதல் %(addr)s ( %(name)s) சந்தாவை உறுதிப்படுத்தவும்:\n"
+"    (ஏ.டி.டி.ஆர்) எச் முதல் %(addr)s %(name)s(%(listid)s) சந்தாவை உறுதிப்படுத்தவும்:\n"
 "    "
 
 #: templates/postorius/lists/confirm_token.html:16
@@ -2475,7 +2475,7 @@ msgid ""
 "    "
 msgstr ""
 "\n"
-"    %(addr)s ( %(name)s) இலிருந்து %(ஏ.டி.டி.ஆர்) கள் குழுவிலக்கிற்கானவை என்பதை "
+"    %(addr)s %(name)s(%(listid)s) இலிருந்து %(ஏ.டி.டி.ஆர்) கள் குழுவிலக்கிற்கானவை என்பதை "
 "உறுதிப்படுத்தவும்:\n"
 "    "
 
@@ -3210,7 +3210,7 @@ msgstr "தேர்ந்தெடுக்கப்பட்ட உறுப�
 #: views/list.py:206
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
-msgstr "{மின்னஞ்சல் the பாத்திரத்துடன் சேர்க்கப்பட்டுள்ளது {email}"
+msgstr "{role} the பாத்திரத்துடன் சேர்க்கப்பட்டுள்ளது {email}"
 
 #: views/list.py:255
 msgid "Member does not exist"
@@ -3318,7 +3318,7 @@ msgstr "படிவத்தை சரியாக நிரப்பவும�
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr ""
-"இந்த முகவரிகள் {address} {பட்டியல் இருந்து இலிருந்து குழுவிலகப்பட்டுள்ளன."
+"இந்த முகவரிகள் {address} {list} இருந்து இலிருந்து குழுவிலகப்பட்டுள்ளன."
 
 #: views/list.py:859
 msgid "The selected messages were accepted"
