@@ -2414,7 +2414,7 @@ msgid ""
 "                "
 msgstr ""
 "\n"
-"                நீக்கு %(listname) கள்\n"
+"                நீக்கு %(listname)sகள்\n"
 "                "
 
 #: templates/postorius/lists/confirm_remove_role.html:5
@@ -2475,7 +2475,7 @@ msgid ""
 "    "
 msgstr ""
 "\n"
-"    %(addr)s %(name)s(%(listid)s) இலிருந்து %(ஏ.டி.டி.ஆர்) கள் குழுவிலக்கிற்கானவை என்பதை "
+"    %(addr)s %(name)s(%(listid)s) இலிருந்து (ஏ.டி.டி.ஆர்) கள் குழுவிலக்கிற்கானவை என்பதை "
 "உறுதிப்படுத்தவும்:\n"
 "    "
 
