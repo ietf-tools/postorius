@@ -38,6 +38,12 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 * List overview page: Alerts now include unsubsciption requests and
   empty alerts are no longer displayed. (See !962)
 
+Security
+--------
+* Escape HTML in the message subject when rendering it in the Held messages
+  pop-up. (See !972)
+
+
 .. _NEWS-1.3.13:
 
 1.3.13
