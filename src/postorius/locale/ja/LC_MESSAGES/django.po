@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-08 21:16-0800\n"
-"PO-Revision-Date: 2025-01-07 22:02+0000\n"
+"PO-Revision-Date: 2025-01-25 18:26+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -109,15 +109,15 @@ msgstr "無効"
 
 #: forms/fields.py:46
 msgid "Disabled by Owner"
-msgstr "オーナーによって無効"
+msgstr "無効 (オーナーによる)"
 
 #: forms/fields.py:47
 msgid "Disabled by Bounces"
-msgstr "バウンスによって無効"
+msgstr "無効 (バウンスによる)"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "無効 (Mailman 2.1 以前による)"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
@@ -2589,8 +2589,6 @@ msgid "Address"
 msgstr "メールアドレス"
 
 #: templates/postorius/lists/members.html:82
-#, fuzzy
-#| msgid "Delivery status"
 msgid "Delivery Status"
 msgstr "配信ステータス"
 
@@ -2739,9 +2737,7 @@ msgstr "入会"
 msgid ""
 "You have a subscription request pending. If you don't hear back soon, please "
 "contact the list owners."
-msgstr ""
-"入会申請は審査中です。すぐに返信がない場合は、リストオーナーにご連絡くださ"
-"い。"
+msgstr "入会申請は審査中です。返信がない場合は、リストオーナーにご連絡ください。"
 
 #: templates/postorius/lists/summary.html:105
 msgid ""
