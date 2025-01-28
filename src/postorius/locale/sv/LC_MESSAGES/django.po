@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Jan Ainali <ainali.jan@gmail.com>, 2020.
 # Jonas B <joonas-b@hotmail.se>, 2021.
+# Anders Jonsson <anders.jonsson@norsjovallen.se>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-08 21:16-0800\n"
-"PO-Revision-Date: 2021-05-30 22:30+0000\n"
-"Last-Translator: Jonas B <joonas-b@hotmail.se>\n"
+"PO-Revision-Date: 2025-01-28 10:28+0000\n"
+"Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/sv/>\n"
 "Language: sv\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.7-dev\n"
+"X-Generator: Weblate 5.10-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2693,10 +2694,8 @@ msgid "Web Account"
 msgstr "Konto"
 
 #: templates/postorius/user/manage.html:118
-#, fuzzy
-#| msgid "Users"
 msgid "Username"
-msgstr "Användare"
+msgstr "Användarnamn"
 
 #: templates/postorius/user/manage.html:122
 msgid "Superuser"
