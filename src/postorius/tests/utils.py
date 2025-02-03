@@ -18,6 +18,13 @@
 import os
 import tempfile
 from unittest.mock import MagicMock
+from urllib.parse import (
+    parse_qsl,
+    quote,
+    urlencode,
+    urlparse,
+    urlunparse,
+)
 
 from django.conf import settings
 from django.contrib import messages
@@ -26,14 +33,6 @@ from django.urls import reverse
 
 from django_mailman3.lib.mailman import get_mailman_client
 from django_mailman3.tests.utils import get_flash_messages
-from six import PY3, binary_type, text_type
-from six.moves.urllib_parse import (
-    parse_qsl,
-    quote,
-    urlencode,
-    urlparse,
-    urlunparse,
-)
 
 
 def get_test_file(*fileparts):
@@ -45,13 +44,9 @@ get_test_file.__test__ = False  # noqa: E305
 
 def reorder_request_params(request):
     def reorder_params(params):
-        parsed = None
-        if PY3:
-            if isinstance(params, binary_type):
-                params = params.decode('ascii')
-            parsed = parse_qsl(params, encoding='utf-8')
-        else:
-            parsed = parse_qsl(params)
+        if isinstance(params, bytes):
+            params = params.decode('ascii')
+        parsed = parse_qsl(params, encoding='utf-8')
         if parsed:
             return urlencode(sorted(parsed, key=lambda kv: kv[0]))
         else:
@@ -72,12 +67,12 @@ def reorder_request_params(request):
             )
         )
         # convert the request body to text and sort the parameters.
-    if isinstance(request.body, binary_type):
+    if isinstance(request.body, bytes):
         try:
             request._body = request._body.decode('utf-8')
         except UnicodeDecodeError:
             pass
-    if isinstance(request.body, text_type):
+    if isinstance(request.body, str):
         request._body = reorder_params(request._body.encode('utf-8'))
     return request
 
