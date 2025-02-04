@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-08 21:16-0800\n"
+"POT-Creation-Date: 2025-02-04 18:49+0000\n"
 "PO-Revision-Date: 2024-12-17 11:00+0000\n"
 "Last-Translator: LS-Shandong <LS-Shandong@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -57,7 +57,7 @@ msgstr ""
 "输入 example.com。"
 
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
-#: templates/postorius/index.html:88
+#: templates/postorius/index.html:89
 msgid "Description"
 msgstr "描述"
 
@@ -1642,7 +1642,8 @@ msgid ""
 "When other members allowed to view the list membership, your email address "
 "is normally shown. If you do not want your email address to show up on this "
 "membership roster, select Yes for this option."
-msgstr "当其他人查看列表的成员关系，你的电子邮件地址通常会显示。如果你不想你的电子邮"
+msgstr ""
+"当其他人查看列表的成员关系，你的电子邮件地址通常会显示。如果你不想你的电子邮"
 "件地址显示在此成员关系名册上，此选项应选为是。"
 
 #: forms/user_forms.py:99
@@ -1979,7 +1980,7 @@ msgstr "封禁"
 msgid "System Information"
 msgstr "系统信息"
 
-#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:51
+#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:65
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
 msgid "Users"
 msgstr "用户"
@@ -2030,13 +2031,13 @@ msgstr ""
 #: templates/postorius/lists/members.html:168
 #: templates/postorius/lists/members.html:179
 #: templates/postorius/lists/template_list.html:33
-#: templates/postorius/menu/list_nav.html:89
+#: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
 msgstr "删除"
 
 #: templates/postorius/domain/confirm_delete.html:34
 #: templates/postorius/domain/template_delete.html:28
-#: templates/postorius/lists/confirm_delete.html:25
+#: templates/postorius/lists/confirm_delete.html:26
 #: templates/postorius/lists/confirm_remove_role.html:23
 #: templates/postorius/lists/confirm_removeall_subscribers.html:22
 #: templates/postorius/lists/template_delete.html:25
@@ -2062,8 +2063,8 @@ msgid "Add Domain"
 msgstr "添加域"
 
 #: templates/postorius/domain/index.html:25
-#: templates/postorius/menu/list_nav.html:57
-#: templates/postorius/menu/list_nav.html:63
+#: templates/postorius/menu/list_nav.html:71
+#: templates/postorius/menu/list_nav.html:77
 msgid "Owners"
 msgstr "所有者"
 
@@ -2091,7 +2092,7 @@ msgstr "添加"
 #: templates/postorius/lists/template_delete.html:7
 #: templates/postorius/lists/template_list.html:7
 #: templates/postorius/lists/template_update.html:7
-#: templates/postorius/menu/list_nav.html:71 templatetags/nav_helpers.py:39
+#: templates/postorius/menu/list_nav.html:85 templatetags/nav_helpers.py:39
 msgid "Templates"
 msgstr "模板"
 
@@ -2186,75 +2187,75 @@ msgstr "取消封禁此地址"
 msgid "No addresses are currently banned."
 msgstr "当前没有封禁任何地址。"
 
-#: templates/postorius/index.html:6
+#: templates/postorius/index.html:7
 msgid "List Index"
 msgstr "列表索引"
 
-#: templates/postorius/index.html:12
+#: templates/postorius/index.html:13
 msgid "Mailing Lists"
 msgstr "邮件列表"
 
-#: templates/postorius/index.html:20
+#: templates/postorius/index.html:21
 msgid "Role: "
 msgstr "角色： "
 
-#: templates/postorius/index.html:41
+#: templates/postorius/index.html:42
 msgid "Owner"
 msgstr "所有者"
 
-#: templates/postorius/index.html:46
+#: templates/postorius/index.html:47
 msgid "Moderator"
 msgstr "版主"
 
-#: templates/postorius/index.html:51
+#: templates/postorius/index.html:52
 msgid "Member"
 msgstr "成员"
 
-#: templates/postorius/index.html:56
+#: templates/postorius/index.html:57
 msgid "Non-member"
 msgstr "非成员"
 
-#: templates/postorius/index.html:59
+#: templates/postorius/index.html:60
 msgid "All"
 msgstr "全部"
 
-#: templates/postorius/index.html:72
+#: templates/postorius/index.html:73
 msgid "Create New Domain"
 msgstr "新建域"
 
-#: templates/postorius/index.html:74
+#: templates/postorius/index.html:75
 msgid "Create New List"
 msgstr "新建列表"
 
-#: templates/postorius/index.html:86
+#: templates/postorius/index.html:87
 msgid "List name"
 msgstr "列表名称"
 
-#: templates/postorius/index.html:87
+#: templates/postorius/index.html:88
 msgid "Post address"
 msgstr "邮送地址"
 
-#: templates/postorius/index.html:90 templates/postorius/menu/list_nav.html:54
-#: templates/postorius/menu/list_nav.html:60
-#: templates/postorius/menu/list_nav.html:67
+#: templates/postorius/index.html:91 templates/postorius/menu/list_nav.html:68
+#: templates/postorius/menu/list_nav.html:74
+#: templates/postorius/menu/list_nav.html:81
 msgid "Members"
 msgstr "成员"
 
-#: templates/postorius/index.html:91
+#: templates/postorius/index.html:92
 #: templates/postorius/lists/held_messages.html:11
-#: templates/postorius/menu/list_nav.html:42
+#: templates/postorius/menu/list_nav.html:53
 msgid "Held messages"
 msgstr "搁置消息"
 
-#: templates/postorius/index.html:92 templates/postorius/menu/list_nav.html:14
+#: templates/postorius/index.html:93 templates/postorius/menu/list_nav.html:14
 msgid "Subscription requests"
 msgstr "订阅请求"
 
-#: templates/postorius/index.html:104
+#: templates/postorius/index.html:105
 msgid "unadvertised"
 msgstr "不公布"
 
-#: templates/postorius/index.html:140
+#: templates/postorius/index.html:141
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
@@ -2262,11 +2263,11 @@ msgstr ""
 "只有你是所有者、版主或订阅者的列表会显示在这里。单击 <a href=\"?all-lists\">"
 "查看所有列表</a>。"
 
-#: templates/postorius/index.html:144
+#: templates/postorius/index.html:145
 msgid "Only admins see unadvertised lists in the list index."
 msgstr "只有管理员能在此列表索引中看到未公布的列表。"
 
-#: templates/postorius/index.html:150
+#: templates/postorius/index.html:151
 msgid "There are currently no mailing lists."
 msgstr "当前没有邮件列表。"
 
@@ -2282,7 +2283,11 @@ msgstr "你确定要永久删除此列表吗？"
 msgid "All settings and membership data will be lost!"
 msgstr "所有设置和成员关系数据都将丢失！"
 
-#: templates/postorius/lists/confirm_delete.html:20
+#: templates/postorius/lists/confirm_delete.html:15
+msgid "Archives will NOT be deleted."
+msgstr ""
+
+#: templates/postorius/lists/confirm_delete.html:21
 #, python-format
 msgid ""
 "\n"
@@ -2366,7 +2371,7 @@ msgstr ""
 "    "
 
 #: templates/postorius/lists/header_matches.html:7
-#: templates/postorius/menu/list_nav.html:88
+#: templates/postorius/menu/list_nav.html:102
 msgid "Header filters"
 msgstr "首部过滤器"
 
@@ -2457,8 +2462,8 @@ msgid "Remove listed users"
 msgstr "移除所列用户"
 
 #: templates/postorius/lists/mass_subscribe.html:7
-#: templates/postorius/menu/list_nav.html:79
-#: templates/postorius/menu/list_nav.html:83
+#: templates/postorius/menu/list_nav.html:93
+#: templates/postorius/menu/list_nav.html:97
 msgid "Mass subscribe"
 msgstr "批量订阅"
 
@@ -2552,7 +2557,7 @@ msgid "There are currently no subscription requests for this list."
 msgstr "你当前没有对此列表的订阅请求。"
 
 #: templates/postorius/lists/settings.html:7
-#: templates/postorius/menu/list_nav.html:72
+#: templates/postorius/menu/list_nav.html:86
 msgid "Settings"
 msgstr "设置"
 
@@ -2717,41 +2722,41 @@ msgstr ""
 "     “%(name)s”模板吗？\n"
 "     "
 
-#: templates/postorius/menu/list_nav.html:19
-#: templates/postorius/menu/list_nav.html:30
+#: templates/postorius/menu/list_nav.html:24
+#: templates/postorius/menu/list_nav.html:41
 msgid "Pending Approval"
 msgstr "等待批准"
 
-#: templates/postorius/menu/list_nav.html:22
-#: templates/postorius/menu/list_nav.html:33
+#: templates/postorius/menu/list_nav.html:30
+#: templates/postorius/menu/list_nav.html:44
 msgid "Pending Confirmation"
 msgstr "等待确认"
 
-#: templates/postorius/menu/list_nav.html:25
-#: templates/postorius/menu/list_nav.html:36
+#: templates/postorius/menu/list_nav.html:33
+#: templates/postorius/menu/list_nav.html:47
 msgid "Unsubscription Requests"
 msgstr "退订请求"
 
-#: templates/postorius/menu/list_nav.html:55
-#: templates/postorius/menu/list_nav.html:61
+#: templates/postorius/menu/list_nav.html:69
+#: templates/postorius/menu/list_nav.html:75
 msgid "Non-Members"
 msgstr "非成员"
 
-#: templates/postorius/menu/list_nav.html:56
-#: templates/postorius/menu/list_nav.html:62
+#: templates/postorius/menu/list_nav.html:70
+#: templates/postorius/menu/list_nav.html:76
 msgid "Moderators"
 msgstr "版主"
 
-#: templates/postorius/menu/list_nav.html:76
+#: templates/postorius/menu/list_nav.html:90
 msgid "Mass operations"
 msgstr "批量操作"
 
-#: templates/postorius/menu/list_nav.html:80
-#: templates/postorius/menu/list_nav.html:84
+#: templates/postorius/menu/list_nav.html:94
+#: templates/postorius/menu/list_nav.html:98
 msgid "Mass removal"
 msgstr "批量移除"
 
-#: templates/postorius/menu/list_nav.html:87
+#: templates/postorius/menu/list_nav.html:101
 msgid "Ban List"
 msgstr "封禁列表"
 
@@ -2815,7 +2820,8 @@ msgstr "每个电子邮件地址可以有特定的 Mailman 首选项。"
 msgid ""
 "Any options showing as not set here inherit at runtime from your global "
 "preferences (viewable on other tab)"
-msgstr "任何显示为未在此处设置的选项都会在运行时从全局首选项中继承（可在其他选项卡上"
+msgstr ""
+"任何显示为未在此处设置的选项都会在运行时从全局首选项中继承（可在其他选项卡上"
 "查看）"
 
 #: templates/postorius/user/all.html:20

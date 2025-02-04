@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-08 21:16-0800\n"
+"POT-Creation-Date: 2025-02-04 18:49+0000\n"
 "PO-Revision-Date: 2025-01-25 18:26+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -55,7 +55,7 @@ msgstr ""
 "たい場合、example.com と入力してください。"
 
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
-#: templates/postorius/index.html:88
+#: templates/postorius/index.html:89
 msgid "Description"
 msgstr "説明"
 
@@ -2059,7 +2059,7 @@ msgstr "ブロック"
 msgid "System Information"
 msgstr "システム情報"
 
-#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:51
+#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:65
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
 msgid "Users"
 msgstr "ユーザー"
@@ -2110,13 +2110,13 @@ msgstr ""
 #: templates/postorius/lists/members.html:168
 #: templates/postorius/lists/members.html:179
 #: templates/postorius/lists/template_list.html:33
-#: templates/postorius/menu/list_nav.html:89
+#: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
 msgstr "削除"
 
 #: templates/postorius/domain/confirm_delete.html:34
 #: templates/postorius/domain/template_delete.html:28
-#: templates/postorius/lists/confirm_delete.html:25
+#: templates/postorius/lists/confirm_delete.html:26
 #: templates/postorius/lists/confirm_remove_role.html:23
 #: templates/postorius/lists/confirm_removeall_subscribers.html:22
 #: templates/postorius/lists/template_delete.html:25
@@ -2142,8 +2142,8 @@ msgid "Add Domain"
 msgstr "ドメインを追加"
 
 #: templates/postorius/domain/index.html:25
-#: templates/postorius/menu/list_nav.html:57
-#: templates/postorius/menu/list_nav.html:63
+#: templates/postorius/menu/list_nav.html:71
+#: templates/postorius/menu/list_nav.html:77
 msgid "Owners"
 msgstr "オーナー"
 
@@ -2171,7 +2171,7 @@ msgstr "追加"
 #: templates/postorius/lists/template_delete.html:7
 #: templates/postorius/lists/template_list.html:7
 #: templates/postorius/lists/template_update.html:7
-#: templates/postorius/menu/list_nav.html:71 templatetags/nav_helpers.py:39
+#: templates/postorius/menu/list_nav.html:85 templatetags/nav_helpers.py:39
 msgid "Templates"
 msgstr "テンプレート"
 
@@ -2266,75 +2266,75 @@ msgstr "このアドレスのブロックを解除します"
 msgid "No addresses are currently banned."
 msgstr "現在、ブロックしているアドレスはありません。"
 
-#: templates/postorius/index.html:6
+#: templates/postorius/index.html:7
 msgid "List Index"
 msgstr "メーリングリスト一覧"
 
-#: templates/postorius/index.html:12
+#: templates/postorius/index.html:13
 msgid "Mailing Lists"
 msgstr "メーリングリスト"
 
-#: templates/postorius/index.html:20
+#: templates/postorius/index.html:21
 msgid "Role: "
 msgstr "役割: "
 
-#: templates/postorius/index.html:41
+#: templates/postorius/index.html:42
 msgid "Owner"
 msgstr "オーナー"
 
-#: templates/postorius/index.html:46
+#: templates/postorius/index.html:47
 msgid "Moderator"
 msgstr "モデレーター"
 
-#: templates/postorius/index.html:51
+#: templates/postorius/index.html:52
 msgid "Member"
 msgstr "メンバー"
 
-#: templates/postorius/index.html:56
+#: templates/postorius/index.html:57
 msgid "Non-member"
 msgstr "非メンバー"
 
-#: templates/postorius/index.html:59
+#: templates/postorius/index.html:60
 msgid "All"
 msgstr "すべて"
 
-#: templates/postorius/index.html:72
+#: templates/postorius/index.html:73
 msgid "Create New Domain"
 msgstr "新しいドメインを作成"
 
-#: templates/postorius/index.html:74
+#: templates/postorius/index.html:75
 msgid "Create New List"
 msgstr "新しいリストを作成"
 
-#: templates/postorius/index.html:86
+#: templates/postorius/index.html:87
 msgid "List name"
 msgstr "リスト名"
 
-#: templates/postorius/index.html:87
+#: templates/postorius/index.html:88
 msgid "Post address"
 msgstr "投稿アドレス"
 
-#: templates/postorius/index.html:90 templates/postorius/menu/list_nav.html:54
-#: templates/postorius/menu/list_nav.html:60
-#: templates/postorius/menu/list_nav.html:67
+#: templates/postorius/index.html:91 templates/postorius/menu/list_nav.html:68
+#: templates/postorius/menu/list_nav.html:74
+#: templates/postorius/menu/list_nav.html:81
 msgid "Members"
 msgstr "メンバー"
 
-#: templates/postorius/index.html:91
+#: templates/postorius/index.html:92
 #: templates/postorius/lists/held_messages.html:11
-#: templates/postorius/menu/list_nav.html:42
+#: templates/postorius/menu/list_nav.html:53
 msgid "Held messages"
 msgstr "保留メッセージ"
 
-#: templates/postorius/index.html:92 templates/postorius/menu/list_nav.html:14
+#: templates/postorius/index.html:93 templates/postorius/menu/list_nav.html:14
 msgid "Subscription requests"
 msgstr "入会申請"
 
-#: templates/postorius/index.html:104
+#: templates/postorius/index.html:105
 msgid "unadvertised"
 msgstr "非公開"
 
-#: templates/postorius/index.html:140
+#: templates/postorius/index.html:141
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
@@ -2343,13 +2343,13 @@ msgstr ""
 "示されます。<a href=\"?all-lists\">ここクリックしてすべてのリストを表示</a>で"
 "きます。"
 
-#: templates/postorius/index.html:144
+#: templates/postorius/index.html:145
 msgid "Only admins see unadvertised lists in the list index."
 msgstr ""
 "サイト管理者だけがメーリングリスト一覧で非公開メーリングリストを表示できま"
 "す。"
 
-#: templates/postorius/index.html:150
+#: templates/postorius/index.html:151
 msgid "There are currently no mailing lists."
 msgstr "現在メーリングリストは存在しません。"
 
@@ -2365,7 +2365,11 @@ msgstr "このリストを永久に削除してもよろしいですか?"
 msgid "All settings and membership data will be lost!"
 msgstr "すべての設定とメンバーデータは失われます!"
 
-#: templates/postorius/lists/confirm_delete.html:20
+#: templates/postorius/lists/confirm_delete.html:15
+msgid "Archives will NOT be deleted."
+msgstr ""
+
+#: templates/postorius/lists/confirm_delete.html:21
 #, python-format
 msgid ""
 "\n"
@@ -2449,7 +2453,7 @@ msgstr ""
 "    "
 
 #: templates/postorius/lists/header_matches.html:7
-#: templates/postorius/menu/list_nav.html:88
+#: templates/postorius/menu/list_nav.html:102
 msgid "Header filters"
 msgstr "ヘッダーフィルター"
 
@@ -2543,8 +2547,8 @@ msgid "Remove listed users"
 msgstr "リストアップされたユーザーを退会"
 
 #: templates/postorius/lists/mass_subscribe.html:7
-#: templates/postorius/menu/list_nav.html:79
-#: templates/postorius/menu/list_nav.html:83
+#: templates/postorius/menu/list_nav.html:93
+#: templates/postorius/menu/list_nav.html:97
 msgid "Mass subscribe"
 msgstr "一括入会"
 
@@ -2638,7 +2642,7 @@ msgid "There are currently no subscription requests for this list."
 msgstr "現在このメーリングリストへの入会申請はありません。"
 
 #: templates/postorius/lists/settings.html:7
-#: templates/postorius/menu/list_nav.html:72
+#: templates/postorius/menu/list_nav.html:86
 msgid "Settings"
 msgstr "設定"
 
@@ -2737,7 +2741,8 @@ msgstr "入会"
 msgid ""
 "You have a subscription request pending. If you don't hear back soon, please "
 "contact the list owners."
-msgstr "入会申請は審査中です。返信がない場合は、リストオーナーにご連絡ください。"
+msgstr ""
+"入会申請は審査中です。返信がない場合は、リストオーナーにご連絡ください。"
 
 #: templates/postorius/lists/summary.html:105
 msgid ""
@@ -2799,41 +2804,41 @@ msgstr ""
 "      テンプレートを削除しますか?\n"
 "     "
 
-#: templates/postorius/menu/list_nav.html:19
-#: templates/postorius/menu/list_nav.html:30
+#: templates/postorius/menu/list_nav.html:24
+#: templates/postorius/menu/list_nav.html:41
 msgid "Pending Approval"
 msgstr "審査待ちの入会申請"
 
-#: templates/postorius/menu/list_nav.html:22
-#: templates/postorius/menu/list_nav.html:33
+#: templates/postorius/menu/list_nav.html:30
+#: templates/postorius/menu/list_nav.html:44
 msgid "Pending Confirmation"
 msgstr "確認待ちの申請"
 
-#: templates/postorius/menu/list_nav.html:25
-#: templates/postorius/menu/list_nav.html:36
+#: templates/postorius/menu/list_nav.html:33
+#: templates/postorius/menu/list_nav.html:47
 msgid "Unsubscription Requests"
 msgstr "審査待ちの退会申請"
 
-#: templates/postorius/menu/list_nav.html:55
-#: templates/postorius/menu/list_nav.html:61
+#: templates/postorius/menu/list_nav.html:69
+#: templates/postorius/menu/list_nav.html:75
 msgid "Non-Members"
 msgstr "非メンバー"
 
-#: templates/postorius/menu/list_nav.html:56
-#: templates/postorius/menu/list_nav.html:62
+#: templates/postorius/menu/list_nav.html:70
+#: templates/postorius/menu/list_nav.html:76
 msgid "Moderators"
 msgstr "モデレーター"
 
-#: templates/postorius/menu/list_nav.html:76
+#: templates/postorius/menu/list_nav.html:90
 msgid "Mass operations"
 msgstr "一括処理"
 
-#: templates/postorius/menu/list_nav.html:80
-#: templates/postorius/menu/list_nav.html:84
+#: templates/postorius/menu/list_nav.html:94
+#: templates/postorius/menu/list_nav.html:98
 msgid "Mass removal"
 msgstr "一括退会"
 
-#: templates/postorius/menu/list_nav.html:87
+#: templates/postorius/menu/list_nav.html:101
 msgid "Ban List"
 msgstr "ブロックリスト"
 
