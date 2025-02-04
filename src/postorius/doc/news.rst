@@ -37,6 +37,7 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
   owner/moderator role or superuser is logged in. (See !952, updated by !962)
 * List overview page: Alerts now include unsubsciption requests and
   empty alerts are no longer displayed. (See !962)
+* Added note to list deletion confirmation that archives won't be deleted.
 
 Security
 --------

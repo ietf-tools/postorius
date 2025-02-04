@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-08 21:15-0800\n"
+"POT-Creation-Date: 2025-02-04 18:49+0000\n"
 "PO-Revision-Date: 2024-08-09 18:09+0000\n"
 "Last-Translator: Дилян Палаузов <dpa-weblate@aegee.org>\n"
 "Language-Team: Bulgarian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -50,7 +50,7 @@ msgstr ""
 "testing@example.com въведи тук example.com."
 
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
-#: templates/postorius/index.html:88
+#: templates/postorius/index.html:89
 msgid "Description"
 msgstr "Описание"
 
@@ -1993,7 +1993,7 @@ msgstr ""
 msgid "System Information"
 msgstr "Информация за системата"
 
-#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:51
+#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:65
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
 msgid "Users"
 msgstr "Потребители"
@@ -2044,13 +2044,13 @@ msgstr ""
 #: templates/postorius/lists/members.html:168
 #: templates/postorius/lists/members.html:179
 #: templates/postorius/lists/template_list.html:33
-#: templates/postorius/menu/list_nav.html:89
+#: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
 msgstr "Изтрий"
 
 #: templates/postorius/domain/confirm_delete.html:34
 #: templates/postorius/domain/template_delete.html:28
-#: templates/postorius/lists/confirm_delete.html:25
+#: templates/postorius/lists/confirm_delete.html:26
 #: templates/postorius/lists/confirm_remove_role.html:23
 #: templates/postorius/lists/confirm_removeall_subscribers.html:22
 #: templates/postorius/lists/template_delete.html:25
@@ -2076,8 +2076,8 @@ msgid "Add Domain"
 msgstr "Добави домейн"
 
 #: templates/postorius/domain/index.html:25
-#: templates/postorius/menu/list_nav.html:57
-#: templates/postorius/menu/list_nav.html:63
+#: templates/postorius/menu/list_nav.html:71
+#: templates/postorius/menu/list_nav.html:77
 msgid "Owners"
 msgstr "Собственици"
 
@@ -2105,7 +2105,7 @@ msgstr "Добави"
 #: templates/postorius/lists/template_delete.html:7
 #: templates/postorius/lists/template_list.html:7
 #: templates/postorius/lists/template_update.html:7
-#: templates/postorius/menu/list_nav.html:71 templatetags/nav_helpers.py:39
+#: templates/postorius/menu/list_nav.html:85 templatetags/nav_helpers.py:39
 msgid "Templates"
 msgstr "Шаблони"
 
@@ -2200,75 +2200,75 @@ msgstr "Разблокирай този адрес"
 msgid "No addresses are currently banned."
 msgstr "В момента няма блокирани адреси."
 
-#: templates/postorius/index.html:6
+#: templates/postorius/index.html:7
 msgid "List Index"
 msgstr "Каталог на пощенските списъци"
 
-#: templates/postorius/index.html:12
+#: templates/postorius/index.html:13
 msgid "Mailing Lists"
 msgstr "Пощенски списъци"
 
-#: templates/postorius/index.html:20
+#: templates/postorius/index.html:21
 msgid "Role: "
 msgstr "Роля: "
 
-#: templates/postorius/index.html:41
+#: templates/postorius/index.html:42
 msgid "Owner"
 msgstr "Собственик"
 
-#: templates/postorius/index.html:46
+#: templates/postorius/index.html:47
 msgid "Moderator"
 msgstr "Модератор"
 
-#: templates/postorius/index.html:51
+#: templates/postorius/index.html:52
 msgid "Member"
 msgstr "Абонат"
 
-#: templates/postorius/index.html:56
+#: templates/postorius/index.html:57
 msgid "Non-member"
 msgstr "Не-абонат"
 
-#: templates/postorius/index.html:59
+#: templates/postorius/index.html:60
 msgid "All"
 msgstr "Всички"
 
-#: templates/postorius/index.html:72
+#: templates/postorius/index.html:73
 msgid "Create New Domain"
 msgstr "Създай нов домейн"
 
-#: templates/postorius/index.html:74
+#: templates/postorius/index.html:75
 msgid "Create New List"
 msgstr "Създай нов пощенски списък"
 
-#: templates/postorius/index.html:86
+#: templates/postorius/index.html:87
 msgid "List name"
 msgstr "Име на списък"
 
-#: templates/postorius/index.html:87
+#: templates/postorius/index.html:88
 msgid "Post address"
 msgstr "Входящ адрес за съобщения"
 
-#: templates/postorius/index.html:90 templates/postorius/menu/list_nav.html:54
-#: templates/postorius/menu/list_nav.html:60
-#: templates/postorius/menu/list_nav.html:67
+#: templates/postorius/index.html:91 templates/postorius/menu/list_nav.html:68
+#: templates/postorius/menu/list_nav.html:74
+#: templates/postorius/menu/list_nav.html:81
 msgid "Members"
 msgstr "Абонати"
 
-#: templates/postorius/index.html:91
+#: templates/postorius/index.html:92
 #: templates/postorius/lists/held_messages.html:11
-#: templates/postorius/menu/list_nav.html:42
+#: templates/postorius/menu/list_nav.html:53
 msgid "Held messages"
 msgstr "Задържани съобщения"
 
-#: templates/postorius/index.html:92 templates/postorius/menu/list_nav.html:14
+#: templates/postorius/index.html:93 templates/postorius/menu/list_nav.html:14
 msgid "Subscription requests"
 msgstr "Заявки за абониране"
 
-#: templates/postorius/index.html:104
+#: templates/postorius/index.html:105
 msgid "unadvertised"
 msgstr "не-рекламиран"
 
-#: templates/postorius/index.html:140
+#: templates/postorius/index.html:141
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
@@ -2276,13 +2276,13 @@ msgstr ""
 "Само списъци, на които си собственик, модератор или абонат, са показани тук. "
 "Виж <a href=\"?all-lists\">всички списъци</a>."
 
-#: templates/postorius/index.html:144
+#: templates/postorius/index.html:145
 msgid "Only admins see unadvertised lists in the list index."
 msgstr ""
 "Само администратори виждат не-рекламирани списъци в каталога на пощенските "
 "списъци."
 
-#: templates/postorius/index.html:150
+#: templates/postorius/index.html:151
 msgid "There are currently no mailing lists."
 msgstr "В момента няма пощенски списъци."
 
@@ -2298,7 +2298,11 @@ msgstr "Сигурен ли си, че искаш безвъзвратно да 
 msgid "All settings and membership data will be lost!"
 msgstr "Всички настройки и данни за абонатите ще изчезнат!"
 
-#: templates/postorius/lists/confirm_delete.html:20
+#: templates/postorius/lists/confirm_delete.html:15
+msgid "Archives will NOT be deleted."
+msgstr ""
+
+#: templates/postorius/lists/confirm_delete.html:21
 #, python-format
 msgid ""
 "\n"
@@ -2379,7 +2383,7 @@ msgid ""
 msgstr ""
 
 #: templates/postorius/lists/header_matches.html:7
-#: templates/postorius/menu/list_nav.html:88
+#: templates/postorius/menu/list_nav.html:102
 msgid "Header filters"
 msgstr ""
 
@@ -2472,8 +2476,8 @@ msgid "Remove listed users"
 msgstr ""
 
 #: templates/postorius/lists/mass_subscribe.html:7
-#: templates/postorius/menu/list_nav.html:79
-#: templates/postorius/menu/list_nav.html:83
+#: templates/postorius/menu/list_nav.html:93
+#: templates/postorius/menu/list_nav.html:97
 msgid "Mass subscribe"
 msgstr "Масово абониране"
 
@@ -2569,7 +2573,7 @@ msgid "There are currently no subscription requests for this list."
 msgstr "В момента няма заявки за включване в този пощенски списък."
 
 #: templates/postorius/lists/settings.html:7
-#: templates/postorius/menu/list_nav.html:72
+#: templates/postorius/menu/list_nav.html:86
 msgid "Settings"
 msgstr "Настройки"
 
@@ -2734,41 +2738,41 @@ msgstr ""
 "     за списък \"%(identifier)s\"?\n"
 "     "
 
-#: templates/postorius/menu/list_nav.html:19
-#: templates/postorius/menu/list_nav.html:30
+#: templates/postorius/menu/list_nav.html:24
+#: templates/postorius/menu/list_nav.html:41
 msgid "Pending Approval"
 msgstr "Очакващи одобрение"
 
-#: templates/postorius/menu/list_nav.html:22
-#: templates/postorius/menu/list_nav.html:33
+#: templates/postorius/menu/list_nav.html:30
+#: templates/postorius/menu/list_nav.html:44
 msgid "Pending Confirmation"
 msgstr "Очакващи потвърждение"
 
-#: templates/postorius/menu/list_nav.html:25
-#: templates/postorius/menu/list_nav.html:36
+#: templates/postorius/menu/list_nav.html:33
+#: templates/postorius/menu/list_nav.html:47
 msgid "Unsubscription Requests"
 msgstr "Заявки за отписване"
 
-#: templates/postorius/menu/list_nav.html:55
-#: templates/postorius/menu/list_nav.html:61
+#: templates/postorius/menu/list_nav.html:69
+#: templates/postorius/menu/list_nav.html:75
 msgid "Non-Members"
 msgstr "Не-абонати"
 
-#: templates/postorius/menu/list_nav.html:56
-#: templates/postorius/menu/list_nav.html:62
+#: templates/postorius/menu/list_nav.html:70
+#: templates/postorius/menu/list_nav.html:76
 msgid "Moderators"
 msgstr "Модератори"
 
-#: templates/postorius/menu/list_nav.html:76
+#: templates/postorius/menu/list_nav.html:90
 msgid "Mass operations"
 msgstr "Масови операции"
 
-#: templates/postorius/menu/list_nav.html:80
-#: templates/postorius/menu/list_nav.html:84
+#: templates/postorius/menu/list_nav.html:94
+#: templates/postorius/menu/list_nav.html:98
 msgid "Mass removal"
 msgstr "Масово триене"
 
-#: templates/postorius/menu/list_nav.html:87
+#: templates/postorius/menu/list_nav.html:101
 msgid "Ban List"
 msgstr "Блокирани адреси"
 

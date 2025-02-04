@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-08 21:16-0800\n"
+"POT-Creation-Date: 2025-02-04 18:49+0000\n"
 "PO-Revision-Date: 2024-09-22 19:16+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -52,7 +52,7 @@ msgstr ""
 "istiyorsanız, buraya example.com yazın."
 
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
-#: templates/postorius/index.html:88
+#: templates/postorius/index.html:89
 msgid "Description"
 msgstr "Açıklama"
 
@@ -2114,7 +2114,7 @@ msgstr "Yasaklamalar"
 msgid "System Information"
 msgstr "Sistem Bilgileri"
 
-#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:51
+#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:65
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
 msgid "Users"
 msgstr "Kullanıcılar"
@@ -2165,13 +2165,13 @@ msgstr ""
 #: templates/postorius/lists/members.html:168
 #: templates/postorius/lists/members.html:179
 #: templates/postorius/lists/template_list.html:33
-#: templates/postorius/menu/list_nav.html:89
+#: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
 msgstr "Sil"
 
 #: templates/postorius/domain/confirm_delete.html:34
 #: templates/postorius/domain/template_delete.html:28
-#: templates/postorius/lists/confirm_delete.html:25
+#: templates/postorius/lists/confirm_delete.html:26
 #: templates/postorius/lists/confirm_remove_role.html:23
 #: templates/postorius/lists/confirm_removeall_subscribers.html:22
 #: templates/postorius/lists/template_delete.html:25
@@ -2197,8 +2197,8 @@ msgid "Add Domain"
 msgstr "Etki Alanı Ekle"
 
 #: templates/postorius/domain/index.html:25
-#: templates/postorius/menu/list_nav.html:57
-#: templates/postorius/menu/list_nav.html:63
+#: templates/postorius/menu/list_nav.html:71
+#: templates/postorius/menu/list_nav.html:77
 msgid "Owners"
 msgstr "Sahipleri"
 
@@ -2226,7 +2226,7 @@ msgstr "Ekle"
 #: templates/postorius/lists/template_delete.html:7
 #: templates/postorius/lists/template_list.html:7
 #: templates/postorius/lists/template_update.html:7
-#: templates/postorius/menu/list_nav.html:71 templatetags/nav_helpers.py:39
+#: templates/postorius/menu/list_nav.html:85 templatetags/nav_helpers.py:39
 msgid "Templates"
 msgstr "Şablonlar"
 
@@ -2321,75 +2321,75 @@ msgstr "Bu adresin yasağını kaldır"
 msgid "No addresses are currently banned."
 msgstr "Şu anda yasaklanmış adres yok."
 
-#: templates/postorius/index.html:6
+#: templates/postorius/index.html:7
 msgid "List Index"
 msgstr "Liste Dizini"
 
-#: templates/postorius/index.html:12
+#: templates/postorius/index.html:13
 msgid "Mailing Lists"
 msgstr "Posta Listeleri"
 
-#: templates/postorius/index.html:20
+#: templates/postorius/index.html:21
 msgid "Role: "
 msgstr "Rol: "
 
-#: templates/postorius/index.html:41
+#: templates/postorius/index.html:42
 msgid "Owner"
 msgstr "Sahip"
 
-#: templates/postorius/index.html:46
+#: templates/postorius/index.html:47
 msgid "Moderator"
 msgstr "Moderatör"
 
-#: templates/postorius/index.html:51
+#: templates/postorius/index.html:52
 msgid "Member"
 msgstr "Üye"
 
-#: templates/postorius/index.html:56
+#: templates/postorius/index.html:57
 msgid "Non-member"
 msgstr "Üye olmayan"
 
-#: templates/postorius/index.html:59
+#: templates/postorius/index.html:60
 msgid "All"
 msgstr "Tümü"
 
-#: templates/postorius/index.html:72
+#: templates/postorius/index.html:73
 msgid "Create New Domain"
 msgstr "Yeni Etki Alanı Oluştur"
 
-#: templates/postorius/index.html:74
+#: templates/postorius/index.html:75
 msgid "Create New List"
 msgstr "Yeni Liste Oluştur"
 
-#: templates/postorius/index.html:86
+#: templates/postorius/index.html:87
 msgid "List name"
 msgstr "Liste adı"
 
-#: templates/postorius/index.html:87
+#: templates/postorius/index.html:88
 msgid "Post address"
 msgstr "Posta adresi"
 
-#: templates/postorius/index.html:90 templates/postorius/menu/list_nav.html:54
-#: templates/postorius/menu/list_nav.html:60
-#: templates/postorius/menu/list_nav.html:67
+#: templates/postorius/index.html:91 templates/postorius/menu/list_nav.html:68
+#: templates/postorius/menu/list_nav.html:74
+#: templates/postorius/menu/list_nav.html:81
 msgid "Members"
 msgstr "Üyeler"
 
-#: templates/postorius/index.html:91
+#: templates/postorius/index.html:92
 #: templates/postorius/lists/held_messages.html:11
-#: templates/postorius/menu/list_nav.html:42
+#: templates/postorius/menu/list_nav.html:53
 msgid "Held messages"
 msgstr "Bekletilen mesajlar"
 
-#: templates/postorius/index.html:92 templates/postorius/menu/list_nav.html:14
+#: templates/postorius/index.html:93 templates/postorius/menu/list_nav.html:14
 msgid "Subscription requests"
 msgstr "Abonelik istekleri"
 
-#: templates/postorius/index.html:104
+#: templates/postorius/index.html:105
 msgid "unadvertised"
 msgstr "tanıtılmayan"
 
-#: templates/postorius/index.html:140
+#: templates/postorius/index.html:141
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
@@ -2398,11 +2398,11 @@ msgstr ""
 "gösterilmektedir. Tüm listeleri görmek için <a href=\"?all-lists\">tıklayın</"
 "a>."
 
-#: templates/postorius/index.html:144
+#: templates/postorius/index.html:145
 msgid "Only admins see unadvertised lists in the list index."
 msgstr "Yalnızca yöneticiler liste dizininde tanıtılmayan listeleri görür."
 
-#: templates/postorius/index.html:150
+#: templates/postorius/index.html:151
 msgid "There are currently no mailing lists."
 msgstr "Şu anda posta listesi yok."
 
@@ -2418,7 +2418,11 @@ msgstr "Bu listeyi kalıcı olarak silmek istediğinize emin misiniz?"
 msgid "All settings and membership data will be lost!"
 msgstr "Tüm ayarlar ve üyelik verileri kaybolacak!"
 
-#: templates/postorius/lists/confirm_delete.html:20
+#: templates/postorius/lists/confirm_delete.html:15
+msgid "Archives will NOT be deleted."
+msgstr ""
+
+#: templates/postorius/lists/confirm_delete.html:21
 #, python-format
 msgid ""
 "\n"
@@ -2502,7 +2506,7 @@ msgstr ""
 "    "
 
 #: templates/postorius/lists/header_matches.html:7
-#: templates/postorius/menu/list_nav.html:88
+#: templates/postorius/menu/list_nav.html:102
 msgid "Header filters"
 msgstr "Başlık filtreleri"
 
@@ -2595,8 +2599,8 @@ msgid "Remove listed users"
 msgstr "Listelenen kullanıcıları kaldır"
 
 #: templates/postorius/lists/mass_subscribe.html:7
-#: templates/postorius/menu/list_nav.html:79
-#: templates/postorius/menu/list_nav.html:83
+#: templates/postorius/menu/list_nav.html:93
+#: templates/postorius/menu/list_nav.html:97
 msgid "Mass subscribe"
 msgstr "Toplu abone ol"
 
@@ -2692,7 +2696,7 @@ msgid "There are currently no subscription requests for this list."
 msgstr "Şu anda bu liste için abonelik isteği yok."
 
 #: templates/postorius/lists/settings.html:7
-#: templates/postorius/menu/list_nav.html:72
+#: templates/postorius/menu/list_nav.html:86
 msgid "Settings"
 msgstr "Ayarlar"
 
@@ -2856,41 +2860,41 @@ msgstr ""
 "     istediğinizden emin misiniz?\n"
 "     "
 
-#: templates/postorius/menu/list_nav.html:19
-#: templates/postorius/menu/list_nav.html:30
+#: templates/postorius/menu/list_nav.html:24
+#: templates/postorius/menu/list_nav.html:41
 msgid "Pending Approval"
 msgstr "Onay Bekliyor"
 
-#: templates/postorius/menu/list_nav.html:22
-#: templates/postorius/menu/list_nav.html:33
+#: templates/postorius/menu/list_nav.html:30
+#: templates/postorius/menu/list_nav.html:44
 msgid "Pending Confirmation"
 msgstr "Doğrulama Bekliyor"
 
-#: templates/postorius/menu/list_nav.html:25
-#: templates/postorius/menu/list_nav.html:36
+#: templates/postorius/menu/list_nav.html:33
+#: templates/postorius/menu/list_nav.html:47
 msgid "Unsubscription Requests"
 msgstr "Abonelikten Çıkma İstekleri"
 
-#: templates/postorius/menu/list_nav.html:55
-#: templates/postorius/menu/list_nav.html:61
+#: templates/postorius/menu/list_nav.html:69
+#: templates/postorius/menu/list_nav.html:75
 msgid "Non-Members"
 msgstr "Üye Olmayanlar"
 
-#: templates/postorius/menu/list_nav.html:56
-#: templates/postorius/menu/list_nav.html:62
+#: templates/postorius/menu/list_nav.html:70
+#: templates/postorius/menu/list_nav.html:76
 msgid "Moderators"
 msgstr "Moderatörler"
 
-#: templates/postorius/menu/list_nav.html:76
+#: templates/postorius/menu/list_nav.html:90
 msgid "Mass operations"
 msgstr "Toplu operasyonlar"
 
-#: templates/postorius/menu/list_nav.html:80
-#: templates/postorius/menu/list_nav.html:84
+#: templates/postorius/menu/list_nav.html:94
+#: templates/postorius/menu/list_nav.html:98
 msgid "Mass removal"
 msgstr "Toplu kaldırma"
 
-#: templates/postorius/menu/list_nav.html:87
+#: templates/postorius/menu/list_nav.html:101
 msgid "Ban List"
 msgstr "Yasak Listesi"
 
