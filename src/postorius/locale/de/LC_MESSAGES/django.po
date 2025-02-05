@@ -12,15 +12,15 @@
 # Tobias Wiese <tobias@tobiaswiese.com>, 2021.
 # Markus Schaaf <markuschaaf@gmail.com>, 2021.
 # Thorgrimsson <shop.news@posteo.de>, 2021.
-# Ettore Atalan <atalanttore@googlemail.com>, 2022, 2023.
+# Ettore Atalan <atalanttore@googlemail.com>, 2022, 2023, 2025.
 # Gian Klug <gian.klug@ict-scouts.ch>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-04 18:49+0000\n"
-"PO-Revision-Date: 2024-04-29 11:43+0000\n"
-"Last-Translator: Gian Klug <gian.klug@ict-scouts.ch>\n"
+"PO-Revision-Date: 2025-02-05 20:02+0000\n"
+"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/de/>\n"
 "Language: de\n"
@@ -28,7 +28,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 5.5.2\n"
+"X-Generator: Weblate 5.10-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2497,10 +2497,8 @@ msgid "All settings and membership data will be lost!"
 msgstr "Alle Einstellungen und Daten zu Mitgliedschaften gehen verloren!"
 
 #: templates/postorius/lists/confirm_delete.html:15
-#, fuzzy
-#| msgid "The mailing-list has been deleted."
 msgid "Archives will NOT be deleted."
-msgstr "Die Mailing-Liste wurde gelöscht."
+msgstr "Archive werden NICHT gelöscht."
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
