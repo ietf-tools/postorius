@@ -10,8 +10,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-04 18:49+0000\n"
-"PO-Revision-Date: 2025-02-11 16:27+0000\n"
-"Last-Translator: Szylu <chipolade@gmail.com>\n"
+"PO-Revision-Date: 2025-02-11 21:45+0000\n"
+"Last-Translator: Tomasz Berner <tom@lodz.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/pl/>\n"
 "Language: pl\n"
@@ -30,14 +30,14 @@ msgid ""
 "same or different from the Mail Host. You can edit the list of available web "
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
-"Domena, z której ma być obsługiwany internetowy interfejs użytkownika. Może "
-"to być taki sam lub inny niż Mail Host. Możesz edytować listę dostępnych "
-"hostów internetowych <a href=\"%s\">tutaj</a>."
+"Domena, z której ma być obsługiwany webowy interfejs użytkownika. Może to "
+"być taka sama lub inna niż wskazana dla Hosta Poczty. Możesz edytować listę "
+"dostępnych hostów web <a href=\"%s\">tutaj</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
 msgid "Mail Host"
-msgstr "Dostawca Poczty"
+msgstr "Host Poczty"
 
 #: forms/domain_forms.py:48 forms/domain_forms.py:69
 msgid "Please enter a domain name"
@@ -61,13 +61,12 @@ msgid "Description"
 msgstr "Opis"
 
 #: forms/domain_forms.py:59 templates/postorius/domain/index.html:23
-#, fuzzy
 msgid "Alias Domain"
-msgstr "Alias domeny"
+msgstr "Alias Domeny"
 
 #: forms/domain_forms.py:61 forms/domain_forms.py:93
 msgid "Please enter a valid domain name or nothing."
-msgstr "Wprowadź prawidłową nazwę domeny lub pozostaw puste pole."
+msgstr "Wprowadź prawidłową nazwę domeny lub pozostaw pole puste."
 
 #: forms/domain_forms.py:64
 msgid "Normally empty.  Used only for unusual Postfix configs."
@@ -75,51 +74,51 @@ msgstr "Zwykle puste.  Używane tylko w nietypowych konfiguracjach Postfix."
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Web Host"
-msgstr "Web Host"
+msgstr "Host Web"
 
 #: forms/domain_forms.py:83
 msgid "Please enter a valid domain name"
-msgstr "Wprowadź prawidłową nazwę domeny"
+msgstr "Wprowadź poprawną nazwę domeny"
 
 #: forms/domain_forms.py:111
 msgid "Owner's Email"
-msgstr "Adres email właściciela"
+msgstr "Adres Email właściciela"
 
 #: forms/fields.py:36
 msgid "Regular"
-msgstr ""
+msgstr "Regularny"
 
 #: forms/fields.py:37
 msgid "Plain Text Digests"
-msgstr ""
+msgstr "Paczki Czysty Tekst"
 
 #: forms/fields.py:38
 msgid "MIME Digests"
-msgstr ""
+msgstr "Paczki MIME"
 
 #: forms/fields.py:39
 msgid "Summary Digests"
-msgstr ""
+msgstr "Paczki Summary"
 
 #: forms/fields.py:44 forms/list_forms.py:164
 msgid "Enabled"
-msgstr ""
+msgstr "Włączone"
 
 #: forms/fields.py:45 forms/list_forms.py:165
 msgid "Disabled"
-msgstr ""
+msgstr "Wyłączone"
 
 #: forms/fields.py:46
 msgid "Disabled by Owner"
-msgstr ""
+msgstr "Wyłączone przez Właściciela"
 
 #: forms/fields.py:47
 msgid "Disabled by Bounces"
-msgstr ""
+msgstr "Wyłączone przez Zwroty"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "Wyłączone przez MM<2.1"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
@@ -131,7 +130,7 @@ msgstr "Odrzuć (z powiadomieniem)"
 
 #: forms/fields.py:54
 msgid "Discard (no notification)"
-msgstr "Porzuć (bez powiadomienia)"
+msgstr "Zignoruj (bez powiadomienia)"
 
 #: forms/fields.py:55
 msgid "Accept immediately (bypass other rules)"
@@ -157,6 +156,12 @@ msgid ""
 "digests are preferred, but if you have a problem reading them, select plain "
 "text digests. Summary Digests are currently equivalent to MIME Digests."
 msgstr ""
+"Jeśli wybierzesz opcję wysyłania w Paczkach, będziesz otrzymywać posty w "
+"pakiecie (zwykle jeden dziennie, ale może być ich więcej na ruchliwych "
+"listach), zamiast pojedynczo, gdy są wysyłane. Czytnik poczty może, ale nie "
+"musi obsługiwać Paczek MIME. Ogólnie rzecz biorąc, preferowane są Paczki "
+"MIME, ale jeśli masz problem z ich odczytaniem, wybierz Paczki Czysty Tekst. "
+"Paczki Summary są obecnie odpowiednikiem Paczek MIME."
 
 #: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
@@ -170,15 +175,21 @@ msgid ""
 "mail delivery, don't forget to re-enable it when you come back; it will not "
 "be automatically re-enabled."
 msgstr ""
+"Ustaw tę opcję na Włączone, aby otrzymywać wiadomości wysyłane na tę listę "
+"mailingową. Ustaw tę opcję na Wyłączone, jeśli chcesz pozostać "
+"subskrybentem, ale nie chcesz, aby poczta była do Ciebie dostarczana przez "
+"jakiś czas (np. wyjeżdżasz na wakacje). Jeśli wyłączysz dostarczanie poczty, "
+"nie zapomnij włączyć go ponownie po powrocie; nie zostanie ono automatycznie "
+"włączone."
 
 #: forms/fields.py:189
 msgid "Moderation"
-msgstr ""
+msgstr "Moderowanie"
 
 #: forms/fields.py:191 forms/list_forms.py:1299
 #: templatetags/membership_helpers.py:93
 msgid "List default"
-msgstr "Domyślne ustawienie listy"
+msgstr "Domyślne ustawienia listy"
 
 #: forms/fields.py:193
 msgid ""
@@ -193,6 +204,17 @@ msgid ""
 "Accept -- accepts any postings without any further checks. \n"
 "Default Processing -- run additional checks and accept the message. \n"
 msgstr ""
+"Domyślna akcja podejmowana, gdy dany użytkownik opublikuje post na liście. \n"
+"Domyślna akcja listy - zastosuj domyślną akcję subskrybenta listy. \n"
+"Wstrzymaj - wstrzymuje wiadomość do zatwierdzenia przez moderatorów listy. \n"
+"Odrzuć - automatycznie odrzuca wiadomość, wysyłając powiadomienie o "
+"odrzuceniu do autora postu. Tekst powiadomienia o odrzuceniu może zostać "
+"skonfigurowany przez użytkownika. \n"
+"Zignoruj - po prostu odrzuca wiadomość, bez wysyłania powiadomienia do "
+"autora postu. \n"
+"Akceptuj - akceptuje wszystkie posty bez żadnego dalszego sprawdzania. \n"
+"Przetwarzanie Domyślne - uruchamia dodatkowe sprawdzanie i akceptuje "
+"wiadomość. \n"
 
 #: forms/list_forms.py:43
 msgid "Daily"
@@ -215,14 +237,12 @@ msgid "Yearly"
 msgstr "Rocznie"
 
 #: forms/list_forms.py:51
-#, fuzzy
-#| msgid "Only mailinglist moderators"
 msgid "Only mailinglist administrators"
-msgstr "Tylko moderatorzy listy mailingowej"
+msgstr "Tylko administratorzy listy mailingowej"
 
 #: forms/list_forms.py:52
 msgid "Mailinglist administrators and members"
-msgstr ""
+msgstr "Administratorzy i subskrybenci listy mailingowej"
 
 #: forms/list_forms.py:53
 msgid "Anyone"
@@ -230,7 +250,7 @@ msgstr "Ktokolwiek"
 
 #: forms/list_forms.py:68 templates/postorius/user/subscriptions.html:22
 msgid "List Name"
-msgstr "Nazwa listy"
+msgstr "Nazwa Listy"
 
 #: forms/list_forms.py:71
 msgid "Please enter a name for your list."
@@ -238,19 +258,19 @@ msgstr "Wprowadź nazwę swojej listy."
 
 #: forms/list_forms.py:72
 msgid "Please enter a valid list name."
-msgstr "Wprowadź prawidłową nazwę listy."
+msgstr "Wprowadź poprawną nazwę listy."
 
 #: forms/list_forms.py:77
 msgid "Initial list owner address"
-msgstr "Adres oryginalnego właściciela listy"
+msgstr "Początkowy adres właściciela listy"
 
 #: forms/list_forms.py:79
 msgid "Please enter the list owner's email address."
-msgstr "Wprowadź adres oryginalnego właściciela listy."
+msgstr "Wprowadź adres początkowego właściciela listy."
 
 #: forms/list_forms.py:85
 msgid "Advertise this list?"
-msgstr "Zareklamować tę listę?"
+msgstr "Reklamować listę?"
 
 #: forms/list_forms.py:86
 msgid "Please choose a list type."
@@ -258,16 +278,15 @@ msgstr "Wybierz typ listy."
 
 #: forms/list_forms.py:89
 msgid "Advertise this list in list index"
-msgstr "Zareklamuj tę listę w indeksie list"
+msgstr "Reklamuj listę w indeksie list"
 
 #: forms/list_forms.py:90
 msgid "Hide this list in list index"
-msgstr "Ukryj tę listę w indeksie list"
+msgstr "Ukryj listę w indeksie list"
 
 #: forms/list_forms.py:94 forms/list_forms.py:1142
-#, fuzzy
 msgid "Short Description"
-msgstr "Opis"
+msgstr "Krótki Opis"
 
 #: forms/list_forms.py:104
 msgid "Choose an existing Domain."
@@ -275,19 +294,19 @@ msgstr "Wybierz istniejącą domenę."
 
 #: forms/list_forms.py:105
 msgid "Choose a valid Mail Host"
-msgstr "Wybierz prawidłowego hosta poczty"
+msgstr "Wybierz poprawny Host Poczty"
 
 #: forms/list_forms.py:110
 msgid "List Style"
-msgstr "Styl listy"
+msgstr "Styl Listy"
 
 #: forms/list_forms.py:114
 msgid "Choose a List Style."
-msgstr "Wybierz styl listy."
+msgstr "Wybierz Styl listy."
 
 #: forms/list_forms.py:115
 msgid "Choose a valid List Style."
-msgstr "Wybierz poprawny styl listy."
+msgstr "Wybierz poprawny Styl Listy."
 
 #: forms/list_forms.py:120
 msgid "Site admin has not created any domains"
@@ -325,28 +344,28 @@ msgstr "Twoje imię (opcjonalnie)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1445 views/list.py:544
 msgid "Primary Address ({})"
-msgstr ""
+msgstr "Adres Główny ({})"
 
 #: forms/list_forms.py:233
 msgid "Open"
-msgstr "Otwórz"
+msgstr "Otwarta"
 
 #: forms/list_forms.py:234 templates/postorius/domain/template_delete.html:27
 #: templates/postorius/lists/template_delete.html:24
 msgid "Confirm"
-msgstr "Potwierdź"
+msgstr "Potwierdzanie"
 
 #: forms/list_forms.py:235
 msgid "Moderate"
-msgstr "Moderuj"
+msgstr "Moderowanie"
 
 #: forms/list_forms.py:236
 msgid "Confirm, then moderate"
-msgstr "Potwierdź, a następnie moderuj"
+msgstr "Potwierdzanie, potem Moderowanie"
 
 #: forms/list_forms.py:246
 msgid "Subscription Policy"
-msgstr "Zasady subskrypcji"
+msgstr "Polityka Subskrypcji"
 
 #: forms/list_forms.py:249
 msgid ""
@@ -357,16 +376,17 @@ msgid ""
 "Confirm then Moderate: First subscribers have to confirm, then a moderator "
 "needs to authorize."
 msgstr ""
-"Otwórz: subskrypcje są dodawane automatycznie\n"
-"Potwierdź: subskrybenci muszą potwierdzić subskrypcję za pomocą wysłanego do "
-"nich emaila\n"
-"Moderuj: moderatorzy będą musieli autoryzować każdą subskrypcję ręcznie.\n"
-"Potwierdź, a następnie moderuj: Najpierw subskrybenci muszą potwierdzić, a "
-"następnie moderator musi autoryzować."
+"Otwarta: subskrypcje są dodawane automatycznie\n"
+"Potwierdzanie: subskrybenci muszą potwierdzić subskrypcję za pomocą "
+"wysłanego do nich emaila\n"
+"Moderowanie: moderatorzy będą musieli autoryzować każdą subskrypcję ręcznie."
+"\n"
+"Potwierdzanie, potem Moderowanie: Najpierw subskrybenci muszą potwierdzić, a "
+"następnie moderator musi autoryzować subskrypcję."
 
 #: forms/list_forms.py:260
 msgid "Un-Subscription Policy"
-msgstr "Zasady anulowania subskrypcji"
+msgstr "Polityka Anulowania Subskrypcji"
 
 #: forms/list_forms.py:263
 msgid ""
@@ -377,13 +397,13 @@ msgid ""
 "Confirm then Moderate: First subscribers have to confirm, then a moderator "
 "needs to authorize."
 msgstr ""
-"Otwórz: anulowanie subskrypcji następuje automatycznie\n"
-"Potwierdź: subskrybenci muszą potwierdzić anulowanie subskrypcji za pomocą "
-"wysłanego do nich e-maila\n"
-"Moderuj: moderatorzy będą musieli autoryzować każdą rezygnację z subskrypcji "
-"ręcznie.\n"
-"Potwierdź, a następnie moderuj: Najpierw subskrybenci muszą potwierdzić, a "
-"następnie moderator musi autoryzować."
+"Otwarta: anulowanie subskrypcji następuje automatycznie\n"
+"Potwierdzanie: subskrybenci muszą potwierdzić anulowanie subskrypcji za "
+"pomocą wysłanego do nich e-maila\n"
+"Moderowanie: moderatorzy będą musieli autoryzować każdą rezygnację z "
+"subskrypcji ręcznie.\n"
+"Potwierdzanie, potem Moderowanie: Najpierw subskrybenci muszą potwierdzić, a "
+"następnie moderator musi autoryzować subskrypcję."
 
 #: forms/list_forms.py:278 forms/list_forms.py:780
 #: templates/postorius/lists/held_messages.html:31
@@ -391,16 +411,15 @@ msgstr ""
 #: templates/postorius/lists/pending_confirmations.html:37
 #: templates/postorius/lists/subscription_requests.html:43
 msgid "Discard"
-msgstr ""
+msgstr "Zignoruj"
 
 #: forms/list_forms.py:279
-#, fuzzy
 msgid "List Admins"
-msgstr "Nazwa listy"
+msgstr "Administratorzy Listy"
 
 #: forms/list_forms.py:280
 msgid "Site Admin"
-msgstr ""
+msgstr "Administrator Strony"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
@@ -430,16 +449,16 @@ msgstr "Nie"
 
 #: forms/list_forms.py:286
 msgid "Process Bounces"
-msgstr ""
+msgstr "Przetwarzać Zwroty"
 
 #: forms/list_forms.py:288
 msgid ""
 "Specifies whether or not this list should do automatic bounce processing."
-msgstr ""
+msgstr "Określa, czy lista ma automatycznie przetwarzać zwroty."
 
 #: forms/list_forms.py:295
 msgid "Bounce score threshold"
-msgstr ""
+msgstr "Limit punktacji zwrotów"
 
 #: forms/list_forms.py:298
 msgid ""
@@ -447,10 +466,13 @@ msgid ""
 "automatically disabled. When the subscription is  re-enabled, their bounce "
 "score will be reset to zero."
 msgstr ""
+"Jest to wynik punktacji zwrotów, powyżej którego subskrypcja użytkownika "
+"zostanie automatycznie zawieszona. Po ponownym włączeniu subskrypcji "
+"punktacja zwrotów zostanie zresetowany do zera."
 
 #: forms/list_forms.py:305
 msgid "Bounce info stale after"
-msgstr ""
+msgstr "Informacja o zwrotach wygasa po"
 
 #: forms/list_forms.py:308
 msgid ""
@@ -458,25 +480,28 @@ msgid ""
 "stale. If no new bounces have been received in the interim, the bounce score "
 "is reset to zero. This value must be an integer. "
 msgstr ""
+"Liczba dni, po których informacje o zwrotach od użytkowników są uznawane za "
+"nieaktualne. Jeśli w międzyczasie nie otrzymano żadnych nowych odrzuceń, "
+"wynik odrzuceń jest resetowany do zera. Ta wartość musi być liczbą "
+"całkowitą. "
 
 #: forms/list_forms.py:318
-#, fuzzy
 msgid "Notify owner on bounce increment"
-msgstr "Powiadom właściciela o usunięciu"
+msgstr "Powiadom właściciela o zwiększeniu licznika zwrótów"
 
 #: forms/list_forms.py:320
-#, fuzzy
 msgid ""
 "This option controls whether or not the list owner is notified when a "
 "member's bounce score is incremented, but to a value less than their bounce "
 "threshold. "
 msgstr ""
-"Ta opcja kontroluje, czy właściciel listy jest powiadamiany o usunięciu "
-"członka z listy po wyczerpaniu jego wyłączonych powiadomień. "
+"Ta opcja kontroluje, czy właściciel listy jest powiadamiany gdy zwroty "
+"zwiększają wartość licznika zwrotów subskrybenta. Powiadomienie wysyłane są "
+"do osiągnięcia maksymalnej punktacji za zwroty. "
 
 #: forms/list_forms.py:329
 msgid "Notify owner on disable"
-msgstr "Powiadom właściciela o wyłączeniu"
+msgstr "Powiadom właściciela o wstrzymaniu subskrypcji"
 
 #: forms/list_forms.py:331
 msgid ""
@@ -484,6 +509,9 @@ msgid ""
 "member's subscription is automatically disabled due to their bounce "
 "threshold being reached. "
 msgstr ""
+"Ta opcja kontroluje, czy właściciel listy jest powiadamiany o automatycznym "
+"zawieszeniu subskrypcji użytkownika z powodu osiągnięcia przez niego limitu "
+"zwrotów. "
 
 #: forms/list_forms.py:340
 msgid "Notify owner on removal"
@@ -496,11 +524,12 @@ msgid ""
 "exhausted. "
 msgstr ""
 "Ta opcja kontroluje, czy właściciel listy jest powiadamiany o usunięciu "
-"członka z listy po wyczerpaniu jego wyłączonych powiadomień. "
+"subskrybenta z listy po wyczerpaniu limitu powiadomień o zawieszeniu "
+"użytkownikowi subskrypcji . "
 
 #: forms/list_forms.py:351
 msgid "Forward unrecognized bounces"
-msgstr ""
+msgstr "Przekaż nierozpoznane zwroty"
 
 #: forms/list_forms.py:353
 msgid ""
@@ -508,18 +537,22 @@ msgid ""
 "List Admins: Send to the list owners and moderators\n"
 "Site Admin: Send to the site's configured site_owner"
 msgstr ""
+"Zignorować: Nierozpoznane zwroty zostaną odrzucone.\n"
+"Administratorzy listy: Wyślij do właścicieli i moderatorów listy\n"
+"Administrator Strony: Wyślij do skonfigurowanego właściciela witryny "
+"site_owner"
 
 #: forms/list_forms.py:360
 msgid "Bounce disabled warnings interval"
-msgstr ""
+msgstr "Interwał ostrzeżeń o zawieszeniu"
 
 #: forms/list_forms.py:362
 msgid "The number of days between each disabled notification."
-msgstr "Liczba dni między każdym wyłączonym powiadomieniem."
+msgstr "Liczba dni pomiędzy powiadomieniami o zawieszeniu subskrypcji."
 
 #: forms/list_forms.py:367
 msgid "Bounce disable warnings"
-msgstr ""
+msgstr "Liczba ostrzeżeń o zawieszeniu"
 
 #: forms/list_forms.py:370
 msgid ""
@@ -528,10 +561,10 @@ msgid ""
 "an address from the list once their bounce score exceeds the threshold. This "
 "value must be an integer. "
 msgstr ""
-"Liczba powiadomień, które wyłączony członek otrzyma, zanim jego adres "
-"zostanie usunięty z listy kontaktów. Ustaw tę wartość na 0, aby natychmiast "
-"usunąć adres z listy, gdy wynik odrzuceń przekroczy próg. Ta wartość musi "
-"być liczbą całkowitą. "
+"Liczba powiadomień, które zawieszony członek otrzyma, zanim jego adres "
+"zostanie usunięty z listy subskrybentów. Ustaw tę wartość na 0, aby "
+"natychmiast usunąć adres z listy, gdy punktacja za zwroty przekroczy "
+"maksymalny próg. Ta wartość musi być liczbą całkowitą. "
 
 #: forms/list_forms.py:387
 msgid "Public archives"
@@ -547,27 +580,27 @@ msgstr "Nie archiwizuj tej listy"
 
 #: forms/list_forms.py:393
 msgid "Plain text"
-msgstr "Zwykły tekst"
+msgstr "Czysty tekst"
 
 #: forms/list_forms.py:394
 msgid "Markdown text"
-msgstr ""
+msgstr "Tekst Markdown"
 
 #: forms/list_forms.py:400
 msgid "Archive policy"
-msgstr "Zasady archiwizacji"
+msgstr "Polityka archiwizacji"
 
 #: forms/list_forms.py:401
 msgid "Policy for archiving messages for this list"
-msgstr "Zasady archiwizacji wiadomości dla tej listy"
+msgstr "Polityka archiwizacji wiadomości dla tej listy"
 
 #: forms/list_forms.py:406
 msgid "Active archivers"
-msgstr "Aktywni archiwizatorzy"
+msgstr "Aktywne archiwizatory"
 
 #: forms/list_forms.py:414
 msgid "Archive Rendering mode"
-msgstr ""
+msgstr "Tryb Renderowania Archiwum"
 
 #: forms/list_forms.py:416
 msgid ""
@@ -575,6 +608,9 @@ msgid ""
 "formatting based on markup in the email.\n"
 "Currently, this option is only supported by Hyperkitty."
 msgstr ""
+"Ta opcja umożliwia renderowanie wiadomości e-mail w archiwizatorze jako "
+"tekstu sformatowanego na podstawie znaczników w wiadomości e-mail.\n"
+"Obecnie ta opcja jest obsługiwana tylko przez Hyperkitty."
 
 #: forms/list_forms.py:453
 msgid "Acceptable aliases"
@@ -592,7 +628,7 @@ msgid ""
 msgstr ""
 "Jest to lista, po jednym w wierszu, adresów i wyrażeń regularnych pasujących "
 "do adresów, które są dopuszczalne w Do: lub DW: zamiast adresu wysyłania "
-"listy, gdy włączona jest opcja „require_explicit_destination”.  Wpisy to "
+"listy, gdy włączona jest opcja „Wymagać Jawnego Adresowania”.  Wpisy to "
 "adresy e-mail lub wyrażenia regularne pasujące do adresów email. Wyrażenia "
 "regularne są wpisami rozpoczynającymi się od „^” i są dopasowywane do "
 "każdego adresu odbiorcy w wiadomości. Dopasowanie odbywa się za pomocą "
@@ -600,19 +636,19 @@ msgstr ""
 
 #: forms/list_forms.py:469
 msgid "Require Explicit Destination"
-msgstr ""
+msgstr "Wymagać Jawnego Adresowania"
 
 #: forms/list_forms.py:471
 msgid ""
 "This checks to ensure that the list posting address or an acceptable alias "
 "explicitly appears in a To: or Cc: header in the post."
 msgstr ""
-"Sprawdza to, czy adres lub lista dopuszczalnego aliasu jawnie pojawia się w "
-"nagłówku Do: lub DW: w poście."
+"Sprawdza to, czy adres lista lub jej alias jawnie pojawia się w nagłówku Do: "
+"lub DW: w mailu."
 
 #: forms/list_forms.py:479
 msgid "Administrivia"
-msgstr "Administrivia"
+msgstr "Sprawy Administracyjne"
 
 #: forms/list_forms.py:481
 msgid ""
@@ -621,14 +657,18 @@ msgid ""
 "it to the administrative requests queue, notifying the administrator of the "
 "new request, in the process."
 msgstr ""
+"Test Sprawy Administracyjne sprawdza czy wiadomość jest zgłoszeniem "
+"administracyjnym ( prośba o subskrypcję, wypisanie się z listy itp.), jeśli "
+"tak doda ją do kolejki zgłoszeń administracyjnych i powiadomi o tym "
+"administratora."
 
 #: forms/list_forms.py:490
 msgid "Default action to take when a member posts to the list"
-msgstr ""
+msgstr "Domyślna akcja podejmowana, gdy użytkownik opublikuje post na liście"
 
 #: forms/list_forms.py:492
 msgid "Please choose a default member action."
-msgstr ""
+msgstr "Wybierz domyślną akcję subskrybenta."
 
 #: forms/list_forms.py:497
 msgid ""
@@ -641,14 +681,26 @@ msgid ""
 "Accept: accepts any postings without any further checks.\n"
 "Default Processing: run additional checks and accept the message."
 msgstr ""
+"Domyślna akcja podejmowana, gdy użytkownik opublikuje wiadomość na liście.\n"
+"Wstrzymaj: powoduje wstrzymanie wiadomości do zatwierdzenia przez "
+"moderatorów listy.\n"
+"Odrzuć: automatycznie odrzuca wiadomość, wysyłając powiadomienie o "
+"odrzuceniu do autora postu. Tekst powiadomienia o odrzuceniu może zostać "
+"skonfigurowany przez użytkownika.\n"
+"Zignoruj: po prostu odrzuca wiadomość, bez wysyłania powiadomienia do autora "
+"postu.\n"
+"Akceptuj: akceptuje wszystkie posty bez dalszych sprawdzeń.\n"
+"Przetwarzanie Domyślne: uruchamia dodatkowe kontrole i akceptuje wiadomość."
 
 #: forms/list_forms.py:512
 msgid "Default action to take when a non-member posts to the list"
 msgstr ""
+"Domyślna akcja podejmowana, gdy osoba niebędąca subskrybentem publikuje wpis "
+"na liście"
 
 #: forms/list_forms.py:514
 msgid "Please choose a default non-member action."
-msgstr ""
+msgstr "Wybierz domyślną akcję nie-subskrybenta."
 
 #: forms/list_forms.py:519
 msgid ""
@@ -656,11 +708,14 @@ msgid ""
 "against the list of explicitly accepted, held, rejected (bounced), and "
 "discarded addresses. If no match is found, then this action is taken."
 msgstr ""
+"Po otrzymaniu wiadomości od osoby niebędącej subskrybentem, nadawca "
+"wiadomości jest dopasowywany do adresów wskazanych w listach adresów "
+"zaakceptowanych, wstrzymanych, odrzuconych i zignorowanych . Jeśli nie "
+"zostanie znalezione żadne dopasowanie, podejmowana jest ta akcja."
 
 #: forms/list_forms.py:528
-#, fuzzy
 msgid "Emergency Moderation"
-msgstr "Zatrzymane do moderacji"
+msgstr "Moderowanie Awaryjne"
 
 #: forms/list_forms.py:530
 msgid ""
@@ -668,20 +723,25 @@ msgid ""
 "held for moderation. Turn this option on when your list is experiencing a "
 "flamewar and you want a cooling off period. "
 msgstr ""
+"Gdy ta opcja jest włączona, cały ruch na liście jest moderowany awaryjnie, "
+"tj. zatrzymywany do moderacji. Opcję tę należy włączyć, gdy na liście trwa "
+"konflikt i potrzebny jest czas na ochłonięcie. "
 
 #: forms/list_forms.py:538
 msgid "Maximum message size"
-msgstr ""
+msgstr "Maksymalny rozmiar wiadomości"
 
 #: forms/list_forms.py:541
 msgid ""
 "The maximum allowed message size in KB. This can be used to prevent emails "
 "with large attachments. A size of 0 disables the check."
 msgstr ""
+"Maksymalny rozmiar wiadomości w KB. Można tego użyć do blokowania wiadomości "
+"e-mail z dużymi załącznikami. Rozmiar 0 wyłącza sprawdzanie."
 
 #: forms/list_forms.py:548
 msgid "Maximum number of recipients"
-msgstr ""
+msgstr "Maksymalna liczba odbiorców"
 
 #: forms/list_forms.py:551
 msgid ""
@@ -689,10 +749,13 @@ msgid ""
 "will be held for moderation. This can be used to prevent mass mailings from "
 "being accepted. A value of 0 disables the check."
 msgstr ""
+"Jeśli post ma tylu lub więcej wyraźnych odbiorców (Do: i Cc:), post zostanie "
+"zatrzymany do moderacji. Może to być wykorzystane do zapobiegania akceptacji "
+"masowych wysyłek. Wartość 0 wyłącza sprawdzanie."
 
 #: forms/list_forms.py:568
 msgid "Accept these non-members"
-msgstr ""
+msgstr "Akceptuj tych nie-subskrybentów"
 
 #: forms/list_forms.py:571
 msgid ""
@@ -705,10 +768,19 @@ msgid ""
 "add the address as a nonmember and set the nonmember's Moderation to Default "
 "Processing."
 msgstr ""
+"Jest to lista, jedna na linię, wyrażeń regularnych pasujących do adresów lub "
+"innych list na tym serwerze, których subskrybenci mogą wysyłać wiadomości na "
+"tę listę mailingową bez zapisywania się na listę. Wpisy zaczynające się od `^"
+"' są wyrażeniami regularnymi i są dopasowywane do adresów nadawców w "
+"wiadomości. Wpisy zaczynające się od `@' są innymi listami mailman na tym "
+"serwerze, których subskrybenci będą dopasowywani. Podczas gdy adresy nie "
+"będące wyrażeniami regularnymi mogą być wprowadzone tutaj, preferowane jest "
+"dodanie adresu jako nie-subskrybent i ustawienie moderowania nie-"
+"subskrybenta na Przetwarzanie Domyślne."
 
 #: forms/list_forms.py:586
 msgid "Hold these non-members"
-msgstr ""
+msgstr "Wstrzymaj tych nie-subskrybentów"
 
 #: forms/list_forms.py:589
 msgid ""
@@ -718,10 +790,16 @@ msgid ""
 "regexp addresses can be entered here, it is preferred to add the address as "
 "a nonmember and set the nonmember's Moderation to Hold."
 msgstr ""
+"Jest to lista, jedna na linię, wyrażeń regularnych pasujących do adresów nie-"
+"subskrybentów, z których posty są przechowywane automatycznie. Wpisy są "
+"wyrażeniami regularnymi zaczynającymi się od `^' i są dopasowywane do "
+"adresów nadawców w wiadomości. Chociaż można tu wprowadzić adresy nie będące "
+"wyrażeniami regularnymi, preferowane jest dodanie adresu jako nie-"
+"subskrybenta i ustawienie jej moderowania na Wstrzymaj."
 
 #: forms/list_forms.py:600
 msgid "Reject these non-members"
-msgstr ""
+msgstr "Odrzuć tych nie-subskrybentów"
 
 #: forms/list_forms.py:603
 msgid ""
@@ -731,10 +809,17 @@ msgid ""
 "message. While non-regexp addresses can be entered here, it is preferred to "
 "add the address as a nonmember and set the nonmember's Moderation to Reject."
 msgstr ""
+"Jest to lista, po jednym w wierszu, wyrażeń regularnych pasujących do "
+"adresów osób niebędących subskrybentami, z których posty są odrzucane z "
+"powiadomieniem nadawcy. Wpisy są wyrażeniami regularnymi zaczynającymi się "
+"od `^' i są dopasowywane do adresów nadawców w wiadomości. Chociaż można tu "
+"wprowadzać adresy niebędące wyrażeniami regularnymi, preferowane jest "
+"dodanie adresu jako osoby niebędącej subskrybentem i ustawienie opcji jej "
+"moderacji na Odrzuć."
 
 #: forms/list_forms.py:615
 msgid "Discard these non-members"
-msgstr ""
+msgstr "Zignoruj tych nie subskrybentów"
 
 #: forms/list_forms.py:618
 msgid ""
@@ -744,76 +829,84 @@ msgid ""
 "regexp addresses can be entered here, it is preferred to add the address as "
 "a nonmember and set the nonmember's Moderation to Discard."
 msgstr ""
+"Jest to lista, jedna na linię, wyrażeń regularnych pasujących do adresów nie "
+"będących subskrybentami, z których posty są automatycznie odrzucane. Wpisy "
+"są wyrażeniami regularnymi zaczynającymi się od `^' i są dopasowywane do "
+"adresów nadawców w wiadomości. Chociaż można tu wprowadzać adresy nie będące "
+"wyrażeniami regularnymi, preferowane jest dodanie adresu jako nie-"
+"subskrybent i ustawienie jej moderacji na Odrzuć."
 
 #: forms/list_forms.py:642
 msgid "Invalid alias regexp: {}: {}"
-msgstr ""
+msgstr "Niepoprawny regexp aliasu: {}: {}"
 
 #: forms/list_forms.py:649
 msgid "Invalid alias email: {}"
-msgstr ""
+msgstr "Niepoprawny alias email: {}"
 
 #: forms/list_forms.py:663
 msgid "Enable Digests"
-msgstr ""
+msgstr "Włączyć Paczki"
 
 #: forms/list_forms.py:664
 msgid "Should Mailman enable digests for this MailingList?"
-msgstr ""
+msgstr "Czy Mailman powinien włączyć Paczki dla tej listy mailingowej?"
 
 #: forms/list_forms.py:670
 msgid "Send Digest Periodically"
-msgstr ""
+msgstr "Wysyłaj Paczki Okresowo"
 
 #: forms/list_forms.py:671
 msgid "Should Mailman send out digests periodically?"
-msgstr ""
+msgstr "Czy Mailman powinien okresowo wysyłać Paczki?"
 
 #: forms/list_forms.py:677
 msgid "Digest Volume Frequency"
-msgstr ""
+msgstr "Częstotliwość Wolumenu Paczek"
 
 #: forms/list_forms.py:679
 msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
 msgstr ""
+"Z jaką częstotliwością Mailman powinien zwiększać numer woluminu paczek i "
+"resetować numer wydania?"
 
 #: forms/list_forms.py:684
 msgid "Digest size threshold"
-msgstr ""
+msgstr "Limit rozmiaru Paczki"
 
 #: forms/list_forms.py:686
 msgid "How big in Kb should a digest be before it gets sent out?"
-msgstr ""
+msgstr "Jak duży w Kb powinna być paczka, zanim zostanie wysłana?"
 
 #: forms/list_forms.py:697
 msgid "DMARC mitigation action"
-msgstr ""
+msgstr "Działanie łagodzące DMARC"
 
 #: forms/list_forms.py:701
 msgid "Please choose a DMARC mitigation action."
-msgstr ""
+msgstr "Wybierz działanie łagodzące DMARC."
 
 #: forms/list_forms.py:704
 msgid "No DMARC mitigations"
-msgstr ""
+msgstr "Brak ograniczeń DMARC"
 
 #: forms/list_forms.py:705
 msgid "Replace From: with list address"
-msgstr ""
+msgstr "Zastąp Od: adresem listy"
 
 #: forms/list_forms.py:708
 msgid "Wrap the message in an outer message From: the list."
-msgstr ""
+msgstr "Opakuj wiadomość w zewnętrzną wiadomość Od: listy."
 
 #: forms/list_forms.py:710
 msgid "Reject the message"
-msgstr ""
+msgstr "Odrzuć wiadomość"
 
 #: forms/list_forms.py:711
 msgid "Discard the message"
-msgstr ""
+msgstr "Zignoruj Wiadomość"
 
 #: forms/list_forms.py:714
 msgid ""
@@ -821,22 +914,26 @@ msgid ""
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
 "True."
 msgstr ""
+"Akcja stosowana do wiadomości Od: domeny publikującej politykę DMARC "
+"odrzucania lub kwarantanny lub do wszystkich wiadomości, jeśli DMARC "
+"Łagodzić Bezwarunkowo ustawiono na Tak."
 
 #: forms/list_forms.py:723
 msgid "DMARC Mitigate unconditionally"
-msgstr ""
+msgstr "DMARC Łagodzić Bezwarunkowo"
 
 #: forms/list_forms.py:725
 msgid ""
 "If DMARC mitigation action is munge_from or wrap_message, should it apply to "
 "all messages regardless of the DMARC policy of the From: domain."
 msgstr ""
+"Jeśli akcją łagodzącą DMARC jest zastąp adresem listy lub opakuj wiadomość, "
+"czy powinna ona mieć zastosowanie do wszystkich wiadomości niezależnie od "
+"polityki DMARC domeny Od:."
 
 #: forms/list_forms.py:731
-#, fuzzy
-#| msgid "Banned Addresses"
 msgid "DMARC Addresses"
-msgstr "Zablokowane adresy"
+msgstr "Adresy DMARC"
 
 #: forms/list_forms.py:734
 msgid ""
@@ -845,20 +942,28 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
+"Adresy e-mail i wyrażenia regularne pasujące do adresów e-mail, po jednym w "
+"wierszu. Wyrażenia regularne zaczynają się od „^”, jak w „^.*@example\\.com”"
+". Akcja łagodząca DMARC zostanie zastosowana do postów Od: z adresem "
+"pasującym do jednego z tych adresów lub wzorców, niezależnie od polityki "
+"DMARC domeny Od:."
 
 #: forms/list_forms.py:742
 msgid "DMARC rejection notice"
-msgstr ""
+msgstr "Powiadomienie o odrzuceniu DMARC"
 
 #: forms/list_forms.py:746
 msgid ""
 "Text to replace the default reason in any rejection notice to be sent when "
 "DMARC mitigation action of reject applies."
 msgstr ""
+"Tekst zastępujący domyślny powód w każdym powiadomieniu o odrzuceniu, które "
+"ma zostać wysłane, gdy ma zastosowanie akcja łagodząca DMARC polegająca na "
+"odrzuceniu."
 
 #: forms/list_forms.py:751
 msgid "DMARC wrapped message text"
-msgstr ""
+msgstr "Tekst opakowanej wiadomości DMARC"
 
 #: forms/list_forms.py:755
 msgid ""
@@ -866,20 +971,23 @@ msgid ""
 "message part in the wrapped message when DMARC mitigation action of wrap "
 "message applies."
 msgstr ""
+"Tekst, który ma zostać dodany jako oddzielna część text/plain MIME "
+"poprzedzająca oryginalną część wiadomości w opakowanej wiadomości, gdy ma "
+"zastosowanie akcja łagodząca DMARC opakowywania wiadomości."
 
 #: forms/list_forms.py:763 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
 #: templatetags/membership_helpers.py:81 templatetags/membership_helpers.py:87
 msgid "None"
-msgstr ""
+msgstr "Brak"
 
 #: forms/list_forms.py:764
 msgid "Individual"
-msgstr ""
+msgstr "Indywidualna"
 
 #: forms/list_forms.py:765
 msgid "Full"
-msgstr ""
+msgstr "Pełna"
 
 #: forms/list_forms.py:769
 msgid ""
@@ -892,20 +1000,28 @@ msgid ""
 "    Full: All of the 'individual' personalization plus recipient "
 "header           modification. "
 msgstr ""
+"\n"
+"    Brak: Brak personalizacji.\n"
+"\n"
+"    Indywidualna: Każdy otrzymuje unikalną kopię wiadomości i jest jeszcze "
+"kilka zmiennych zastępczych, ale nagłówki nie są modyfikowane.\n"
+"\n"
+"    Full: Pełna Indywidualna personalizacja plus modyfikacja nagłówka "
+"odbiorcy. "
 
 #: forms/list_forms.py:781 templates/postorius/lists/held_messages.html:30
 #: templates/postorius/lists/held_messages.html:121
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
-msgstr ""
+msgstr "Odrzuć"
 
 #: forms/list_forms.py:782
 msgid "Forward"
-msgstr ""
+msgstr "Przekaż"
 
 #: forms/list_forms.py:783
 msgid "Preserve"
-msgstr ""
+msgstr "Zachowaj"
 
 #: forms/list_forms.py:787
 msgid ""
@@ -916,20 +1032,28 @@ msgid ""
 " Forward = forward the message to the list owner(s).\n"
 " Preserve = save the message in qfiles/bad.\n"
 msgstr ""
+"Działanie podejmowane w przypadku wiadomości bez treści\n"
+"po przefiltrowaniu.\n"
+" Zignoruj = po cichu odrzuć wiadomość.\n"
+" Odrzuć = odrzuć wiadomość i powiadom nadawcę.\n"
+" Przekaż = prześlij wiadomość do właściciela (właścicieli) listy.\n"
+" Zachowaj = zachowaj wiadomość w qfiles/bad.\n"
 
 #: forms/list_forms.py:806
 msgid "Personalize"
-msgstr ""
+msgstr "Personalizuj"
 
 #: forms/list_forms.py:813
 msgid "Anonymous list"
-msgstr ""
+msgstr "Lista anonimowa"
 
 #: forms/list_forms.py:815
 msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
 msgstr ""
+"Ukrywa nadawcę wiadomości, zastępując go adresem listy (usuwa pola Od, "
+"Nadawca i Odpowiedz-Do)"
 
 #: forms/list_forms.py:824
 msgid "Include RFC2369 headers"
@@ -1100,13 +1224,15 @@ msgstr ""
 
 #: forms/list_forms.py:985
 msgid "Convert html to plaintext"
-msgstr ""
+msgstr "Konwertuj html na czysty tekst"
 
 #: forms/list_forms.py:987
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
 msgstr ""
+"Czy Mailman ma automatycznie konwertować text/html do czystego tekstu? "
+"Konwersja przeprowadzana jest po usunięciu załączników MIME."
 
 #: forms/list_forms.py:1000
 msgid "Respond and continue processing"
@@ -1118,7 +1244,7 @@ msgstr ""
 
 #: forms/list_forms.py:1002
 msgid "No automatic response"
-msgstr ""
+msgstr "Brak automatycznej reakcji"
 
 #: forms/list_forms.py:1007
 msgid "Autorespond to list owner"
@@ -1269,9 +1395,8 @@ msgid ""
 msgstr ""
 
 #: forms/list_forms.py:1152
-#, fuzzy
 msgid "Long Description"
-msgstr "Opis"
+msgstr "Szczegółowy Opis"
 
 #: forms/list_forms.py:1153
 msgid "A longer description of this mailing list."
@@ -1330,9 +1455,8 @@ msgid "The name of the linked newsgroup."
 msgstr ""
 
 #: forms/list_forms.py:1219
-#, fuzzy
 msgid "Newsgroup moderation"
-msgstr "Zatrzymane do moderacji"
+msgstr "Moderacja grupy News"
 
 #: forms/list_forms.py:1224
 msgid "The moderation policy for the linked newsgroup, if there is one."
@@ -1468,7 +1592,7 @@ msgstr "Wprowadź wzór."
 
 #: forms/list_forms.py:1383
 msgid "Please enter a valid pattern."
-msgstr "Wprowadź prawidłowy wzór."
+msgstr "Wprowadź poprawny wzór."
 
 #: forms/list_forms.py:1387 templates/postorius/domain/index.html:26
 msgid "Action"
@@ -1499,9 +1623,8 @@ msgid "Display Name"
 msgstr ""
 
 #: forms/member_forms.py:37
-#, fuzzy
 msgid "Please enter a display name."
-msgstr "Proszę wprowadź nazwę domeny"
+msgstr "Proszę wprowadzić nazwę, która będzie wyświetlana."
 
 #: forms/system.py:32
 msgid "Add ban"
@@ -1620,9 +1743,8 @@ msgid "nonmember"
 msgstr ""
 
 #: models.py:83
-#, fuzzy
 msgid "moderator"
-msgstr "Moderuj"
+msgstr "moderator"
 
 #: models.py:261
 msgid "Choose the template you want to customize."
@@ -1852,7 +1974,7 @@ msgstr "Użytkownicy"
 
 #: templates/postorius/base.html:109 templates/postorius/lists/summary.html:33
 msgid "Archives"
-msgstr "Archiwum"
+msgstr "Archiwa"
 
 #: templates/postorius/base.html:197
 msgid "Postorius Documentation"
@@ -2023,7 +2145,7 @@ msgstr ""
 #: templates/postorius/domain/template_index.html:45
 #: templates/postorius/lists/template_list.html:41
 msgid "No Templates."
-msgstr "Brak szablonów."
+msgstr "Brak Szablonów."
 
 #: templates/postorius/errors/generic.html:5
 msgid "Something went wrong"
@@ -2062,9 +2184,8 @@ msgid "Owner"
 msgstr ""
 
 #: templates/postorius/index.html:47
-#, fuzzy
 msgid "Moderator"
-msgstr "Moderuj"
+msgstr "Moderator"
 
 #: templates/postorius/index.html:52
 msgid "Member"
@@ -2098,7 +2219,7 @@ msgstr ""
 #: templates/postorius/menu/list_nav.html:74
 #: templates/postorius/menu/list_nav.html:81
 msgid "Members"
-msgstr "Członkowie"
+msgstr "Subskrybenci"
 
 #: templates/postorius/index.html:92
 #: templates/postorius/lists/held_messages.html:11
@@ -2185,10 +2306,8 @@ msgstr ""
 #: templates/postorius/lists/confirm_removeall_subscribers.html:21
 #: templates/postorius/lists/mass_removal.html:17
 #: templates/postorius/lists/members.html:63
-#, fuzzy
-#| msgid "List members"
 msgid "Remove ALL members"
-msgstr "Lista członków"
+msgstr "Usuń WSZYSTKICH subskrybentów"
 
 #: templates/postorius/lists/confirm_token.html:12
 #, python-format
@@ -2330,7 +2449,7 @@ msgstr ""
 
 #: templates/postorius/lists/members.html:8
 msgid "List members"
-msgstr "Lista członków"
+msgstr "Lista subskrybentów"
 
 #: templates/postorius/lists/members.html:44
 msgid "Search members..."
@@ -2352,24 +2471,21 @@ msgid "Address"
 msgstr ""
 
 #: templates/postorius/lists/members.html:82
-#, fuzzy
-#| msgid "Delivery status"
 msgid "Delivery Status"
-msgstr "Status dostarczenia"
+msgstr "Status Dostarczania"
 
 #: templates/postorius/lists/members.html:85
 #: templates/postorius/user/subscriptions.html:24
 msgid "Delivery Mode"
-msgstr "Tryb dostarczania"
+msgstr "Tryb Dostarczania"
 
 #: templates/postorius/lists/members.html:88
 msgid "Moderation Action"
 msgstr ""
 
 #: templates/postorius/lists/members.html:93
-#, fuzzy
 msgid "Bounce Score"
-msgstr "Zachowanie domyślne"
+msgstr "Punktacja Zwrotów"
 
 #: templates/postorius/lists/members.html:119
 msgid "Masked per the user request"
@@ -2401,7 +2517,7 @@ msgstr ""
 #: templates/postorius/lists/pending_confirmations.html:48
 #: templates/postorius/lists/subscription_requests.html:57
 msgid "There are currently no subscription requests for this list."
-msgstr "Aktualnie ta lista jest pusta."
+msgstr "Aktualnie lista próśb o subskrypcję jest pusta."
 
 #: templates/postorius/lists/settings.html:7
 #: templates/postorius/menu/list_nav.html:86
@@ -2427,8 +2543,6 @@ msgstr ""
 "Aby skontaktować się z właścicielami listy, użyj następującego adresu e-mail:"
 
 #: templates/postorius/lists/summary.html:29
-#, fuzzy
-#| msgid "You have to login to visit the archives of this list."
 msgid "You have to sign in to visit the archives of this list."
 msgstr "Aby odwiedzić archiwum tej listy, musisz się zalogować."
 
@@ -2467,13 +2581,12 @@ msgstr "Anuluj subskrypcję"
 
 #: templates/postorius/lists/summary.html:63
 #: templates/postorius/user/subscription_preferences.html:49
-#, fuzzy
 msgid "Primary Address"
-msgstr "Twój adres email"
+msgstr "Adres Główny"
 
 #: templates/postorius/lists/summary.html:71
 msgid "Manage Subscription"
-msgstr "Zarządzaj subskrypcją"
+msgstr "Zarządzaj Subskrypcją"
 
 #: templates/postorius/lists/summary.html:86
 msgid "Subscribe to this list"
@@ -2500,9 +2613,8 @@ msgstr ""
 
 #: templates/postorius/lists/summary.html:96
 #: templates/postorius/lists/summary.html:124
-#, fuzzy
 msgid "Subscribe"
-msgstr "Subskrypcje"
+msgstr "Subskrybuj"
 
 #: templates/postorius/lists/summary.html:100
 msgid ""
@@ -2560,22 +2672,22 @@ msgstr ""
 #: templates/postorius/menu/list_nav.html:24
 #: templates/postorius/menu/list_nav.html:41
 msgid "Pending Approval"
-msgstr "Oczekujące na zatwierdzenie"
+msgstr "Oczekujące na Zatwierdzenie"
 
 #: templates/postorius/menu/list_nav.html:30
 #: templates/postorius/menu/list_nav.html:44
 msgid "Pending Confirmation"
-msgstr "Oczekujące na potwierdzenie"
+msgstr "Oczekujące na Potwierdzenie"
 
 #: templates/postorius/menu/list_nav.html:33
 #: templates/postorius/menu/list_nav.html:47
 msgid "Unsubscription Requests"
-msgstr "Prośby o anulowanie subskrypcji"
+msgstr "Prośby o wypisanie"
 
 #: templates/postorius/menu/list_nav.html:69
 #: templates/postorius/menu/list_nav.html:75
 msgid "Non-Members"
-msgstr "Niebędący członkami"
+msgstr "Nie-Subskrybent"
 
 #: templates/postorius/menu/list_nav.html:70
 #: templates/postorius/menu/list_nav.html:76
@@ -2593,7 +2705,7 @@ msgstr "Masowe usuwanie"
 
 #: templates/postorius/menu/list_nav.html:101
 msgid "Ban List"
-msgstr "Zablokowane adresy"
+msgstr "Zablokowane Adresy"
 
 #: templates/postorius/menu/user_nav.html:4
 msgid "Mailman Settings"
@@ -2622,9 +2734,8 @@ msgid "System Configuration"
 msgstr ""
 
 #: templates/postorius/system_information.html:11
-#, fuzzy
 msgid "Mailman System"
-msgstr "Ustawienia Mailmana"
+msgstr "System Mailman"
 
 #: templates/postorius/system_information.html:23
 msgid "Queues"
@@ -2707,9 +2818,8 @@ msgid "Subscription settings"
 msgstr "Ustawienia subskrypcji"
 
 #: templates/postorius/user/manage.html:8
-#, fuzzy
 msgid "Manage user"
-msgstr "Subskrypcje"
+msgstr "Zarządzaj użytkownikiem"
 
 #: templates/postorius/user/manage.html:18
 msgid "Addresses"
@@ -2731,25 +2841,20 @@ msgid "Role"
 msgstr ""
 
 #: templates/postorius/user/manage.html:85
-#, fuzzy
 msgid "User has no subscriptions."
-msgstr "Subskrypcje"
+msgstr "Użytkownik nie ma subskrypcji."
 
 #: templates/postorius/user/manage.html:88
-#, fuzzy
-#| msgid "Owners"
 msgid "Ownerships"
-msgstr "Właściciele"
+msgstr "Właścicielstwo"
 
 #: templates/postorius/user/manage.html:111
-#, fuzzy
 msgid "User has no ownerships."
-msgstr "Subskrypcje"
+msgstr "Użytkownik nie jest właścicielem."
 
 #: templates/postorius/user/manage.html:115
-#, fuzzy
 msgid "Web Account"
-msgstr "Konto"
+msgstr "Konto Web"
 
 #: templates/postorius/user/manage.html:118
 msgid "Username"
@@ -2802,7 +2907,7 @@ msgstr ""
 
 #: templatetags/nav_helpers.py:30
 msgid "Held Messages"
-msgstr "Wiadomości wstrzymane"
+msgstr "Wstrzymane Wiadomości"
 
 #: templatetags/nav_helpers.py:31
 msgid "Mass Removal"
@@ -2810,7 +2915,7 @@ msgstr "Masowe Usuwanie"
 
 #: templatetags/nav_helpers.py:32
 msgid "Mass Subscription"
-msgstr "Subskrypcja masowa"
+msgstr "Masowa Subskrypcja"
 
 #: templatetags/nav_helpers.py:33
 msgid "Subscription Options"
@@ -2947,9 +3052,8 @@ msgid "You are already subscribed"
 msgstr ""
 
 #: views/list.py:549
-#, fuzzy
 msgid "Subscription changed to {}"
-msgstr "Zasady subskrypcji"
+msgstr "Subskrypcja zmieniona na {}"
 
 #: views/list.py:554
 msgid "Something went wrong. Please try again. {} {}"
@@ -3085,9 +3189,8 @@ msgid "Subscriptions pending approval"
 msgstr "Subskrypcje oczekujące na zatwierdzenie"
 
 #: views/list.py:1228
-#, fuzzy
 msgid "Un-subscriptions pending approval"
-msgstr "Zasady anulowania subskrypcji"
+msgstr "Prośby o anulowanie subskrypcji oczekują na akceptację"
 
 #: views/list.py:1277
 msgid "The request has been accepted."
@@ -3148,14 +3251,12 @@ msgid "Member Policy"
 msgstr ""
 
 #: views/list.py:1326
-#, fuzzy
 msgid "Bounce Processing"
-msgstr "Zachowanie domyślne"
+msgstr "Przetwarzanie Zwrotów"
 
 #: views/list.py:1327
-#, fuzzy
 msgid "Newsgroup Gateway"
-msgstr "Zatrzymane do moderacji"
+msgstr "Bramka do grup News"
 
 #: views/list.py:1395
 msgid "The settings have been updated."
@@ -3221,17 +3322,16 @@ msgid "Attachment does not exist"
 msgstr ""
 
 #: views/system.py:31
-#, fuzzy
 msgid "Mailman Core Version"
-msgstr "Ustawienia Mailmana"
+msgstr "Mailman Core Wersja"
 
 #: views/system.py:32
 msgid "Mailman Core API Version"
-msgstr ""
+msgstr "Mailman Core Wersja API"
 
 #: views/system.py:33
 msgid "Mailman Core Python Version"
-msgstr ""
+msgstr "Mailman Core Python Wersja"
 
 #: views/user.py:103
 msgid "Your preferences have been updated."
