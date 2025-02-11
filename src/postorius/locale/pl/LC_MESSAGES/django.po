@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-04 18:49+0000\n"
-"PO-Revision-Date: 2025-02-10 22:49+0000\n"
+"PO-Revision-Date: 2025-02-11 16:27+0000\n"
 "Last-Translator: Tomasz Berner <tom@lodz.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/pl/>\n"
@@ -143,7 +143,7 @@ msgstr "Przetwarzanie domyślne"
 
 #: forms/fields.py:139
 msgid "Make at least one selection"
-msgstr "Dokonaj co najmniej jednego wyboru"
+msgstr "Wybierz co najmniej jedno"
 
 #: forms/fields.py:150 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
@@ -1209,7 +1209,7 @@ msgstr ""
 
 #: forms/list_forms.py:1088
 msgid "Send goodbye message"
-msgstr ""
+msgstr "Wysłać wiadomość pożegnalną"
 
 #: forms/list_forms.py:1090
 msgid ""
