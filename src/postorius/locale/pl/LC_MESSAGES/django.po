@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# Szylu <chipolade@gmail.com>, 2020.
+# Szylu <chipolade@gmail.com>, 2020, 2025.
 # Piotr Frankowski <piotr@ten.net.pl>, 2022.
 # Eryk Michalak <gnu.ewm@protonmail.com>, 2023.
 # Tomasz Berner <tom@lodz.pl>, 2025.
@@ -10,8 +10,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-04 18:49+0000\n"
-"PO-Revision-Date: 2025-02-10 22:49+0000\n"
-"Last-Translator: Tomasz Berner <tom@lodz.pl>\n"
+"PO-Revision-Date: 2025-02-11 16:27+0000\n"
+"Last-Translator: Szylu <chipolade@gmail.com>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/pl/>\n"
 "Language: pl\n"
@@ -123,7 +123,7 @@ msgstr ""
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
-msgstr "Zatrzymać do moderacji"
+msgstr "Zatrzymaj do moderacji"
 
 #: forms/fields.py:53
 msgid "Reject (with notification)"
@@ -143,7 +143,7 @@ msgstr "Przetwarzanie domyślne"
 
 #: forms/fields.py:139
 msgid "Make at least one selection"
-msgstr "Dokonaj co najmniej jednego wyboru"
+msgstr "Wybierz co najmniej jedno"
 
 #: forms/fields.py:150 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
@@ -1209,7 +1209,7 @@ msgstr ""
 
 #: forms/list_forms.py:1088
 msgid "Send goodbye message"
-msgstr ""
+msgstr "Wysłać wiadomość pożegnalną"
 
 #: forms/list_forms.py:1090
 msgid ""
