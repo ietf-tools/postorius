@@ -68,6 +68,29 @@ class DomainCreationTest(ViewTestCase):
         )
         a_new_domain.delete()
 
+    def test_new_domain_created_with_base_url_and_alias_domain(self):
+        self.client.login(username='su', password='pwd')
+        post_data = {
+            'mail_host': 'example.com',
+            'description': 'A new Domain.',
+            'site': '1',
+            'base_url': 'http://example.com/mailman3',
+            'alias_domain': 'x.example.com',
+        }
+        response = self.client.post(reverse('domain_new'), post_data)
+
+        self.assertHasSuccessMessage(response)
+        self.assertRedirects(response, reverse('domain_index'))
+
+        a_new_domain = self.mm_client.get_domain('example.com')
+        self.assertEqual(a_new_domain.mail_host, 'example.com')
+        self.assertEqual(a_new_domain.alias_domain, 'x.example.com')
+        self.assertEqual(a_new_domain.base_url, 'http://example.com/mailman3')
+        self.assertTrue(
+            MailDomain.objects.filter(mail_domain='example.com').exists()
+        )
+        a_new_domain.delete()
+
     def test_validation_of_mail_host(self):
         self.client.login(username='su', password='pwd')
         post_data = {
