@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-04 18:49+0000\n"
-"PO-Revision-Date: 2025-02-11 21:45+0000\n"
+"PO-Revision-Date: 2025-02-13 00:15+0000\n"
 "Last-Translator: Tomasz Berner <tom@lodz.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/pl/>\n"
@@ -700,7 +700,7 @@ msgstr ""
 
 #: forms/list_forms.py:514
 msgid "Please choose a default non-member action."
-msgstr "Wybierz domyślną akcję nie-subskrybenta."
+msgstr "Wybierz domyślną akcję dla nie-subskrybenta."
 
 #: forms/list_forms.py:519
 msgid ""
@@ -1041,7 +1041,7 @@ msgstr ""
 
 #: forms/list_forms.py:806
 msgid "Personalize"
-msgstr "Personalizuj"
+msgstr "Personalizacja"
 
 #: forms/list_forms.py:813
 msgid "Anonymous list"
@@ -1052,12 +1052,12 @@ msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
 msgstr ""
-"Ukrywa nadawcę wiadomości, zastępując go adresem listy (usuwa pola Od, "
-"Nadawca i Odpowiedz-Do)"
+"Ukrywa nadawcę wiadomości, zastępując go adresem listy (usuwa pola From, "
+"Sender i Reply-To)"
 
 #: forms/list_forms.py:824
 msgid "Include RFC2369 headers"
-msgstr ""
+msgstr "Dołącz nagłówki RFC2369"
 
 #: forms/list_forms.py:826
 msgid ""
@@ -1072,30 +1072,48 @@ msgid ""
 "headers, but this is not recommended (and in fact, your ability to disable "
 "these headers may eventually go away)."
 msgstr ""
+"Tak, jest to wysoce zalecane. RFC2369 definiuje zestaw nagłówków List-*, "
+"które są zwykle dodawane do każdej wiadomości wysyłanej do subskrybentów "
+"listy. Są one bardzo pomocne dla użytkowników końcowych korzystających z "
+"czytników poczty zgodnych ze standardami RFC. Zwykle powinny być one zawsze "
+"włączone. Jednak nie wszystkie czytniki poczty są zgodne z tymi standardami, "
+"jeśli masz dużą liczbę subskrybentów, którzy używają niezgodnych czytników "
+"poczty, mogą być oni zirytowani tymi nagłówkami. Powinieneś najpierw "
+"spróbować nauczyć swoich użytkowników, dlaczego te nagłówki istnieją i jak "
+"je ukryć w swoich klientach pocztowych. W ostateczności można wyłączyć te "
+"nagłówki, ale nie jest to zalecane (a w rzeczywistości możliwość wyłączenia "
+"tych nagłówków może ostatecznie zostać usunięta)."
 
 #: forms/list_forms.py:844
 msgid "Include the list post header"
-msgstr ""
+msgstr "Dołącz nagłówek List-Post"
 
 #: forms/list_forms.py:846
 msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
 msgstr ""
+"Ta opcja może być ustawiona na nie dla list ogłoszeniowych, które nie chcą "
+"dołączać nagłówka List-Post, ponieważ publikowanie na liście jest "
+"ograniczone i subskrybenci listy co do zasady mogą tylko odbierać listy, nie "
+"mogą na listę ich wysyłać."
 
 #: forms/list_forms.py:852
 msgid "Explicit reply-to address"
-msgstr ""
+msgstr "Adres zwrotny Reply-to"
 
 #: forms/list_forms.py:855
 msgid ""
 "This option allows admins to set an explicit Reply-to address. It is only "
 "used if the reply-to is set to use an explicitly set header"
 msgstr ""
+"Ta opcja umożliwia administratorom ustawienie adresu w polu Reply-to "
+"nagłówka maila. Jest używana tylko wtedy, gdy \"Odpowiedź trafia do listy\" "
+"jest ustawiona jako \"Ustaw nagłówek Reply-to\""
 
 #: forms/list_forms.py:864
 msgid "First strip Reply-To"
-msgstr ""
+msgstr "Wyczyść pole Reply-To"
 
 #: forms/list_forms.py:866
 msgid ""
@@ -1103,26 +1121,29 @@ msgid ""
 "stripped? If so, this will be done regardless of whether an explict Reply-"
 "To: header is added by Mailman or not."
 msgstr ""
+"Czy każdy istniejący nagłówek Reply-To: znaleziony w oryginalnej wiadomości "
+"powinien zostać usunięty? Jeśli tak, zostanie to zrobione niezależnie od "
+"tego, czy nagłówek Reply-To: zostanie dodany przez Mailmana, czy nie."
 
 #: forms/list_forms.py:872 forms/list_forms.py:878
 msgid "Reply goes to list"
-msgstr ""
+msgstr "Odpowiedź trafia do listy"
 
 #: forms/list_forms.py:875
 msgid "Please choose a reply-to action."
-msgstr ""
+msgstr "Wybierz akcję dla „Odpowiedź trafia do listy”."
 
 #: forms/list_forms.py:877
 msgid "No Munging"
-msgstr ""
+msgstr "Nie modyfikuj"
 
 #: forms/list_forms.py:879
 msgid "Explicit Reply-to header set"
-msgstr ""
+msgstr "Ustaw nagłówek Reply-to"
 
 #: forms/list_forms.py:880
 msgid "Explicit Reply-to set; no Cc added"
-msgstr ""
+msgstr "Ustaw nagłówek Reply-to; nie dodawaj Cc"
 
 #: forms/list_forms.py:883
 msgid ""
@@ -1151,18 +1172,45 @@ msgid ""
 "list. To support these types of mailing lists, select Explicit Reply and set "
 "the Reply-To: address option to point to the parallel list."
 msgstr ""
+"Gdzie kierowane są odpowiedzi na wiadomości z listy? W przypadku większości "
+"list mailingowych zdecydowanie zaleca się wybranie opcji „Nie modyfikuj\".\n"
+"Ta opcja kontroluje, co Mailman robi z nagłówkiem Reply-To: w wiadomościach "
+"przepływających przez tę listę mailingową. Po ustawieniu na „Nie modyfikuj\""
+", nagłówek Reply-To: nie jest dodawany przez Mailmana, jeśli jest obecny w "
+"oryginalnej wiadomości, nie jest usuwany. Ustawienie tej wartości na „"
+"Odpowiedź trafia do listy” powoduje, że Mailman wstawia określony nagłówek "
+"Reply-To: we wszystkich wiadomościach, zastępując nagłówek w oryginalnej "
+"wiadomości, jeśli to konieczne dodawany jest nagłówek Reply-to. „Ustaw "
+"nagłówek Reply-to; nie dodawaj Cc” jest przydatny dla list rozsyłających "
+"tylko komunikaty, w takim przypadku pozwala to uniknąć odpowiadania na adres "
+"listy. Istnieje wiele powodów, dla których nie należy dodawać lub zastępować "
+"nagłówka Reply-To:. Jednym z nich jest to, że niektórzy użytkownicy polegają "
+"na własnych ustawieniach Reply-To:, aby przekazać swój prawidłowy adres "
+"zwrotny. Innym jest to, że modyfikacja Reply-To: znacznie utrudnia wysyłanie "
+"prywatnych odpowiedzi. Patrz<a href="
+"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
+"Munging Considered Harmful</a> ogólna dyskusja na temat tego problemu. Patrz "
+"<a href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
+"Munging Considered Useful</a> zdanie odebne w tym temacie. Niektóre listy "
+"mailingowe mają ograniczone uprawnienia do publikowania, a równolegle "
+"istnieje listą poświęconą dyskusjom. Przykładami mogą być listy typu `"
+"patches' lub `checkin', gdzie zmiany w oprogramowaniu są publikowane przez "
+"system kontroli wersji, ale dyskusja na temat zmian odbywa się na liście "
+"mailingowej deweloperów. Aby obsługiwać tego typu listy mailingowe, wybierz "
+"opcję „Adres zwrotny Reply-to” i ustaw adres zwrotny tak, aby wskazywała na "
+"listę równoległą."
 
 #: forms/list_forms.py:917
 msgid "Pipeline"
-msgstr ""
+msgstr "Potok"
 
 #: forms/list_forms.py:923
 msgid "Type of pipeline you want to use for this mailing list"
-msgstr ""
+msgstr "Typ potoku, którego chcesz użyć dla tej listy mailingowej"
 
 #: forms/list_forms.py:929
 msgid "Filter content"
-msgstr ""
+msgstr "Filtrowanie zawartości"
 
 #: forms/list_forms.py:931
 msgid ""
@@ -1170,10 +1218,14 @@ msgid ""
 "below?\n"
 "<b>None of the settings below have any effect if this is No.</b>"
 msgstr ""
+"Czy Mailman powinien filtrować zawartość maili zgodnie z poniższymi "
+"ustawieniami?\n"
+"<b>Żadne z poniższych ustawień nie ma żadnego wpływu, jeśli opcja ustawiona "
+"jest na Nie.</b>"
 
 #: forms/list_forms.py:937
 msgid "Filter types"
-msgstr ""
+msgstr "Filtrowane typy"
 
 #: forms/list_forms.py:940
 msgid ""
@@ -1181,18 +1233,21 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
+"Typy MIME podlegające filtrowaniu w przesyłanej poczcie. Listę popularnych "
+"typów można znaleźć <a href=\"https://developer.mozilla.org/en-US/docs/Web/"
+"HTTP/Basics_of_HTTP/MIME_types/Common_types\">tutaj</a>"
 
 #: forms/list_forms.py:946
 msgid "Filter extensions"
-msgstr ""
+msgstr "Filtrowane rozszerzenia"
 
 #: forms/list_forms.py:948
 msgid "Extensions to filter from the incoming posts."
-msgstr ""
+msgstr "Rozszerzenia do filtrowania w przychodzących postach."
 
 #: forms/list_forms.py:951
 msgid "Pass types"
-msgstr ""
+msgstr "Dozwolone typy"
 
 #: forms/list_forms.py:954
 msgid ""
@@ -1200,27 +1255,32 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
+"Typy MIME dozwolone w przesyłanej poczcie. Listę popularnych typów można "
+"znaleźć <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+"Basics_of_HTTP/MIME_types/Common_types\">tutaj</a>"
 
 #: forms/list_forms.py:960
 msgid "Pass extensions"
-msgstr ""
+msgstr "Dozwolone rozszerzenia"
 
 #: forms/list_forms.py:962
 msgid "Extensions to allow in the incoming posts."
-msgstr ""
+msgstr "Rozszerzenia dozwolone w przychodzących postach."
 
 #: forms/list_forms.py:968
 msgid "Collapse alternatives"
-msgstr ""
+msgstr "Zwiń alternatywy"
 
 #: forms/list_forms.py:970
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr ""
+"Czy Mailman powinien zwinąć multipart/alternative do pierwszej części "
+"zawartości?"
 
 #: forms/list_forms.py:978
 msgid "Filter Action"
-msgstr ""
+msgstr "Filtr Akcji"
 
 #: forms/list_forms.py:985
 msgid "Convert html to plaintext"
@@ -1231,8 +1291,9 @@ msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
 msgstr ""
-"Czy Mailman ma automatycznie konwertować text/html do czystego tekstu? "
-"Konwersja przeprowadzana jest po usunięciu załączników MIME."
+"Czy Mailman ma automatycznie konwertować części tekstu w formacie text/html "
+"do czystego tekstu? Konwersja przeprowadzana jest po usunięciu załączników "
+"MIME."
 
 #: forms/list_forms.py:1000
 msgid "Respond and continue processing"
@@ -1369,23 +1430,23 @@ msgstr ""
 
 #: forms/list_forms.py:1122
 msgid "Not Moderated"
-msgstr ""
+msgstr "Nie Moderowana"
 
 #: forms/list_forms.py:1123
 msgid "Moderated but allows for open posting"
-msgstr ""
+msgstr "Moderowany, ale pozwala na otwarte publikowanie"
 
 #: forms/list_forms.py:1124
 msgid "Moderated"
-msgstr ""
+msgstr "Moderowana"
 
 #: forms/list_forms.py:1136
 msgid "Show list on index page"
-msgstr ""
+msgstr "Pokaż listę na stronie indeksu"
 
 #: forms/list_forms.py:1138
 msgid "Choose whether to include this list on the list of all lists"
-msgstr ""
+msgstr "Zdecyduj, czy ta lista ma być wyświetlana na liście wszystkich list"
 
 #: forms/list_forms.py:1145
 msgid ""
@@ -1393,6 +1454,9 @@ msgid ""
 "lists, or in headers, and so forth. It should be as succinct as you can get "
 "it, while still identifying what the list is."
 msgstr ""
+"Ten opis jest używany, gdy lista mailingowa jest wyświetlana na stronie "
+"indeksu list a także w nagłówkach listy. Powinien być tak zwięzły, jak to "
+"tylko możliwe, jednocześnie identyfikując, czym jest lista."
 
 #: forms/list_forms.py:1152
 msgid "Long Description"
@@ -1400,81 +1464,87 @@ msgstr "Szczegółowy Opis"
 
 #: forms/list_forms.py:1153
 msgid "A longer description of this mailing list."
-msgstr ""
+msgstr "Dłuższy opis listy mailingowej."
 
 #: forms/list_forms.py:1158
 msgid "Display name"
-msgstr ""
+msgstr "Wyświetlana nazwa"
 
 #: forms/list_forms.py:1160
 msgid "Display name is the name shown in the web interface."
-msgstr ""
+msgstr "Wyświetlana nazwa to nazwa wyświetlana w interfejsie webowym."
 
 #: forms/list_forms.py:1163
 msgid "Subject prefix"
-msgstr ""
+msgstr "Prefiks Tematu"
 
 #: forms/list_forms.py:1168
 msgid "Preferred Language"
-msgstr ""
+msgstr "Preferowany Język"
 
 #: forms/list_forms.py:1174
 msgid "Members List Visibility"
-msgstr ""
+msgstr "Widoczność Listy Subskrybentów"
 
 #: forms/list_forms.py:1179
 msgid "Who is allowed to see members list for this MailingList?"
-msgstr ""
+msgstr "Kto może zobaczyć listę subskrybentów tej listy mailingowej?"
 
 #: forms/list_forms.py:1198
 msgid "Gateway to mail"
-msgstr ""
+msgstr "Bramka do poczty"
 
 #: forms/list_forms.py:1200
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
+"Flaga wskazująca, że posty do połączonej grupy dyskusyjnej Usenet powinny "
+"być kierowane na listę"
 
 #: forms/list_forms.py:1207
 msgid "Gateway to news"
-msgstr ""
+msgstr "Bramka do Usenet"
 
 #: forms/list_forms.py:1209
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
+"Flaga wskazująca, że posty na liście powinny być kierowane do powiązanej "
+"grupy dyskusyjnej Usenet."
 
 #: forms/list_forms.py:1214
 msgid "Linked Newsgroup"
-msgstr ""
+msgstr "Połączona grupa dyskusyjna Usenet"
 
 #: forms/list_forms.py:1216
 msgid "The name of the linked newsgroup."
-msgstr ""
+msgstr "Nazwa połączonej grupy dyskusyjnej Usenet."
 
 #: forms/list_forms.py:1219
 msgid "Newsgroup moderation"
-msgstr "Moderacja grupy News"
+msgstr "Moderacja grupy Usenet"
 
 #: forms/list_forms.py:1224
 msgid "The moderation policy for the linked newsgroup, if there is one."
-msgstr ""
+msgstr "Zasady moderacji dla połączonej grupy dyskusyjnej, jeśli taka istnieje."
 
 #: forms/list_forms.py:1231
 msgid "NNTP Include subject prefix "
-msgstr ""
+msgstr "NNTP Dołącz prefiks tematu "
 
 #: forms/list_forms.py:1233
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr ""
+"Flaga wskazująca, czy „Prefiks tematu” listy powinien być zawarty w postach "
+"kierowanych do Usenetu."
 
 #: forms/list_forms.py:1243
 msgid "Emails to mass subscribe"
-msgstr "Adresy e-mail do masowej rejestracji"
+msgstr "Adresy e-mail do rejestracji"
 
 #: forms/list_forms.py:1245
 msgid ""
@@ -1552,15 +1622,15 @@ msgstr ""
 
 #: forms/list_forms.py:1346
 msgid "Emails to Unsubscribe"
-msgstr ""
+msgstr "Adresy e-mail do usunięcia"
 
 #: forms/list_forms.py:1347
 msgid "Add one email address on each line"
-msgstr ""
+msgstr "Dodaj jeden adres e-mail w każdym wierszu"
 
 #: forms/list_forms.py:1363
 msgid "Default antispam action"
-msgstr ""
+msgstr "Domyślne działanie antyspamowe"
 
 #: forms/list_forms.py:1368
 msgid "Header"
@@ -2345,7 +2415,7 @@ msgstr "Filtry nagłówka"
 #: templates/postorius/user/list_options.html:28
 #: templates/postorius/user/mailman_settings.html:23
 msgid "Save changes"
-msgstr ""
+msgstr "Zapisz zmiany"
 
 #: templates/postorius/lists/header_matches.html:70
 msgid "Changes pending, click on the button to save them."
@@ -2422,17 +2492,17 @@ msgstr ""
 
 #: templates/postorius/lists/mass_removal.html:14
 msgid "Remove listed users"
-msgstr ""
+msgstr "Usuwanie wymienionych użytkowników"
 
 #: templates/postorius/lists/mass_subscribe.html:7
 #: templates/postorius/menu/list_nav.html:93
 #: templates/postorius/menu/list_nav.html:97
 msgid "Mass subscribe"
-msgstr "Subskrybuj masowo"
+msgstr "Hurtowy zapis"
 
 #: templates/postorius/lists/mass_subscribe.html:16
 msgid "Subscribe users"
-msgstr "Subskrybuj użytkowników"
+msgstr "Zapisz użytkowników"
 
 #: templates/postorius/lists/memberoptions.html:7
 #: templates/postorius/user/list_options.html:7
@@ -2687,7 +2757,7 @@ msgstr "Prośby o wypisanie"
 #: templates/postorius/menu/list_nav.html:69
 #: templates/postorius/menu/list_nav.html:75
 msgid "Non-Members"
-msgstr "Nie-Subskrybent"
+msgstr "Nie-Subskrybenci"
 
 #: templates/postorius/menu/list_nav.html:70
 #: templates/postorius/menu/list_nav.html:76
@@ -2696,12 +2766,12 @@ msgstr "Moderatorzy"
 
 #: templates/postorius/menu/list_nav.html:90
 msgid "Mass operations"
-msgstr "Operacje masowe"
+msgstr "Działania hurtowe"
 
 #: templates/postorius/menu/list_nav.html:94
 #: templates/postorius/menu/list_nav.html:98
 msgid "Mass removal"
-msgstr "Masowe usuwanie"
+msgstr "Hurtowe usunięcie"
 
 #: templates/postorius/menu/list_nav.html:101
 msgid "Ban List"
@@ -2915,7 +2985,7 @@ msgstr "Masowe Usuwanie"
 
 #: templatetags/nav_helpers.py:32
 msgid "Mass Subscription"
-msgstr "Masowa Subskrypcja"
+msgstr "Hurtowy Zapis"
 
 #: templatetags/nav_helpers.py:33
 msgid "Subscription Options"
@@ -3256,7 +3326,7 @@ msgstr "Przetwarzanie Zwrotów"
 
 #: views/list.py:1327
 msgid "Newsgroup Gateway"
-msgstr "Bramka do grup News"
+msgstr "Bramka Group Usenet"
 
 #: views/list.py:1395
 msgid "The settings have been updated."
