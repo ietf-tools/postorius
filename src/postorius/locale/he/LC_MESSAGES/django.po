@@ -1,13 +1,13 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# Yaron Shahrabani <sh.yaron@gmail.com>, 2020, 2021, 2022, 2023, 2024.
+# Yaron Shahrabani <sh.yaron@gmail.com>, 2020, 2021, 2022, 2023, 2024, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-14 00:39+0000\n"
-"PO-Revision-Date: 2024-12-17 18:06+0000\n"
+"PO-Revision-Date: 2025-02-14 09:29+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/he/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 5.9.2-dev\n"
+"X-Generator: Weblate 5.10-rc\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -71,14 +71,12 @@ msgid "Base Url"
 msgstr ""
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
-#, fuzzy
-#| msgid "Please enter a valid domain name or nothing."
 msgid "Please enter a valid URL for accessing Postorius or nothing."
-msgstr "נא להקליד שם תחום תקני או כלום."
+msgstr "נא להקליד שם תחום תקני כדי לגשת ל־Postrius או להשאיר ריק."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "כתובת הבסיס לגישה אל Postorius."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
