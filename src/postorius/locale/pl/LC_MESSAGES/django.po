@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-04 18:49+0000\n"
+"POT-Creation-Date: 2025-02-14 00:39+0000\n"
 "PO-Revision-Date: 2025-02-13 00:15+0000\n"
 "Last-Translator: Tomasz Berner <tom@lodz.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -18,9 +18,9 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && ("
-"n%100<12 || n%100>=14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
-"n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n"
+"%100<12 || n%100>=14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n"
+"%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 5.10-dev\n"
 
 #: forms/domain_forms.py:34
@@ -39,11 +39,11 @@ msgstr ""
 msgid "Mail Host"
 msgstr "Host Poczty"
 
-#: forms/domain_forms.py:48 forms/domain_forms.py:69
+#: forms/domain_forms.py:48 forms/domain_forms.py:79
 msgid "Please enter a domain name"
 msgstr "Wprowadź nazwę domeny"
 
-#: forms/domain_forms.py:49 forms/domain_forms.py:70
+#: forms/domain_forms.py:49 forms/domain_forms.py:80
 msgid "Please enter a valid domain name."
 msgstr "Wprowadź poprawną nazwę domeny."
 
@@ -64,7 +64,7 @@ msgstr "Opis"
 msgid "Alias Domain"
 msgstr "Alias Domeny"
 
-#: forms/domain_forms.py:61 forms/domain_forms.py:93
+#: forms/domain_forms.py:61 forms/domain_forms.py:103
 msgid "Please enter a valid domain name or nothing."
 msgstr "Wprowadź prawidłową nazwę domeny lub pozostaw pole puste."
 
@@ -73,14 +73,28 @@ msgid "Normally empty.  Used only for unusual Postfix configs."
 msgstr "Zwykle puste.  Używane tylko w nietypowych konfiguracjach Postfix."
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
+msgid "Base Url"
+msgstr ""
+
+#: forms/domain_forms.py:69 forms/domain_forms.py:114
+#, fuzzy
+#| msgid "Please enter a valid domain name or nothing."
+msgid "Please enter a valid URL for accessing Postorius or nothing."
+msgstr "Wprowadź prawidłową nazwę domeny lub pozostaw pole puste."
+
+#: forms/domain_forms.py:73
+msgid "The base URL for accessing Postorius."
+msgstr ""
+
+#: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
 msgstr "Host Web"
 
-#: forms/domain_forms.py:83
+#: forms/domain_forms.py:93
 msgid "Please enter a valid domain name"
 msgstr "Wprowadź poprawną nazwę domeny"
 
-#: forms/domain_forms.py:111
+#: forms/domain_forms.py:133
 msgid "Owner's Email"
 msgstr "Adres Email właściciela"
 
@@ -379,8 +393,8 @@ msgstr ""
 "Otwarta: subskrypcje są dodawane automatycznie\n"
 "Potwierdzanie: subskrybenci muszą potwierdzić subskrypcję za pomocą "
 "wysłanego do nich emaila\n"
-"Moderowanie: moderatorzy będą musieli autoryzować każdą subskrypcję ręcznie."
-"\n"
+"Moderowanie: moderatorzy będą musieli autoryzować każdą subskrypcję "
+"ręcznie.\n"
 "Potwierdzanie, potem Moderowanie: Najpierw subskrybenci muszą potwierdzić, a "
 "następnie moderator musi autoryzować subskrypcję."
 
@@ -770,8 +784,8 @@ msgid ""
 msgstr ""
 "Jest to lista, jedna na linię, wyrażeń regularnych pasujących do adresów lub "
 "innych list na tym serwerze, których subskrybenci mogą wysyłać wiadomości na "
-"tę listę mailingową bez zapisywania się na listę. Wpisy zaczynające się od `^"
-"' są wyrażeniami regularnymi i są dopasowywane do adresów nadawców w "
+"tę listę mailingową bez zapisywania się na listę. Wpisy zaczynające się od "
+"`^' są wyrażeniami regularnymi i są dopasowywane do adresów nadawców w "
 "wiadomości. Wpisy zaczynające się od `@' są innymi listami mailman na tym "
 "serwerze, których subskrybenci będą dopasowywani. Podczas gdy adresy nie "
 "będące wyrażeniami regularnymi mogą być wprowadzone tutaj, preferowane jest "
@@ -943,8 +957,8 @@ msgid ""
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
 "Adresy e-mail i wyrażenia regularne pasujące do adresów e-mail, po jednym w "
-"wierszu. Wyrażenia regularne zaczynają się od „^”, jak w „^.*@example\\.com”"
-". Akcja łagodząca DMARC zostanie zastosowana do postów Od: z adresem "
+"wierszu. Wyrażenia regularne zaczynają się od „^”, jak w „^.*@example\\."
+"com”. Akcja łagodząca DMARC zostanie zastosowana do postów Od: z adresem "
 "pasującym do jednego z tych adresów lub wzorców, niezależnie od polityki "
 "DMARC domeny Od:."
 
@@ -1175,10 +1189,10 @@ msgstr ""
 "Gdzie kierowane są odpowiedzi na wiadomości z listy? W przypadku większości "
 "list mailingowych zdecydowanie zaleca się wybranie opcji „Nie modyfikuj\".\n"
 "Ta opcja kontroluje, co Mailman robi z nagłówkiem Reply-To: w wiadomościach "
-"przepływających przez tę listę mailingową. Po ustawieniu na „Nie modyfikuj\""
-", nagłówek Reply-To: nie jest dodawany przez Mailmana, jeśli jest obecny w "
-"oryginalnej wiadomości, nie jest usuwany. Ustawienie tej wartości na „"
-"Odpowiedź trafia do listy” powoduje, że Mailman wstawia określony nagłówek "
+"przepływających przez tę listę mailingową. Po ustawieniu na „Nie modyfikuj"
+"\", nagłówek Reply-To: nie jest dodawany przez Mailmana, jeśli jest obecny w "
+"oryginalnej wiadomości, nie jest usuwany. Ustawienie tej wartości na "
+"„Odpowiedź trafia do listy” powoduje, że Mailman wstawia określony nagłówek "
 "Reply-To: we wszystkich wiadomościach, zastępując nagłówek w oryginalnej "
 "wiadomości, jeśli to konieczne dodawany jest nagłówek Reply-to. „Ustaw "
 "nagłówek Reply-to; nie dodawaj Cc” jest przydatny dla list rozsyłających "
@@ -1187,18 +1201,17 @@ msgstr ""
 "nagłówka Reply-To:. Jednym z nich jest to, że niektórzy użytkownicy polegają "
 "na własnych ustawieniach Reply-To:, aby przekazać swój prawidłowy adres "
 "zwrotny. Innym jest to, że modyfikacja Reply-To: znacznie utrudnia wysyłanie "
-"prywatnych odpowiedzi. Patrz<a href="
-"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
-"Munging Considered Harmful</a> ogólna dyskusja na temat tego problemu. Patrz "
-"<a href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
-"Munging Considered Useful</a> zdanie odebne w tym temacie. Niektóre listy "
-"mailingowe mają ograniczone uprawnienia do publikowania, a równolegle "
-"istnieje listą poświęconą dyskusjom. Przykładami mogą być listy typu `"
-"patches' lub `checkin', gdzie zmiany w oprogramowaniu są publikowane przez "
-"system kontroli wersji, ale dyskusja na temat zmian odbywa się na liście "
-"mailingowej deweloperów. Aby obsługiwać tego typu listy mailingowe, wybierz "
-"opcję „Adres zwrotny Reply-to” i ustaw adres zwrotny tak, aby wskazywała na "
-"listę równoległą."
+"prywatnych odpowiedzi. Patrz<a href=\"http://marc.merlins.org/netrants/reply-"
+"to-harmful.html\">`Reply-To' Munging Considered Harmful</a> ogólna dyskusja "
+"na temat tego problemu. Patrz <a href=\"http://marc.merlins.org/netrants/"
+"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> zdanie "
+"odebne w tym temacie. Niektóre listy mailingowe mają ograniczone uprawnienia "
+"do publikowania, a równolegle istnieje listą poświęconą dyskusjom. "
+"Przykładami mogą być listy typu `patches' lub `checkin', gdzie zmiany w "
+"oprogramowaniu są publikowane przez system kontroli wersji, ale dyskusja na "
+"temat zmian odbywa się na liście mailingowej deweloperów. Aby obsługiwać "
+"tego typu listy mailingowe, wybierz opcję „Adres zwrotny Reply-to” i ustaw "
+"adres zwrotny tak, aby wskazywała na listę równoległą."
 
 #: forms/list_forms.py:917
 msgid "Pipeline"
@@ -1528,7 +1541,8 @@ msgstr "Moderacja grupy Usenet"
 
 #: forms/list_forms.py:1224
 msgid "The moderation policy for the linked newsgroup, if there is one."
-msgstr "Zasady moderacji dla połączonej grupy dyskusyjnej, jeśli taka istnieje."
+msgstr ""
+"Zasady moderacji dla połączonej grupy dyskusyjnej, jeśli taka istnieje."
 
 #: forms/list_forms.py:1231
 msgid "NNTP Include subject prefix "
@@ -1664,7 +1678,7 @@ msgstr "Wprowadź wzór."
 msgid "Please enter a valid pattern."
 msgstr "Wprowadź poprawny wzór."
 
-#: forms/list_forms.py:1387 templates/postorius/domain/index.html:26
+#: forms/list_forms.py:1387 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr ""
 
@@ -2079,7 +2093,7 @@ msgid ""
 msgstr ""
 
 #: templates/postorius/domain/confirm_delete.html:33
-#: templates/postorius/domain/index.html:59
+#: templates/postorius/domain/index.html:61
 #: templates/postorius/domain/template_index.html:35
 #: templates/postorius/lists/confirm_delete.html:5
 #: templates/postorius/lists/members.html:168
@@ -2116,28 +2130,28 @@ msgstr "Aktualizuj"
 msgid "Add Domain"
 msgstr ""
 
-#: templates/postorius/domain/index.html:25
+#: templates/postorius/domain/index.html:26
 #: templates/postorius/menu/list_nav.html:71
 #: templates/postorius/menu/list_nav.html:77
 msgid "Owners"
 msgstr "Właściciele"
 
-#: templates/postorius/domain/index.html:38
-#: templates/postorius/domain/index.html:58
+#: templates/postorius/domain/index.html:40
+#: templates/postorius/domain/index.html:60
 #: templates/postorius/domain/template_index.html:34
 #: templates/postorius/lists/template_list.html:32
 msgid "Edit"
 msgstr ""
 
-#: templates/postorius/domain/index.html:50
+#: templates/postorius/domain/index.html:52
 msgid "remove"
 msgstr ""
 
-#: templates/postorius/domain/index.html:54
+#: templates/postorius/domain/index.html:56
 msgid "Add"
 msgstr "Dodaj"
 
-#: templates/postorius/domain/index.html:57
+#: templates/postorius/domain/index.html:59
 #: templates/postorius/domain/template_add.html:6
 #: templates/postorius/domain/template_delete.html:6
 #: templates/postorius/domain/template_index.html:6
@@ -2150,7 +2164,7 @@ msgstr "Dodaj"
 msgid "Templates"
 msgstr "Szablony"
 
-#: templates/postorius/domain/index.html:67
+#: templates/postorius/domain/index.html:69
 msgid "No domains yet."
 msgstr ""
 
@@ -3019,38 +3033,38 @@ msgstr ""
 msgid "Mailman REST API not available. Please start Mailman core."
 msgstr ""
 
-#: views/domain.py:86
+#: views/domain.py:87
 msgid "New Domain registered"
 msgstr ""
 
-#: views/domain.py:127
+#: views/domain.py:129
 #, python-format
 msgid "Domain %s updated"
 msgstr ""
 
-#: views/domain.py:130 views/list.py:1030
+#: views/domain.py:132 views/list.py:1030
 msgid "Please check the errors below"
 msgstr ""
 
-#: views/domain.py:154
+#: views/domain.py:157
 #, python-format
 msgid "The domain %s has been deleted."
 msgstr ""
 
-#: views/domain.py:160
+#: views/domain.py:163
 #, python-format
 msgid "The domain could not be deleted: %s"
 msgstr ""
 
-#: views/domain.py:182
+#: views/domain.py:185
 msgid "Added {} as an owner for {}"
 msgstr ""
 
-#: views/domain.py:217
+#: views/domain.py:220
 msgid "{} is not an owner for {}"
 msgstr ""
 
-#: views/domain.py:227
+#: views/domain.py:230
 msgid "Removed {} as an owner for {}"
 msgstr ""
 

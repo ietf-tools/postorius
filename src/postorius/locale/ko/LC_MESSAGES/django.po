@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-04 18:49+0000\n"
+"POT-Creation-Date: 2025-02-14 00:39+0000\n"
 "PO-Revision-Date: 2024-12-19 23:32+0000\n"
 "Last-Translator: Sejun Oh <stou0623@ajou.ac.kr>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -36,11 +36,11 @@ msgstr ""
 msgid "Mail Host"
 msgstr "메일 사용자"
 
-#: forms/domain_forms.py:48 forms/domain_forms.py:69
+#: forms/domain_forms.py:48 forms/domain_forms.py:79
 msgid "Please enter a domain name"
 msgstr "사용자명을 입력해주세요"
 
-#: forms/domain_forms.py:49 forms/domain_forms.py:70
+#: forms/domain_forms.py:49 forms/domain_forms.py:80
 msgid "Please enter a valid domain name."
 msgstr "사용가능한 사용자명을 입력해주세요."
 
@@ -61,7 +61,7 @@ msgstr "설명"
 msgid "Alias Domain"
 msgstr "도메인 별칭"
 
-#: forms/domain_forms.py:61 forms/domain_forms.py:93
+#: forms/domain_forms.py:61 forms/domain_forms.py:103
 msgid "Please enter a valid domain name or nothing."
 msgstr "유효한 도메인명을 입력하거나 아무것도 입력하지마세요."
 
@@ -70,14 +70,28 @@ msgid "Normally empty.  Used only for unusual Postfix configs."
 msgstr "보통은 비어 있습니다. 비정상적인 Postfix 구성에만 사용됩니다."
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
+msgid "Base Url"
+msgstr ""
+
+#: forms/domain_forms.py:69 forms/domain_forms.py:114
+#, fuzzy
+#| msgid "Please enter a valid domain name or nothing."
+msgid "Please enter a valid URL for accessing Postorius or nothing."
+msgstr "유효한 도메인명을 입력하거나 아무것도 입력하지마세요."
+
+#: forms/domain_forms.py:73
+msgid "The base URL for accessing Postorius."
+msgstr ""
+
+#: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
 msgstr "웹 운영자"
 
-#: forms/domain_forms.py:83
+#: forms/domain_forms.py:93
 msgid "Please enter a valid domain name"
 msgstr "유효한 도메인명을 입력해주세요"
 
-#: forms/domain_forms.py:111
+#: forms/domain_forms.py:133
 msgid "Owner's Email"
 msgstr "소유자의 이메일"
 
@@ -1699,7 +1713,7 @@ msgstr "패턴을 입력하십시오."
 msgid "Please enter a valid pattern."
 msgstr "올바른 패턴을 입력하십시오."
 
-#: forms/list_forms.py:1387 templates/postorius/domain/index.html:26
+#: forms/list_forms.py:1387 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "액션"
 
@@ -2212,7 +2226,7 @@ msgstr ""
 "      "
 
 #: templates/postorius/domain/confirm_delete.html:33
-#: templates/postorius/domain/index.html:59
+#: templates/postorius/domain/index.html:61
 #: templates/postorius/domain/template_index.html:35
 #: templates/postorius/lists/confirm_delete.html:5
 #: templates/postorius/lists/members.html:168
@@ -2249,28 +2263,28 @@ msgstr "업데이트"
 msgid "Add Domain"
 msgstr "도메인 추가"
 
-#: templates/postorius/domain/index.html:25
+#: templates/postorius/domain/index.html:26
 #: templates/postorius/menu/list_nav.html:71
 #: templates/postorius/menu/list_nav.html:77
 msgid "Owners"
 msgstr "오너"
 
-#: templates/postorius/domain/index.html:38
-#: templates/postorius/domain/index.html:58
+#: templates/postorius/domain/index.html:40
+#: templates/postorius/domain/index.html:60
 #: templates/postorius/domain/template_index.html:34
 #: templates/postorius/lists/template_list.html:32
 msgid "Edit"
 msgstr "편집"
 
-#: templates/postorius/domain/index.html:50
+#: templates/postorius/domain/index.html:52
 msgid "remove"
 msgstr "제거하기"
 
-#: templates/postorius/domain/index.html:54
+#: templates/postorius/domain/index.html:56
 msgid "Add"
 msgstr "추가"
 
-#: templates/postorius/domain/index.html:57
+#: templates/postorius/domain/index.html:59
 #: templates/postorius/domain/template_add.html:6
 #: templates/postorius/domain/template_delete.html:6
 #: templates/postorius/domain/template_index.html:6
@@ -2283,7 +2297,7 @@ msgstr "추가"
 msgid "Templates"
 msgstr "템플릿"
 
-#: templates/postorius/domain/index.html:67
+#: templates/postorius/domain/index.html:69
 msgid "No domains yet."
 msgstr ""
 
@@ -3282,38 +3296,38 @@ msgstr "글로벌 설정"
 msgid "Mailman REST API not available. Please start Mailman core."
 msgstr "메일맨 REST API를 사용할 수 없음. 메일맨 코어를 시작하십시오."
 
-#: views/domain.py:86
+#: views/domain.py:87
 msgid "New Domain registered"
 msgstr "새 도메인 등록"
 
-#: views/domain.py:127
+#: views/domain.py:129
 #, python-format
 msgid "Domain %s updated"
 msgstr "%s 도메인 업데이트"
 
-#: views/domain.py:130 views/list.py:1030
+#: views/domain.py:132 views/list.py:1030
 msgid "Please check the errors below"
 msgstr "아래의 오류를 확인하십시오"
 
-#: views/domain.py:154
+#: views/domain.py:157
 #, python-format
 msgid "The domain %s has been deleted."
 msgstr "%s 도메인이 삭제되었다."
 
-#: views/domain.py:160
+#: views/domain.py:163
 #, python-format
 msgid "The domain could not be deleted: %s"
 msgstr "도메인을 삭제할 수 없음: %s"
 
-#: views/domain.py:182
+#: views/domain.py:185
 msgid "Added {} as an owner for {}"
 msgstr "{}의 소유자로 {} 추가"
 
-#: views/domain.py:217
+#: views/domain.py:220
 msgid "{} is not an owner for {}"
 msgstr "{}이(가) {}의 소유자가 아님"
 
-#: views/domain.py:227
+#: views/domain.py:230
 msgid "Removed {} as an owner for {}"
 msgstr "{}이(가) {}의 소유자가 아님"
 

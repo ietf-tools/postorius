@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-04 18:49+0000\n"
+"POT-Creation-Date: 2025-02-14 00:39+0000\n"
 "PO-Revision-Date: 2024-12-30 02:00+0000\n"
 "Last-Translator: தமிழ்நேரம் <anishprabu.t@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -35,11 +35,11 @@ msgstr ""
 msgid "Mail Host"
 msgstr "அஞ்சல் புரவலன்"
 
-#: forms/domain_forms.py:48 forms/domain_forms.py:69
+#: forms/domain_forms.py:48 forms/domain_forms.py:79
 msgid "Please enter a domain name"
 msgstr "தயவுசெய்து ஒரு டொமைன் பெயரை உள்ளிடவும்"
 
-#: forms/domain_forms.py:49 forms/domain_forms.py:70
+#: forms/domain_forms.py:49 forms/domain_forms.py:80
 msgid "Please enter a valid domain name."
 msgstr "செல்லுபடியாகும் டொமைன் பெயரை உள்ளிடவும்."
 
@@ -60,7 +60,7 @@ msgstr ""
 msgid "Alias Domain"
 msgstr "மாற்றுப்பெயர் டொமைன்"
 
-#: forms/domain_forms.py:61 forms/domain_forms.py:93
+#: forms/domain_forms.py:61 forms/domain_forms.py:103
 msgid "Please enter a valid domain name or nothing."
 msgstr "செல்லுபடியாகும் டொமைன் பெயர் அல்லது எதுவும் உள்ளிடவும்."
 
@@ -71,14 +71,28 @@ msgstr ""
 "பயன்படுத்தப்படுகிறது."
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
+msgid "Base Url"
+msgstr ""
+
+#: forms/domain_forms.py:69 forms/domain_forms.py:114
+#, fuzzy
+#| msgid "Please enter a valid domain name or nothing."
+msgid "Please enter a valid URL for accessing Postorius or nothing."
+msgstr "செல்லுபடியாகும் டொமைன் பெயர் அல்லது எதுவும் உள்ளிடவும்."
+
+#: forms/domain_forms.py:73
+msgid "The base URL for accessing Postorius."
+msgstr ""
+
+#: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
 msgstr "வலை புரவலன்"
 
-#: forms/domain_forms.py:83
+#: forms/domain_forms.py:93
 msgid "Please enter a valid domain name"
 msgstr "செல்லுபடியாகும் டொமைன் பெயரை உள்ளிடவும்"
 
-#: forms/domain_forms.py:111
+#: forms/domain_forms.py:133
 msgid "Owner's Email"
 msgstr "உரிமையாளரின் மின்னஞ்சல்"
 
@@ -1650,7 +1664,7 @@ msgstr "தயவுசெய்து ஒரு வடிவத்தை உள
 msgid "Please enter a valid pattern."
 msgstr "சரியான வடிவத்தை உள்ளிடவும்."
 
-#: forms/list_forms.py:1387 templates/postorius/domain/index.html:26
+#: forms/list_forms.py:1387 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "செயல்"
 
@@ -2130,7 +2144,7 @@ msgstr ""
 "      "
 
 #: templates/postorius/domain/confirm_delete.html:33
-#: templates/postorius/domain/index.html:59
+#: templates/postorius/domain/index.html:61
 #: templates/postorius/domain/template_index.html:35
 #: templates/postorius/lists/confirm_delete.html:5
 #: templates/postorius/lists/members.html:168
@@ -2167,28 +2181,28 @@ msgstr ""
 msgid "Add Domain"
 msgstr "டொமைனைச் சேர்க்கவும்"
 
-#: templates/postorius/domain/index.html:25
+#: templates/postorius/domain/index.html:26
 #: templates/postorius/menu/list_nav.html:71
 #: templates/postorius/menu/list_nav.html:77
 msgid "Owners"
 msgstr "உரிமையாளர்கள்"
 
-#: templates/postorius/domain/index.html:38
-#: templates/postorius/domain/index.html:58
+#: templates/postorius/domain/index.html:40
+#: templates/postorius/domain/index.html:60
 #: templates/postorius/domain/template_index.html:34
 #: templates/postorius/lists/template_list.html:32
 msgid "Edit"
 msgstr "தொகு"
 
-#: templates/postorius/domain/index.html:50
+#: templates/postorius/domain/index.html:52
 msgid "remove"
 msgstr "அகற்று"
 
-#: templates/postorius/domain/index.html:54
+#: templates/postorius/domain/index.html:56
 msgid "Add"
 msgstr ""
 
-#: templates/postorius/domain/index.html:57
+#: templates/postorius/domain/index.html:59
 #: templates/postorius/domain/template_add.html:6
 #: templates/postorius/domain/template_delete.html:6
 #: templates/postorius/domain/template_index.html:6
@@ -2201,7 +2215,7 @@ msgstr ""
 msgid "Templates"
 msgstr "வார்ப்புருக்கள்"
 
-#: templates/postorius/domain/index.html:67
+#: templates/postorius/domain/index.html:69
 msgid "No domains yet."
 msgstr "இன்னும் களங்கள் இல்லை."
 
@@ -3117,38 +3131,38 @@ msgstr "உலகளாவிய அமைப்புகள்"
 msgid "Mailman REST API not available. Please start Mailman core."
 msgstr "மெயில்மேன் ரெச்ட் பநிஇ கிடைக்கவில்லை. தயவுசெய்து மெயில்மேன் கோர் தொடங்கவும்."
 
-#: views/domain.py:86
+#: views/domain.py:87
 msgid "New Domain registered"
 msgstr "புதிய டொமைன் பதிவு செய்யப்பட்டுள்ளது"
 
-#: views/domain.py:127
+#: views/domain.py:129
 #, python-format
 msgid "Domain %s updated"
 msgstr "டொமைன் %s புதுப்பிக்கப்பட்டன"
 
-#: views/domain.py:130 views/list.py:1030
+#: views/domain.py:132 views/list.py:1030
 msgid "Please check the errors below"
 msgstr "கீழே உள்ள பிழைகளை சரிபார்க்கவும்"
 
-#: views/domain.py:154
+#: views/domain.py:157
 #, python-format
 msgid "The domain %s has been deleted."
 msgstr "டொமைன் %s நீக்கப்பட்டுள்ளன."
 
-#: views/domain.py:160
+#: views/domain.py:163
 #, python-format
 msgid "The domain could not be deleted: %s"
 msgstr "டொமைனை நீக்க முடியவில்லை: %s"
 
-#: views/domain.py:182
+#: views/domain.py:185
 msgid "Added {} as an owner for {}"
 msgstr "{To க்கு உரிமையாளராக {} சேர்க்கப்பட்டது"
 
-#: views/domain.py:217
+#: views/domain.py:220
 msgid "{} is not an owner for {}"
 msgstr "{} {for க்கு உரிமையாளர் அல்ல"
 
-#: views/domain.py:227
+#: views/domain.py:230
 msgid "Removed {} as an owner for {}"
 msgstr "{} க்கு க்கு உரிமையாளராக {} அகற்றப்பட்டது"
 
