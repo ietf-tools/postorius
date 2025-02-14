@@ -80,3 +80,33 @@ class TestDomainEdit(ViewTestCase):
         self.assertEqual(response.status_code, 302)
         mdomain = MailDomain.objects.get(mail_domain=self.domain.mail_host)
         self.assertEqual(mdomain.site, new_site)
+
+    def test_add_alias_domain(self):
+        self.client.login(username='su', password='pwd')
+        response = self.client.post(
+            self.url,
+            dict(
+                mail_host='example.com',
+                alias_domain='x.example.com',
+                site=Site.objects.get_current().id,
+            ),
+        )
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(
+            self.domain.alias_domain, 'x.example.com'
+        )
+
+    def test_add_base_url(self):
+        self.client.login(username='su', password='pwd')
+        response = self.client.post(
+            self.url,
+            dict(
+                mail_host='example.com',
+                base_url='http://example.com/mailman3',
+                site=Site.objects.get_current().id,
+            ),
+        )
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(
+            self.domain.base_url, 'http://example.com/mailman3'
+        )

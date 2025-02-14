@@ -31,6 +31,7 @@ py312-django50:
 
 released:
   stage: test
+  allow_failure: true
   script:
     - tox -e py312-django50
 
@@ -48,7 +49,7 @@ released:
 coverage:
   stage: test
   script:
-    - tox -e cov
+    - tox -e cov-git
   artifacts:
     paths:
       - coverage

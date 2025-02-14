@@ -76,6 +76,7 @@ def domain_new(request):
                 mail_host=form.cleaned_data['mail_host'],
                 description=form.cleaned_data['description'],
                 alias_domain=form.cleaned_data['alias_domain'],
+                base_url=form.cleaned_data['base_url'],
                 owner=request.user.email,
             )
             try:
@@ -109,6 +110,7 @@ def domain_edit(request, domain):
         if form.is_valid():
             domain_obj.description = form.cleaned_data['description']
             domain_obj.alias_domain = form.cleaned_data['alias_domain']
+            domain_obj.base_url = form.cleaned_data['base_url']
             try:
                 web_host = MailDomain.objects.get(mail_domain=domain)
             except MailDomain.DoesNotExist:
@@ -132,6 +134,7 @@ def domain_edit(request, domain):
         form_initial = {
             'description': domain_obj.description,
             'alias_domain': domain_obj.alias_domain,
+            'base_url': domain_obj.base_url,
             'site': MailDomain.objects.get(mail_domain=domain).site,
         }
         form = DomainEditForm(initial=form_initial)

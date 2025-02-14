@@ -44,6 +44,10 @@ Security
 * Escape HTML in the message subject when rendering it in the Held messages
   pop-up. (See !972)
 
+Features
+--------
+* A domain's ``base_url`` attribute is now displayed and can be set.
+  (closes #594)
 
 .. _NEWS-1.3.13:
 

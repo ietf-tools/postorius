@@ -21,6 +21,7 @@
                     <th>{% trans 'Mail Host' %}</th>
                     <th>{% trans 'Description' %}</th>
                     <th>{% trans 'Alias Domain' %}</th>
+                    <th>{% trans 'Base Url' %}</th>
                     <th>{% trans 'Web Host' %}</th>
                     <th>{% trans 'Owners' %}</th>
                     <th>{% trans 'Action' %}</th>
@@ -32,6 +33,7 @@
                         <td>{{ domain.mail_host }}</td>
                         <td>{% if domain.description %}{{ domain.description }}{% endif %}</td>
                         <td>{% if domain.alias_domain %}{{ domain.alias_domain }}{% endif %}</td>
+                        <td>{% if domain.base_url %}{{ domain.base_url }}{% endif %}</td>
                         <td>
                           {{ domain.site.name }} ({{ domain.site.domain }})
                           <br/>

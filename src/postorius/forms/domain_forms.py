@@ -20,7 +20,7 @@
 from django import forms
 from django.contrib.sites.models import Site
 from django.core.exceptions import ValidationError
-from django.core.validators import validate_email
+from django.core.validators import URLValidator, validate_email
 from django.urls import reverse
 from django.utils.translation import gettext_lazy as _
 
@@ -63,6 +63,16 @@ class DomainForm(forms.Form):
         required=False,
         help_text=_('Normally empty.  Used only for unusual Postfix configs.'),
     )
+    base_url = forms.CharField(
+        label=_('Base Url'),
+        error_messages={
+            'invalid': _('Please enter a valid URL for accessing Postorius '
+                         'or nothing.')
+        },
+        required=False,
+        help_text=_('The base URL for accessing Postorius.'),
+    )
+
     site = SiteModelChoiceField(
         label=_('Web Host'),
         error_messages={
@@ -93,6 +103,18 @@ class DomainForm(forms.Form):
                     _('Please enter a valid domain name or nothing.')
                 )
         return alias_domain
+
+    def clean_base_url(self):
+        base_url = self.cleaned_data['base_url']
+        if base_url != '':
+            try:
+                URLValidator(schemes=['http', 'https'])(base_url)
+            except ValidationError:
+                raise forms.ValidationError(
+                    _('Please enter a valid URL for accessing Postorius '
+                      'or nothing.')
+                )
+        return base_url
 
 
 class DomainEditForm(DomainForm):
