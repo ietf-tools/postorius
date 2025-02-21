@@ -5,13 +5,14 @@
 # Rafael Fontenelle <rafaelff@gnome.org>, 2021.
 # Claudio Mossmann <claudio.mossmann@gmail.com>, 2021.
 # Luiz Angelo Daros de Luca <luizluca@gmail.com>, 2021.
+# Hadi <Hadinkof@outlook.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-14 00:39+0000\n"
-"PO-Revision-Date: 2025-02-14 18:50+0000\n"
-"Last-Translator: Wellington Terumi Uemura <wellingtonuemura@gmail.com>\n"
+"PO-Revision-Date: 2025-02-21 09:45+0000\n"
+"Last-Translator: Hadi <Hadinkof@outlook.com>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "gnu-mailman/postorius/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -19,10 +20,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.10\n"
+"X-Generator: Weblate 5.10.1-dev\n"
 
 #: forms/domain_forms.py:34
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The domain from which you want the web UI to be served from. This can be "
 "same or different from the Mail Host. You can edit the list of available web "
@@ -34,6 +35,7 @@ msgstr ""
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
+#, fuzzy
 msgid "Mail Host"
 msgstr "Servidor de correio"
 
