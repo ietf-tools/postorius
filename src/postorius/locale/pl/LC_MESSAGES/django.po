@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-14 00:39+0000\n"
-"PO-Revision-Date: 2025-02-14 00:49+0000\n"
+"PO-Revision-Date: 2025-02-22 20:20+0000\n"
 "Last-Translator: Tomasz Berner <tom@lodz.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/pl/>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && ("
 "n%100<12 || n%100>=14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
-"X-Generator: Weblate 5.10-rc\n"
+"X-Generator: Weblate 5.10.1-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -136,7 +136,7 @@ msgstr "Wyłączone przez MM<2.1"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
-msgstr "Zatrzymaj do moderacji"
+msgstr "Wstrzymaj do moderacji"
 
 #: forms/fields.py:53
 msgid "Reject (with notification)"
@@ -148,7 +148,7 @@ msgstr "Zignoruj (bez powiadomienia)"
 
 #: forms/fields.py:55
 msgid "Accept immediately (bypass other rules)"
-msgstr "Zaakceptuj natychmiast (pomiń inne reguły)"
+msgstr "Akceptuj natychmiast (pomiń inne reguły)"
 
 #: forms/fields.py:56
 msgid "Default processing"
@@ -218,7 +218,7 @@ msgid ""
 "Accept -- accepts any postings without any further checks. \n"
 "Default Processing -- run additional checks and accept the message. \n"
 msgstr ""
-"Domyślna akcja podejmowana, gdy dany użytkownik opublikuje post na liście. \n"
+"Domyślna akcja podejmowana, gdy subskrybent opublikuje post na liście. \n"
 "Domyślna akcja listy - zastosuj domyślną akcję subskrybenta listy. \n"
 "Wstrzymaj - wstrzymuje wiadomość do zatwierdzenia przez moderatorów listy. \n"
 "Odrzuć - automatycznie odrzuca wiadomość, wysyłając powiadomienie o "
@@ -316,7 +316,7 @@ msgstr "Styl Listy"
 
 #: forms/list_forms.py:114
 msgid "Choose a List Style."
-msgstr "Wybierz Styl listy."
+msgstr "Wybierz Styl Listy."
 
 #: forms/list_forms.py:115
 msgid "Choose a valid List Style."
@@ -678,7 +678,7 @@ msgstr ""
 
 #: forms/list_forms.py:490
 msgid "Default action to take when a member posts to the list"
-msgstr "Domyślna akcja podejmowana, gdy użytkownik opublikuje post na liście"
+msgstr "Domyślna akcja podejmowana, gdy subskrybent opublikuje post na liście"
 
 #: forms/list_forms.py:492
 msgid "Please choose a default member action."
@@ -695,7 +695,7 @@ msgid ""
 "Accept: accepts any postings without any further checks.\n"
 "Default Processing: run additional checks and accept the message."
 msgstr ""
-"Domyślna akcja podejmowana, gdy użytkownik opublikuje wiadomość na liście.\n"
+"Domyślna akcja podejmowana, gdy subskrybent opublikuje wiadomość na liście.\n"
 "Wstrzymaj: powoduje wstrzymanie wiadomości do zatwierdzenia przez "
 "moderatorów listy.\n"
 "Odrzuć: automatycznie odrzuca wiadomość, wysyłając powiadomienie o "
@@ -709,8 +709,7 @@ msgstr ""
 #: forms/list_forms.py:512
 msgid "Default action to take when a non-member posts to the list"
 msgstr ""
-"Domyślna akcja podejmowana, gdy osoba niebędąca subskrybentem publikuje wpis "
-"na liście"
+"Domyślna akcja podejmowana, gdy nie-subskrybent publikuje wpis na liście"
 
 #: forms/list_forms.py:514
 msgid "Please choose a default non-member action."
@@ -725,7 +724,16 @@ msgstr ""
 "Po otrzymaniu wiadomości od osoby niebędącej subskrybentem, nadawca "
 "wiadomości jest dopasowywany do adresów wskazanych w listach adresów "
 "zaakceptowanych, wstrzymanych, odrzuconych i zignorowanych . Jeśli nie "
-"zostanie znalezione żadne dopasowanie, podejmowana jest ta akcja."
+"zostanie znalezione żadne dopasowanie, podejmowana jest ta akcja.\n"
+"Wstrzymaj: powoduje wstrzymanie wiadomości do zatwierdzenia przez "
+"moderatorów listy.\n"
+"Odrzuć: automatycznie odrzuca wiadomość, wysyłając powiadomienie o "
+"odrzuceniu do autora postu. Tekst powiadomienia o odrzuceniu może zostać "
+"skonfigurowany przez użytkownika.\n"
+"Zignoruj: po prostu odrzuca wiadomość, bez wysyłania powiadomienia do autora "
+"postu.\n"
+"Akceptuj: akceptuje wszystkie posty bez dalszych sprawdzeń.\n"
+"Przetwarzanie Domyślne: uruchamia dodatkowe kontrole i akceptuje wiadomość."
 
 #: forms/list_forms.py:528
 msgid "Emergency Moderation"
@@ -1546,7 +1554,7 @@ msgstr ""
 
 #: forms/list_forms.py:1231
 msgid "NNTP Include subject prefix "
-msgstr "NNTP Dołącz prefiks tematu "
+msgstr "Dołącz Prefiks Tematu "
 
 #: forms/list_forms.py:1233
 msgid ""
