@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-14 00:39+0000\n"
-"PO-Revision-Date: 2025-02-23 01:13+0000\n"
+"PO-Revision-Date: 2025-02-23 21:03+0000\n"
 "Last-Translator: Tomasz Berner <tom@lodz.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/pl/>\n"
@@ -2405,7 +2405,7 @@ msgstr "Nie-subskrybent"
 
 #: templates/postorius/index.html:60
 msgid "All"
-msgstr "Wszystko"
+msgstr "Wszystkie"
 
 #: templates/postorius/index.html:73
 msgid "Create New Domain"
@@ -3034,7 +3034,7 @@ msgstr "Utworzony"
 #: templates/postorius/user/confirm_delete.html:22
 #: templates/postorius/user/manage.html:141
 msgid "Delete Account"
-msgstr "Usuń Konto"
+msgstr "Usuń Konto"
 
 #: templates/postorius/user/confirm_delete.html:17
 msgid ""
