@@ -338,6 +338,36 @@ class ListMembersTest(ViewTestCase):
         ):
             self.assertContains(response, each)
 
+    def test_csv_export(self):
+        """Test that CSV Export includes requested info."""
+        self.client.login(username='testsu', password='testpass')
+        member_1 = self.foo_list.subscribe(
+            'member-1@example.com',
+            pre_verified=True,
+            pre_confirmed=True,
+            pre_approved=True,
+        )
+        member_1.delivery_mode = 'plaintext_digests'
+        member_1.moderation_action = 'hold'
+        member_1.save()
+        member_2 = self.foo_list.subscribe(
+            'member-2@example.com',
+            pre_verified=True,
+            pre_confirmed=True,
+            pre_approved=True,
+        )
+        member_2.delivery_mode = 'summary_digests'
+        member_2.moderation_action = 'defer'
+        member_2.save()
+        response = self.client.get(
+            reverse('csv_view', args=['foo.example.com'])
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertRegex(response.content.decode(),
+                         r'member-1@example.com,\S*plaintext_digests,\S*hold')
+        self.assertRegex(response.content.decode(),
+                         r'member-2@example.com,\S*summary_digests,\S*defer',)
+
     def test_search_members_1(self):
         self.client.login(username='testsu', password='testpass')
         member_1 = self.foo_list.subscribe(
