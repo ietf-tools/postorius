@@ -366,7 +366,7 @@ class ListMembersTest(ViewTestCase):
         self.assertRegex(response.content.decode(),
                          r'member-1@example.com,\S*plaintext_digests,\S*hold')
         self.assertRegex(response.content.decode(),
-                         r'member-2@example.com,\S*summary_digests,\S*defer',)
+                         r'member-2@example.com,\S*summary_digests,\S*defer')
 
     def test_search_members_1(self):
         self.client.login(username='testsu', password='testpass')
