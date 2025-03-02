@@ -38,6 +38,7 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 * List overview page: Alerts now include unsubsciption requests and
   empty alerts are no longer displayed. (See !962)
 * Added note to list deletion confirmation that archives won't be deleted.
+* CSV Export now includes all the data from the List Members page (Closes #625)
 
 Security
 --------

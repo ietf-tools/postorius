@@ -946,9 +946,13 @@ def csv_view(request, list_id):
     response['Content-Disposition'] = 'attachment; filename="Subscribers.csv"'
 
     writer = csv.writer(response)
+    writer.writerow(['Address', 'Display Name', 'Delivery Status',
+                     'Delivery Mode', 'Moderation Action', 'Bounce Score'])
     if mm_lists:
         for i in mm_lists.members:
-            writer.writerow([i.email])
+            writer.writerow([i.email, i.display_name, i.delivery_status,
+                             i.delivery_mode, i.moderation_action,
+                             i.bounce_score])
 
     return response
 
