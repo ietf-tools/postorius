@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-14 00:39+0000\n"
+"POT-Creation-Date: 2025-04-06 18:46+0000\n"
 "PO-Revision-Date: 2024-12-05 14:00+0000\n"
 "Last-Translator: Peter Donka <peter.donka@gmail.com>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -199,7 +199,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Moderálás"
 
-#: forms/fields.py:191 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1310
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Lista alapértelmezés"
@@ -299,7 +299,7 @@ msgstr "Hirdesse a listát a listaindexben"
 msgid "Hide this list in list index"
 msgstr "Rejtse el a listát a listaindexben"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1142
+#: forms/list_forms.py:94 forms/list_forms.py:1153
 msgid "Short Description"
 msgstr "Rövid leírás"
 
@@ -357,7 +357,7 @@ msgstr "Írjon be egy érvényes e-mail címet."
 msgid "Your name (optional)"
 msgstr "Neve (nem kötelező)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1445 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1456 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "Eldősleges Cím ({})"
 
@@ -443,9 +443,9 @@ msgstr "Oldal adminisztrátor"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1297
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1308 forms/user_forms.py:63
 msgid "Yes"
 msgstr "Igen"
 
@@ -456,9 +456,9 @@ msgstr "Igen"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1298
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1309 forms/user_forms.py:63
 msgid "No"
 msgstr "Nem"
 
@@ -1393,7 +1393,7 @@ msgstr ""
 "nemet mond, a rendszer nem küld értesítést a felhasználóknak az üzeneteik "
 "függőben lévő jóváhagyásáról."
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1304
+#: forms/list_forms.py:1074 forms/list_forms.py:1315
 msgid "Send welcome message"
 msgstr "Üdvözlő üzenet küldése"
 
@@ -1449,34 +1449,45 @@ msgstr ""
 "kérések érkezésekor azonnal értesítést kell küldeni. "
 
 #: forms/list_forms.py:1113
+msgid "Admin notify held with attachment"
+msgstr ""
+
+#: forms/list_forms.py:1115
+msgid ""
+"If the above Admin immed notify setting is Yes, should the notice of a held "
+"message have the message attached.  You may want to set this to No if "
+"notices of held spammy messages are caught in the admin's spam filters."
+msgstr ""
+
+#: forms/list_forms.py:1124
 msgid "Notify admin of membership changes"
 msgstr "Értesítse az adminisztrátort a tagság változásáról"
 
-#: forms/list_forms.py:1115
+#: forms/list_forms.py:1126
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr "Az adminisztrátornak értesítést kell kapnia a fel/leiratkozásról?"
 
-#: forms/list_forms.py:1122
+#: forms/list_forms.py:1133
 msgid "Not Moderated"
 msgstr "Nem moderált"
 
-#: forms/list_forms.py:1123
+#: forms/list_forms.py:1134
 msgid "Moderated but allows for open posting"
 msgstr "Moderált, de nyílt küldést tesz lehetővé"
 
-#: forms/list_forms.py:1124
+#: forms/list_forms.py:1135
 msgid "Moderated"
 msgstr "Moderált"
 
-#: forms/list_forms.py:1136
+#: forms/list_forms.py:1147
 msgid "Show list on index page"
 msgstr "Lista megjelenítése az index oldalon"
 
-#: forms/list_forms.py:1138
+#: forms/list_forms.py:1149
 msgid "Choose whether to include this list on the list of all lists"
 msgstr "Válassza ki, hogy felveszi-e ezt a listát az összes lista listájába"
 
-#: forms/list_forms.py:1145
+#: forms/list_forms.py:1156
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1485,43 +1496,43 @@ msgstr ""
 "A levelezési lista rövid leírása. Törekedjen arra, hogy rövid tömör legyen, "
 "de jellemezze a listát."
 
-#: forms/list_forms.py:1152
+#: forms/list_forms.py:1163
 msgid "Long Description"
 msgstr "Hosszú leírás"
 
-#: forms/list_forms.py:1153
+#: forms/list_forms.py:1164
 msgid "A longer description of this mailing list."
 msgstr "A levelezőlista hosszabb leírása."
 
-#: forms/list_forms.py:1158
+#: forms/list_forms.py:1169
 msgid "Display name"
 msgstr "Megjelenítendő név"
 
-#: forms/list_forms.py:1160
+#: forms/list_forms.py:1171
 msgid "Display name is the name shown in the web interface."
 msgstr "A webes felületen megjelenő megjelenített név."
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1174
 msgid "Subject prefix"
 msgstr "Tárgy előtagja"
 
-#: forms/list_forms.py:1168
+#: forms/list_forms.py:1179
 msgid "Preferred Language"
 msgstr "Előnyben részesített nyelv"
 
-#: forms/list_forms.py:1174
+#: forms/list_forms.py:1185
 msgid "Members List Visibility"
 msgstr "A tagok listájának láthatósága"
 
-#: forms/list_forms.py:1179
+#: forms/list_forms.py:1190
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "Ki láthatja a levelezési lista taglistáját?"
 
-#: forms/list_forms.py:1198
+#: forms/list_forms.py:1209
 msgid "Gateway to mail"
 msgstr "Levélátjáró"
 
-#: forms/list_forms.py:1200
+#: forms/list_forms.py:1211
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
@@ -1529,37 +1540,37 @@ msgstr ""
 "Jelölés, amely jelzi, hogy a linkelt hírcsoportba tartozó bejegyzéseknek a "
 "listára kell kerülniük"
 
-#: forms/list_forms.py:1207
+#: forms/list_forms.py:1218
 msgid "Gateway to news"
 msgstr "Átjáró a hírekhez"
 
-#: forms/list_forms.py:1209
+#: forms/list_forms.py:1220
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr "A listára kerülő bejegyzéseket a csatolt hírcsoporthoz kell kötni."
 
-#: forms/list_forms.py:1214
+#: forms/list_forms.py:1225
 msgid "Linked Newsgroup"
 msgstr "Csatolt hírcsoport"
 
-#: forms/list_forms.py:1216
+#: forms/list_forms.py:1227
 msgid "The name of the linked newsgroup."
 msgstr "A csatolt hírcsoport neve."
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1230
 msgid "Newsgroup moderation"
 msgstr "Hírcsoport moderálása"
 
-#: forms/list_forms.py:1224
+#: forms/list_forms.py:1235
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "A csatolt hírcsoport moderálási házirendje, ha van ilyen."
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1242
 msgid "NNTP Include subject prefix "
 msgstr "NNTP Tárgy előtagot tartalmaz "
 
-#: forms/list_forms.py:1233
+#: forms/list_forms.py:1244
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1567,11 +1578,11 @@ msgstr ""
 "A usenet-hez rendelt bejegyzésekben feltüntetendő a lista \"Tárgyelőtag\" "
 "megjelölése."
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1254
 msgid "Emails to mass subscribe"
 msgstr "Tömeges feliratkozáshoz küldött e-mailek"
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1256
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1589,43 +1600,43 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "Az utolsó három segítségével társíthatja a megjelenített nevet a címmel\n"
 
-#: forms/list_forms.py:1256
+#: forms/list_forms.py:1267
 msgid "Pre confirm"
 msgstr "Előzetes megerősítés"
 
-#: forms/list_forms.py:1259
+#: forms/list_forms.py:1270
 msgid "If checked, users will not have to confirm their subscription."
 msgstr ""
 "Ha be van jelölve, a felhasználóknak nem kell megerősíteniük a "
 "feliratkozásokat."
 
-#: forms/list_forms.py:1265
+#: forms/list_forms.py:1276
 msgid "Pre approved"
 msgstr "Előzetesen jóváhagyott"
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1279
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "Ha be van jelölve, a moderátoroknak nem kell jóváhagyniuk a feliratkozási "
 "kérelmet."
 
-#: forms/list_forms.py:1275
+#: forms/list_forms.py:1286
 msgid "Pre Verified"
 msgstr "Előzetesen ellenőrizve"
 
-#: forms/list_forms.py:1278
+#: forms/list_forms.py:1289
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "Ha be van jelölve, a felhasználóknak nem kell ellenőrizniük, hogy az e-mail "
 "címük érvényes-e."
 
-#: forms/list_forms.py:1285
+#: forms/list_forms.py:1296
 msgid "Invitation"
 msgstr "Meghívás"
 
-#: forms/list_forms.py:1288
+#: forms/list_forms.py:1299
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1634,7 +1645,7 @@ msgstr ""
 "felhasználók meghívást kapnak, hogy csatlakozzanak a listához, és azok "
 "elfogadásakor feliratkoznak."
 
-#: forms/list_forms.py:1306
+#: forms/list_forms.py:1317
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1644,69 +1655,69 @@ msgstr ""
 "send_welcome_message beállítását figyelmen kívül hagyja ezeknek a "
 "feliratkozóknak, és üdvözlő üzenetet küld ezen választás alapján."
 
-#: forms/list_forms.py:1346
+#: forms/list_forms.py:1357
 msgid "Emails to Unsubscribe"
 msgstr "E-mailek a leiratkozáshoz"
 
-#: forms/list_forms.py:1347
+#: forms/list_forms.py:1358
 msgid "Add one email address on each line"
 msgstr "Adjon hozzá egy e-mail címet minden sorhoz"
 
-#: forms/list_forms.py:1363
+#: forms/list_forms.py:1374
 msgid "Default antispam action"
 msgstr "Alapértelmezett levélszemét-elhárító művelet"
 
-#: forms/list_forms.py:1368
+#: forms/list_forms.py:1379
 msgid "Header"
 msgstr "Fejléc"
 
-#: forms/list_forms.py:1369
+#: forms/list_forms.py:1380
 msgid "Email header to filter on (case-insensitive)."
 msgstr ""
 "E-mail fejléc a szűréshez (nem különbözteti meg a kis- és nagybetűket)."
 
-#: forms/list_forms.py:1371
+#: forms/list_forms.py:1382
 msgid "Please enter a header."
 msgstr "Írjon be egy fejlécet."
 
-#: forms/list_forms.py:1372
+#: forms/list_forms.py:1383
 msgid "Please enter a valid header."
 msgstr "Kérjük, adjon meg egy érvényes fejlécet."
 
-#: forms/list_forms.py:1376
+#: forms/list_forms.py:1387
 msgid "Pattern"
 msgstr "Mintázat"
 
-#: forms/list_forms.py:1378
+#: forms/list_forms.py:1389
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
 "Rendszeres kifejezés, amely megfelel a fejléc értéke (case-insensitive)."
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1393
 msgid "Please enter a pattern."
 msgstr "Kérjük, adjon meg egy mintát."
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1394
 msgid "Please enter a valid pattern."
 msgstr "Kérjük, adjon meg egy érvényes mintát."
 
-#: forms/list_forms.py:1387 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1398 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "Művelet"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1399
 msgid "Please enter a valid action."
 msgstr "Kérjük, adjon meg egy érvényes műveletet."
 
-#: forms/list_forms.py:1391
+#: forms/list_forms.py:1402
 msgid "Action to take when a header matches"
 msgstr "Végrehajtandó művelet, ha egy fejléc egyezik"
 
-#: forms/list_forms.py:1426
+#: forms/list_forms.py:1437
 msgid "Select Email"
 msgstr "E-mail kiválasztása"
 
-#: forms/list_forms.py:1452
+#: forms/list_forms.py:1463
 msgid "Data"
 msgstr "Adat"
 
@@ -3179,7 +3190,7 @@ msgstr "Új domain regisztrálva"
 msgid "Domain %s updated"
 msgstr "A %s domain frissítve"
 
-#: views/domain.py:132 views/list.py:1030
+#: views/domain.py:132 views/list.py:1034
 msgid "Please check the errors below"
 msgstr "Kérjük, ellenőrizze az alábbi hibákat"
 
@@ -3209,7 +3220,7 @@ msgstr "{} eltávolítása a(z) {} tulajdonosaként"
 msgid "The email {} has been banned."
 msgstr "A (z) {} e-mailt letiltottuk."
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1572
+#: views/generic.py:122 views/generic.py:137 views/list.py:1576
 #, python-format
 msgid "An error occurred: %s"
 msgstr "Hiba történt: %s"
@@ -3391,148 +3402,148 @@ msgstr "Moderálási művelet {} beállításához {}"
 msgid "Failed to set moderation action for {}"
 msgstr "Nem sikerült beállítani a moderációs műveletet a következőnél: {}"
 
-#: views/list.py:986
+#: views/list.py:990
 msgid "Choose a Domain"
 msgstr "Válassz egy domaint"
 
-#: views/list.py:1010
+#: views/list.py:1014
 msgid "List created"
 msgstr "Lista létrehozva"
 
-#: views/list.py:1022
+#: views/list.py:1026
 msgid "Mailing List already exists."
 msgstr "A levelezőlista már létezik."
 
-#: views/list.py:1202
+#: views/list.py:1206
 msgid "Subscriptions pending user confirmation"
 msgstr "Előfizetések a felhasználó megerősítésére várnak"
 
-#: views/list.py:1215
+#: views/list.py:1219
 msgid "Subscriptions pending approval"
 msgstr "Előfizetések jóváhagyásra várnak"
 
-#: views/list.py:1228
+#: views/list.py:1232
 msgid "Un-subscriptions pending approval"
 msgstr "Jóváhagyásra váró leiratkozások"
 
-#: views/list.py:1277
+#: views/list.py:1281
 msgid "The request has been accepted."
 msgstr "A kérést elfogadták."
 
-#: views/list.py:1278
+#: views/list.py:1282
 msgid "The request has been rejected."
 msgstr "A kérelmet elutasították."
 
-#: views/list.py:1279
+#: views/list.py:1283
 msgid "The request has been discarded."
 msgstr "A kérést elvetették."
 
-#: views/list.py:1280
+#: views/list.py:1284
 msgid "The request has been defered."
 msgstr "A kérést elhalasztották."
 
-#: views/list.py:1300
+#: views/list.py:1304
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "A kérés már moderálva lett: %s"
 
-#: views/list.py:1304
+#: views/list.py:1308
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "A kérés nem volt moderálható: %s"
 
-#: views/list.py:1318
+#: views/list.py:1322
 msgid "List Identity"
 msgstr "Lista identitás"
 
-#: views/list.py:1319
+#: views/list.py:1323
 msgid "Automatic Responses"
 msgstr "Automatikus válaszok"
 
-#: views/list.py:1320
+#: views/list.py:1324
 msgid "Alter Messages"
 msgstr "Üzenetek módosítása"
 
-#: views/list.py:1321
+#: views/list.py:1325
 msgid "DMARC Mitigations"
 msgstr "DMARC-enyhítések"
 
-#: views/list.py:1322
+#: views/list.py:1326
 msgid "Digest"
 msgstr "Kivonatok"
 
-#: views/list.py:1323
+#: views/list.py:1327
 msgid "Message Acceptance"
 msgstr "Üzenet fogadási szabályok"
 
-#: views/list.py:1324
+#: views/list.py:1328
 msgid "Archiving"
 msgstr "Archiválás"
 
-#: views/list.py:1325
+#: views/list.py:1329
 msgid "Member Policy"
 msgstr "Tagsági szabályzat"
 
-#: views/list.py:1326
+#: views/list.py:1330
 msgid "Bounce Processing"
 msgstr "Visszapattanások feldolgozása"
 
-#: views/list.py:1327
+#: views/list.py:1331
 msgid "Newsgroup Gateway"
 msgstr "Hírcsoport-átjáró"
 
-#: views/list.py:1395
+#: views/list.py:1399
 msgid "The settings have been updated."
 msgstr "A beállítások frissítve lettek."
 
-#: views/list.py:1398
+#: views/list.py:1402
 msgid "An error occurred: "
 msgstr "Hiba történt: "
 
-#: views/list.py:1432
+#: views/list.py:1436
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "A felhasználó %(email)s nincs benne a %(role)s csoportban"
 
-#: views/list.py:1439
+#: views/list.py:1443
 msgid "Removing the last owner is impossible"
 msgstr "Az utolsó tulajdonost nem lehet kitörölni"
 
-#: views/list.py:1457
+#: views/list.py:1461
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "A felhasználót nem lehetett törölni: %(msg)s"
 
-#: views/list.py:1463
+#: views/list.py:1467
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "A felhasználó %(address)s ki lett szedve a %(role)s csoportból."
 
-#: views/list.py:1484
+#: views/list.py:1488
 msgid "No member is subscribed to the list currently."
 msgstr "Jelenleg senki sincs feliratkozva a listára."
 
-#: views/list.py:1497
+#: views/list.py:1501
 msgid "All members have been unsubscribed from the list."
 msgstr "Az összes tag leiratkoztatva a listáról."
 
-#: views/list.py:1576
+#: views/list.py:1580
 msgid "The header matches were successfully modified."
 msgstr "A fejlécegyezések módosítása sikeresen megtörtént."
 
-#: views/list.py:1583
+#: views/list.py:1587
 msgid "New header"
 msgstr "Új fejléc"
 
-#: views/list.py:1584
+#: views/list.py:1588
 msgid "New pattern"
 msgstr "Új sablon"
 
-#: views/list.py:1616
+#: views/list.py:1620
 msgid "Invalid confirmation token"
 msgstr "Érvénytelen megerősítési token"
 
-#: views/list.py:1626 views/list.py:1642
+#: views/list.py:1630 views/list.py:1646
 msgid "Token expired or invalid."
 msgstr "A token lejárt vagy érvénytelen."
 

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-14 00:39+0000\n"
+"POT-Creation-Date: 2025-04-06 18:46+0000\n"
 "PO-Revision-Date: 2021-11-05 02:19+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/gnu-"
@@ -182,7 +182,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Moderering"
 
-#: forms/fields.py:191 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1310
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Listeforvalg"
@@ -271,7 +271,7 @@ msgstr "Offentliggjør denne listen i listeindeksen"
 msgid "Hide this list in list index"
 msgstr "Skjul denne listen fra listeindeksen"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1142
+#: forms/list_forms.py:94 forms/list_forms.py:1153
 #, fuzzy
 #| msgid "Description"
 msgid "Short Description"
@@ -330,7 +330,7 @@ msgstr "Skriv inn en gyldig e-postadresse."
 msgid "Your name (optional)"
 msgstr "Ditt navn (Valgfritt)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1445 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1456 views/list.py:544
 #, fuzzy
 #| msgid "Email Address"
 msgid "Primary Address ({})"
@@ -406,9 +406,9 @@ msgstr "Sideadministratorer"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1297
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1308 forms/user_forms.py:63
 msgid "Yes"
 msgstr "Ja"
 
@@ -419,9 +419,9 @@ msgstr "Ja"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1298
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1309 forms/user_forms.py:63
 msgid "No"
 msgstr "Nei"
 
@@ -1203,7 +1203,7 @@ msgid ""
 "on their messages."
 msgstr ""
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1304
+#: forms/list_forms.py:1074 forms/list_forms.py:1315
 msgid "Send welcome message"
 msgstr "Send velkomstmelding"
 
@@ -1243,133 +1243,144 @@ msgid ""
 msgstr ""
 
 #: forms/list_forms.py:1113
+msgid "Admin notify held with attachment"
+msgstr ""
+
+#: forms/list_forms.py:1115
+msgid ""
+"If the above Admin immed notify setting is Yes, should the notice of a held "
+"message have the message attached.  You may want to set this to No if "
+"notices of held spammy messages are caught in the admin's spam filters."
+msgstr ""
+
+#: forms/list_forms.py:1124
 msgid "Notify admin of membership changes"
 msgstr "Varsle administrator om medlemskapsendringer"
 
-#: forms/list_forms.py:1115
+#: forms/list_forms.py:1126
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr ""
 
-#: forms/list_forms.py:1122
+#: forms/list_forms.py:1133
 #, fuzzy
 #| msgid "Moderate"
 msgid "Not Moderated"
 msgstr "Moderer"
 
-#: forms/list_forms.py:1123
+#: forms/list_forms.py:1134
 msgid "Moderated but allows for open posting"
 msgstr ""
 
-#: forms/list_forms.py:1124
+#: forms/list_forms.py:1135
 #, fuzzy
 #| msgid "Moderate"
 msgid "Moderated"
 msgstr "Moderer"
 
-#: forms/list_forms.py:1136
+#: forms/list_forms.py:1147
 msgid "Show list on index page"
 msgstr ""
 
-#: forms/list_forms.py:1138
+#: forms/list_forms.py:1149
 msgid "Choose whether to include this list on the list of all lists"
 msgstr ""
 
-#: forms/list_forms.py:1145
+#: forms/list_forms.py:1156
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
 "it, while still identifying what the list is."
 msgstr ""
 
-#: forms/list_forms.py:1152
+#: forms/list_forms.py:1163
 #, fuzzy
 #| msgid "Description"
 msgid "Long Description"
 msgstr "Beskrivelse"
 
-#: forms/list_forms.py:1153
+#: forms/list_forms.py:1164
 msgid "A longer description of this mailing list."
 msgstr "En lengre beskrivelse av denne e-postlisten."
 
-#: forms/list_forms.py:1158
+#: forms/list_forms.py:1169
 msgid "Display name"
 msgstr "Visningsnavn"
 
-#: forms/list_forms.py:1160
+#: forms/list_forms.py:1171
 msgid "Display name is the name shown in the web interface."
 msgstr "Visningsnavn er navnet som vises i vevgrensesnittet."
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1174
 msgid "Subject prefix"
 msgstr "Emneprefiks"
 
-#: forms/list_forms.py:1168
+#: forms/list_forms.py:1179
 msgid "Preferred Language"
 msgstr "Foretrukket språk"
 
-#: forms/list_forms.py:1174
+#: forms/list_forms.py:1185
 msgid "Members List Visibility"
 msgstr "Synlighet for medlemsliste"
 
-#: forms/list_forms.py:1179
+#: forms/list_forms.py:1190
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr ""
 
-#: forms/list_forms.py:1198
+#: forms/list_forms.py:1209
 msgid "Gateway to mail"
 msgstr ""
 
-#: forms/list_forms.py:1200
+#: forms/list_forms.py:1211
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
 
-#: forms/list_forms.py:1207
+#: forms/list_forms.py:1218
 msgid "Gateway to news"
 msgstr ""
 
-#: forms/list_forms.py:1209
+#: forms/list_forms.py:1220
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
 
-#: forms/list_forms.py:1214
+#: forms/list_forms.py:1225
 msgid "Linked Newsgroup"
 msgstr ""
 
-#: forms/list_forms.py:1216
+#: forms/list_forms.py:1227
 msgid "The name of the linked newsgroup."
 msgstr ""
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1230
 #, fuzzy
 #| msgid "Moderation"
 msgid "Newsgroup moderation"
 msgstr "Moderering"
 
-#: forms/list_forms.py:1224
+#: forms/list_forms.py:1235
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr ""
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1242
 #, fuzzy
 #| msgid "Subject prefix"
 msgid "NNTP Include subject prefix "
 msgstr "NNTP-inkluderende emne for prefiks "
 
-#: forms/list_forms.py:1233
+#: forms/list_forms.py:1244
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr ""
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1254
 msgid "Emails to mass subscribe"
 msgstr ""
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1256
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1380,114 +1391,114 @@ msgid ""
 "Use the last three to associate a display name with the address\n"
 msgstr ""
 
-#: forms/list_forms.py:1256
+#: forms/list_forms.py:1267
 #, fuzzy
 #| msgid "Confirm"
 msgid "Pre confirm"
 msgstr "Bekreft"
 
-#: forms/list_forms.py:1259
+#: forms/list_forms.py:1270
 msgid "If checked, users will not have to confirm their subscription."
 msgstr ""
 
-#: forms/list_forms.py:1265
+#: forms/list_forms.py:1276
 msgid "Pre approved"
 msgstr ""
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1279
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 
-#: forms/list_forms.py:1275
+#: forms/list_forms.py:1286
 msgid "Pre Verified"
 msgstr ""
 
-#: forms/list_forms.py:1278
+#: forms/list_forms.py:1289
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 
-#: forms/list_forms.py:1285
+#: forms/list_forms.py:1296
 #, fuzzy
 #| msgid "Information"
 msgid "Invitation"
 msgstr "Informasjon"
 
-#: forms/list_forms.py:1288
+#: forms/list_forms.py:1299
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
 msgstr ""
 
-#: forms/list_forms.py:1306
+#: forms/list_forms.py:1317
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
 "not sent based on the choice."
 msgstr ""
 
-#: forms/list_forms.py:1346
+#: forms/list_forms.py:1357
 msgid "Emails to Unsubscribe"
 msgstr ""
 
-#: forms/list_forms.py:1347
+#: forms/list_forms.py:1358
 msgid "Add one email address on each line"
 msgstr "Legg til én e-postadresse på hver linje"
 
-#: forms/list_forms.py:1363
+#: forms/list_forms.py:1374
 msgid "Default antispam action"
 msgstr ""
 
-#: forms/list_forms.py:1368
+#: forms/list_forms.py:1379
 msgid "Header"
 msgstr "Hode"
 
-#: forms/list_forms.py:1369
+#: forms/list_forms.py:1380
 msgid "Email header to filter on (case-insensitive)."
 msgstr ""
 
-#: forms/list_forms.py:1371
+#: forms/list_forms.py:1382
 msgid "Please enter a header."
 msgstr "Skriv inn et hode."
 
-#: forms/list_forms.py:1372
+#: forms/list_forms.py:1383
 msgid "Please enter a valid header."
 msgstr "Skriv inn et gyldig hode."
 
-#: forms/list_forms.py:1376
+#: forms/list_forms.py:1387
 msgid "Pattern"
 msgstr "Mønster"
 
-#: forms/list_forms.py:1378
+#: forms/list_forms.py:1389
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1393
 msgid "Please enter a pattern."
 msgstr "Angi et mønster."
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1394
 msgid "Please enter a valid pattern."
 msgstr "Angi et gyldig mønster."
 
-#: forms/list_forms.py:1387 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1398 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "Handling"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1399
 msgid "Please enter a valid action."
 msgstr "Skriv inn en gyldig handling."
 
-#: forms/list_forms.py:1391
+#: forms/list_forms.py:1402
 msgid "Action to take when a header matches"
 msgstr "Handling å utrette når et hode stemmer overens"
 
-#: forms/list_forms.py:1426
+#: forms/list_forms.py:1437
 msgid "Select Email"
 msgstr "Velg e-post"
 
-#: forms/list_forms.py:1452
+#: forms/list_forms.py:1463
 msgid "Data"
 msgstr "Data"
 
@@ -2928,7 +2939,7 @@ msgstr ""
 msgid "Domain %s updated"
 msgstr ""
 
-#: views/domain.py:132 views/list.py:1030
+#: views/domain.py:132 views/list.py:1034
 msgid "Please check the errors below"
 msgstr ""
 
@@ -2958,7 +2969,7 @@ msgstr "Fjernet {} som eier for {}"
 msgid "The email {} has been banned."
 msgstr ""
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1572
+#: views/generic.py:122 views/generic.py:137 views/list.py:1576
 #, python-format
 msgid "An error occurred: %s"
 msgstr "En feil inntraff: %s"
@@ -3152,163 +3163,163 @@ msgstr "Modereringshandling for {} satt til {}"
 msgid "Failed to set moderation action for {}"
 msgstr "Klarte ikke å sette modereringshandling: {}"
 
-#: views/list.py:986
+#: views/list.py:990
 msgid "Choose a Domain"
 msgstr "Velg et domene"
 
-#: views/list.py:1010
+#: views/list.py:1014
 msgid "List created"
 msgstr "Liste opprettet"
 
-#: views/list.py:1022
+#: views/list.py:1026
 msgid "Mailing List already exists."
 msgstr ""
 
-#: views/list.py:1202
+#: views/list.py:1206
 #, fuzzy
 #| msgid "Subscription settings"
 msgid "Subscriptions pending user confirmation"
 msgstr "Abonnementsinnstillinger"
 
-#: views/list.py:1215
+#: views/list.py:1219
 #, fuzzy
 #| msgid "Subscription settings"
 msgid "Subscriptions pending approval"
 msgstr "Abonnementsinnstillinger"
 
-#: views/list.py:1228
+#: views/list.py:1232
 #, fuzzy
 #| msgid "Subscription settings"
 msgid "Un-subscriptions pending approval"
 msgstr "Abonnementsinnstillinger"
 
-#: views/list.py:1277
+#: views/list.py:1281
 msgid "The request has been accepted."
 msgstr "Forespørselen har blitt godtatt."
 
-#: views/list.py:1278
+#: views/list.py:1282
 msgid "The request has been rejected."
 msgstr "Forespørselen har blitt avslått."
 
-#: views/list.py:1279
+#: views/list.py:1283
 msgid "The request has been discarded."
 msgstr "Forespørselen har blitt forkastet."
 
-#: views/list.py:1280
+#: views/list.py:1284
 msgid "The request has been defered."
 msgstr ""
 
-#: views/list.py:1300
+#: views/list.py:1304
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "Forespørselen har allerede blitt moderert: %s"
 
-#: views/list.py:1304
+#: views/list.py:1308
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr ""
 
-#: views/list.py:1318
+#: views/list.py:1322
 msgid "List Identity"
 msgstr "Listeidentitet"
 
-#: views/list.py:1319
+#: views/list.py:1323
 msgid "Automatic Responses"
 msgstr "Automatiske svar"
 
-#: views/list.py:1320
+#: views/list.py:1324
 msgid "Alter Messages"
 msgstr ""
 
-#: views/list.py:1321
+#: views/list.py:1325
 msgid "DMARC Mitigations"
 msgstr ""
 
-#: views/list.py:1322
+#: views/list.py:1326
 msgid "Digest"
 msgstr "Føljetong"
 
-#: views/list.py:1323
+#: views/list.py:1327
 msgid "Message Acceptance"
 msgstr ""
 
-#: views/list.py:1324
+#: views/list.py:1328
 msgid "Archiving"
 msgstr "Arkivering"
 
-#: views/list.py:1325
+#: views/list.py:1329
 #, fuzzy
 #| msgid "Member options"
 msgid "Member Policy"
 msgstr "Medlemsvalg"
 
-#: views/list.py:1326
+#: views/list.py:1330
 #, fuzzy
 #| msgid "Default processing"
 msgid "Bounce Processing"
 msgstr "Forvalgt behandling"
 
-#: views/list.py:1327
+#: views/list.py:1331
 #, fuzzy
 #| msgid "Moderation"
 msgid "Newsgroup Gateway"
 msgstr "Moderering"
 
-#: views/list.py:1395
+#: views/list.py:1399
 #, fuzzy
 msgid "The settings have been updated."
 msgstr "Innstillinger oppdatert."
 
-#: views/list.py:1398
+#: views/list.py:1402
 msgid "An error occurred: "
 msgstr ""
 
-#: views/list.py:1432
+#: views/list.py:1436
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr ""
 
-#: views/list.py:1439
+#: views/list.py:1443
 msgid "Removing the last owner is impossible"
 msgstr ""
 
-#: views/list.py:1457
+#: views/list.py:1461
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr ""
 
-#: views/list.py:1463
+#: views/list.py:1467
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr ""
 
-#: views/list.py:1484
+#: views/list.py:1488
 msgid "No member is subscribed to the list currently."
 msgstr ""
 
-#: views/list.py:1497
+#: views/list.py:1501
 msgid "All members have been unsubscribed from the list."
 msgstr ""
 
-#: views/list.py:1576
+#: views/list.py:1580
 msgid "The header matches were successfully modified."
 msgstr ""
 
-#: views/list.py:1583
+#: views/list.py:1587
 msgid "New header"
 msgstr "Nytt hode"
 
-#: views/list.py:1584
+#: views/list.py:1588
 msgid "New pattern"
 msgstr "Nytt mønster"
 
-#: views/list.py:1616
+#: views/list.py:1620
 #, fuzzy
 #| msgid "System Configuration"
 msgid "Invalid confirmation token"
 msgstr "Systemoppsett"
 
-#: views/list.py:1626 views/list.py:1642
+#: views/list.py:1630 views/list.py:1646
 msgid "Token expired or invalid."
 msgstr ""
 

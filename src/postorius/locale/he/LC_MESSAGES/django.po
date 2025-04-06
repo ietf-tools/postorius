@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-14 00:39+0000\n"
+"POT-Creation-Date: 2025-04-06 18:46+0000\n"
 "PO-Revision-Date: 2025-02-14 09:29+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -189,7 +189,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "פיקוח"
 
-#: forms/fields.py:191 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1310
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "בררת המחדל של הרשימה"
@@ -284,7 +284,7 @@ msgstr "לפרסם את הרשימה הזאת במפתח הרשימות"
 msgid "Hide this list in list index"
 msgstr "להסתיר את הרשימה הזאת ממפתח הרשימות"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1142
+#: forms/list_forms.py:94 forms/list_forms.py:1153
 msgid "Short Description"
 msgstr "תיאור קצר"
 
@@ -341,7 +341,7 @@ msgstr "נא להקליד כתובת דוא״ל תקנית."
 msgid "Your name (optional)"
 msgstr "שמך (רשות)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1445 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1456 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "כתובת עיקרית ({})"
 
@@ -422,9 +422,9 @@ msgstr "הנהלת האתר"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1297
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1308 forms/user_forms.py:63
 msgid "Yes"
 msgstr "כן"
 
@@ -435,9 +435,9 @@ msgstr "כן"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1298
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1309 forms/user_forms.py:63
 msgid "No"
 msgstr "לא"
 
@@ -1340,7 +1340,7 @@ msgstr ""
 "המפקחים. בחירה באפשרות ‚לא’ תרגום לכך שלא תישלחנה הודעות למשתמשים בנוגע "
 "לאישור על ההודעות שלהם."
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1304
+#: forms/list_forms.py:1074 forms/list_forms.py:1315
 msgid "Send welcome message"
 msgstr "שליחת הודעת קבלת פנים"
 
@@ -1393,34 +1393,45 @@ msgstr ""
 "מיידית עם הגעת הבקשה בנוסף על הדיווח היומי. "
 
 #: forms/list_forms.py:1113
+msgid "Admin notify held with attachment"
+msgstr ""
+
+#: forms/list_forms.py:1115
+msgid ""
+"If the above Admin immed notify setting is Yes, should the notice of a held "
+"message have the message attached.  You may want to set this to No if "
+"notices of held spammy messages are caught in the admin's spam filters."
+msgstr ""
+
+#: forms/list_forms.py:1124
 msgid "Notify admin of membership changes"
 msgstr "להודיע למנהלים על שינויים במינויים"
 
-#: forms/list_forms.py:1115
+#: forms/list_forms.py:1126
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr "האם על המנהלים לקבל הודעות על מינויים וביטולים מינויים?"
 
-#: forms/list_forms.py:1122
+#: forms/list_forms.py:1133
 msgid "Not Moderated"
 msgstr "לא בפיקוח"
 
-#: forms/list_forms.py:1123
+#: forms/list_forms.py:1134
 msgid "Moderated but allows for open posting"
 msgstr "מפוקחת אבל מרשה פרסום פתוח"
 
-#: forms/list_forms.py:1124
+#: forms/list_forms.py:1135
 msgid "Moderated"
 msgstr "בפיקוח"
 
-#: forms/list_forms.py:1136
+#: forms/list_forms.py:1147
 msgid "Show list on index page"
 msgstr "להציג את הרשימה בעמוד המפתח"
 
-#: forms/list_forms.py:1138
+#: forms/list_forms.py:1149
 msgid "Choose whether to include this list on the list of all lists"
 msgstr "ניתן לבחור אם לכלול את הרשימה הזאת ברשימה שמציגה את כל הרשימות"
 
-#: forms/list_forms.py:1145
+#: forms/list_forms.py:1156
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1429,79 +1440,79 @@ msgstr ""
 "תיאור זה משמש כאשר רשימת הדיוור מופיעה לצד רשימות דיוור נוספות או בכותרות "
 "וכן הלאה. הוא אמור להיות תמציתי ככל הניתן תוך מתן הסבר מסוים על אופי הרשימה."
 
-#: forms/list_forms.py:1152
+#: forms/list_forms.py:1163
 msgid "Long Description"
 msgstr "תיאור ארוך"
 
-#: forms/list_forms.py:1153
+#: forms/list_forms.py:1164
 msgid "A longer description of this mailing list."
 msgstr "תיאור ארוך יותר של רשימת הדיוור הזאת."
 
-#: forms/list_forms.py:1158
+#: forms/list_forms.py:1169
 msgid "Display name"
 msgstr "שם תצוגה"
 
-#: forms/list_forms.py:1160
+#: forms/list_forms.py:1171
 msgid "Display name is the name shown in the web interface."
 msgstr "שם התצוגה הוא השם שמופיע במנשק המשתמש בדפדפן."
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1174
 msgid "Subject prefix"
 msgstr "קידומת לנושא"
 
-#: forms/list_forms.py:1168
+#: forms/list_forms.py:1179
 msgid "Preferred Language"
 msgstr "שפה מועדפת"
 
-#: forms/list_forms.py:1174
+#: forms/list_forms.py:1185
 msgid "Members List Visibility"
 msgstr "חשיפת החברים ברשימה"
 
-#: forms/list_forms.py:1179
+#: forms/list_forms.py:1190
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "מי מורשה לראות את רשימת החברים של קבוצת הדיוור הזאת?"
 
-#: forms/list_forms.py:1198
+#: forms/list_forms.py:1209
 msgid "Gateway to mail"
 msgstr "שער גישה לדוא״ל"
 
-#: forms/list_forms.py:1200
+#: forms/list_forms.py:1211
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr "דגלון שמציין שפרסומים לקבוצות החדשות המקושרות צריכות להתנתב לרשימה"
 
-#: forms/list_forms.py:1207
+#: forms/list_forms.py:1218
 msgid "Gateway to news"
 msgstr "שער גישה לחדשות"
 
-#: forms/list_forms.py:1209
+#: forms/list_forms.py:1220
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr "דגלון שמציין שפרסומים לרשימה אמורים להתנתב לקבוצת החדשות המקושרת."
 
-#: forms/list_forms.py:1214
+#: forms/list_forms.py:1225
 msgid "Linked Newsgroup"
 msgstr "קבוצות חדשות מקושרות"
 
-#: forms/list_forms.py:1216
+#: forms/list_forms.py:1227
 msgid "The name of the linked newsgroup."
 msgstr "שם קבוצת החדשות המקושרת."
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1230
 msgid "Newsgroup moderation"
 msgstr "פיקוח על קבוצות דיון"
 
-#: forms/list_forms.py:1224
+#: forms/list_forms.py:1235
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "מדיניות הפיקוח של קבוצת החדשות המקושרת, אם יש אחת כזאת."
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1242
 msgid "NNTP Include subject prefix "
 msgstr "NNTP כולל קידומת נושא "
 
-#: forms/list_forms.py:1233
+#: forms/list_forms.py:1244
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1509,11 +1520,11 @@ msgstr ""
 "דגלון שמציין האם „קידומת הנושא” (Subject Prefix) צריכה להיכלל בפרסומים "
 "שמנותבים לרשת השימוש (usenet)."
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1254
 msgid "Emails to mass subscribe"
 msgstr "כתובות דוא״ל להוספת מנויים בכמות"
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1256
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1531,37 +1542,37 @@ msgstr ""
 "israel@israeli.com (Israel Israeli)\n"
 "שלושת האפשרויות האחרונות יכולות לשמש כדי לשייך שם תצוגה לכתובת\n"
 
-#: forms/list_forms.py:1256
+#: forms/list_forms.py:1267
 msgid "Pre confirm"
 msgstr "קדם אימות"
 
-#: forms/list_forms.py:1259
+#: forms/list_forms.py:1270
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "אם סומן, משתמשים לא יצטרכו לאמת את המינוי שלהם."
 
-#: forms/list_forms.py:1265
+#: forms/list_forms.py:1276
 msgid "Pre approved"
 msgstr "קדם אישור"
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1279
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr "אם סומן, המפקחים לא יצטרכו לאשר את בקשות המינוי."
 
-#: forms/list_forms.py:1275
+#: forms/list_forms.py:1286
 msgid "Pre Verified"
 msgstr "טרום תיקוף"
 
-#: forms/list_forms.py:1278
+#: forms/list_forms.py:1289
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr "אם סומן, על המשתמשים יהיה לתקף את כתובת הדוא״ל שלהם."
 
-#: forms/list_forms.py:1285
+#: forms/list_forms.py:1296
 msgid "Invitation"
 msgstr "הזמנה"
 
-#: forms/list_forms.py:1288
+#: forms/list_forms.py:1299
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1569,7 +1580,7 @@ msgstr ""
 "אם האפשרות סומנה, לשאר התיבות שסומנו לא תהיה משמעות ותישלח הזמנה למשתמשים "
 "להצטרף לרשימה כיוון שהם יצורפו עם קבלת ההזמנה."
 
-#: forms/list_forms.py:1306
+#: forms/list_forms.py:1317
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1579,67 +1590,67 @@ msgstr ""
 "הודעת קבלת פנים) לא תהיה בתוקף עבור המנויים והודעת קבלת פנים לא תישלח או "
 "ששליחתה תבוטל בהתאם לבחירה."
 
-#: forms/list_forms.py:1346
+#: forms/list_forms.py:1357
 msgid "Emails to Unsubscribe"
 msgstr "כתובות דוא״ל לביטול מינוי"
 
-#: forms/list_forms.py:1347
+#: forms/list_forms.py:1358
 msgid "Add one email address on each line"
 msgstr "יש להוסיף כתובת דוא״ל אחת בכל שורה"
 
-#: forms/list_forms.py:1363
+#: forms/list_forms.py:1374
 msgid "Default antispam action"
 msgstr "פעולת מניעת ספאם כבררת מחדל"
 
-#: forms/list_forms.py:1368
+#: forms/list_forms.py:1379
 msgid "Header"
 msgstr "כותרת"
 
-#: forms/list_forms.py:1369
+#: forms/list_forms.py:1380
 msgid "Email header to filter on (case-insensitive)."
 msgstr "כותרת דוא״ל לסימון (ללא תלות ברישיות)."
 
-#: forms/list_forms.py:1371
+#: forms/list_forms.py:1382
 msgid "Please enter a header."
 msgstr "נא למלא כותרת."
 
-#: forms/list_forms.py:1372
+#: forms/list_forms.py:1383
 msgid "Please enter a valid header."
 msgstr "נא למלא כותרת תקנית."
 
-#: forms/list_forms.py:1376
+#: forms/list_forms.py:1387
 msgid "Pattern"
 msgstr "תבנית"
 
-#: forms/list_forms.py:1378
+#: forms/list_forms.py:1389
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "ביטוי רגולרי שלוכד את ערך הכותרת (לא תלוי רישיות)."
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1393
 msgid "Please enter a pattern."
 msgstr "נא למלא תבנית."
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1394
 msgid "Please enter a valid pattern."
 msgstr "נא למלא תבנית תקנית."
 
-#: forms/list_forms.py:1387 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1398 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "פעולה"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1399
 msgid "Please enter a valid action."
 msgstr "נא למלא פעולה תקנית."
 
-#: forms/list_forms.py:1391
+#: forms/list_forms.py:1402
 msgid "Action to take when a header matches"
 msgstr "פעולה שיש לנקוט כאשר יש התאמה של כותרת"
 
-#: forms/list_forms.py:1426
+#: forms/list_forms.py:1437
 msgid "Select Email"
 msgstr "בחירת דוא״ל"
 
-#: forms/list_forms.py:1452
+#: forms/list_forms.py:1463
 msgid "Data"
 msgstr "נתונים"
 
@@ -3058,7 +3069,7 @@ msgstr "נרשם שם תחום חדש"
 msgid "Domain %s updated"
 msgstr "שם התחום %s עודכן"
 
-#: views/domain.py:132 views/list.py:1030
+#: views/domain.py:132 views/list.py:1034
 msgid "Please check the errors below"
 msgstr "נא לעיין בשגיאות שלהלן"
 
@@ -3088,7 +3099,7 @@ msgstr "הבעלות של {} על {} הוסרה"
 msgid "The email {} has been banned."
 msgstr "כתובת הדוא״ל {} נחסמה."
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1572
+#: views/generic.py:122 views/generic.py:137 views/list.py:1576
 #, python-format
 msgid "An error occurred: %s"
 msgstr "אירעה שגיאה: %s"
@@ -3268,148 +3279,148 @@ msgstr "פעולת פיקוח עבור {} הוגדרה לכדי {}"
 msgid "Failed to set moderation action for {}"
 msgstr "הגדרת פעולת הפיקוח על {} נכשלה"
 
-#: views/list.py:986
+#: views/list.py:990
 msgid "Choose a Domain"
 msgstr "בחירת שם תחום"
 
-#: views/list.py:1010
+#: views/list.py:1014
 msgid "List created"
 msgstr "הרשימה נוצרה"
 
-#: views/list.py:1022
+#: views/list.py:1026
 msgid "Mailing List already exists."
 msgstr "רשימת הדיוור כבר קיימת."
 
-#: views/list.py:1202
+#: views/list.py:1206
 msgid "Subscriptions pending user confirmation"
 msgstr "המינויים ממתינים לאימות המשתמש"
 
-#: views/list.py:1215
+#: views/list.py:1219
 msgid "Subscriptions pending approval"
 msgstr "המינויים ממתינים לאישור"
 
-#: views/list.py:1228
+#: views/list.py:1232
 msgid "Un-subscriptions pending approval"
 msgstr "ביטולי המינויים הממתינים לאישור"
 
-#: views/list.py:1277
+#: views/list.py:1281
 msgid "The request has been accepted."
 msgstr "הבקשה התקבלה."
 
-#: views/list.py:1278
+#: views/list.py:1282
 msgid "The request has been rejected."
 msgstr "הבקשה נדחתה."
 
-#: views/list.py:1279
+#: views/list.py:1283
 msgid "The request has been discarded."
 msgstr "הבקשה הושלכה."
 
-#: views/list.py:1280
+#: views/list.py:1284
 msgid "The request has been defered."
 msgstr "הבקשה עוכבה."
 
-#: views/list.py:1300
+#: views/list.py:1304
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "הבקשה נבחנה על ידי הפיקוח: %s"
 
-#: views/list.py:1304
+#: views/list.py:1308
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "לא ניתן להפעיל פיקוח על הבקשה: %s"
 
-#: views/list.py:1318
+#: views/list.py:1322
 msgid "List Identity"
 msgstr "זהות הרשימה"
 
-#: views/list.py:1319
+#: views/list.py:1323
 msgid "Automatic Responses"
 msgstr "מענה אוטומטי"
 
-#: views/list.py:1320
+#: views/list.py:1324
 msgid "Alter Messages"
 msgstr "עריכת ההודעות"
 
-#: views/list.py:1321
+#: views/list.py:1325
 msgid "DMARC Mitigations"
 msgstr "אפחותי DMARC"
 
-#: views/list.py:1322
+#: views/list.py:1326
 msgid "Digest"
 msgstr "תקציר"
 
-#: views/list.py:1323
+#: views/list.py:1327
 msgid "Message Acceptance"
 msgstr "קבלת הודעות"
 
-#: views/list.py:1324
+#: views/list.py:1328
 msgid "Archiving"
 msgstr "העברה לארכיון"
 
-#: views/list.py:1325
+#: views/list.py:1329
 msgid "Member Policy"
 msgstr "מדיניות חברות"
 
-#: views/list.py:1326
+#: views/list.py:1330
 msgid "Bounce Processing"
 msgstr "עיבוד החזרות"
 
-#: views/list.py:1327
+#: views/list.py:1331
 msgid "Newsgroup Gateway"
 msgstr "שער קבוצות דיון"
 
-#: views/list.py:1395
+#: views/list.py:1399
 msgid "The settings have been updated."
 msgstr "ההגדרות עודכנו."
 
-#: views/list.py:1398
+#: views/list.py:1402
 msgid "An error occurred: "
 msgstr "אירעה שגיאה: "
 
-#: views/list.py:1432
+#: views/list.py:1436
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "המשתמש %(email)s אינו בקבוצה %(role)s"
 
-#: views/list.py:1439
+#: views/list.py:1443
 msgid "Removing the last owner is impossible"
 msgstr "הסרת הבעלים האחרונים אינה אפשרית"
 
-#: views/list.py:1457
+#: views/list.py:1461
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "לא ניתן להסיר את המשתמש: %(msg)s"
 
-#: views/list.py:1463
+#: views/list.py:1467
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "המשתמש %(address)s הוסר מהקבוצה %(role)s."
 
-#: views/list.py:1484
+#: views/list.py:1488
 msgid "No member is subscribed to the list currently."
 msgstr "כרגע אין אף חבר שמנוי לרשימה."
 
-#: views/list.py:1497
+#: views/list.py:1501
 msgid "All members have been unsubscribed from the list."
 msgstr "המינוי של כל החברים לרשימה הופסק."
 
-#: views/list.py:1576
+#: views/list.py:1580
 msgid "The header matches were successfully modified."
 msgstr "התאמות הכותרת נערכו בהצלחה."
 
-#: views/list.py:1583
+#: views/list.py:1587
 msgid "New header"
 msgstr "כותרת חדשה"
 
-#: views/list.py:1584
+#: views/list.py:1588
 msgid "New pattern"
 msgstr "דפוס חדש"
 
-#: views/list.py:1616
+#: views/list.py:1620
 msgid "Invalid confirmation token"
 msgstr "אסימון אימות שגוי"
 
-#: views/list.py:1626 views/list.py:1642
+#: views/list.py:1630 views/list.py:1646
 msgid "Token expired or invalid."
 msgstr "האסימון פג או שהוא שגוי."
 

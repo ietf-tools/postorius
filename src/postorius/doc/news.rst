@@ -49,6 +49,8 @@ Features
 --------
 * A domain's ``base_url`` attribute is now displayed and can be set.
   Requires mailmanclient>=3.3.6 and mailman core>=3.3.11.  (closes #594)
+* A list's ``admin_notify_held_with_attachment`` attribute is now displayed
+  and can be set.  (closes #626)
 
 .. _NEWS-1.3.13:
 

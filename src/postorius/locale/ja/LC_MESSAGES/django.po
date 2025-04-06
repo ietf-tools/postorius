@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-14 00:39+0000\n"
+"POT-Creation-Date: 2025-04-06 18:46+0000\n"
 "PO-Revision-Date: 2025-02-14 06:23+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -196,7 +196,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "審査設定"
 
-#: forms/fields.py:191 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1310
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "リストのデフォルト処理設定"
@@ -293,7 +293,7 @@ msgstr "メーリングリスト名を公開する"
 msgid "Hide this list in list index"
 msgstr "メーリングリスト名を非公開にする"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1142
+#: forms/list_forms.py:94 forms/list_forms.py:1153
 msgid "Short Description"
 msgstr "簡易説明"
 
@@ -350,7 +350,7 @@ msgstr "正しいメールアドレスを入力してください。"
 msgid "Your name (optional)"
 msgstr "あなたの名前 (任意)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1445 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1456 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "{} (メインメールアドレス)"
 
@@ -432,9 +432,9 @@ msgstr "サイト管理者"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1297
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1308 forms/user_forms.py:63
 msgid "Yes"
 msgstr "はい"
 
@@ -445,9 +445,9 @@ msgstr "はい"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1298
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1309 forms/user_forms.py:63
 msgid "No"
 msgstr "いいえ"
 
@@ -1149,37 +1149,32 @@ msgid ""
 "list. To support these types of mailing lists, select Explicit Reply and set "
 "the Reply-To: address option to point to the parallel list."
 msgstr ""
-"メーリングリストへの返信はどこにするべきでしょうか? "
-"ほどんどのメーリングリストでは、返信設定を行わないことを推奨します。\n"
-"このオプションは、このメーリングリストを流れるメッセージの Reply-To: "
-"ヘッダーに対して Mailman "
-"が行う処理を制御します。「返信設定を変更しない」を設定したとき、Reply-To: "
-"ヘッダーは Mailman "
-"によって追加されません。元のメッセージに存在する場合も削除されません。この値"
-"を「メーリングリストへの返信」「明示的に Reply-To: ヘッダーを設定」「"
-"明示的に Reply-To: ヘッダーを設定 (Cc: は追加しない)」に設定すると、Mailman "
-"はすべてのメッセージに特定の Reply-To: ヘッダーを挿入し、"
-"必要に応じて元のメッセージのヘッダーを上書きします (「明示的に Reply-To: "
-"ヘッダーを設定」は「明示的な Reply-To: アドレス」の値を挿入します)。「"
-"明示的に Reply-To: ヘッダーを設定 (Cc: "
-"は追加しない)」は、誰かがリストのアドレスに返信することを避けたいアナウンス専"
-"用リストに便利です。Reply-To: "
-"ヘッダーを付け加えたり変更するべきではない理由はたくさんあります。 ひとつは"
-"、Reply-To: により返信先を指定したい人がいるということです。また、Reply-To: "
-"を変更すると個人的な返信が 面倒になるという理由もあります。「<a href="
-"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
-"Munging Considered "
+"メーリングリストへの返信はどこにするべきでしょうか? ほどんどのメーリングリス"
+"トでは、返信設定を行わないことを推奨します。\n"
+"このオプションは、このメーリングリストを流れるメッセージの Reply-To: ヘッダー"
+"に対して Mailman が行う処理を制御します。「返信設定を変更しない」を設定したと"
+"き、Reply-To: ヘッダーは Mailman によって追加されません。元のメッセージに存在"
+"する場合も削除されません。この値を「メーリングリストへの返信」「明示的に "
+"Reply-To: ヘッダーを設定」「明示的に Reply-To: ヘッダーを設定 (Cc: は追加しな"
+"い)」に設定すると、Mailman はすべてのメッセージに特定の Reply-To: ヘッダーを"
+"挿入し、必要に応じて元のメッセージのヘッダーを上書きします (「明示的に Reply-"
+"To: ヘッダーを設定」は「明示的な Reply-To: アドレス」の値を挿入します)。「明"
+"示的に Reply-To: ヘッダーを設定 (Cc: は追加しない)」は、誰かがリストのアドレ"
+"スに返信することを避けたいアナウンス専用リストに便利です。Reply-To: ヘッダー"
+"を付け加えたり変更するべきではない理由はたくさんあります。 ひとつは、Reply-"
+"To: により返信先を指定したい人がいるということです。また、Reply-To: を変更す"
+"ると個人的な返信が 面倒になるという理由もあります。「<a href=\"http://marc."
+"merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging Considered "
 "Harmful</a>」でこの件に関する総括的な議論を読むことができます。これに対する反"
-"論は「 <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html\""
-">Reply-To Munging Considered "
-"Useful</a>」にありますので参考にしてください。メーリングリストによっては投稿"
-"を制限し、別に議論用のリストを設置することもあります。例としては「patches」や"
-"「checkin」リストがあります。そのようなリストは、"
-"ソフトウェアの変更内容がリビジョン管理システム (RCS) "
-"から投稿されますが、変更についての議論は別の開発者メーリングリストで行われま"
-"す。そのようなメーリングリストの運用ならば「明示的に Reply-To: "
-"ヘッダーを設定」を設定し、「明示的な Reply-To: "
-"アドレス」に議論用のメーリングリストの投稿アドレスを設定してください。"
+"論は「 <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
+"\">Reply-To Munging Considered Useful</a>」にありますので参考にしてください。"
+"メーリングリストによっては投稿を制限し、別に議論用のリストを設置することもあ"
+"ります。例としては「patches」や「checkin」リストがあります。そのようなリスト"
+"は、ソフトウェアの変更内容がリビジョン管理システム (RCS) から投稿されますが、"
+"変更についての議論は別の開発者メーリングリストで行われます。そのようなメーリ"
+"ングリストの運用ならば「明示的に Reply-To: ヘッダーを設定」を設定し、「明示的"
+"な Reply-To: アドレス」に議論用のメーリングリストの投稿アドレスを設定してくだ"
+"さい。"
 
 #: forms/list_forms.py:917
 msgid "Pipeline"
@@ -1369,7 +1364,7 @@ msgstr ""
 "投稿メッセージが保留 (審査待ち) されたときに投稿者に通知しますか?「いいえ」に"
 "設定すると、審査待ちを知らせるメッセージはユーザーに送られません。"
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1304
+#: forms/list_forms.py:1074 forms/list_forms.py:1315
 msgid "Send welcome message"
 msgstr "挨拶メッセージを送信"
 
@@ -1422,34 +1417,45 @@ msgstr ""
 "なります。 "
 
 #: forms/list_forms.py:1113
+msgid "Admin notify held with attachment"
+msgstr ""
+
+#: forms/list_forms.py:1115
+msgid ""
+"If the above Admin immed notify setting is Yes, should the notice of a held "
+"message have the message attached.  You may want to set this to No if "
+"notices of held spammy messages are caught in the admin's spam filters."
+msgstr ""
+
+#: forms/list_forms.py:1124
 msgid "Notify admin of membership changes"
 msgstr "メンバー変更を管理者に通知"
 
-#: forms/list_forms.py:1115
+#: forms/list_forms.py:1126
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr "入会と退会の通知を管理者が受け取りますか?"
 
-#: forms/list_forms.py:1122
+#: forms/list_forms.py:1133
 msgid "Not Moderated"
 msgstr "審査なし"
 
-#: forms/list_forms.py:1123
+#: forms/list_forms.py:1134
 msgid "Moderated but allows for open posting"
 msgstr "審査制、ただし公開投稿可能"
 
-#: forms/list_forms.py:1124
+#: forms/list_forms.py:1135
 msgid "Moderated"
 msgstr "審査済み"
 
-#: forms/list_forms.py:1136
+#: forms/list_forms.py:1147
 msgid "Show list on index page"
 msgstr "一覧ページにリストを表示"
 
-#: forms/list_forms.py:1138
+#: forms/list_forms.py:1149
 msgid "Choose whether to include this list on the list of all lists"
 msgstr "このリストを全メーリングリストの一覧に掲載するかどうかを選択します"
 
-#: forms/list_forms.py:1145
+#: forms/list_forms.py:1156
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1459,81 +1465,81 @@ msgstr ""
 "ヘッダーなどで使われます。そのメーリングリストが何であるかがわかるように、で"
 "きるだけ簡潔に記述してください。"
 
-#: forms/list_forms.py:1152
+#: forms/list_forms.py:1163
 msgid "Long Description"
 msgstr "詳細説明"
 
-#: forms/list_forms.py:1153
+#: forms/list_forms.py:1164
 msgid "A longer description of this mailing list."
 msgstr "このメーリングリストについての詳しい説明。"
 
-#: forms/list_forms.py:1158
+#: forms/list_forms.py:1169
 msgid "Display name"
 msgstr "表示名"
 
-#: forms/list_forms.py:1160
+#: forms/list_forms.py:1171
 msgid "Display name is the name shown in the web interface."
 msgstr "表示名はウェブインターフェイスに表示される名前です。"
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1174
 msgid "Subject prefix"
 msgstr "件名プレフィックス"
 
-#: forms/list_forms.py:1168
+#: forms/list_forms.py:1179
 msgid "Preferred Language"
 msgstr "優先言語"
 
-#: forms/list_forms.py:1174
+#: forms/list_forms.py:1185
 msgid "Members List Visibility"
 msgstr "メンバーリストの可視性"
 
-#: forms/list_forms.py:1179
+#: forms/list_forms.py:1190
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "誰がこのメーリングリストのメンバーリストを見ることができますか?"
 
-#: forms/list_forms.py:1198
+#: forms/list_forms.py:1209
 msgid "Gateway to mail"
 msgstr "メーリングリストに転送"
 
-#: forms/list_forms.py:1200
+#: forms/list_forms.py:1211
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
 "リンク先のニュースグループへの投稿をリストに転送するかどうかを指定します"
 
-#: forms/list_forms.py:1207
+#: forms/list_forms.py:1218
 msgid "Gateway to news"
 msgstr "ニュースグループへの転送"
 
-#: forms/list_forms.py:1209
+#: forms/list_forms.py:1220
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
 "リンク先のリストへの投稿をニュースグループに転送するかどうかを指定します。"
 
-#: forms/list_forms.py:1214
+#: forms/list_forms.py:1225
 msgid "Linked Newsgroup"
 msgstr "関連するニュースグループ"
 
-#: forms/list_forms.py:1216
+#: forms/list_forms.py:1227
 msgid "The name of the linked newsgroup."
 msgstr "関連するニュースグループの名前。"
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1230
 msgid "Newsgroup moderation"
 msgstr "ニュースグループの審査"
 
-#: forms/list_forms.py:1224
+#: forms/list_forms.py:1235
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "関連するニュースグループの審査ポリシーがある場合。"
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1242
 msgid "NNTP Include subject prefix "
 msgstr "NNTP に件名プレフィックスを適用 "
 
-#: forms/list_forms.py:1233
+#: forms/list_forms.py:1244
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1541,11 +1547,11 @@ msgstr ""
 "Usenet に転送する投稿にリストの「件名プレフィックス」を追加するかどうかを指定"
 "します。"
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1254
 msgid "Emails to mass subscribe"
 msgstr "一括入会するメールアドレス"
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1256
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1563,40 +1569,40 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "最後の3つは、表示名とアドレスを関連付けるために使用します。\n"
 
-#: forms/list_forms.py:1256
+#: forms/list_forms.py:1267
 msgid "Pre confirm"
 msgstr "事前確認済み"
 
-#: forms/list_forms.py:1259
+#: forms/list_forms.py:1270
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "チェックした場合、ユーザーが入会するかを確認する必要がなくなります。"
 
-#: forms/list_forms.py:1265
+#: forms/list_forms.py:1276
 msgid "Pre approved"
 msgstr "事前承認済み"
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1279
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "チェックした場合、モデレーターが入会申請を承認手続する必要がなくなります。"
 
-#: forms/list_forms.py:1275
+#: forms/list_forms.py:1286
 msgid "Pre Verified"
 msgstr "事前検証済み"
 
-#: forms/list_forms.py:1278
+#: forms/list_forms.py:1289
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "チェックした場合、ユーザーが自分のメールアドレスが有効かどうかを確認する必要"
 "がなくなります。"
 
-#: forms/list_forms.py:1285
+#: forms/list_forms.py:1296
 msgid "Invitation"
 msgstr "招待"
 
-#: forms/list_forms.py:1288
+#: forms/list_forms.py:1299
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1604,7 +1610,7 @@ msgstr ""
 "チェックした場合、他のチェックボックスは無視され、ユーザーにはメーリングリス"
 "トへの招待メールが送られ、それを承諾した時点でメンバーに登録されます。"
 
-#: forms/list_forms.py:1306
+#: forms/list_forms.py:1317
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1613,67 +1619,67 @@ msgstr ""
 "「はい」または「いいえ」に設定するとそれに従い、リストのデフォルト (「挨拶"
 "メッセージを送信」設定) は無視されます。"
 
-#: forms/list_forms.py:1346
+#: forms/list_forms.py:1357
 msgid "Emails to Unsubscribe"
 msgstr "退会するメールアドレス"
 
-#: forms/list_forms.py:1347
+#: forms/list_forms.py:1358
 msgid "Add one email address on each line"
 msgstr "各行にメールアドレスを1つずつ追加します"
 
-#: forms/list_forms.py:1363
+#: forms/list_forms.py:1374
 msgid "Default antispam action"
 msgstr "デフォルトの迷惑メール処理"
 
-#: forms/list_forms.py:1368
+#: forms/list_forms.py:1379
 msgid "Header"
 msgstr "ヘッダー"
 
-#: forms/list_forms.py:1369
+#: forms/list_forms.py:1380
 msgid "Email header to filter on (case-insensitive)."
 msgstr "フィルターするメールヘッダー (大文字・小文字の区別なし)。"
 
-#: forms/list_forms.py:1371
+#: forms/list_forms.py:1382
 msgid "Please enter a header."
 msgstr "ヘッダーを入力してください。"
 
-#: forms/list_forms.py:1372
+#: forms/list_forms.py:1383
 msgid "Please enter a valid header."
 msgstr "有効なヘッダーを入力してください。"
 
-#: forms/list_forms.py:1376
+#: forms/list_forms.py:1387
 msgid "Pattern"
 msgstr "パターン"
 
-#: forms/list_forms.py:1378
+#: forms/list_forms.py:1389
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "ヘッダーの値と照合する正規表現 (大文字・小文字の区別なし)。"
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1393
 msgid "Please enter a pattern."
 msgstr "パターンを入力してください。"
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1394
 msgid "Please enter a valid pattern."
 msgstr "有効なパターンを入力してください。"
 
-#: forms/list_forms.py:1387 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1398 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "処理"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1399
 msgid "Please enter a valid action."
 msgstr "有効な処理を入力してください。"
 
-#: forms/list_forms.py:1391
+#: forms/list_forms.py:1402
 msgid "Action to take when a header matches"
 msgstr "ヘッダーが一致した場合に取るべき処理"
 
-#: forms/list_forms.py:1426
+#: forms/list_forms.py:1437
 msgid "Select Email"
 msgstr "メールアドレスを選択"
 
-#: forms/list_forms.py:1452
+#: forms/list_forms.py:1463
 msgid "Data"
 msgstr "データ"
 
@@ -3120,7 +3126,7 @@ msgstr "新しいドメインを登録しました"
 msgid "Domain %s updated"
 msgstr "ドメイン %s を更新しました"
 
-#: views/domain.py:132 views/list.py:1030
+#: views/domain.py:132 views/list.py:1034
 msgid "Please check the errors below"
 msgstr "以下のエラーを確認してください"
 
@@ -3150,7 +3156,7 @@ msgstr "オーナー {} をドメイン {} から削除しました"
 msgid "The email {} has been banned."
 msgstr "メールアドレス {} をブロックしました。"
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1572
+#: views/generic.py:122 views/generic.py:137 views/list.py:1576
 #, python-format
 msgid "An error occurred: %s"
 msgstr "エラーが発生しました: %s"
@@ -3332,148 +3338,148 @@ msgstr "{} の審査処理を {} に設定しました"
 msgid "Failed to set moderation action for {}"
 msgstr "{} の審査処理を設定できませんでした"
 
-#: views/list.py:986
+#: views/list.py:990
 msgid "Choose a Domain"
 msgstr "ドメインを選択"
 
-#: views/list.py:1010
+#: views/list.py:1014
 msgid "List created"
 msgstr "メーリングリストを作成しました"
 
-#: views/list.py:1022
+#: views/list.py:1026
 msgid "Mailing List already exists."
 msgstr "メーリングリストが既に存在します。"
 
-#: views/list.py:1202
+#: views/list.py:1206
 msgid "Subscriptions pending user confirmation"
 msgstr "ユーザーの確認待ちの入会申請"
 
-#: views/list.py:1215
+#: views/list.py:1219
 msgid "Subscriptions pending approval"
 msgstr "審査待ちの入会申請"
 
-#: views/list.py:1228
+#: views/list.py:1232
 msgid "Un-subscriptions pending approval"
 msgstr "審査待ちの退会申請"
 
-#: views/list.py:1277
+#: views/list.py:1281
 msgid "The request has been accepted."
 msgstr "申請を承認しました。"
 
-#: views/list.py:1278
+#: views/list.py:1282
 msgid "The request has been rejected."
 msgstr "申請を拒否しました。"
 
-#: views/list.py:1279
+#: views/list.py:1283
 msgid "The request has been discarded."
 msgstr "申請を破棄しました。"
 
-#: views/list.py:1280
+#: views/list.py:1284
 msgid "The request has been defered."
 msgstr "申請を保留しました。"
 
-#: views/list.py:1300
+#: views/list.py:1304
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "申請はすでに処理済みです: %s"
 
-#: views/list.py:1304
+#: views/list.py:1308
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "申請を処理できませんでした: %s"
 
-#: views/list.py:1318
+#: views/list.py:1322
 msgid "List Identity"
 msgstr "リスト識別設定"
 
-#: views/list.py:1319
+#: views/list.py:1323
 msgid "Automatic Responses"
 msgstr "自動応答設定"
 
-#: views/list.py:1320
+#: views/list.py:1324
 msgid "Alter Messages"
 msgstr "メッセージ変更"
 
-#: views/list.py:1321
+#: views/list.py:1325
 msgid "DMARC Mitigations"
 msgstr "DMARC 対策"
 
-#: views/list.py:1322
+#: views/list.py:1326
 msgid "Digest"
 msgstr "ダイジェスト"
 
-#: views/list.py:1323
+#: views/list.py:1327
 msgid "Message Acceptance"
 msgstr "メッセージ受付"
 
-#: views/list.py:1324
+#: views/list.py:1328
 msgid "Archiving"
 msgstr "アーカイブ設定"
 
-#: views/list.py:1325
+#: views/list.py:1329
 msgid "Member Policy"
 msgstr "入退会ポリシー"
 
-#: views/list.py:1326
+#: views/list.py:1330
 msgid "Bounce Processing"
 msgstr "バウンス処理"
 
-#: views/list.py:1327
+#: views/list.py:1331
 msgid "Newsgroup Gateway"
 msgstr "ニュースグループゲートウェイ"
 
-#: views/list.py:1395
+#: views/list.py:1399
 msgid "The settings have been updated."
 msgstr "設定を更新しました。"
 
-#: views/list.py:1398
+#: views/list.py:1402
 msgid "An error occurred: "
 msgstr "エラーが発生しました: "
 
-#: views/list.py:1432
+#: views/list.py:1436
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "ユーザー %(email)s は %(role)s グループに属していません"
 
-#: views/list.py:1439
+#: views/list.py:1443
 msgid "Removing the last owner is impossible"
 msgstr "最後のオーナーを削除することはできません"
 
-#: views/list.py:1457
+#: views/list.py:1461
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "ユーザーを削除できませんでした: %(msg)s"
 
-#: views/list.py:1463
+#: views/list.py:1467
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "ユーザー %(address)s を %(role)s グループから削除しました。"
 
-#: views/list.py:1484
+#: views/list.py:1488
 msgid "No member is subscribed to the list currently."
 msgstr "現在、メーリングリストに入会しているメンバーはいません。"
 
-#: views/list.py:1497
+#: views/list.py:1501
 msgid "All members have been unsubscribed from the list."
 msgstr "全メンバーがリストから退会しました。"
 
-#: views/list.py:1576
+#: views/list.py:1580
 msgid "The header matches were successfully modified."
 msgstr "ヘッダーの条件を変更しました。"
 
-#: views/list.py:1583
+#: views/list.py:1587
 msgid "New header"
 msgstr "新しいヘッダー"
 
-#: views/list.py:1584
+#: views/list.py:1588
 msgid "New pattern"
 msgstr "新しいパターン"
 
-#: views/list.py:1616
+#: views/list.py:1620
 msgid "Invalid confirmation token"
 msgstr "無効な確認トークン"
 
-#: views/list.py:1626 views/list.py:1642
+#: views/list.py:1630 views/list.py:1646
 msgid "Token expired or invalid."
 msgstr "トークンの有効期限が切れているか、無効です。"
 

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-14 00:39+0000\n"
+"POT-Creation-Date: 2025-04-06 18:46+0000\n"
 "PO-Revision-Date: 2025-02-23 21:03+0000\n"
 "Last-Translator: Tomasz Berner <tom@lodz.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -18,9 +18,9 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && ("
-"n%100<12 || n%100>=14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
-"n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n"
+"%100<12 || n%100>=14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n"
+"%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 5.10.1-dev\n"
 
 #: forms/domain_forms.py:34
@@ -78,7 +78,8 @@ msgstr "Bazowy adres URL"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
 msgid "Please enter a valid URL for accessing Postorius or nothing."
-msgstr "Wprowadź prawidłowy adres URL, aby uzyskać dostęp do Postorius lub nic."
+msgstr ""
+"Wprowadź prawidłowy adres URL, aby uzyskać dostęp do Postorius lub nic."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
@@ -198,7 +199,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Moderowanie"
 
-#: forms/fields.py:191 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1310
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Domyślne ustawienia listy"
@@ -296,7 +297,7 @@ msgstr "Reklamuj listę w indeksie list"
 msgid "Hide this list in list index"
 msgstr "Ukryj listę w indeksie list"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1142
+#: forms/list_forms.py:94 forms/list_forms.py:1153
 msgid "Short Description"
 msgstr "Krótki Opis"
 
@@ -354,7 +355,7 @@ msgstr "Wprowadź poprawny adres email."
 msgid "Your name (optional)"
 msgstr "Twoje imię (opcjonalnie)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1445 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1456 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "Adres Główny ({})"
 
@@ -439,9 +440,9 @@ msgstr "Administrator Strony"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1297
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1308 forms/user_forms.py:63
 msgid "Yes"
 msgstr "Tak"
 
@@ -452,9 +453,9 @@ msgstr "Tak"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1298
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1309 forms/user_forms.py:63
 msgid "No"
 msgstr "Nie"
 
@@ -962,10 +963,10 @@ msgid ""
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
 "Adresy e-mail i wyrażenia regularne pasujące do adresów e-mail, po jednym w "
-"wierszu. Wyrażenia regularne zaczynają się od „^”, jak w „^.*@example\\.com”"
-". Akcja ograniczająca DMARC zostanie zastosowana do postów z adresem From: "
-"pasującym do jednego z tych adresów lub wzorców, niezależnie od polityki "
-"DMARC wskazanej dla domeny z nagłówka From: ."
+"wierszu. Wyrażenia regularne zaczynają się od „^”, jak w „^.*@example\\."
+"com”. Akcja ograniczająca DMARC zostanie zastosowana do postów z adresem "
+"From: pasującym do jednego z tych adresów lub wzorców, niezależnie od "
+"polityki DMARC wskazanej dla domeny z nagłówka From: ."
 
 #: forms/list_forms.py:742
 msgid "DMARC rejection notice"
@@ -1333,8 +1334,8 @@ msgstr "Automatyczna odpowiedź od właściciela listy"
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
-"Czy Mailman ma wysyłać automatyczną odpowiedź na listy wysłane na adres "
-"*-owner?"
+"Czy Mailman ma wysyłać automatyczną odpowiedź na listy wysłane na adres *-"
+"owner?"
 
 #: forms/list_forms.py:1014
 msgid "Autoresponse owner text"
@@ -1416,7 +1417,7 @@ msgstr ""
 "użytkowników nie będą wysyłane powiadomienia o oczekujących na zatwierdzenie "
 "wiadomościach."
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1304
+#: forms/list_forms.py:1074 forms/list_forms.py:1315
 msgid "Send welcome message"
 msgstr "Wyślij wiadomość powitalną"
 
@@ -1431,8 +1432,8 @@ msgstr ""
 "Wysyłać wiadomość powitalną do nowych subskrybentóœ? Wyłącz tę opcję tylko "
 "wtedy, gdy planujesz subskrybować ludzi ręcznie i nie chcesz, aby wiedzieli, "
 "że to zrobiłeś. Ustawienie tej opcji na Nie jest najbardziej przydatne do "
-"przejrzystej migracji list z innego menedżera list mailingowych do Mailmana."
-"\n"
+"przejrzystej migracji list z innego menedżera list mailingowych do "
+"Mailmana.\n"
 "Tekst wiadomości powitalnej można ustawić na karcie Szablony."
 
 #: forms/list_forms.py:1088
@@ -1473,36 +1474,47 @@ msgstr ""
 "nadejściu nowych zgłoszeń. "
 
 #: forms/list_forms.py:1113
+msgid "Admin notify held with attachment"
+msgstr ""
+
+#: forms/list_forms.py:1115
+msgid ""
+"If the above Admin immed notify setting is Yes, should the notice of a held "
+"message have the message attached.  You may want to set this to No if "
+"notices of held spammy messages are caught in the admin's spam filters."
+msgstr ""
+
+#: forms/list_forms.py:1124
 msgid "Notify admin of membership changes"
 msgstr "Powiadamianie administratora o zmianach w subskrypcji"
 
-#: forms/list_forms.py:1115
+#: forms/list_forms.py:1126
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr ""
 "Czy administrator powinien otrzymywać powiadomienia o subskrypcjach i "
 "rezygnacjach z subskrypcji?"
 
-#: forms/list_forms.py:1122
+#: forms/list_forms.py:1133
 msgid "Not Moderated"
 msgstr "Nie Moderowana"
 
-#: forms/list_forms.py:1123
+#: forms/list_forms.py:1134
 msgid "Moderated but allows for open posting"
 msgstr "Moderowana, ale pozwala na otwarte publikowanie"
 
-#: forms/list_forms.py:1124
+#: forms/list_forms.py:1135
 msgid "Moderated"
 msgstr "Moderowana"
 
-#: forms/list_forms.py:1136
+#: forms/list_forms.py:1147
 msgid "Show list on index page"
 msgstr "Pokaż listę na stronie indeksu"
 
-#: forms/list_forms.py:1138
+#: forms/list_forms.py:1149
 msgid "Choose whether to include this list on the list of all lists"
 msgstr "Zdecyduj, czy ta lista ma być wyświetlana na liście wszystkich list"
 
-#: forms/list_forms.py:1145
+#: forms/list_forms.py:1156
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1512,43 +1524,43 @@ msgstr ""
 "indeksu list a także w nagłówkach listy. Powinien być tak zwięzły, jak to "
 "tylko możliwe, jednocześnie identyfikując, czym jest lista."
 
-#: forms/list_forms.py:1152
+#: forms/list_forms.py:1163
 msgid "Long Description"
 msgstr "Szczegółowy Opis"
 
-#: forms/list_forms.py:1153
+#: forms/list_forms.py:1164
 msgid "A longer description of this mailing list."
 msgstr "Dłuższy opis listy mailingowej."
 
-#: forms/list_forms.py:1158
+#: forms/list_forms.py:1169
 msgid "Display name"
 msgstr "Wyświetlana nazwa"
 
-#: forms/list_forms.py:1160
+#: forms/list_forms.py:1171
 msgid "Display name is the name shown in the web interface."
 msgstr "Wyświetlana nazwa to nazwa wyświetlana w interfejsie webowym."
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1174
 msgid "Subject prefix"
 msgstr "Prefiks Tematu"
 
-#: forms/list_forms.py:1168
+#: forms/list_forms.py:1179
 msgid "Preferred Language"
 msgstr "Preferowany Język"
 
-#: forms/list_forms.py:1174
+#: forms/list_forms.py:1185
 msgid "Members List Visibility"
 msgstr "Widoczność Listy Subskrybentów"
 
-#: forms/list_forms.py:1179
+#: forms/list_forms.py:1190
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "Kto może zobaczyć listę subskrybentów tej listy mailingowej?"
 
-#: forms/list_forms.py:1198
+#: forms/list_forms.py:1209
 msgid "Gateway to mail"
 msgstr "Bramka do poczty"
 
-#: forms/list_forms.py:1200
+#: forms/list_forms.py:1211
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
@@ -1556,11 +1568,11 @@ msgstr ""
 "Flaga wskazująca, że posty do połączonej grupy dyskusyjnej Usenet powinny "
 "być kierowane na listę"
 
-#: forms/list_forms.py:1207
+#: forms/list_forms.py:1218
 msgid "Gateway to news"
 msgstr "Bramka do Usenet"
 
-#: forms/list_forms.py:1209
+#: forms/list_forms.py:1220
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
@@ -1568,28 +1580,28 @@ msgstr ""
 "Flaga wskazująca, że posty na liście powinny być kierowane do powiązanej "
 "grupy dyskusyjnej Usenet."
 
-#: forms/list_forms.py:1214
+#: forms/list_forms.py:1225
 msgid "Linked Newsgroup"
 msgstr "Połączona grupa dyskusyjna Usenet"
 
-#: forms/list_forms.py:1216
+#: forms/list_forms.py:1227
 msgid "The name of the linked newsgroup."
 msgstr "Nazwa połączonej grupy dyskusyjnej Usenet."
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1230
 msgid "Newsgroup moderation"
 msgstr "Moderacja grupy Usenet"
 
-#: forms/list_forms.py:1224
+#: forms/list_forms.py:1235
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr ""
 "Zasady moderacji dla połączonej grupy dyskusyjnej, jeśli taka istnieje."
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1242
 msgid "NNTP Include subject prefix "
 msgstr "Dołącz Prefiks Tematu "
 
-#: forms/list_forms.py:1233
+#: forms/list_forms.py:1244
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1597,11 +1609,11 @@ msgstr ""
 "Flaga wskazująca, czy „Prefiks tematu” listy powinien być zawarty w postach "
 "kierowanych do Usenetu."
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1254
 msgid "Emails to mass subscribe"
 msgstr "Adresy e-mail do rejestracji"
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1256
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1620,43 +1632,43 @@ msgstr ""
 "Aby powiązać wyświetlaną nazwę z adresem, zastosuj jeden z trzech ostatnich "
 "przykładów\n"
 
-#: forms/list_forms.py:1256
+#: forms/list_forms.py:1267
 msgid "Pre confirm"
 msgstr "Wstępnie potwierdzone"
 
-#: forms/list_forms.py:1259
+#: forms/list_forms.py:1270
 msgid "If checked, users will not have to confirm their subscription."
 msgstr ""
 "Jeżeli jest zaznaczone, to użytkownicy nie będą musieli potwierdzać swojej "
 "subskrypcji."
 
-#: forms/list_forms.py:1265
+#: forms/list_forms.py:1276
 msgid "Pre approved"
 msgstr "Wstępnie zatwierdzone"
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1279
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "Jeżeli jest zaznaczone, to moderatorzy nie będą musieli zatwierdzać prośby "
 "subskrypcji."
 
-#: forms/list_forms.py:1275
+#: forms/list_forms.py:1286
 msgid "Pre Verified"
 msgstr "Wstępnie zweryfikowane"
 
-#: forms/list_forms.py:1278
+#: forms/list_forms.py:1289
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "Jeżeli jest zaznaczone, to użytkownicy nie będą musieli weryfikować, czy ich "
 "adres e-mail jest prawidłowy."
 
-#: forms/list_forms.py:1285
+#: forms/list_forms.py:1296
 msgid "Invitation"
 msgstr "Zaproszenie"
 
-#: forms/list_forms.py:1288
+#: forms/list_forms.py:1299
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1665,7 +1677,7 @@ msgstr ""
 "otrzymają zaproszenie do wpisania się na listę, a po zaakceptowaniu zostaną "
 "zasubskrybowani."
 
-#: forms/list_forms.py:1306
+#: forms/list_forms.py:1317
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1675,69 +1687,69 @@ msgstr ""
 "wiadomość powitalną\" będzie ignorowane. Subskrybenci otrzymają wiadomość "
 "powitalną w zależności od wyboru."
 
-#: forms/list_forms.py:1346
+#: forms/list_forms.py:1357
 msgid "Emails to Unsubscribe"
 msgstr "Adresy e-mail do usunięcia"
 
-#: forms/list_forms.py:1347
+#: forms/list_forms.py:1358
 msgid "Add one email address on each line"
 msgstr "Dodaj jeden adres e-mail w każdym wierszu"
 
-#: forms/list_forms.py:1363
+#: forms/list_forms.py:1374
 msgid "Default antispam action"
 msgstr "Domyślne działanie antyspamowe"
 
-#: forms/list_forms.py:1368
+#: forms/list_forms.py:1379
 msgid "Header"
 msgstr "Nagłówek"
 
-#: forms/list_forms.py:1369
+#: forms/list_forms.py:1380
 msgid "Email header to filter on (case-insensitive)."
 msgstr "Filtruj według nagłówka wiadomości (nie uwzględniaj wielkości liter)."
 
-#: forms/list_forms.py:1371
+#: forms/list_forms.py:1382
 msgid "Please enter a header."
 msgstr "Proszę wprowadzić nazwę nagłówka."
 
-#: forms/list_forms.py:1372
+#: forms/list_forms.py:1383
 msgid "Please enter a valid header."
 msgstr "Wprowadź prawidłowy nagłówek."
 
-#: forms/list_forms.py:1376
+#: forms/list_forms.py:1387
 msgid "Pattern"
 msgstr "Wzór"
 
-#: forms/list_forms.py:1378
+#: forms/list_forms.py:1389
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
 "Wyrażenie regularne pasujące do wartości nagłówka (wielkość liter nie ma "
 "znaczenia)."
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1393
 msgid "Please enter a pattern."
 msgstr "Wprowadź wzór."
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1394
 msgid "Please enter a valid pattern."
 msgstr "Wprowadź poprawny wzór."
 
-#: forms/list_forms.py:1387 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1398 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "Akcja"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1399
 msgid "Please enter a valid action."
 msgstr "Wprowadź prawidłową akcję."
 
-#: forms/list_forms.py:1391
+#: forms/list_forms.py:1402
 msgid "Action to take when a header matches"
 msgstr "Akcja do podjęcia, gdy nagłówek pasuje"
 
-#: forms/list_forms.py:1426
+#: forms/list_forms.py:1437
 msgid "Select Email"
 msgstr "Wybierz Email"
 
-#: forms/list_forms.py:1452
+#: forms/list_forms.py:1463
 msgid "Data"
 msgstr "Dane"
 
@@ -1886,9 +1898,9 @@ msgstr ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: Dwuliterowy kod języka dla preferowanego języka listy, np. fr, "
 "en, de \n"
-"Niektóre szablony akceptują dodatkowe zmienne. Zobacz <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\"> ten dokument</a> \n"
+"Niektóre szablony akceptują dodatkowe zmienne. Zobacz <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\"> ten dokument</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -3212,7 +3224,7 @@ msgstr "Zarejestrowano nową Domenę"
 msgid "Domain %s updated"
 msgstr "Domena %s została zaktualizowana"
 
-#: views/domain.py:132 views/list.py:1030
+#: views/domain.py:132 views/list.py:1034
 msgid "Please check the errors below"
 msgstr "Sprawdź poniższe błędy"
 
@@ -3242,7 +3254,7 @@ msgstr "Usunięto {} jako właściciela {}"
 msgid "The email {} has been banned."
 msgstr "E-mail {} został zablokowany."
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1572
+#: views/generic.py:122 views/generic.py:137 views/list.py:1576
 #, python-format
 msgid "An error occurred: %s"
 msgstr "Wystąpił błąd: %s"
@@ -3430,148 +3442,148 @@ msgstr "Akcja moderacyjna dla {} ustawiona na {}"
 msgid "Failed to set moderation action for {}"
 msgstr "Nie udało się ustawić akcji moderacji dla {}"
 
-#: views/list.py:986
+#: views/list.py:990
 msgid "Choose a Domain"
 msgstr "Wybierz Domenę"
 
-#: views/list.py:1010
+#: views/list.py:1014
 msgid "List created"
 msgstr "Lista utworzona"
 
-#: views/list.py:1022
+#: views/list.py:1026
 msgid "Mailing List already exists."
 msgstr "Lista Mailingowa już istnieje."
 
-#: views/list.py:1202
+#: views/list.py:1206
 msgid "Subscriptions pending user confirmation"
 msgstr "Subskrypcje oczekujące na potwierdzenie użytkownika"
 
-#: views/list.py:1215
+#: views/list.py:1219
 msgid "Subscriptions pending approval"
 msgstr "Subskrypcje oczekujące na zatwierdzenie"
 
-#: views/list.py:1228
+#: views/list.py:1232
 msgid "Un-subscriptions pending approval"
 msgstr "Prośby anulowania subskrypcji oczekujące na akceptację"
 
-#: views/list.py:1277
+#: views/list.py:1281
 msgid "The request has been accepted."
 msgstr "Prośba została zaakceptowany."
 
-#: views/list.py:1278
+#: views/list.py:1282
 msgid "The request has been rejected."
 msgstr "Prośba została odrzucone."
 
-#: views/list.py:1279
+#: views/list.py:1283
 msgid "The request has been discarded."
 msgstr "Prośba została zignorowana."
 
-#: views/list.py:1280
+#: views/list.py:1284
 msgid "The request has been defered."
 msgstr "Prośba została odroczona."
 
-#: views/list.py:1300
+#: views/list.py:1304
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "Prośba została już zmoderowana: %s"
 
-#: views/list.py:1304
+#: views/list.py:1308
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "Prośba nie mogła być zmoderowana: %s"
 
-#: views/list.py:1318
+#: views/list.py:1322
 msgid "List Identity"
 msgstr "Tożsamość Listy"
 
-#: views/list.py:1319
+#: views/list.py:1323
 msgid "Automatic Responses"
 msgstr "Automatyczne Odpowiedzi"
 
-#: views/list.py:1320
+#: views/list.py:1324
 msgid "Alter Messages"
 msgstr "Modyfikacja Wiadomości"
 
-#: views/list.py:1321
+#: views/list.py:1325
 msgid "DMARC Mitigations"
 msgstr "Ograniczanie DMARC"
 
-#: views/list.py:1322
+#: views/list.py:1326
 msgid "Digest"
 msgstr "Paczkowanie"
 
-#: views/list.py:1323
+#: views/list.py:1327
 msgid "Message Acceptance"
 msgstr "Akceptacja Wiadomości"
 
-#: views/list.py:1324
+#: views/list.py:1328
 msgid "Archiving"
 msgstr "Archiwizacja"
 
-#: views/list.py:1325
+#: views/list.py:1329
 msgid "Member Policy"
 msgstr "Polityka Członkowska"
 
-#: views/list.py:1326
+#: views/list.py:1330
 msgid "Bounce Processing"
 msgstr "Przetwarzanie Zwrotów"
 
-#: views/list.py:1327
+#: views/list.py:1331
 msgid "Newsgroup Gateway"
 msgstr "Bramka Group Usenet"
 
-#: views/list.py:1395
+#: views/list.py:1399
 msgid "The settings have been updated."
 msgstr "Ustawienia zostały zaktualizowane."
 
-#: views/list.py:1398
+#: views/list.py:1402
 msgid "An error occurred: "
 msgstr "Wystąpił błąd: "
 
-#: views/list.py:1432
+#: views/list.py:1436
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "Użytkownik %(email)s nie należy do grupy %(role)s"
 
-#: views/list.py:1439
+#: views/list.py:1443
 msgid "Removing the last owner is impossible"
 msgstr "Usunięcie ostatniego właściciela jest niemożliwe"
 
-#: views/list.py:1457
+#: views/list.py:1461
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "Użytkownik nie mógł zostać usunięty: %(msg)s"
 
-#: views/list.py:1463
+#: views/list.py:1467
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "Użytkownik %(address)s został usunięty z grupy %(role)s ."
 
-#: views/list.py:1484
+#: views/list.py:1488
 msgid "No member is subscribed to the list currently."
 msgstr "Obecnie żaden użytkownik nie jest subskrybentem listy."
 
-#: views/list.py:1497
+#: views/list.py:1501
 msgid "All members have been unsubscribed from the list."
 msgstr "Wszyscy członkowie zostali wypisani z listy."
 
-#: views/list.py:1576
+#: views/list.py:1580
 msgid "The header matches were successfully modified."
 msgstr "Dopasowania nagłówka zostały pomyślnie zmodyfikowane."
 
-#: views/list.py:1583
+#: views/list.py:1587
 msgid "New header"
 msgstr "Nowy nagłówek"
 
-#: views/list.py:1584
+#: views/list.py:1588
 msgid "New pattern"
 msgstr "Nowy wzór"
 
-#: views/list.py:1616
+#: views/list.py:1620
 msgid "Invalid confirmation token"
 msgstr "Nieprawidłowy token potwierdzenia"
 
-#: views/list.py:1626 views/list.py:1642
+#: views/list.py:1630 views/list.py:1646
 msgid "Token expired or invalid."
 msgstr "Token wygasł lub jest nieprawidłowy."
 
