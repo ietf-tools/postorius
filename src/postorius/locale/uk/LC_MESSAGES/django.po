@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-14 00:39+0000\n"
+"POT-Creation-Date: 2025-04-06 18:46+0000\n"
 "PO-Revision-Date: 2025-02-14 14:43+0000\n"
 "Last-Translator: Максим Горпиніч <maksimgorpinic2005a@gmail.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -21,8 +21,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 5.10\n"
 
 #: forms/domain_forms.py:34
@@ -202,7 +202,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Модерація"
 
-#: forms/fields.py:191 forms/list_forms.py:1299
+#: forms/fields.py:191 forms/list_forms.py:1310
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Типові налаштування списку"
@@ -299,7 +299,7 @@ msgstr "Рекламувати цей список у перелікові сп�
 msgid "Hide this list in list index"
 msgstr "Приховати цей список із переліку списків"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1142
+#: forms/list_forms.py:94 forms/list_forms.py:1153
 msgid "Short Description"
 msgstr "Короткий опис"
 
@@ -357,7 +357,7 @@ msgstr "Будь ласка, введіть дійсну електронну п
 msgid "Your name (optional)"
 msgstr "Ваше ім'я (за бажанням)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1445 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1456 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "Основна адреса ({})"
 
@@ -441,9 +441,9 @@ msgstr "Адміністратор сайту"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1297
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1308 forms/user_forms.py:63
 msgid "Yes"
 msgstr "Так"
 
@@ -454,9 +454,9 @@ msgstr "Так"
 #: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
 #: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
 #: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1134 forms/list_forms.py:1196
-#: forms/list_forms.py:1205 forms/list_forms.py:1229 forms/list_forms.py:1298
-#: forms/user_forms.py:63
+#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
+#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
+#: forms/list_forms.py:1309 forms/user_forms.py:63
 msgid "No"
 msgstr "Ні"
 
@@ -1395,7 +1395,7 @@ msgstr ""
 "до схвалення. Якщо \"Ні\", вони не отримуватимуть сповіщень, про те, що їх "
 "повідомлення очікують схвалення."
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1304
+#: forms/list_forms.py:1074 forms/list_forms.py:1315
 msgid "Send welcome message"
 msgstr "Надсилати привітальне повідомлення"
 
@@ -1450,36 +1450,47 @@ msgstr ""
 "надсилання сповіщень щодо нових запитів. "
 
 #: forms/list_forms.py:1113
+msgid "Admin notify held with attachment"
+msgstr ""
+
+#: forms/list_forms.py:1115
+msgid ""
+"If the above Admin immed notify setting is Yes, should the notice of a held "
+"message have the message attached.  You may want to set this to No if "
+"notices of held spammy messages are caught in the admin's spam filters."
+msgstr ""
+
+#: forms/list_forms.py:1124
 msgid "Notify admin of membership changes"
 msgstr "Сповіщати адміністратора щодо змін серед учасників"
 
-#: forms/list_forms.py:1115
+#: forms/list_forms.py:1126
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr ""
 "Чи повинен адміністратор отримувати сповіщення щодо підписок та відписок?"
 
-#: forms/list_forms.py:1122
+#: forms/list_forms.py:1133
 msgid "Not Moderated"
 msgstr "Не модерується"
 
-#: forms/list_forms.py:1123
+#: forms/list_forms.py:1134
 msgid "Moderated but allows for open posting"
 msgstr "Модерується але дозволяє публікувати"
 
-#: forms/list_forms.py:1124
+#: forms/list_forms.py:1135
 msgid "Moderated"
 msgstr "Модерується"
 
-#: forms/list_forms.py:1136
+#: forms/list_forms.py:1147
 msgid "Show list on index page"
 msgstr "Показати список на сторінці індексу"
 
-#: forms/list_forms.py:1138
+#: forms/list_forms.py:1149
 msgid "Choose whether to include this list on the list of all lists"
 msgstr ""
 "Оберіть чи потрібно включати цей список розсилки до списку усіх списків"
 
-#: forms/list_forms.py:1145
+#: forms/list_forms.py:1156
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1489,43 +1500,43 @@ msgstr ""
 "розсилок, або у заголовках та ін. Він повинен бути якомога стисліше, лише "
 "для розуміння щодо списку."
 
-#: forms/list_forms.py:1152
+#: forms/list_forms.py:1163
 msgid "Long Description"
 msgstr "Довгий опис"
 
-#: forms/list_forms.py:1153
+#: forms/list_forms.py:1164
 msgid "A longer description of this mailing list."
 msgstr "Більш розгорнутий опис цього списку розсилки."
 
-#: forms/list_forms.py:1158
+#: forms/list_forms.py:1169
 msgid "Display name"
 msgstr "Ім'я для відображення"
 
-#: forms/list_forms.py:1160
+#: forms/list_forms.py:1171
 msgid "Display name is the name shown in the web interface."
 msgstr "Назва списку росзилки, яка відображається у веб-інтерфейсі."
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1174
 msgid "Subject prefix"
 msgstr "Префікс для теми"
 
-#: forms/list_forms.py:1168
+#: forms/list_forms.py:1179
 msgid "Preferred Language"
 msgstr "Бажана мова"
 
-#: forms/list_forms.py:1174
+#: forms/list_forms.py:1185
 msgid "Members List Visibility"
 msgstr "Видимість учасників списку"
 
-#: forms/list_forms.py:1179
+#: forms/list_forms.py:1190
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "Кому дозволено бачити учасників цього списку розсилки?"
 
-#: forms/list_forms.py:1198
+#: forms/list_forms.py:1209
 msgid "Gateway to mail"
 msgstr "Поштовий шлюз"
 
-#: forms/list_forms.py:1200
+#: forms/list_forms.py:1211
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
@@ -1533,11 +1544,11 @@ msgstr ""
 "Позначка, яка вказує, що дописи до пов'язаної групи новин повинні бути "
 "включені до списку"
 
-#: forms/list_forms.py:1207
+#: forms/list_forms.py:1218
 msgid "Gateway to news"
 msgstr "Шлюз для новин"
 
-#: forms/list_forms.py:1209
+#: forms/list_forms.py:1220
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
@@ -1545,27 +1556,27 @@ msgstr ""
 "Позначка, яка вказує, що дописи у цей список повинні бути прив'язані до "
 "групи новин."
 
-#: forms/list_forms.py:1214
+#: forms/list_forms.py:1225
 msgid "Linked Newsgroup"
 msgstr "Прив'язана група новин"
 
-#: forms/list_forms.py:1216
+#: forms/list_forms.py:1227
 msgid "The name of the linked newsgroup."
 msgstr "Назва прив'язаної групи новин."
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1230
 msgid "Newsgroup moderation"
 msgstr "Модерація групи новин"
 
-#: forms/list_forms.py:1224
+#: forms/list_forms.py:1235
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "Правила модерації прив'язаної групи, при її наявності."
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1242
 msgid "NNTP Include subject prefix "
 msgstr "NNTP включає префікс теми "
 
-#: forms/list_forms.py:1233
+#: forms/list_forms.py:1244
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1573,11 +1584,11 @@ msgstr ""
 "Позначка, яка вказує на те чи потрібно включати \"Префікс теми\" до дописів "
 "у Usenet."
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1254
 msgid "Emails to mass subscribe"
 msgstr "Ел.адреси для масової реєстрації"
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1256
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1595,39 +1606,39 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "Для асоціації імені з ел.адресою візьміть до уваги три останніх приклади\n"
 
-#: forms/list_forms.py:1256
+#: forms/list_forms.py:1267
 msgid "Pre confirm"
 msgstr "Попередня ухвала"
 
-#: forms/list_forms.py:1259
+#: forms/list_forms.py:1270
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "Якщо відмічено, користувачам не потрібно ухвалювати свою підписку."
 
-#: forms/list_forms.py:1265
+#: forms/list_forms.py:1276
 msgid "Pre approved"
 msgstr "Попередньо схвалено"
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1279
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr "Якщо відмічено, модератори не повинні схвалювати запит на підписку."
 
-#: forms/list_forms.py:1275
+#: forms/list_forms.py:1286
 msgid "Pre Verified"
 msgstr "Попередньо перевірено"
 
-#: forms/list_forms.py:1278
+#: forms/list_forms.py:1289
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "Якщо відмічено, користувачам не потрібно проходити перевірку адрес ел.пошти "
 "на справжність."
 
-#: forms/list_forms.py:1285
+#: forms/list_forms.py:1296
 msgid "Invitation"
 msgstr "Запрошення"
 
-#: forms/list_forms.py:1288
+#: forms/list_forms.py:1299
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1636,7 +1647,7 @@ msgstr ""
 "надіслані запрошення для приєднання до списку розсилки та підписки будуть "
 "активовані після їх схвалення."
 
-#: forms/list_forms.py:1306
+#: forms/list_forms.py:1317
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1646,69 +1657,69 @@ msgstr ""
 "проігноровані для цих підписників та привітальні повідомлення будуть чи не "
 "будуть надіслані, – згідно цього вибору."
 
-#: forms/list_forms.py:1346
+#: forms/list_forms.py:1357
 msgid "Emails to Unsubscribe"
 msgstr "Адреси ел.пошти для скасування підписки"
 
-#: forms/list_forms.py:1347
+#: forms/list_forms.py:1358
 msgid "Add one email address on each line"
 msgstr "Додайте по одній адресі на рядок"
 
-#: forms/list_forms.py:1363
+#: forms/list_forms.py:1374
 msgid "Default antispam action"
 msgstr "Типова дія антиспаму"
 
-#: forms/list_forms.py:1368
+#: forms/list_forms.py:1379
 msgid "Header"
 msgstr "Заголовок"
 
-#: forms/list_forms.py:1369
+#: forms/list_forms.py:1380
 msgid "Email header to filter on (case-insensitive)."
 msgstr "Заголовок ел.листів для фільтрування (регістр тексту ігнорується)."
 
-#: forms/list_forms.py:1371
+#: forms/list_forms.py:1382
 msgid "Please enter a header."
 msgstr "Напишіть заголовок, будь ласка."
 
-#: forms/list_forms.py:1372
+#: forms/list_forms.py:1383
 msgid "Please enter a valid header."
 msgstr "Будь ласка, напишіть дійсний заголовок."
 
-#: forms/list_forms.py:1376
+#: forms/list_forms.py:1387
 msgid "Pattern"
 msgstr "Шаблон"
 
-#: forms/list_forms.py:1378
+#: forms/list_forms.py:1389
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
 "Регулярний вираз, який відповідає значенню заголовка (без урахування "
 "регістру)."
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1393
 msgid "Please enter a pattern."
 msgstr "Напишіть, будь ласка, шаблон."
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1394
 msgid "Please enter a valid pattern."
 msgstr "Напишіть, будь ласка, дійсний шаблон."
 
-#: forms/list_forms.py:1387 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1398 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "Дія"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1399
 msgid "Please enter a valid action."
 msgstr "Задайте, будь ласка, правильну дію."
 
-#: forms/list_forms.py:1391
+#: forms/list_forms.py:1402
 msgid "Action to take when a header matches"
 msgstr "Дія, яку потрібно виконати при відповідних заголовках"
 
-#: forms/list_forms.py:1426
+#: forms/list_forms.py:1437
 msgid "Select Email"
 msgstr "Оберіть ел.пошту"
 
-#: forms/list_forms.py:1452
+#: forms/list_forms.py:1463
 msgid "Data"
 msgstr "Дані"
 
@@ -3178,7 +3189,7 @@ msgstr "Реєстрація нового домена"
 msgid "Domain %s updated"
 msgstr "Домен %s оновлений"
 
-#: views/domain.py:132 views/list.py:1030
+#: views/domain.py:132 views/list.py:1034
 msgid "Please check the errors below"
 msgstr "Перевірте, будь ласка, помилки"
 
@@ -3208,7 +3219,7 @@ msgstr "Вилучаємо {} з власників {}"
 msgid "The email {} has been banned."
 msgstr "Ел.адреса {} була заблокована."
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1572
+#: views/generic.py:122 views/generic.py:137 views/list.py:1576
 #, python-format
 msgid "An error occurred: %s"
 msgstr "Виникла помилка: %s"
@@ -3395,148 +3406,148 @@ msgstr "Дії модераторів для {} призначені {}"
 msgid "Failed to set moderation action for {}"
 msgstr "Дію модераторів для {} призначити вийшло"
 
-#: views/list.py:986
+#: views/list.py:990
 msgid "Choose a Domain"
 msgstr "Оберіть домен"
 
-#: views/list.py:1010
+#: views/list.py:1014
 msgid "List created"
 msgstr "Список створений"
 
-#: views/list.py:1022
+#: views/list.py:1026
 msgid "Mailing List already exists."
 msgstr "Список розсилки вже існує."
 
-#: views/list.py:1202
+#: views/list.py:1206
 msgid "Subscriptions pending user confirmation"
 msgstr "Підписки очікують на схвалення користувачів"
 
-#: views/list.py:1215
+#: views/list.py:1219
 msgid "Subscriptions pending approval"
 msgstr "Підписки очікують схвалення"
 
-#: views/list.py:1228
+#: views/list.py:1232
 msgid "Un-subscriptions pending approval"
 msgstr "Відписки очікують схвалення"
 
-#: views/list.py:1277
+#: views/list.py:1281
 msgid "The request has been accepted."
 msgstr "Запит був схвалений."
 
-#: views/list.py:1278
+#: views/list.py:1282
 msgid "The request has been rejected."
 msgstr "Запит був відкинутий."
 
-#: views/list.py:1279
+#: views/list.py:1283
 msgid "The request has been discarded."
 msgstr "Запит був відхилений."
 
-#: views/list.py:1280
+#: views/list.py:1284
 msgid "The request has been defered."
 msgstr "Запит був відкладений."
 
-#: views/list.py:1300
+#: views/list.py:1304
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "Запит вже оброблений модератором: %s"
 
-#: views/list.py:1304
+#: views/list.py:1308
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "Запит не може бути оброблений: %s"
 
-#: views/list.py:1318
+#: views/list.py:1322
 msgid "List Identity"
 msgstr "Ідентифікатор списку"
 
-#: views/list.py:1319
+#: views/list.py:1323
 msgid "Automatic Responses"
 msgstr "Автоматичні відповіді"
 
-#: views/list.py:1320
+#: views/list.py:1324
 msgid "Alter Messages"
 msgstr "Змінити повідомлення"
 
-#: views/list.py:1321
+#: views/list.py:1325
 msgid "DMARC Mitigations"
 msgstr "Заходи для обходу DMARC"
 
-#: views/list.py:1322
+#: views/list.py:1326
 msgid "Digest"
 msgstr "Дайджест"
 
-#: views/list.py:1323
+#: views/list.py:1327
 msgid "Message Acceptance"
 msgstr "Прийняття повідомлень"
 
-#: views/list.py:1324
+#: views/list.py:1328
 msgid "Archiving"
 msgstr "Архівація"
 
-#: views/list.py:1325
+#: views/list.py:1329
 msgid "Member Policy"
 msgstr "Політика членства"
 
-#: views/list.py:1326
+#: views/list.py:1330
 msgid "Bounce Processing"
 msgstr "Обробка повернень"
 
-#: views/list.py:1327
+#: views/list.py:1331
 msgid "Newsgroup Gateway"
 msgstr "Шлюз групи новин"
 
-#: views/list.py:1395
+#: views/list.py:1399
 msgid "The settings have been updated."
 msgstr "Налаштування оновлені."
 
-#: views/list.py:1398
+#: views/list.py:1402
 msgid "An error occurred: "
 msgstr "Виникла помилка: "
 
-#: views/list.py:1432
+#: views/list.py:1436
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "Користувач %(email)s не є учасником групи %(role)s"
 
-#: views/list.py:1439
+#: views/list.py:1443
 msgid "Removing the last owner is impossible"
 msgstr "Вилучення останнього власника неможливе"
 
-#: views/list.py:1457
+#: views/list.py:1461
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "Користувача не можна вилучити: %(msg)s"
 
-#: views/list.py:1463
+#: views/list.py:1467
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "Користувач %(address)s був вилучений з групи %(role)s."
 
-#: views/list.py:1484
+#: views/list.py:1488
 msgid "No member is subscribed to the list currently."
 msgstr "На цей список наразі ніхто не підписаний."
 
-#: views/list.py:1497
+#: views/list.py:1501
 msgid "All members have been unsubscribed from the list."
 msgstr "Усі учасники були відписані від розсилки."
 
-#: views/list.py:1576
+#: views/list.py:1580
 msgid "The header matches were successfully modified."
 msgstr "Відповідні заголовки успішно змінені."
 
-#: views/list.py:1583
+#: views/list.py:1587
 msgid "New header"
 msgstr "Новий заголовок"
 
-#: views/list.py:1584
+#: views/list.py:1588
 msgid "New pattern"
 msgstr "Новий шаблон"
 
-#: views/list.py:1616
+#: views/list.py:1620
 msgid "Invalid confirmation token"
 msgstr "Хибний токен підтвердження"
 
-#: views/list.py:1626 views/list.py:1642
+#: views/list.py:1630 views/list.py:1646
 msgid "Token expired or invalid."
 msgstr "Токен хибний або вже не діє."
 

@@ -1107,6 +1107,17 @@ class ListAutomaticResponsesForm(ListSettingsForm):
             'arrival of new requests as well. '
         ),
     )
+    admin_notify_held_with_attachment = forms.BooleanField(
+        widget=forms.RadioSelect(choices=((True, _('Yes')), (False, _('No')))),
+        required=False,
+        label=_('Admin notify held with attachment'),
+        help_text=_(
+            'If the above Admin immed notify setting is Yes, should the '
+            'notice of a held message have the message attached.  You may '
+            'want to set this to No if notices of held spammy messages are '
+            'caught in the admin\'s spam filters.'
+        ),
+    )
     admin_notify_mchanges = forms.BooleanField(
         widget=forms.RadioSelect(choices=((True, _('Yes')), (False, _('No')))),
         required=False,
