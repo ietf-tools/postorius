@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-06 18:46+0000\n"
-"PO-Revision-Date: 2025-02-14 06:23+0000\n"
+"PO-Revision-Date: 2025-04-07 03:58+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.10-rc\n"
+"X-Generator: Weblate 5.11-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1399,7 +1399,7 @@ msgstr ""
 
 #: forms/list_forms.py:1099
 msgid "Admin immed notify"
-msgstr "すぐに管理者に通知"
+msgstr "申請をすぐに管理者に通知"
 
 #: forms/list_forms.py:1101
 msgid ""
@@ -1418,7 +1418,7 @@ msgstr ""
 
 #: forms/list_forms.py:1113
 msgid "Admin notify held with attachment"
-msgstr ""
+msgstr "管理者への通知に申請メッセージを添付"
 
 #: forms/list_forms.py:1115
 msgid ""
@@ -1426,6 +1426,9 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
+"上記の「申請をすぐに管理者に通知」が「はい」設定のとき、通知には申請メッセー"
+"ジが添付されます。通知が添付されている申請メッセージにより迷惑メール判定され"
+"てしまうときは、この設定を「いいえ」に設定してください。"
 
 #: forms/list_forms.py:1124
 msgid "Notify admin of membership changes"
