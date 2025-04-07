@@ -588,6 +588,7 @@ class TestListAutomaticResponsesForm(TestCase):
         'send_goodbye_message',
         'goodbye_message_uri',
         'admin_immed_notify',
+        'admin_notify_held_with_attachment',
         'admin_notify_mchanges',
     )
 
@@ -614,6 +615,7 @@ class TestListAutomaticResponsesForm(TestCase):
             None,
             None,
             None,
+            None,
         )
         formdata = self.prepare_formdata(values)
         form = ListAutomaticResponsesForm(formdata, mlist=None)
@@ -632,6 +634,7 @@ class TestListAutomaticResponsesForm(TestCase):
             'http://example.com/welcome_text',
             'True',
             'http://example.com/goodbye_message',
+            'True',
             'True',
             'False',
         )
