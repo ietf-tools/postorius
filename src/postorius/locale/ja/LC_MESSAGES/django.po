@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-06 18:46+0000\n"
-"PO-Revision-Date: 2025-04-07 03:58+0000\n"
+"PO-Revision-Date: 2025-04-21 16:56+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.11-dev\n"
+"X-Generator: Weblate 5.11.1-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -877,11 +877,11 @@ msgstr "DMARC の緩和なし"
 
 #: forms/list_forms.py:705
 msgid "Replace From: with list address"
-msgstr "From: をリストのアドレスに置き換える"
+msgstr "From: をリストアドレスに置き換える"
 
 #: forms/list_forms.py:708
 msgid "Wrap the message in an outer message From: the list."
-msgstr "From: をリストの投稿用アドレスにして投稿メッセージを添付する"
+msgstr "From: をリストアドレスにしたメッセージに投稿を添付する"
 
 #: forms/list_forms.py:710
 msgid "Reject the message"
@@ -910,8 +910,8 @@ msgid ""
 "If DMARC mitigation action is munge_from or wrap_message, should it apply to "
 "all messages regardless of the DMARC policy of the From: domain."
 msgstr ""
-"DMARC の緩和処理が「From: をリストのアドレスに置き換える」または「From: をリ"
-"ストの投稿用アドレスにして投稿メッセージを添付する」の場合、From: ドメインの "
+"DMARC の緩和処理が「From: をリストアドレスに置き換える」または「From: "
+"をリストアドレスにしたメッセージに投稿を添付する」の場合、From: ドメインの "
 "DMARC ポリシーに関係なく、すべてのメッセージに適用する。"
 
 #: forms/list_forms.py:731
@@ -953,9 +953,9 @@ msgid ""
 "message part in the wrapped message when DMARC mitigation action of wrap "
 "message applies."
 msgstr ""
-"DMARC の緩和処理であるメール内添付が適用される場合、添付されたメッセージのオ"
-"リジナルメッセージ部分の前に、別の text/plain 形式の MIME パートとして追加す"
-"る文面。"
+"DMARC "
+"の緩和処理であるメール内添付を適用する場合、添付されたメッセージのオリジナル"
+"メッセージ部分の前に、別の text/plain 形式の MIME パートとして追加する文面。"
 
 #: forms/list_forms.py:763 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
@@ -1427,7 +1427,7 @@ msgid ""
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
 "上記の「申請をすぐに管理者に通知」が「はい」設定のとき、通知には申請メッセー"
-"ジが添付されます。通知が添付されている申請メッセージにより迷惑メール判定され"
+"ジが添付されます。添付されている申請メッセージにより通知が迷惑メール判定され"
 "てしまうときは、この設定を「いいえ」に設定してください。"
 
 #: forms/list_forms.py:1124
