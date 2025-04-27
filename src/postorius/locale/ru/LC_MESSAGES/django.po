@@ -10,23 +10,24 @@
 # Aliaksandr Astrouski <aostrovsky87@gmail.com>, 2023.
 # gfbdrgng <bngvh1b.g-gh1@mail.ru>, 2023.
 # gfbdrgng <hnaofegnp@hldrive.com>, 2024, 2025.
+# Sergey Ponomarev <stokito@gmail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-06 18:46+0000\n"
-"PO-Revision-Date: 2025-01-16 14:01+0000\n"
-"Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
+"PO-Revision-Date: 2025-04-27 19:55+0000\n"
+"Last-Translator: Sergey Ponomarev <stokito@gmail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n"
-"%100>=11 && n%100<=14)? 2 : 3);\n"
-"X-Generator: Weblate 5.10-dev\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || ("
+"n%100>=11 && n%100<=14)? 2 : 3);\n"
+"X-Generator: Weblate 5.12-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -80,17 +81,17 @@ msgstr ""
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
-msgstr ""
+msgstr "Основной URL-адрес"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
-#, fuzzy
-#| msgid "Please enter a valid domain name or nothing."
 msgid "Please enter a valid URL for accessing Postorius or nothing."
-msgstr "Пожалуйста, укажите корректное имя домена или оставьте поле пустым."
+msgstr ""
+"Пожалуйста, укажите корректное URL-адрес для доступа к Postorius или "
+"оставьте поле пустым."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "Основной URL-адрес для доступа к Postorius."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -1462,7 +1463,7 @@ msgstr ""
 
 #: forms/list_forms.py:1113
 msgid "Admin notify held with attachment"
-msgstr ""
+msgstr "Уведомление администратора было со вложением"
 
 #: forms/list_forms.py:1115
 msgid ""
@@ -1470,6 +1471,11 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
+"Если вышеуказанная настройка «Немедленное уведомление администратора» имеет "
+"значение «Да», то сообщение про задержанное сообщение должно содержать "
+"прикрепленное сообщение.  Вы можете установить значение «Нет», если "
+"уведомления про удержании спам-сообщения попадают в спам-фильтры "
+"администратора."
 
 #: forms/list_forms.py:1124
 msgid "Notify admin of membership changes"
@@ -2465,7 +2471,7 @@ msgstr "Все настройки и данные о членствах буду
 
 #: templates/postorius/lists/confirm_delete.html:15
 msgid "Archives will NOT be deleted."
-msgstr ""
+msgstr "Архивы НЕ будут удалены."
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
