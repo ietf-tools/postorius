@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-28 21:01-0700\n"
-"PO-Revision-Date: 2025-02-14 09:29+0000\n"
+"PO-Revision-Date: 2025-04-29 18:25+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/he/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 5.10-rc\n"
+"X-Generator: Weblate 5.12-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -68,7 +68,7 @@ msgstr "בדרך כלל ריק. משמש לטובת הגדרות משונות ש
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
-msgstr ""
+msgstr "כתובת בסיס"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
 msgid "Please enter a valid URL for accessing Postorius or nothing."
@@ -732,16 +732,16 @@ msgstr ""
 "משבית את הבדיקה."
 
 #: forms/list_forms.py:560
-#, fuzzy
-#| msgid "Discard the message"
 msgid "Discard held posts after"
-msgstr "להתעלם מההודעה"
+msgstr "התעלמות מרשומות מוחזקות לאחר"
 
 #: forms/list_forms.py:563
 msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
 msgstr ""
+"מספר הימים שלאחריהם הודעות מוחזקות תוסרנה אוטומטית.  הגדרה לאפס לא תסיר "
+"אוטומטית."
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -1406,7 +1406,7 @@ msgstr ""
 
 #: forms/list_forms.py:1112
 msgid "Admin notify held with attachment"
-msgstr ""
+msgstr "להודיע להנהלה על הודעות מוחזקות עם צרופה"
 
 #: forms/list_forms.py:1114
 msgid ""
@@ -2354,7 +2354,7 @@ msgstr "כל ההגדרות ונתוני החברים יאבדו!"
 
 #: templates/postorius/lists/confirm_delete.html:15
 msgid "Archives will NOT be deleted."
-msgstr ""
+msgstr "ארכיונים ﬥﬡ יימחקו."
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
