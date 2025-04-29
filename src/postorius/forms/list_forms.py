@@ -555,14 +555,13 @@ class MessageAcceptanceForm(ListSettingsForm):
         ),
     )
 
-    # TODO: Expose after this functionality actually works in Core.
-    # max_days_to_hold = forms.IntegerField(
-    #     min_value=0,
-    #     label=_('Discard held posts after'),
-    #     required=False,
-    #     help_text=_(
-    #         'No. of days after which held messages will be automatically'
-    #         ' discarded.'))
+    max_days_to_hold = forms.IntegerField(
+        min_value=0,
+        label=_('Discard held posts after'),
+        required=False,
+        help_text=_(
+            'No. of days after which held messages will be automatically'
+            ' discarded.  Set to zero for no automatic discard.'))
 
     accept_these_nonmembers = ListOfStringsField(
         label=_('Accept these non-members'),

@@ -399,6 +399,7 @@ class ListSettingsTest(ViewTestCase):
             'default_nonmember_action': 'accept',
             'max_message_size': 100,
             'max_num_recipients': 100,
+            'max_days_to_hold': 0,
         }
         response = self.client.post(url, updated_values)
         self.assertRedirects(response, url)
@@ -523,6 +524,7 @@ class ListSettingsTest(ViewTestCase):
             'default_nonmember_action': 'hold',
             'max_message_size': 40,
             'max_num_recipients': 10,
+            'max_days_to_hold': 0,
         }
         response = self.client.post(url, updated_values)
         self.assertEqual(response.status_code, 302)
