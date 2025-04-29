@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-06 18:46+0000\n"
+"POT-Creation-Date: 2025-04-28 21:01-0700\n"
 "PO-Revision-Date: 2025-04-21 16:56+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -196,7 +196,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "審査設定"
 
-#: forms/fields.py:191 forms/list_forms.py:1310
+#: forms/fields.py:191 forms/list_forms.py:1309
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "リストのデフォルト処理設定"
@@ -293,7 +293,7 @@ msgstr "メーリングリスト名を公開する"
 msgid "Hide this list in list index"
 msgstr "メーリングリスト名を非公開にする"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1153
+#: forms/list_forms.py:94 forms/list_forms.py:1152
 msgid "Short Description"
 msgstr "簡易説明"
 
@@ -350,7 +350,7 @@ msgstr "正しいメールアドレスを入力してください。"
 msgid "Your name (optional)"
 msgstr "あなたの名前 (任意)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1456 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1455 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "{} (メインメールアドレス)"
 
@@ -409,7 +409,7 @@ msgstr ""
 "審査: モデレーターが手動で退会申請を審査する必要があります。\n"
 "確認後に審査: まず入会者が確認し、次にモデレーターが審査する必要があります。"
 
-#: forms/list_forms.py:278 forms/list_forms.py:780
+#: forms/list_forms.py:278 forms/list_forms.py:779
 #: templates/postorius/lists/held_messages.html:31
 #: templates/postorius/lists/held_messages.html:122
 #: templates/postorius/lists/pending_confirmations.html:37
@@ -427,27 +427,27 @@ msgstr "サイト管理者"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
-#: forms/list_forms.py:526 forms/list_forms.py:660 forms/list_forms.py:667
-#: forms/list_forms.py:720 forms/list_forms.py:810 forms/list_forms.py:821
-#: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
-#: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
-#: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
-#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
-#: forms/list_forms.py:1308 forms/user_forms.py:63
+#: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
+#: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
+#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
+#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
+#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
+#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
+#: forms/list_forms.py:1307 forms/user_forms.py:63
 msgid "Yes"
 msgstr "はい"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
-#: forms/list_forms.py:526 forms/list_forms.py:660 forms/list_forms.py:667
-#: forms/list_forms.py:720 forms/list_forms.py:810 forms/list_forms.py:821
-#: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
-#: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
-#: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
-#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
-#: forms/list_forms.py:1309 forms/user_forms.py:63
+#: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
+#: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
+#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
+#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
+#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
+#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
+#: forms/list_forms.py:1308 forms/user_forms.py:63
 msgid "No"
 msgstr "いいえ"
 
@@ -742,11 +742,23 @@ msgstr ""
 "留されます。これは大量のメールを受け付けないようにするために使用できます。0 "
 "を設定するとチェックを無効にします。"
 
-#: forms/list_forms.py:568
+#: forms/list_forms.py:560
+#, fuzzy
+#| msgid "Discard the message"
+msgid "Discard held posts after"
+msgstr "メッセージを破棄する"
+
+#: forms/list_forms.py:563
+msgid ""
+"No. of days after which held messages will be automatically discarded.  Set "
+"to zero for no automatic discard."
+msgstr ""
+
+#: forms/list_forms.py:567
 msgid "Accept these non-members"
 msgstr "投稿を承認する非メンバー"
 
-#: forms/list_forms.py:571
+#: forms/list_forms.py:570
 msgid ""
 "This is a list, one per line, of regexps matching addresses or other lists "
 "on this server whose members are allowed to post to this mailing list "
@@ -765,11 +777,11 @@ msgstr ""
 "非メンバーリストにメールアドレスを登録して非メンバーの「審査設定」オプション"
 "を「デフォルト処理」に設定することを推奨します。"
 
-#: forms/list_forms.py:586
+#: forms/list_forms.py:585
 msgid "Hold these non-members"
 msgstr "投稿を保留する非メンバー"
 
-#: forms/list_forms.py:589
+#: forms/list_forms.py:588
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are held automatically. Entries are regexps beginning with `^' "
@@ -783,11 +795,11 @@ msgstr ""
 "こともできますが、非メンバーリストにメールアドレスを登録して非メンバーの「審"
 "査設定」オプションを「保留 (審査待ち)」に設定することを推奨します。"
 
-#: forms/list_forms.py:600
+#: forms/list_forms.py:599
 msgid "Reject these non-members"
 msgstr "投稿を拒否する非メンバー"
 
-#: forms/list_forms.py:603
+#: forms/list_forms.py:602
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are rejected with notice to the sender. Entries are regexps "
@@ -802,11 +814,11 @@ msgstr ""
 "て非メンバーの「審査設定」オプションを「拒否 (通知あり)」に設定することを推奨"
 "します。"
 
-#: forms/list_forms.py:615
+#: forms/list_forms.py:614
 msgid "Discard these non-members"
 msgstr "投稿を破棄する非メンバー"
 
-#: forms/list_forms.py:618
+#: forms/list_forms.py:617
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are discarded automatically. Entries are regexps beginning with "
@@ -820,78 +832,78 @@ msgstr ""
 "こともできますが、非メンバーリストにメールアドレスを登録して非メンバーの「審"
 "査設定」オプションを「破棄 (通知なし)」に設定することを推奨します。"
 
-#: forms/list_forms.py:642
+#: forms/list_forms.py:641
 msgid "Invalid alias regexp: {}: {}"
 msgstr "無効なエイリアス正規表現: {}: {}"
 
-#: forms/list_forms.py:649
+#: forms/list_forms.py:648
 msgid "Invalid alias email: {}"
 msgstr "エイリアスのメールアドレスが無効です: {}"
 
-#: forms/list_forms.py:663
+#: forms/list_forms.py:662
 msgid "Enable Digests"
 msgstr "ダイジェストを有効化"
 
-#: forms/list_forms.py:664
+#: forms/list_forms.py:663
 msgid "Should Mailman enable digests for this MailingList?"
 msgstr "Mailmanはこのメーリングリストのダイジェストを有効にしますか?"
 
-#: forms/list_forms.py:670
+#: forms/list_forms.py:669
 msgid "Send Digest Periodically"
 msgstr "ダイジェストを定期的に送信"
 
-#: forms/list_forms.py:671
+#: forms/list_forms.py:670
 msgid "Should Mailman send out digests periodically?"
 msgstr "Mailmanは定期的にダイジェストを送りますか?"
 
-#: forms/list_forms.py:677
+#: forms/list_forms.py:676
 msgid "Digest Volume Frequency"
 msgstr "ダイジェストの発行頻度"
 
-#: forms/list_forms.py:679
+#: forms/list_forms.py:678
 msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
 msgstr "Mailmanはどのような頻度で新しい巻に更新し、号数をリセットしますか?"
 
-#: forms/list_forms.py:684
+#: forms/list_forms.py:683
 msgid "Digest size threshold"
 msgstr "ダイジェストサイズのしきい値"
 
-#: forms/list_forms.py:686
+#: forms/list_forms.py:685
 msgid "How big in Kb should a digest be before it gets sent out?"
 msgstr ""
 "ダイジェストを送信する前に、Kb単位でどのくらいの大きさにする必要がありますか?"
 
-#: forms/list_forms.py:697
+#: forms/list_forms.py:696
 msgid "DMARC mitigation action"
 msgstr "DMARC の緩和処理"
 
-#: forms/list_forms.py:701
+#: forms/list_forms.py:700
 msgid "Please choose a DMARC mitigation action."
 msgstr "DMARC の緩和処理を選択してください。"
 
-#: forms/list_forms.py:704
+#: forms/list_forms.py:703
 msgid "No DMARC mitigations"
 msgstr "DMARC の緩和なし"
 
-#: forms/list_forms.py:705
+#: forms/list_forms.py:704
 msgid "Replace From: with list address"
 msgstr "From: をリストアドレスに置き換える"
 
-#: forms/list_forms.py:708
+#: forms/list_forms.py:707
 msgid "Wrap the message in an outer message From: the list."
 msgstr "From: をリストアドレスにしたメッセージに投稿を添付する"
 
-#: forms/list_forms.py:710
+#: forms/list_forms.py:709
 msgid "Reject the message"
 msgstr "メッセージを拒否する"
 
-#: forms/list_forms.py:711
+#: forms/list_forms.py:710
 msgid "Discard the message"
 msgstr "メッセージを破棄する"
 
-#: forms/list_forms.py:714
+#: forms/list_forms.py:713
 msgid ""
 "The action to apply to messages From: a domain publishing a DMARC policy of "
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
@@ -901,24 +913,24 @@ msgstr ""
 "た場合、もしくは「DMARC 対策を無条件に実施」が「はい」に設定されている場合の"
 "動作。"
 
-#: forms/list_forms.py:723
+#: forms/list_forms.py:722
 msgid "DMARC Mitigate unconditionally"
 msgstr "DMARC 対策を無条件に実施"
 
-#: forms/list_forms.py:725
+#: forms/list_forms.py:724
 msgid ""
 "If DMARC mitigation action is munge_from or wrap_message, should it apply to "
 "all messages regardless of the DMARC policy of the From: domain."
 msgstr ""
-"DMARC の緩和処理が「From: をリストアドレスに置き換える」または「From: "
-"をリストアドレスにしたメッセージに投稿を添付する」の場合、From: ドメインの "
-"DMARC ポリシーに関係なく、すべてのメッセージに適用する。"
+"DMARC の緩和処理が「From: をリストアドレスに置き換える」または「From: をリス"
+"トアドレスにしたメッセージに投稿を添付する」の場合、From: ドメインの DMARC ポ"
+"リシーに関係なく、すべてのメッセージに適用する。"
 
-#: forms/list_forms.py:731
+#: forms/list_forms.py:730
 msgid "DMARC Addresses"
 msgstr "DMARC アドレス"
 
-#: forms/list_forms.py:734
+#: forms/list_forms.py:733
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
@@ -931,11 +943,11 @@ msgstr ""
 "にこれらのアドレスまたはパターンに一致する From: アドレスの投稿に適用されま"
 "す。"
 
-#: forms/list_forms.py:742
+#: forms/list_forms.py:741
 msgid "DMARC rejection notice"
 msgstr "DMARC 拒否通知"
 
-#: forms/list_forms.py:746
+#: forms/list_forms.py:745
 msgid ""
 "Text to replace the default reason in any rejection notice to be sent when "
 "DMARC mitigation action of reject applies."
@@ -943,35 +955,35 @@ msgstr ""
 "DMARC の緩和処理によって、メッセージが拒否される際の、拒否通知内容を設定しま"
 "す。"
 
-#: forms/list_forms.py:751
+#: forms/list_forms.py:750
 msgid "DMARC wrapped message text"
 msgstr "DMARC ラップされたメッセージテキスト"
 
-#: forms/list_forms.py:755
+#: forms/list_forms.py:754
 msgid ""
 "Text to be added as a separate text/plain MIME part preceding the original "
 "message part in the wrapped message when DMARC mitigation action of wrap "
 "message applies."
 msgstr ""
-"DMARC "
-"の緩和処理であるメール内添付を適用する場合、添付されたメッセージのオリジナル"
-"メッセージ部分の前に、別の text/plain 形式の MIME パートとして追加する文面。"
+"DMARC の緩和処理であるメール内添付を適用する場合、添付されたメッセージのオリ"
+"ジナルメッセージ部分の前に、別の text/plain 形式の MIME パートとして追加する"
+"文面。"
 
-#: forms/list_forms.py:763 templates/postorius/lists/summary.html:146
+#: forms/list_forms.py:762 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
 #: templatetags/membership_helpers.py:81 templatetags/membership_helpers.py:87
 msgid "None"
 msgstr "なし"
 
-#: forms/list_forms.py:764
+#: forms/list_forms.py:763
 msgid "Individual"
 msgstr "個人"
 
-#: forms/list_forms.py:765
+#: forms/list_forms.py:764
 msgid "Full"
 msgstr "全て"
 
-#: forms/list_forms.py:769
+#: forms/list_forms.py:768
 msgid ""
 "\n"
 "    None: No personalization.\n"
@@ -989,21 +1001,21 @@ msgstr ""
 "\n"
 "    全て: ヘッダーも含め、全文を宛先ごとに変更できます。 "
 
-#: forms/list_forms.py:781 templates/postorius/lists/held_messages.html:30
+#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:30
 #: templates/postorius/lists/held_messages.html:121
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "拒否"
 
-#: forms/list_forms.py:782
+#: forms/list_forms.py:781
 msgid "Forward"
 msgstr "転送"
 
-#: forms/list_forms.py:783
+#: forms/list_forms.py:782
 msgid "Preserve"
 msgstr "保存"
 
-#: forms/list_forms.py:787
+#: forms/list_forms.py:786
 msgid ""
 "Action to take on messages which have no content\n"
 "after filtering.\n"
@@ -1018,15 +1030,15 @@ msgstr ""
 " 転送: メッセージをリストのオーナーに転送します。\n"
 " 保存: メッセージを bad キューディレクトリに保存します。\n"
 
-#: forms/list_forms.py:806
+#: forms/list_forms.py:805
 msgid "Personalize"
 msgstr "パーソナライズ"
 
-#: forms/list_forms.py:813
+#: forms/list_forms.py:812
 msgid "Anonymous list"
 msgstr "匿名リスト"
 
-#: forms/list_forms.py:815
+#: forms/list_forms.py:814
 msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
@@ -1034,11 +1046,11 @@ msgstr ""
 "メッセージの送信者を隠し、メーリングリストのアドレスに置き換えます (元の "
 "From:、Sender:、Reply-To: ヘッダーは削除します)"
 
-#: forms/list_forms.py:824
+#: forms/list_forms.py:823
 msgid "Include RFC2369 headers"
 msgstr "RFC 2369 ヘッダーを追加"
 
-#: forms/list_forms.py:826
+#: forms/list_forms.py:825
 msgid ""
 "Yes is highly recommended. RFC 2369 defines a set of List-* headers that are "
 "normally added to every message sent to the list membership. These greatly "
@@ -1062,11 +1074,11 @@ msgstr ""
 "ともできますが、これは推奨されません (実際、これらのヘッダーを無効にする機能"
 "はいずれなくなるかもしれません)。"
 
-#: forms/list_forms.py:844
+#: forms/list_forms.py:843
 msgid "Include the list post header"
 msgstr "List-Post: ヘッダーを追加"
 
-#: forms/list_forms.py:846
+#: forms/list_forms.py:845
 msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
@@ -1075,11 +1087,11 @@ msgstr ""
 "バーからの投稿を想定していないアナウンス専用のメーリングリストでは「いいえ」"
 "に設定してください。"
 
-#: forms/list_forms.py:852
+#: forms/list_forms.py:851
 msgid "Explicit reply-to address"
 msgstr "明示的な Reply-To: アドレス"
 
-#: forms/list_forms.py:855
+#: forms/list_forms.py:854
 msgid ""
 "This option allows admins to set an explicit Reply-to address. It is only "
 "used if the reply-to is set to use an explicitly set header"
@@ -1089,11 +1101,11 @@ msgstr ""
 "示的に Reply-To: アドレスを指定 (Cc: に追加しない)」に設定したときにのみ使わ"
 "れます"
 
-#: forms/list_forms.py:864
+#: forms/list_forms.py:863
 msgid "First strip Reply-To"
 msgstr "投稿の Reply-To: を除去"
 
-#: forms/list_forms.py:866
+#: forms/list_forms.py:865
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explict Reply-"
@@ -1102,27 +1114,27 @@ msgstr ""
 "元のメッセージにある既存の Reply-To: ヘッダーを取り除きますか? これは "
 "Mailman による明示的な Reply-To: ヘッダーの設定処理より前に行われます。"
 
-#: forms/list_forms.py:872 forms/list_forms.py:878
+#: forms/list_forms.py:871 forms/list_forms.py:877
 msgid "Reply goes to list"
 msgstr "メーリングリストへの返信設定"
 
-#: forms/list_forms.py:875
+#: forms/list_forms.py:874
 msgid "Please choose a reply-to action."
 msgstr "返信処理を選択してください。"
 
-#: forms/list_forms.py:877
+#: forms/list_forms.py:876
 msgid "No Munging"
 msgstr "返信設定を変更しない"
 
-#: forms/list_forms.py:879
+#: forms/list_forms.py:878
 msgid "Explicit Reply-to header set"
 msgstr "明示的に Reply-To: アドレスを指定"
 
-#: forms/list_forms.py:880
+#: forms/list_forms.py:879
 msgid "Explicit Reply-to set; no Cc added"
 msgstr "明示的に Reply-To: ヘッダーを設定 (Cc: は追加しない)"
 
-#: forms/list_forms.py:883
+#: forms/list_forms.py:882
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1176,19 +1188,19 @@ msgstr ""
 "な Reply-To: アドレス」に議論用のメーリングリストの投稿アドレスを設定してくだ"
 "さい。"
 
-#: forms/list_forms.py:917
+#: forms/list_forms.py:916
 msgid "Pipeline"
 msgstr "パイプライン"
 
-#: forms/list_forms.py:923
+#: forms/list_forms.py:922
 msgid "Type of pipeline you want to use for this mailing list"
 msgstr "このメーリングリストに使用するパイプラインのタイプ"
 
-#: forms/list_forms.py:929
+#: forms/list_forms.py:928
 msgid "Filter content"
 msgstr "コンテンツの除去・通過"
 
-#: forms/list_forms.py:931
+#: forms/list_forms.py:930
 msgid ""
 "Should Mailman filter the content of list traffic according to the settings "
 "below?\n"
@@ -1198,11 +1210,11 @@ msgstr ""
 "がありますか?\n"
 "<strong>これが「いいえ」の場合、以下の設定はどれも効果がありません。</strong>"
 
-#: forms/list_forms.py:937
+#: forms/list_forms.py:936
 msgid "Filter types"
 msgstr "除去対象の種別"
 
-#: forms/list_forms.py:940
+#: forms/list_forms.py:939
 msgid ""
 "MIME types to filter from the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1212,19 +1224,19 @@ msgstr ""
 "<a href=\"https://developer.mozilla.org/ja-JP/docs/Web/HTTP/Basics_of_HTTP/"
 "MIME_types/Common_types\">こちら</a>でご覧いただけます"
 
-#: forms/list_forms.py:946
+#: forms/list_forms.py:945
 msgid "Filter extensions"
 msgstr "除去対象の拡張子"
 
-#: forms/list_forms.py:948
+#: forms/list_forms.py:947
 msgid "Extensions to filter from the incoming posts."
 msgstr "投稿から除去するパートを拡張子で指定します。"
 
-#: forms/list_forms.py:951
+#: forms/list_forms.py:950
 msgid "Pass types"
 msgstr "通過対象の種別"
 
-#: forms/list_forms.py:954
+#: forms/list_forms.py:953
 msgid ""
 "MIME types to allow in the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1234,34 +1246,34 @@ msgstr ""
 "href=\"https://developer.mozilla.org/ja-JP/docs/Web/HTTP/Basics_of_HTTP/"
 "MIME_types/Common_types\">こちら</a>でご覧いただけます"
 
-#: forms/list_forms.py:960
+#: forms/list_forms.py:959
 msgid "Pass extensions"
 msgstr "通過対象の拡張子"
 
-#: forms/list_forms.py:962
+#: forms/list_forms.py:961
 msgid "Extensions to allow in the incoming posts."
 msgstr "投稿を許可するパートを拡張子で指定します。"
 
-#: forms/list_forms.py:968
+#: forms/list_forms.py:967
 msgid "Collapse alternatives"
 msgstr "代替コンテンツ群を統合"
 
-#: forms/list_forms.py:970
+#: forms/list_forms.py:969
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr ""
 "multipart/alternative のメールの場合に、最初のパートにあるコンテンツだけ残し"
 "ますか?"
 
-#: forms/list_forms.py:978
+#: forms/list_forms.py:977
 msgid "Filter Action"
 msgstr "除去後の処理"
 
-#: forms/list_forms.py:985
+#: forms/list_forms.py:984
 msgid "Convert html to plaintext"
 msgstr "HTML をプレーンテキストに変換"
 
-#: forms/list_forms.py:987
+#: forms/list_forms.py:986
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
@@ -1269,57 +1281,57 @@ msgstr ""
 "Mailman は text/html 部分をプレーンテキストに変換しますか? この変換は MIME の"
 "添付ファイルが取り除かれた後に行われます。"
 
-#: forms/list_forms.py:1000
+#: forms/list_forms.py:999
 msgid "Respond and continue processing"
 msgstr "自動応答して処理を続ける"
 
-#: forms/list_forms.py:1001
+#: forms/list_forms.py:1000
 msgid "Respond and discard message"
 msgstr "自動応答してメッセージを破棄"
 
-#: forms/list_forms.py:1002
+#: forms/list_forms.py:1001
 msgid "No automatic response"
 msgstr "自動応答なし"
 
-#: forms/list_forms.py:1007
+#: forms/list_forms.py:1006
 msgid "Autorespond to list owner"
 msgstr "オーナーからの自動応答"
 
-#: forms/list_forms.py:1009
+#: forms/list_forms.py:1008
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
 "Mailman は -owner アドレスへのメール送信者に自動応答メッセージを送りますか?"
 
-#: forms/list_forms.py:1014
+#: forms/list_forms.py:1013
 msgid "Autoresponse owner text"
 msgstr "オーナーから自動応答する文章"
 
-#: forms/list_forms.py:1017
+#: forms/list_forms.py:1016
 msgid "Auto-response text to send to -owner emails."
 msgstr "-owner アドレスへの送信者に返す自動応答に含める文面。"
 
-#: forms/list_forms.py:1022
+#: forms/list_forms.py:1021
 msgid "Autorespond postings"
 msgstr "投稿時の自動応答"
 
-#: forms/list_forms.py:1024
+#: forms/list_forms.py:1023
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr "Mailman はメーリングリスト投稿者に自動応答メッセージを送りますか?"
 
-#: forms/list_forms.py:1028
+#: forms/list_forms.py:1027
 msgid "Autoresponse postings text"
 msgstr "投稿者へ自動応答する文章"
 
-#: forms/list_forms.py:1031
+#: forms/list_forms.py:1030
 msgid "Auto-response text to send to mailing list posters."
 msgstr "メーリングリスト投稿者に返す自動応答に含める文面。"
 
-#: forms/list_forms.py:1036
+#: forms/list_forms.py:1035
 msgid "Autorespond requests"
 msgstr "申請時の自動応答"
 
-#: forms/list_forms.py:1038
+#: forms/list_forms.py:1037
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -request address? "
 "If you choose yes, decide whether you want Mailman to discard the original "
@@ -1329,19 +1341,19 @@ msgstr ""
 "か? 自動応答する場合、Mailman に元のメールを破棄させたいのか、それとも通常の"
 "メールコマンドとしてシステムに転送させたいのかを決めてください。"
 
-#: forms/list_forms.py:1045
+#: forms/list_forms.py:1044
 msgid "Autoresponse request text"
 msgstr "申請者へ自動応答する文章"
 
-#: forms/list_forms.py:1048
+#: forms/list_forms.py:1047
 msgid "Auto-response text to send to -request emails."
 msgstr "-request アドレスへの申請者に返す自動応答に含める文面。"
 
-#: forms/list_forms.py:1051
+#: forms/list_forms.py:1050
 msgid "Autoresponse grace period"
 msgstr "自動応答の猶予期間"
 
-#: forms/list_forms.py:1053
+#: forms/list_forms.py:1052
 msgid ""
 "Number of days between auto-responses to either the mailing list or -"
 "request/-owner address from the same poster. Set to zero (or negative) for "
@@ -1351,11 +1363,11 @@ msgstr ""
 "までの日数。猶予期間を設定しない (つまり、すべてのメッセージに自動応答する) "
 "場合はゼロ (またはマイナス) に設定します。"
 
-#: forms/list_forms.py:1063
+#: forms/list_forms.py:1062
 msgid "Notify users of held messages"
 msgstr "保留メッセージをユーザーに通知"
 
-#: forms/list_forms.py:1065
+#: forms/list_forms.py:1064
 msgid ""
 "Should Mailman notify users about their messages held for approval. If you "
 "say 'No', no notifications will be sent to users about the pending approval "
@@ -1364,11 +1376,11 @@ msgstr ""
 "投稿メッセージが保留 (審査待ち) されたときに投稿者に通知しますか?「いいえ」に"
 "設定すると、審査待ちを知らせるメッセージはユーザーに送られません。"
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1315
+#: forms/list_forms.py:1073 forms/list_forms.py:1314
 msgid "Send welcome message"
 msgstr "挨拶メッセージを送信"
 
-#: forms/list_forms.py:1076
+#: forms/list_forms.py:1075
 msgid ""
 "Send welcome message to newly subscribed members? Turn this off only if you "
 "plan on subscribing people manually and don't want them to know that you did "
@@ -1382,11 +1394,11 @@ msgstr ""
 "場合に便利です。\n"
 "挨拶のメッセージの文面はテンプレートタブで設定できます。"
 
-#: forms/list_forms.py:1088
+#: forms/list_forms.py:1087
 msgid "Send goodbye message"
 msgstr "お別れのメッセージを送信"
 
-#: forms/list_forms.py:1090
+#: forms/list_forms.py:1089
 msgid ""
 "Send goodbye message to newly unsubscribed members? Turn this off only if "
 "you plan on unsubscribing people manually and don't want them to know that "
@@ -1397,11 +1409,11 @@ msgstr ""
 "をメンバーに通知したくないときは「いいえ」にしてください。\n"
 "お別れのメッセージの文面はテンプレートタブで設定できます。"
 
-#: forms/list_forms.py:1099
+#: forms/list_forms.py:1098
 msgid "Admin immed notify"
 msgstr "申請をすぐに管理者に通知"
 
-#: forms/list_forms.py:1101
+#: forms/list_forms.py:1100
 msgid ""
 "Should the list moderators get immediate notice of new requests, as well as "
 "daily notices about collected ones? List moderators (and list "
@@ -1416,11 +1428,11 @@ msgstr ""
 "ションを設定すると、新しい申請が届いたしたときにもすぐに通知が送られるように"
 "なります。 "
 
-#: forms/list_forms.py:1113
+#: forms/list_forms.py:1112
 msgid "Admin notify held with attachment"
 msgstr "管理者への通知に申請メッセージを添付"
 
-#: forms/list_forms.py:1115
+#: forms/list_forms.py:1114
 msgid ""
 "If the above Admin immed notify setting is Yes, should the notice of a held "
 "message have the message attached.  You may want to set this to No if "
@@ -1430,35 +1442,35 @@ msgstr ""
 "ジが添付されます。添付されている申請メッセージにより通知が迷惑メール判定され"
 "てしまうときは、この設定を「いいえ」に設定してください。"
 
-#: forms/list_forms.py:1124
+#: forms/list_forms.py:1123
 msgid "Notify admin of membership changes"
 msgstr "メンバー変更を管理者に通知"
 
-#: forms/list_forms.py:1126
+#: forms/list_forms.py:1125
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr "入会と退会の通知を管理者が受け取りますか?"
 
-#: forms/list_forms.py:1133
+#: forms/list_forms.py:1132
 msgid "Not Moderated"
 msgstr "審査なし"
 
-#: forms/list_forms.py:1134
+#: forms/list_forms.py:1133
 msgid "Moderated but allows for open posting"
 msgstr "審査制、ただし公開投稿可能"
 
-#: forms/list_forms.py:1135
+#: forms/list_forms.py:1134
 msgid "Moderated"
 msgstr "審査済み"
 
-#: forms/list_forms.py:1147
+#: forms/list_forms.py:1146
 msgid "Show list on index page"
 msgstr "一覧ページにリストを表示"
 
-#: forms/list_forms.py:1149
+#: forms/list_forms.py:1148
 msgid "Choose whether to include this list on the list of all lists"
 msgstr "このリストを全メーリングリストの一覧に掲載するかどうかを選択します"
 
-#: forms/list_forms.py:1156
+#: forms/list_forms.py:1155
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1468,81 +1480,81 @@ msgstr ""
 "ヘッダーなどで使われます。そのメーリングリストが何であるかがわかるように、で"
 "きるだけ簡潔に記述してください。"
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1162
 msgid "Long Description"
 msgstr "詳細説明"
 
-#: forms/list_forms.py:1164
+#: forms/list_forms.py:1163
 msgid "A longer description of this mailing list."
 msgstr "このメーリングリストについての詳しい説明。"
 
-#: forms/list_forms.py:1169
+#: forms/list_forms.py:1168
 msgid "Display name"
 msgstr "表示名"
 
-#: forms/list_forms.py:1171
+#: forms/list_forms.py:1170
 msgid "Display name is the name shown in the web interface."
 msgstr "表示名はウェブインターフェイスに表示される名前です。"
 
-#: forms/list_forms.py:1174
+#: forms/list_forms.py:1173
 msgid "Subject prefix"
 msgstr "件名プレフィックス"
 
-#: forms/list_forms.py:1179
+#: forms/list_forms.py:1178
 msgid "Preferred Language"
 msgstr "優先言語"
 
-#: forms/list_forms.py:1185
+#: forms/list_forms.py:1184
 msgid "Members List Visibility"
 msgstr "メンバーリストの可視性"
 
-#: forms/list_forms.py:1190
+#: forms/list_forms.py:1189
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "誰がこのメーリングリストのメンバーリストを見ることができますか?"
 
-#: forms/list_forms.py:1209
+#: forms/list_forms.py:1208
 msgid "Gateway to mail"
 msgstr "メーリングリストに転送"
 
-#: forms/list_forms.py:1211
+#: forms/list_forms.py:1210
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
 "リンク先のニュースグループへの投稿をリストに転送するかどうかを指定します"
 
-#: forms/list_forms.py:1218
+#: forms/list_forms.py:1217
 msgid "Gateway to news"
 msgstr "ニュースグループへの転送"
 
-#: forms/list_forms.py:1220
+#: forms/list_forms.py:1219
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
 "リンク先のリストへの投稿をニュースグループに転送するかどうかを指定します。"
 
-#: forms/list_forms.py:1225
+#: forms/list_forms.py:1224
 msgid "Linked Newsgroup"
 msgstr "関連するニュースグループ"
 
-#: forms/list_forms.py:1227
+#: forms/list_forms.py:1226
 msgid "The name of the linked newsgroup."
 msgstr "関連するニュースグループの名前。"
 
-#: forms/list_forms.py:1230
+#: forms/list_forms.py:1229
 msgid "Newsgroup moderation"
 msgstr "ニュースグループの審査"
 
-#: forms/list_forms.py:1235
+#: forms/list_forms.py:1234
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "関連するニュースグループの審査ポリシーがある場合。"
 
-#: forms/list_forms.py:1242
+#: forms/list_forms.py:1241
 msgid "NNTP Include subject prefix "
 msgstr "NNTP に件名プレフィックスを適用 "
 
-#: forms/list_forms.py:1244
+#: forms/list_forms.py:1243
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1550,11 +1562,11 @@ msgstr ""
 "Usenet に転送する投稿にリストの「件名プレフィックス」を追加するかどうかを指定"
 "します。"
 
-#: forms/list_forms.py:1254
+#: forms/list_forms.py:1253
 msgid "Emails to mass subscribe"
 msgstr "一括入会するメールアドレス"
 
-#: forms/list_forms.py:1256
+#: forms/list_forms.py:1255
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1572,40 +1584,40 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "最後の3つは、表示名とアドレスを関連付けるために使用します。\n"
 
-#: forms/list_forms.py:1267
+#: forms/list_forms.py:1266
 msgid "Pre confirm"
 msgstr "事前確認済み"
 
-#: forms/list_forms.py:1270
+#: forms/list_forms.py:1269
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "チェックした場合、ユーザーが入会するかを確認する必要がなくなります。"
 
-#: forms/list_forms.py:1276
+#: forms/list_forms.py:1275
 msgid "Pre approved"
 msgstr "事前承認済み"
 
-#: forms/list_forms.py:1279
+#: forms/list_forms.py:1278
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "チェックした場合、モデレーターが入会申請を承認手続する必要がなくなります。"
 
-#: forms/list_forms.py:1286
+#: forms/list_forms.py:1285
 msgid "Pre Verified"
 msgstr "事前検証済み"
 
-#: forms/list_forms.py:1289
+#: forms/list_forms.py:1288
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "チェックした場合、ユーザーが自分のメールアドレスが有効かどうかを確認する必要"
 "がなくなります。"
 
-#: forms/list_forms.py:1296
+#: forms/list_forms.py:1295
 msgid "Invitation"
 msgstr "招待"
 
-#: forms/list_forms.py:1299
+#: forms/list_forms.py:1298
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1613,7 +1625,7 @@ msgstr ""
 "チェックした場合、他のチェックボックスは無視され、ユーザーにはメーリングリス"
 "トへの招待メールが送られ、それを承諾した時点でメンバーに登録されます。"
 
-#: forms/list_forms.py:1317
+#: forms/list_forms.py:1316
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1622,67 +1634,67 @@ msgstr ""
 "「はい」または「いいえ」に設定するとそれに従い、リストのデフォルト (「挨拶"
 "メッセージを送信」設定) は無視されます。"
 
-#: forms/list_forms.py:1357
+#: forms/list_forms.py:1356
 msgid "Emails to Unsubscribe"
 msgstr "退会するメールアドレス"
 
-#: forms/list_forms.py:1358
+#: forms/list_forms.py:1357
 msgid "Add one email address on each line"
 msgstr "各行にメールアドレスを1つずつ追加します"
 
-#: forms/list_forms.py:1374
+#: forms/list_forms.py:1373
 msgid "Default antispam action"
 msgstr "デフォルトの迷惑メール処理"
 
-#: forms/list_forms.py:1379
+#: forms/list_forms.py:1378
 msgid "Header"
 msgstr "ヘッダー"
 
-#: forms/list_forms.py:1380
+#: forms/list_forms.py:1379
 msgid "Email header to filter on (case-insensitive)."
 msgstr "フィルターするメールヘッダー (大文字・小文字の区別なし)。"
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1381
 msgid "Please enter a header."
 msgstr "ヘッダーを入力してください。"
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1382
 msgid "Please enter a valid header."
 msgstr "有効なヘッダーを入力してください。"
 
-#: forms/list_forms.py:1387
+#: forms/list_forms.py:1386
 msgid "Pattern"
 msgstr "パターン"
 
-#: forms/list_forms.py:1389
+#: forms/list_forms.py:1388
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "ヘッダーの値と照合する正規表現 (大文字・小文字の区別なし)。"
 
-#: forms/list_forms.py:1393
+#: forms/list_forms.py:1392
 msgid "Please enter a pattern."
 msgstr "パターンを入力してください。"
 
-#: forms/list_forms.py:1394
+#: forms/list_forms.py:1393
 msgid "Please enter a valid pattern."
 msgstr "有効なパターンを入力してください。"
 
-#: forms/list_forms.py:1398 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1397 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "処理"
 
-#: forms/list_forms.py:1399
+#: forms/list_forms.py:1398
 msgid "Please enter a valid action."
 msgstr "有効な処理を入力してください。"
 
-#: forms/list_forms.py:1402
+#: forms/list_forms.py:1401
 msgid "Action to take when a header matches"
 msgstr "ヘッダーが一致した場合に取るべき処理"
 
-#: forms/list_forms.py:1437
+#: forms/list_forms.py:1436
 msgid "Select Email"
 msgstr "メールアドレスを選択"
 
-#: forms/list_forms.py:1463
+#: forms/list_forms.py:1462
 msgid "Data"
 msgstr "データ"
 

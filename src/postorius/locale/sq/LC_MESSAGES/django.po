@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-06 18:46+0000\n"
+"POT-Creation-Date: 2025-04-28 21:01-0700\n"
 "PO-Revision-Date: 2025-04-08 03:34+0000\n"
 "Last-Translator: Besnik Bleta <besnik@programeshqip.org>\n"
 "Language-Team: Albanian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -195,7 +195,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Moderim"
 
-#: forms/fields.py:191 forms/list_forms.py:1310
+#: forms/fields.py:191 forms/list_forms.py:1309
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Parazgjedhje liste"
@@ -293,7 +293,7 @@ msgstr "Reklamoje këtë listë te treguesi i listave"
 msgid "Hide this list in list index"
 msgstr "Fshihe këtë listë te treguesi i listave"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1153
+#: forms/list_forms.py:94 forms/list_forms.py:1152
 msgid "Short Description"
 msgstr "Përshkrim i Shkurtër"
 
@@ -351,7 +351,7 @@ msgstr "Ju lutemi, jepni një adresë email të vlefshme."
 msgid "Your name (optional)"
 msgstr "Emri juaj (në daçi)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1456 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1455 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "Adresë Parësore ({})"
 
@@ -412,7 +412,7 @@ msgstr ""
 "Me ripohim, mandej I moderuar: Së pari pajtimtarëve u duhet të ripohojnë, "
 "mandej një moderator lypset ta autorizojë pjesëmarrjen."
 
-#: forms/list_forms.py:278 forms/list_forms.py:780
+#: forms/list_forms.py:278 forms/list_forms.py:779
 #: templates/postorius/lists/held_messages.html:31
 #: templates/postorius/lists/held_messages.html:122
 #: templates/postorius/lists/pending_confirmations.html:37
@@ -430,27 +430,27 @@ msgstr "Përgjegjës Sajti"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
-#: forms/list_forms.py:526 forms/list_forms.py:660 forms/list_forms.py:667
-#: forms/list_forms.py:720 forms/list_forms.py:810 forms/list_forms.py:821
-#: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
-#: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
-#: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
-#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
-#: forms/list_forms.py:1308 forms/user_forms.py:63
+#: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
+#: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
+#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
+#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
+#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
+#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
+#: forms/list_forms.py:1307 forms/user_forms.py:63
 msgid "Yes"
 msgstr "Po"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
-#: forms/list_forms.py:526 forms/list_forms.py:660 forms/list_forms.py:667
-#: forms/list_forms.py:720 forms/list_forms.py:810 forms/list_forms.py:821
-#: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
-#: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
-#: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
-#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
-#: forms/list_forms.py:1309 forms/user_forms.py:63
+#: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
+#: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
+#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
+#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
+#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
+#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
+#: forms/list_forms.py:1308 forms/user_forms.py:63
 msgid "No"
 msgstr "Jo"
 
@@ -760,11 +760,23 @@ msgstr ""
 "postimi do të mbahet për moderim. Kjo mund të përdoret për të penguar pranim "
 "postimesh në masë.Vlera 0 e çaktivizon kontrollin përkatës."
 
-#: forms/list_forms.py:568
+#: forms/list_forms.py:560
+#, fuzzy
+#| msgid "Discard the message"
+msgid "Discard held posts after"
+msgstr "Hidhe tej mesazhin"
+
+#: forms/list_forms.py:563
+msgid ""
+"No. of days after which held messages will be automatically discarded.  Set "
+"to zero for no automatic discard."
+msgstr ""
+
+#: forms/list_forms.py:567
 msgid "Accept these non-members"
 msgstr "Pranoji këta jo-anëtarë"
 
-#: forms/list_forms.py:571
+#: forms/list_forms.py:570
 msgid ""
 "This is a list, one per line, of regexps matching addresses or other lists "
 "on this server whose members are allowed to post to this mailing list "
@@ -785,11 +797,11 @@ msgstr ""
 "të jepet adresa si për jo-anëtar dhe Moderimi për jo-anëtarë të vihet si "
 "Përpunim Parazgjedhje."
 
-#: forms/list_forms.py:586
+#: forms/list_forms.py:585
 msgid "Hold these non-members"
 msgstr "Mbaji pezull këta jo-anëtarë"
 
-#: forms/list_forms.py:589
+#: forms/list_forms.py:588
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are held automatically. Entries are regexps beginning with `^' "
@@ -804,11 +816,11 @@ msgstr ""
 "jepen adresa që s’janë shprehje e rregullt, parapëlqehet të jepet adresa si "
 "për jo-anëtar dhe Moderimi për jo-anëtarë të vihet si Pezull."
 
-#: forms/list_forms.py:600
+#: forms/list_forms.py:599
 msgid "Reject these non-members"
 msgstr "Refuzo këta jo-anëtarë"
 
-#: forms/list_forms.py:603
+#: forms/list_forms.py:602
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are rejected with notice to the sender. Entries are regexps "
@@ -824,11 +836,11 @@ msgstr ""
 "jepet adresa si për jo-anëtar dhe Moderimi për jo-anëtarë të vihet si Hidhe "
 "Poshtë."
 
-#: forms/list_forms.py:615
+#: forms/list_forms.py:614
 msgid "Discard these non-members"
 msgstr "Hidhi tej këta jo-anëtarë"
 
-#: forms/list_forms.py:618
+#: forms/list_forms.py:617
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are discarded automatically. Entries are regexps beginning with "
@@ -843,35 +855,35 @@ msgstr ""
 "që s’janë shprehje e rregullt, parapëlqehet të jepet adresa si për jo-anëtar "
 "dhe Moderimi për jo-anëtarë të vihet si Hidhe Tej."
 
-#: forms/list_forms.py:642
+#: forms/list_forms.py:641
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Shprehje e rregullt e pavlefshme aliasi: {}: {}"
 
-#: forms/list_forms.py:649
+#: forms/list_forms.py:648
 msgid "Invalid alias email: {}"
 msgstr "Email i pavlefshëm aliasi: {}"
 
-#: forms/list_forms.py:663
+#: forms/list_forms.py:662
 msgid "Enable Digests"
 msgstr "Aktivizoni Përmbledhje"
 
-#: forms/list_forms.py:664
+#: forms/list_forms.py:663
 msgid "Should Mailman enable digests for this MailingList?"
 msgstr "A duhet të aktivizojë Mailman-i përmbedhje për këtë Listë Postimesh?"
 
-#: forms/list_forms.py:670
+#: forms/list_forms.py:669
 msgid "Send Digest Periodically"
 msgstr "Dërgo Përmbledhje Periodikisht"
 
-#: forms/list_forms.py:671
+#: forms/list_forms.py:670
 msgid "Should Mailman send out digests periodically?"
 msgstr "A duhet të dërgojë Mailman-i përmbedhje në mënyrë periodike?"
 
-#: forms/list_forms.py:677
+#: forms/list_forms.py:676
 msgid "Digest Volume Frequency"
 msgstr "Shpeshti Vëllimi Përmbledhjesh"
 
-#: forms/list_forms.py:679
+#: forms/list_forms.py:678
 msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
@@ -879,44 +891,44 @@ msgstr ""
 "Me ç’shpeshti duhet të rrisë Mailman-i numrin e vëllimit të përmbledhjes dhe "
 "të zerojë numrin e numrit të radhës?"
 
-#: forms/list_forms.py:684
+#: forms/list_forms.py:683
 msgid "Digest size threshold"
 msgstr "Prag madhësie përmbledhjesh"
 
-#: forms/list_forms.py:686
+#: forms/list_forms.py:685
 msgid "How big in Kb should a digest be before it gets sent out?"
 msgstr ""
 "Sa e madhe, në Kb, duhet të jetë një përmbledhje, përpara se të dërgohet?"
 
-#: forms/list_forms.py:697
+#: forms/list_forms.py:696
 msgid "DMARC mitigation action"
 msgstr "Veprim zbutje efektesh DMARC"
 
-#: forms/list_forms.py:701
+#: forms/list_forms.py:700
 msgid "Please choose a DMARC mitigation action."
 msgstr "Ju lutemi, zgjidhni një veprim zbutje efektesh DMARC."
 
-#: forms/list_forms.py:704
+#: forms/list_forms.py:703
 msgid "No DMARC mitigations"
 msgstr "Pa Zbutje DMARC"
 
-#: forms/list_forms.py:705
+#: forms/list_forms.py:704
 msgid "Replace From: with list address"
 msgstr "Zëvendëso Nga: me adresë liste"
 
-#: forms/list_forms.py:708
+#: forms/list_forms.py:707
 msgid "Wrap the message in an outer message From: the list."
 msgstr "Mbështille mesazhin në një mesazh të jashtëm Nga: lista."
 
-#: forms/list_forms.py:710
+#: forms/list_forms.py:709
 msgid "Reject the message"
 msgstr "Hidhe poshtë mesazhin"
 
-#: forms/list_forms.py:711
+#: forms/list_forms.py:710
 msgid "Discard the message"
 msgstr "Hidhe tej mesazhin"
 
-#: forms/list_forms.py:714
+#: forms/list_forms.py:713
 msgid ""
 "The action to apply to messages From: a domain publishing a DMARC policy of "
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
@@ -927,11 +939,11 @@ msgstr ""
 "mesazhet, nëse është përzgjedhur <em>Zbutje e pakushtëzuar efektesh DMARC</"
 "em>."
 
-#: forms/list_forms.py:723
+#: forms/list_forms.py:722
 msgid "DMARC Mitigate unconditionally"
 msgstr "Zbutje e pakushtëzuar efektesh DMARC"
 
-#: forms/list_forms.py:725
+#: forms/list_forms.py:724
 msgid ""
 "If DMARC mitigation action is munge_from or wrap_message, should it apply to "
 "all messages regardless of the DMARC policy of the From: domain."
@@ -940,11 +952,11 @@ msgstr ""
 "<em>wrap_message</em>, do të duhej të aplikohej mbi krejt mesazhet, "
 "pavarësisht nga rregulli DMARC për përkatësinë Nga:."
 
-#: forms/list_forms.py:731
+#: forms/list_forms.py:730
 msgid "DMARC Addresses"
 msgstr "Adresa DMARC"
 
-#: forms/list_forms.py:734
+#: forms/list_forms.py:733
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
@@ -958,11 +970,11 @@ msgstr ""
 "shkronjë e vogël, një nga këto adresa, ose rregullsi, pavarësisht rregullash "
 "DMARC mbi Nga: të përkatësisë."
 
-#: forms/list_forms.py:742
+#: forms/list_forms.py:741
 msgid "DMARC rejection notice"
 msgstr "Njoftim hedhje poshtë nga DMARC"
 
-#: forms/list_forms.py:746
+#: forms/list_forms.py:745
 msgid ""
 "Text to replace the default reason in any rejection notice to be sent when "
 "DMARC mitigation action of reject applies."
@@ -971,11 +983,11 @@ msgstr ""
 "poshtë që dërgohet kur për zbutje efektesh DMARC aplikohet veprimi i hedhjes "
 "poshtë."
 
-#: forms/list_forms.py:751
+#: forms/list_forms.py:750
 msgid "DMARC wrapped message text"
 msgstr "Tekst mesazhi të mbështjellë DMARC"
 
-#: forms/list_forms.py:755
+#: forms/list_forms.py:754
 msgid ""
 "Text to be added as a separate text/plain MIME part preceding the original "
 "message part in the wrapped message when DMARC mitigation action of wrap "
@@ -985,21 +997,21 @@ msgstr ""
 "paraprin pjesës së mesazhit origjinal në mesazhin e mbështjellë kur për "
 "zbutje efektesh DMARC aplikohet veprimi i mbështjelljes së mesazheve."
 
-#: forms/list_forms.py:763 templates/postorius/lists/summary.html:146
+#: forms/list_forms.py:762 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
 #: templatetags/membership_helpers.py:81 templatetags/membership_helpers.py:87
 msgid "None"
 msgstr "Asnjë"
 
-#: forms/list_forms.py:764
+#: forms/list_forms.py:763
 msgid "Individual"
 msgstr "Individual"
 
-#: forms/list_forms.py:765
+#: forms/list_forms.py:764
 msgid "Full"
 msgstr "I plotë"
 
-#: forms/list_forms.py:769
+#: forms/list_forms.py:768
 msgid ""
 "\n"
 "    None: No personalization.\n"
@@ -1019,21 +1031,21 @@ msgstr ""
 "    I plotë: Krejt personalizimi i 'individual' plus ndryshim kryesh "
 "marrësi. "
 
-#: forms/list_forms.py:781 templates/postorius/lists/held_messages.html:30
+#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:30
 #: templates/postorius/lists/held_messages.html:121
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "Hidheni poshtë"
 
-#: forms/list_forms.py:782
+#: forms/list_forms.py:781
 msgid "Forward"
 msgstr "Përcille"
 
-#: forms/list_forms.py:783
+#: forms/list_forms.py:782
 msgid "Preserve"
 msgstr "Ruaje"
 
-#: forms/list_forms.py:787
+#: forms/list_forms.py:786
 msgid ""
 "Action to take on messages which have no content\n"
 "after filtering.\n"
@@ -1049,15 +1061,15 @@ msgstr ""
 " Përcille = përcillja mesazhin të zotit(ve) të listës.\n"
 " Ruaje = ruaje mesazhin te qfiles/bad.\n"
 
-#: forms/list_forms.py:806
+#: forms/list_forms.py:805
 msgid "Personalize"
 msgstr "Personalizojeni"
 
-#: forms/list_forms.py:813
+#: forms/list_forms.py:812
 msgid "Anonymous list"
 msgstr "Listë anonime"
 
-#: forms/list_forms.py:815
+#: forms/list_forms.py:814
 msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
@@ -1065,11 +1077,11 @@ msgstr ""
 "Fshihe dërguesin e një mesazhi, duke e zëvendësuar atë me adresën e listës "
 "(Heq fushat Nga, Dërgues dhe Reply-To)"
 
-#: forms/list_forms.py:824
+#: forms/list_forms.py:823
 msgid "Include RFC2369 headers"
 msgstr "Përfshi krye RFC2369"
 
-#: forms/list_forms.py:826
+#: forms/list_forms.py:825
 msgid ""
 "Yes is highly recommended. RFC 2369 defines a set of List-* headers that are "
 "normally added to every message sent to the list membership. These greatly "
@@ -1094,11 +1106,11 @@ msgstr ""
 "këshillohet (dhe, në fakt aftësia juaj për t’i çaktivizuar këto krye mundet "
 "përfundimisht t’ju hiqet)."
 
-#: forms/list_forms.py:844
+#: forms/list_forms.py:843
 msgid "Include the list post header"
 msgstr "Përfshi krye postimi liste"
 
-#: forms/list_forms.py:846
+#: forms/list_forms.py:845
 msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
@@ -1106,11 +1118,11 @@ msgstr ""
 "Kjo mund të vendoset si jo për lista njoftimesh që nuk duan të përfshijnë "
 "kryet List-Post, ngaqë postimi te lista shkurajohet."
 
-#: forms/list_forms.py:852
+#: forms/list_forms.py:851
 msgid "Explicit reply-to address"
 msgstr "Adresë shprehimisht për reply-to"
 
-#: forms/list_forms.py:855
+#: forms/list_forms.py:854
 msgid ""
 "This option allows admins to set an explicit Reply-to address. It is only "
 "used if the reply-to is set to use an explicitly set header"
@@ -1119,11 +1131,11 @@ msgstr ""
 "to. Përdoret vetëm nëse fusha reply-to është caktuar të përdorë një krye të "
 "ujdisur shprehimisht"
 
-#: forms/list_forms.py:864
+#: forms/list_forms.py:863
 msgid "First strip Reply-To"
 msgstr ""
 
-#: forms/list_forms.py:866
+#: forms/list_forms.py:865
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explict Reply-"
@@ -1133,27 +1145,27 @@ msgstr ""
 "origjinal? Nëse po, kjo do të kryhet pavarësisht nëse shtohet apo jo "
 "shprehimisht një krye Reply-To: nga Mailman-i."
 
-#: forms/list_forms.py:872 forms/list_forms.py:878
+#: forms/list_forms.py:871 forms/list_forms.py:877
 msgid "Reply goes to list"
 msgstr "Përgjigja i shkon listës"
 
-#: forms/list_forms.py:875
+#: forms/list_forms.py:874
 msgid "Please choose a reply-to action."
 msgstr "Ju lutemi, përzgjidhni një veprim reply-to."
 
-#: forms/list_forms.py:877
+#: forms/list_forms.py:876
 msgid "No Munging"
 msgstr "Pa Rishkrim Kryesh"
 
-#: forms/list_forms.py:879
+#: forms/list_forms.py:878
 msgid "Explicit Reply-to header set"
 msgstr "U caktua krye eksplicite <em>Reply-to</em>"
 
-#: forms/list_forms.py:880
+#: forms/list_forms.py:879
 msgid "Explicit Reply-to set; no Cc added"
 msgstr "U caktua krye eksplicite <em>Reply-to</em>; s’u shtua Cc"
 
-#: forms/list_forms.py:883
+#: forms/list_forms.py:882
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1209,19 +1221,19 @@ msgstr ""
 "përzgjidhni “Përgjigje Eksplicite” dhe caktojeni mundësinë për adresën "
 "<em>Reply-To:</em> të shpjerë te lista paralele."
 
-#: forms/list_forms.py:917
+#: forms/list_forms.py:916
 msgid "Pipeline"
 msgstr "Kanal"
 
-#: forms/list_forms.py:923
+#: forms/list_forms.py:922
 msgid "Type of pipeline you want to use for this mailing list"
 msgstr "Lloj kanali që dëshironi të përdoret për këtë listë postimesh"
 
-#: forms/list_forms.py:929
+#: forms/list_forms.py:928
 msgid "Filter content"
 msgstr "Filtro lëndë"
 
-#: forms/list_forms.py:931
+#: forms/list_forms.py:930
 msgid ""
 "Should Mailman filter the content of list traffic according to the settings "
 "below?\n"
@@ -1231,11 +1243,11 @@ msgstr ""
 "më poshtë?\n"
 "<b>Asnjë nga rregullimet më poshtë s’ka ndonjë ndikim, nëse kjo është Jo.</b>"
 
-#: forms/list_forms.py:937
+#: forms/list_forms.py:936
 msgid "Filter types"
 msgstr "Lloje filtrash"
 
-#: forms/list_forms.py:940
+#: forms/list_forms.py:939
 msgid ""
 "MIME types to filter from the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1245,19 +1257,19 @@ msgstr ""
 "zakonshëm mund të gjendet <a href=\"https://developer.mozilla.org/en-US/docs/"
 "Web/HTTP/Basics_of_HTTP/MIME_types/Common_types\">këtu </a>"
 
-#: forms/list_forms.py:946
+#: forms/list_forms.py:945
 msgid "Filter extensions"
 msgstr "Zgjerime filtrimi"
 
-#: forms/list_forms.py:948
+#: forms/list_forms.py:947
 msgid "Extensions to filter from the incoming posts."
 msgstr "Zgjerime për t’u filtruar prej postimeve ardhëse."
 
-#: forms/list_forms.py:951
+#: forms/list_forms.py:950
 msgid "Pass types"
 msgstr "Lloje kalimi"
 
-#: forms/list_forms.py:954
+#: forms/list_forms.py:953
 msgid ""
 "MIME types to allow in the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1267,34 +1279,34 @@ msgstr ""
 "zakonshëm mund të gjendet <a href=\"https://developer.mozilla.org/en-US/docs/"
 "Web/HTTP/Basics_of_HTTP/MIME_types/Common_types\">këtu </a>"
 
-#: forms/list_forms.py:960
+#: forms/list_forms.py:959
 msgid "Pass extensions"
 msgstr "Zgjerime kalimi"
 
-#: forms/list_forms.py:962
+#: forms/list_forms.py:961
 msgid "Extensions to allow in the incoming posts."
 msgstr "Zgjerime për t’u lejuar në postime ardhëse."
 
-#: forms/list_forms.py:968
+#: forms/list_forms.py:967
 msgid "Collapse alternatives"
 msgstr "Tkurri alternativat"
 
-#: forms/list_forms.py:970
+#: forms/list_forms.py:969
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr ""
 "A duhet Mailman-i të tkurrë pjesë shumëpjesëshe/alternative sa lënda e "
 "pjesës së parë?"
 
-#: forms/list_forms.py:978
+#: forms/list_forms.py:977
 msgid "Filter Action"
 msgstr "Veprim Filtrimi"
 
-#: forms/list_forms.py:985
+#: forms/list_forms.py:984
 msgid "Convert html to plaintext"
 msgstr "Shndërroje HTML-në në tekst të thjeshtë"
 
-#: forms/list_forms.py:987
+#: forms/list_forms.py:986
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
@@ -1302,62 +1314,62 @@ msgstr ""
 "A duhet Mailman-i të shndërrojë pjesë tekst/html në tekst të thjeshtë? Ky "
 "shndërrim ndodh pasi të jenë hequr bashkëngjitjet MIME."
 
-#: forms/list_forms.py:1000
+#: forms/list_forms.py:999
 msgid "Respond and continue processing"
 msgstr "Përgjigjuni dhe vazhdoni përpunimin"
 
-#: forms/list_forms.py:1001
+#: forms/list_forms.py:1000
 msgid "Respond and discard message"
 msgstr "Përgjigjuni dhe hidheni tej mesazhin"
 
-#: forms/list_forms.py:1002
+#: forms/list_forms.py:1001
 msgid "No automatic response"
 msgstr "Pa përgjigje të automatizuar"
 
-#: forms/list_forms.py:1007
+#: forms/list_forms.py:1006
 msgid "Autorespond to list owner"
 msgstr "Vetëpërgjigju të zotit të listës"
 
-#: forms/list_forms.py:1009
+#: forms/list_forms.py:1008
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
 "A duhet të dërgojë Mailman-i një vetëpërgjigje për email-e dërguar te adresa "
 "-owner?"
 
-#: forms/list_forms.py:1014
+#: forms/list_forms.py:1013
 msgid "Autoresponse owner text"
 msgstr "Tekst vetëpërgjigjeje të zotit"
 
-#: forms/list_forms.py:1017
+#: forms/list_forms.py:1016
 msgid "Auto-response text to send to -owner emails."
 msgstr "Tekst vetëpërgjigjeje për t’u dërguar te email-e -owner."
 
-#: forms/list_forms.py:1022
+#: forms/list_forms.py:1021
 msgid "Autorespond postings"
 msgstr "Postime vetëpërgjigje"
 
-#: forms/list_forms.py:1024
+#: forms/list_forms.py:1023
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr ""
 "A duhet të dërgojë Mailman-i një vetëpërgjigje te postues në listën e "
 "postimeve?"
 
-#: forms/list_forms.py:1028
+#: forms/list_forms.py:1027
 msgid "Autoresponse postings text"
 msgstr "Tekst postimesh vetëpërgjigje"
 
-#: forms/list_forms.py:1031
+#: forms/list_forms.py:1030
 msgid "Auto-response text to send to mailing list posters."
 msgstr ""
 "Tekst postimesh vetëpërgjigje për t’u dërguar te postues në listën e "
 "postimeve."
 
-#: forms/list_forms.py:1036
+#: forms/list_forms.py:1035
 msgid "Autorespond requests"
 msgstr "Kërkesa vetëpërgjigje"
 
-#: forms/list_forms.py:1038
+#: forms/list_forms.py:1037
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -request address? "
 "If you choose yes, decide whether you want Mailman to discard the original "
@@ -1367,19 +1379,19 @@ msgstr ""
 "request? Nëse zgjidhni po, vendosni nëse doni që Mailman-i të hedhë tej "
 "email-in origjinal, apo ta përcjellë te sistemi si urdhër normal poste."
 
-#: forms/list_forms.py:1045
+#: forms/list_forms.py:1044
 msgid "Autoresponse request text"
 msgstr "Tekst kërkese vetëpërgjigje"
 
-#: forms/list_forms.py:1048
+#: forms/list_forms.py:1047
 msgid "Auto-response text to send to -request emails."
 msgstr "Tekst kërkese vetëpërgjigje për t’u dërguar te email-e -request."
 
-#: forms/list_forms.py:1051
+#: forms/list_forms.py:1050
 msgid "Autoresponse grace period"
 msgstr "Periudhë afati vetëpërgjigjesh"
 
-#: forms/list_forms.py:1053
+#: forms/list_forms.py:1052
 msgid ""
 "Number of days between auto-responses to either the mailing list or -"
 "request/-owner address from the same poster. Set to zero (or negative) for "
@@ -1389,11 +1401,11 @@ msgstr ""
 "<em>-request/-owner</em> prej të njëjtit postues. Vëreni zero (ose vlerë "
 "negative) për pa periudhë afati (domethënë, vetëpërgjigje për çdo mesazh)."
 
-#: forms/list_forms.py:1063
+#: forms/list_forms.py:1062
 msgid "Notify users of held messages"
 msgstr "Njoftoji përdoruesit e mesazheve të mbajtur"
 
-#: forms/list_forms.py:1065
+#: forms/list_forms.py:1064
 msgid ""
 "Should Mailman notify users about their messages held for approval. If you "
 "say 'No', no notifications will be sent to users about the pending approval "
@@ -1403,11 +1415,11 @@ msgstr ""
 "mbajtur për miratim. Nëse thoni “Jo”, përdoruesve s’do t’u dërgohen njoftime "
 "rreth pritjes për miratim për mesazhe të tyre."
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1315
+#: forms/list_forms.py:1073 forms/list_forms.py:1314
 msgid "Send welcome message"
 msgstr "Dërgo mesazh mirëseardhjeje"
 
-#: forms/list_forms.py:1076
+#: forms/list_forms.py:1075
 msgid ""
 "Send welcome message to newly subscribed members? Turn this off only if you "
 "plan on subscribing people manually and don't want them to know that you did "
@@ -1422,11 +1434,11 @@ msgstr ""
 "Mailman-i.\n"
 "Teksti i mesazhit të Mirëseardhjes mund të caktohet që nga skeda Gjedhe."
 
-#: forms/list_forms.py:1088
+#: forms/list_forms.py:1087
 msgid "Send goodbye message"
 msgstr "Dërgo mesazh lamtumire"
 
-#: forms/list_forms.py:1090
+#: forms/list_forms.py:1089
 msgid ""
 "Send goodbye message to newly unsubscribed members? Turn this off only if "
 "you plan on unsubscribing people manually and don't want them to know that "
@@ -1438,11 +1450,11 @@ msgstr ""
 "ta dinë se bëni kështu.\n"
 "Teksti i mesazhit të Lamtumirës mund të caktohet që nga skeda Gjedhe."
 
-#: forms/list_forms.py:1099
+#: forms/list_forms.py:1098
 msgid "Admin immed notify"
 msgstr "Njoftim i menjëhershëm i përgjegjësit"
 
-#: forms/list_forms.py:1101
+#: forms/list_forms.py:1100
 msgid ""
 "Should the list moderators get immediate notice of new requests, as well as "
 "daily notices about collected ones? List moderators (and list "
@@ -1459,46 +1471,46 @@ msgstr ""
 "tjetër janë mbajtur. Caktimi i kësaj mundësie bën që njoftimet të dërgohen "
 "menjëherë sapo mbërrijnë kërkesa të tilla të reja. "
 
-#: forms/list_forms.py:1113
+#: forms/list_forms.py:1112
 msgid "Admin notify held with attachment"
 msgstr ""
 
-#: forms/list_forms.py:1115
+#: forms/list_forms.py:1114
 msgid ""
 "If the above Admin immed notify setting is Yes, should the notice of a held "
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
 
-#: forms/list_forms.py:1124
+#: forms/list_forms.py:1123
 msgid "Notify admin of membership changes"
 msgstr "Njofto përgjegjësin për ndryshime anëtarësie"
 
-#: forms/list_forms.py:1126
+#: forms/list_forms.py:1125
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr "A duhet të marrë përgjegjësi njoftime pajtimesh dhe shpajtimesh?"
 
-#: forms/list_forms.py:1133
+#: forms/list_forms.py:1132
 msgid "Not Moderated"
 msgstr "E pamoderuar"
 
-#: forms/list_forms.py:1134
+#: forms/list_forms.py:1133
 msgid "Moderated but allows for open posting"
 msgstr "E moderuar, por lejon postime të hapura"
 
-#: forms/list_forms.py:1135
+#: forms/list_forms.py:1134
 msgid "Moderated"
 msgstr "E moderuar"
 
-#: forms/list_forms.py:1147
+#: forms/list_forms.py:1146
 msgid "Show list on index page"
 msgstr "Shfaqe listën te faqja e treguesit"
 
-#: forms/list_forms.py:1149
+#: forms/list_forms.py:1148
 msgid "Choose whether to include this list on the list of all lists"
 msgstr "Zgjidhni nëse të përfshihet kjo listë te lista e krejt listave"
 
-#: forms/list_forms.py:1156
+#: forms/list_forms.py:1155
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1508,43 +1520,43 @@ msgstr ""
 "postimesh, ose në krye, e me radhë. Duhet të jetë aq e përmbledhur sa "
 "mundeni, teksa prapë tregon qartë se për çfarë është lista."
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1162
 msgid "Long Description"
 msgstr "Përshkrim i Gjatë"
 
-#: forms/list_forms.py:1164
+#: forms/list_forms.py:1163
 msgid "A longer description of this mailing list."
 msgstr "Një përshkrim më i gjatë i kësaj liste postimesh."
 
-#: forms/list_forms.py:1169
+#: forms/list_forms.py:1168
 msgid "Display name"
 msgstr "Emër në ekran"
 
-#: forms/list_forms.py:1171
+#: forms/list_forms.py:1170
 msgid "Display name is the name shown in the web interface."
 msgstr "Emri në ekran është emri i shfaqur te ndërfaqja web."
 
-#: forms/list_forms.py:1174
+#: forms/list_forms.py:1173
 msgid "Subject prefix"
 msgstr "Parashtesë subjekti"
 
-#: forms/list_forms.py:1179
+#: forms/list_forms.py:1178
 msgid "Preferred Language"
 msgstr "Gjuhë e Parapëlqyer"
 
-#: forms/list_forms.py:1185
+#: forms/list_forms.py:1184
 msgid "Members List Visibility"
 msgstr "Dukshmëri Anëtarësh Liste"
 
-#: forms/list_forms.py:1190
+#: forms/list_forms.py:1189
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "Cilit i lejohet të shohë listë anëtarësh për këtë Listë Postimesh?"
 
-#: forms/list_forms.py:1209
+#: forms/list_forms.py:1208
 msgid "Gateway to mail"
 msgstr "Kanal për postë"
 
-#: forms/list_forms.py:1211
+#: forms/list_forms.py:1210
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
@@ -1552,11 +1564,11 @@ msgstr ""
 "Flamurkë që tregon se postimet te grupi i lidhur i lajmeve duhen kaluar te "
 "lista"
 
-#: forms/list_forms.py:1218
+#: forms/list_forms.py:1217
 msgid "Gateway to news"
 msgstr "Kanal për lajme"
 
-#: forms/list_forms.py:1220
+#: forms/list_forms.py:1219
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
@@ -1564,28 +1576,28 @@ msgstr ""
 "Flamurkë që tregon se postimet te lista duhen kaluar te grupi i lidhur i "
 "lajmeve."
 
-#: forms/list_forms.py:1225
+#: forms/list_forms.py:1224
 msgid "Linked Newsgroup"
 msgstr "Grup Lajmesh i Lidhur"
 
-#: forms/list_forms.py:1227
+#: forms/list_forms.py:1226
 msgid "The name of the linked newsgroup."
 msgstr "Emri i grupit të lidhur të lajmeve."
 
-#: forms/list_forms.py:1230
+#: forms/list_forms.py:1229
 msgid "Newsgroup moderation"
 msgstr "Moderim grupi lajmesh"
 
-#: forms/list_forms.py:1235
+#: forms/list_forms.py:1234
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr ""
 "Rregullat e moderimit të grupit të lidhur të lajmeve, nëse ka të tilla."
 
-#: forms/list_forms.py:1242
+#: forms/list_forms.py:1241
 msgid "NNTP Include subject prefix "
 msgstr "Parashtesë subjekti NNTP Include "
 
-#: forms/list_forms.py:1244
+#: forms/list_forms.py:1243
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1593,11 +1605,11 @@ msgstr ""
 "Flamurkë që tregon nëse “Parashtesa Subjektesh” i listës duhet përfshirë apo "
 "jo te postime të kaluar te usenet."
 
-#: forms/list_forms.py:1254
+#: forms/list_forms.py:1253
 msgid "Emails to mass subscribe"
 msgstr "Email-e për pajtim në masë"
 
-#: forms/list_forms.py:1256
+#: forms/list_forms.py:1255
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1615,43 +1627,43 @@ msgstr ""
 "gjonnika@shembull.com (Gjon Nika)\n"
 "Për përshoqërim emri në ekran me adresën përdorni tre të fundit\n"
 
-#: forms/list_forms.py:1267
+#: forms/list_forms.py:1266
 msgid "Pre confirm"
 msgstr "Pararipohojeni"
 
-#: forms/list_forms.py:1270
+#: forms/list_forms.py:1269
 msgid "If checked, users will not have to confirm their subscription."
 msgstr ""
 "Nëse i vihet shenjë, përdoruesve s’do t’ju duhet të ripohojnë pajtimin e "
 "tyre."
 
-#: forms/list_forms.py:1276
+#: forms/list_forms.py:1275
 msgid "Pre approved"
 msgstr "I paramiratuar"
 
-#: forms/list_forms.py:1279
+#: forms/list_forms.py:1278
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "Nëse i vihet shenjë, moderatorëve s’do t’ju duhet të miratojnë kërkesën për "
 "pajtim."
 
-#: forms/list_forms.py:1286
+#: forms/list_forms.py:1285
 msgid "Pre Verified"
 msgstr "E paraverifikuar"
 
-#: forms/list_forms.py:1289
+#: forms/list_forms.py:1288
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "Nëse i vihet shenjë, përdoruesve s’do t’ju duhet të verifikojnë se adresa e "
 "tyre email është e vlefshme."
 
-#: forms/list_forms.py:1296
+#: forms/list_forms.py:1295
 msgid "Invitation"
 msgstr "Ftesë"
 
-#: forms/list_forms.py:1299
+#: forms/list_forms.py:1298
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1660,7 +1672,7 @@ msgstr ""
 "dërgohet një ftesë për të marrë pjesë te lista dhe do të pajtohen në të, në "
 "rast pranimi."
 
-#: forms/list_forms.py:1317
+#: forms/list_forms.py:1316
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1670,71 +1682,71 @@ msgstr ""
 "send_welcome_message do të shpërfillet për këta pajtimtarë dhe do të "
 "dërgohet ose jo një mesazh mirëseardhjeje, bazuar te zgjedhja."
 
-#: forms/list_forms.py:1357
+#: forms/list_forms.py:1356
 msgid "Emails to Unsubscribe"
 msgstr "Email-e për Shpajtim"
 
-#: forms/list_forms.py:1358
+#: forms/list_forms.py:1357
 msgid "Add one email address on each line"
 msgstr "Shtoni një adresë email në secilin rresht"
 
-#: forms/list_forms.py:1374
+#: forms/list_forms.py:1373
 msgid "Default antispam action"
 msgstr "Veprim antispam parazgjedhje"
 
-#: forms/list_forms.py:1379
+#: forms/list_forms.py:1378
 msgid "Header"
 msgstr "Krye"
 
-#: forms/list_forms.py:1380
+#: forms/list_forms.py:1379
 msgid "Email header to filter on (case-insensitive)."
 msgstr ""
 "Krye email-i për t’u filtruar (shkrimi me të mëdha a të vogla s’ndryshon "
 "gjë)."
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1381
 msgid "Please enter a header."
 msgstr "Ju lutemi, jepni një krye."
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1382
 msgid "Please enter a valid header."
 msgstr "Ju lutemi, jepni një krye të vlefshme."
 
-#: forms/list_forms.py:1387
+#: forms/list_forms.py:1386
 msgid "Pattern"
 msgstr "Rregullsi"
 
-#: forms/list_forms.py:1389
+#: forms/list_forms.py:1388
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
 "Shprehje e rregullt për përputhje me vlerën e kreut (s’merret parasysh "
 "dallimi shkronjë e madhe shkronjë e vogël)."
 
-#: forms/list_forms.py:1393
+#: forms/list_forms.py:1392
 msgid "Please enter a pattern."
 msgstr "Ju lutemi, jepni një rregullsi."
 
-#: forms/list_forms.py:1394
+#: forms/list_forms.py:1393
 msgid "Please enter a valid pattern."
 msgstr "Ju lutemi, jepni një rregullsi të vlefshme."
 
-#: forms/list_forms.py:1398 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1397 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "Veprim"
 
-#: forms/list_forms.py:1399
+#: forms/list_forms.py:1398
 msgid "Please enter a valid action."
 msgstr "Ju lutemi, jepni një veprim të vlefshëm."
 
-#: forms/list_forms.py:1402
+#: forms/list_forms.py:1401
 msgid "Action to take when a header matches"
 msgstr "Veprim për t’u bërë kur ka përputhje me një krye"
 
-#: forms/list_forms.py:1437
+#: forms/list_forms.py:1436
 msgid "Select Email"
 msgstr "Përzgjidhni Email"
 
-#: forms/list_forms.py:1463
+#: forms/list_forms.py:1462
 msgid "Data"
 msgstr "Të dhëna"
 

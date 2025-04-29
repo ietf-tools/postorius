@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-06 18:46+0000\n"
+"POT-Creation-Date: 2025-04-28 21:01-0700\n"
 "PO-Revision-Date: 2024-12-30 02:00+0000\n"
 "Last-Translator: தமிழ்நேரம் <anishprabu.t@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -197,7 +197,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "மிதமான"
 
-#: forms/fields.py:191 forms/list_forms.py:1310
+#: forms/fields.py:191 forms/list_forms.py:1309
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "இயல்புநிலை பட்டியல்"
@@ -293,7 +293,7 @@ msgstr "இந்த பட்டியலை பட்டியல் குற
 msgid "Hide this list in list index"
 msgstr "இந்த பட்டியலை பட்டியல் குறியீட்டில் மறைக்கவும்"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1153
+#: forms/list_forms.py:94 forms/list_forms.py:1152
 msgid "Short Description"
 msgstr "குறுகிய விளக்கம்"
 
@@ -351,7 +351,7 @@ msgstr "சரியான மின்னஞ்சல் முகவரிய�
 msgid "Your name (optional)"
 msgstr "உங்கள் பெயர் (விரும்பினால்)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1456 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1455 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "முதன்மை முகவரி ({})"
 
@@ -411,7 +411,7 @@ msgstr ""
 " மிதமானதை உறுதிப்படுத்தவும்: முதல் சந்தாதாரர்கள் உறுதிப்படுத்த வேண்டும், பின்னர் ஒரு "
 "மதிப்பீட்டாளர் அங்கீகரிக்க வேண்டும்."
 
-#: forms/list_forms.py:278 forms/list_forms.py:780
+#: forms/list_forms.py:278 forms/list_forms.py:779
 #: templates/postorius/lists/held_messages.html:31
 #: templates/postorius/lists/held_messages.html:122
 #: templates/postorius/lists/pending_confirmations.html:37
@@ -429,27 +429,27 @@ msgstr "தள நிர்வாகி"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
-#: forms/list_forms.py:526 forms/list_forms.py:660 forms/list_forms.py:667
-#: forms/list_forms.py:720 forms/list_forms.py:810 forms/list_forms.py:821
-#: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
-#: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
-#: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
-#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
-#: forms/list_forms.py:1308 forms/user_forms.py:63
+#: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
+#: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
+#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
+#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
+#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
+#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
+#: forms/list_forms.py:1307 forms/user_forms.py:63
 msgid "Yes"
 msgstr "ஆம்"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
-#: forms/list_forms.py:526 forms/list_forms.py:660 forms/list_forms.py:667
-#: forms/list_forms.py:720 forms/list_forms.py:810 forms/list_forms.py:821
-#: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
-#: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
-#: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
-#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
-#: forms/list_forms.py:1309 forms/user_forms.py:63
+#: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
+#: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
+#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
+#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
+#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
+#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
+#: forms/list_forms.py:1308 forms/user_forms.py:63
 msgid "No"
 msgstr "இல்லை"
 
@@ -753,11 +753,23 @@ msgstr ""
 "மற்றும் சி.சி :), இடுகை மிதமானதாக இருக்கும். வெகுசன அஞ்சல்கள் ஏற்றுக்கொள்ளப்படுவதைத் "
 "தடுக்க இதைப் பயன்படுத்தலாம். 0 இன் மதிப்பு காசோலையை முடக்குகிறது."
 
-#: forms/list_forms.py:568
+#: forms/list_forms.py:560
+#, fuzzy
+#| msgid "Discard the message"
+msgid "Discard held posts after"
+msgstr "செய்தியை நிராகரிக்கவும்"
+
+#: forms/list_forms.py:563
+msgid ""
+"No. of days after which held messages will be automatically discarded.  Set "
+"to zero for no automatic discard."
+msgstr ""
+
+#: forms/list_forms.py:567
 msgid "Accept these non-members"
 msgstr "இந்த உறுப்பினர்கள் அல்லாதவர்கள் ஏற்றுக்கொள்ளுங்கள்"
 
-#: forms/list_forms.py:571
+#: forms/list_forms.py:570
 msgid ""
 "This is a list, one per line, of regexps matching addresses or other lists "
 "on this server whose members are allowed to post to this mailing list "
@@ -776,11 +788,11 @@ msgstr ""
 "அல்லாத முகவரிகளை இங்கே உள்ளிடலாம் என்றாலும், முகவரியை ஒரு அல்லாததல்ல என சேர்க்கவும், "
 "இயல்பான செயலாக்கத்திற்கு nonmember இன் மிதமான தன்மையை அமைக்கவும் விரும்பப்படுகிறது."
 
-#: forms/list_forms.py:586
+#: forms/list_forms.py:585
 msgid "Hold these non-members"
 msgstr "இந்த உறுப்பினர்கள் அல்லாதவர்களை வைத்திருங்கள்"
 
-#: forms/list_forms.py:589
+#: forms/list_forms.py:588
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are held automatically. Entries are regexps beginning with `^' "
@@ -794,11 +806,11 @@ msgstr ""
 "இங்கே உள்ளிட முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் சேர்ப்பது மற்றும் "
 "உறுப்பினரின் மிதமான தன்மையை வைத்திருக்க விரும்பப்படுகிறது."
 
-#: forms/list_forms.py:600
+#: forms/list_forms.py:599
 msgid "Reject these non-members"
 msgstr "இந்த உறுப்பினர்கள் அல்லாதவர்களை நிராகரிக்கவும்"
 
-#: forms/list_forms.py:603
+#: forms/list_forms.py:602
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are rejected with notice to the sender. Entries are regexps "
@@ -812,11 +824,11 @@ msgstr ""
 "முகவரிகளை இங்கே உள்ளிட முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் சேர்ப்பது "
 "மற்றும் நிராகரிக்கப்படாத மிதமான தன்மையை அமைக்க விரும்பப்படுகிறது."
 
-#: forms/list_forms.py:615
+#: forms/list_forms.py:614
 msgid "Discard these non-members"
 msgstr "இந்த உறுப்பினர்கள் அல்லாதவர்களை நிராகரிக்கவும்"
 
-#: forms/list_forms.py:618
+#: forms/list_forms.py:617
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are discarded automatically. Entries are regexps beginning with "
@@ -830,35 +842,35 @@ msgstr ""
 "இங்கே உள்ளிட முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் சேர்ப்பது மற்றும் "
 "நிராகரிக்கப்படாத மிதமான தன்மையை நிர்ணயிக்க விரும்பப்படுகிறது."
 
-#: forms/list_forms.py:642
+#: forms/list_forms.py:641
 msgid "Invalid alias regexp: {}: {}"
 msgstr "தவறான அல்லது regexp: {}: {}"
 
-#: forms/list_forms.py:649
+#: forms/list_forms.py:648
 msgid "Invalid alias email: {}"
 msgstr "தவறான மாற்றுப்பெயர் மின்னஞ்சல்: {}"
 
-#: forms/list_forms.py:663
+#: forms/list_forms.py:662
 msgid "Enable Digests"
 msgstr "செரிமானங்களை இயக்கவும்"
 
-#: forms/list_forms.py:664
+#: forms/list_forms.py:663
 msgid "Should Mailman enable digests for this MailingList?"
 msgstr "இந்த அஞ்சல் பட்டியலில் மெயில்மேன் செரிமானங்களை இயக்க வேண்டுமா?"
 
-#: forms/list_forms.py:670
+#: forms/list_forms.py:669
 msgid "Send Digest Periodically"
 msgstr "டைசெச்டை அவ்வப்போது அனுப்பவும்"
 
-#: forms/list_forms.py:671
+#: forms/list_forms.py:670
 msgid "Should Mailman send out digests periodically?"
 msgstr "மெயில்மேன் அவ்வப்போது செரிமானங்களை அனுப்ப வேண்டுமா?"
 
-#: forms/list_forms.py:677
+#: forms/list_forms.py:676
 msgid "Digest Volume Frequency"
 msgstr "தொகுதி அதிர்வெண்ணை சீரணிக்கவும்"
 
-#: forms/list_forms.py:679
+#: forms/list_forms.py:678
 msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
@@ -866,44 +878,44 @@ msgstr ""
 "எந்த அதிர்வெண்ணில் மெயில்மேன் டைசச்ட் தொகுதி எண்ணை அதிகரிக்க வேண்டும் மற்றும் வெளியீட்டு "
 "எண்ணை மீட்டமைக்க வேண்டும்?"
 
-#: forms/list_forms.py:684
+#: forms/list_forms.py:683
 msgid "Digest size threshold"
 msgstr "அளவு வாசலை சீரணிக்கவும்"
 
-#: forms/list_forms.py:686
+#: forms/list_forms.py:685
 msgid "How big in Kb should a digest be before it gets sent out?"
 msgstr ""
 "KB இல் ஒரு டைசச்ட் வெளியே அனுப்பப்படுவதற்கு முன்பு எவ்வளவு பெரியதாக இருக்க வேண்டும்?"
 
-#: forms/list_forms.py:697
+#: forms/list_forms.py:696
 msgid "DMARC mitigation action"
 msgstr "DMARC தணிப்பு நடவடிக்கை"
 
-#: forms/list_forms.py:701
+#: forms/list_forms.py:700
 msgid "Please choose a DMARC mitigation action."
 msgstr "தயவுசெய்து ஒரு DMARC தணிப்பு நடவடிக்கையைத் தேர்வுசெய்க."
 
-#: forms/list_forms.py:704
+#: forms/list_forms.py:703
 msgid "No DMARC mitigations"
 msgstr "DMARC தணிப்புகள் இல்லை"
 
-#: forms/list_forms.py:705
+#: forms/list_forms.py:704
 msgid "Replace From: with list address"
 msgstr "மாற்றவும்: பட்டியல் முகவரியுடன்"
 
-#: forms/list_forms.py:708
+#: forms/list_forms.py:707
 msgid "Wrap the message in an outer message From: the list."
 msgstr "வெளிப்புற செய்தியில் செய்தியை மடிக்கவும்: பட்டியல்."
 
-#: forms/list_forms.py:710
+#: forms/list_forms.py:709
 msgid "Reject the message"
 msgstr "செய்தியை நிராகரிக்கவும்"
 
-#: forms/list_forms.py:711
+#: forms/list_forms.py:710
 msgid "Discard the message"
 msgstr "செய்தியை நிராகரிக்கவும்"
 
-#: forms/list_forms.py:714
+#: forms/list_forms.py:713
 msgid ""
 "The action to apply to messages From: a domain publishing a DMARC policy of "
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
@@ -913,11 +925,11 @@ msgstr ""
 "ஒரு DMARC கொள்கையை வெளியிடுகிறது அல்லது அனைத்து செய்திகளுக்கும் DMARC நிபந்தனையின்றி "
 "தணித்தால் உண்மை."
 
-#: forms/list_forms.py:723
+#: forms/list_forms.py:722
 msgid "DMARC Mitigate unconditionally"
 msgstr "DMARC நிபந்தனையின்றி தணிக்கும்"
 
-#: forms/list_forms.py:725
+#: forms/list_forms.py:724
 msgid ""
 "If DMARC mitigation action is munge_from or wrap_message, should it apply to "
 "all messages regardless of the DMARC policy of the From: domain."
@@ -925,11 +937,11 @@ msgstr ""
 "DMARC குறைப்பு நடவடிக்கை Munge_from அல்லது rap_message எனில், இருந்து: டொமைனின் "
 "DMARC கொள்கையைப் பொருட்படுத்தாமல் அனைத்து செய்திகளுக்கும் இது பொருந்த வேண்டும்."
 
-#: forms/list_forms.py:731
+#: forms/list_forms.py:730
 msgid "DMARC Addresses"
 msgstr "DMARC முகவரிகள்"
 
-#: forms/list_forms.py:734
+#: forms/list_forms.py:733
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
@@ -941,11 +953,11 @@ msgstr ""
 "இடுகைகளுக்கு DMARC தணிப்பு நடவடிக்கை பொருந்தும்: ஒரு முகவரி பொருத்தம், வழக்கு "
 "உதவிக்குறிப்பு, இந்த முகவரிகள் அல்லது வடிவங்களில் ஒன்று இருந்து: டொமைனின் DMARC கொள்கை."
 
-#: forms/list_forms.py:742
+#: forms/list_forms.py:741
 msgid "DMARC rejection notice"
 msgstr "DMARC நிராகரிப்பு அறிவிப்பு"
 
-#: forms/list_forms.py:746
+#: forms/list_forms.py:745
 msgid ""
 "Text to replace the default reason in any rejection notice to be sent when "
 "DMARC mitigation action of reject applies."
@@ -953,11 +965,11 @@ msgstr ""
 "நிராகரிப்பதற்கான எந்தவொரு நிராகரிப்பு அறிவிப்பிலும் இயல்புநிலை காரணத்தை மாற்றுவதற்கான "
 "உரை, நிராகரிப்பதற்கான DMARC தணிப்பு நடவடிக்கை பொருந்தும் போது அனுப்பப்படும்."
 
-#: forms/list_forms.py:751
+#: forms/list_forms.py:750
 msgid "DMARC wrapped message text"
 msgstr "DMARC போர்த்தப்பட்ட செய்தி உரை"
 
-#: forms/list_forms.py:755
+#: forms/list_forms.py:754
 msgid ""
 "Text to be added as a separate text/plain MIME part preceding the original "
 "message part in the wrapped message when DMARC mitigation action of wrap "
@@ -966,21 +978,21 @@ msgstr ""
 "மடக்கு செய்தியின் DMARC குறைப்பு நடவடிக்கை பொருந்தும் போது போர்த்தப்பட்ட செய்தியின் அசல் "
 "செய்தி பகுதியை முன்னதாக ஒரு தனி உரை/எளிய MIME பகுதியாக சேர்க்க வேண்டிய உரை."
 
-#: forms/list_forms.py:763 templates/postorius/lists/summary.html:146
+#: forms/list_forms.py:762 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
 #: templatetags/membership_helpers.py:81 templatetags/membership_helpers.py:87
 msgid "None"
 msgstr "எதுவுமில்லை"
 
-#: forms/list_forms.py:764
+#: forms/list_forms.py:763
 msgid "Individual"
 msgstr "தனிப்பட்ட"
 
-#: forms/list_forms.py:765
+#: forms/list_forms.py:764
 msgid "Full"
 msgstr "முழு"
 
-#: forms/list_forms.py:769
+#: forms/list_forms.py:768
 msgid ""
 "\n"
 "    None: No personalization.\n"
@@ -999,21 +1011,21 @@ msgstr ""
 "\n"
 " முழு: 'தனிப்பட்ட' தனிப்பயனாக்கம் மற்றும் பெறுநரின் தலைப்பு மாற்றங்கள் அனைத்தும். "
 
-#: forms/list_forms.py:781 templates/postorius/lists/held_messages.html:30
+#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:30
 #: templates/postorius/lists/held_messages.html:121
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "நிராகரிக்கவும்"
 
-#: forms/list_forms.py:782
+#: forms/list_forms.py:781
 msgid "Forward"
 msgstr "முன்னோக்கி"
 
-#: forms/list_forms.py:783
+#: forms/list_forms.py:782
 msgid "Preserve"
 msgstr "பாதுகாக்கவும்"
 
-#: forms/list_forms.py:787
+#: forms/list_forms.py:786
 msgid ""
 "Action to take on messages which have no content\n"
 "after filtering.\n"
@@ -1029,15 +1041,15 @@ msgstr ""
 " முன்னோக்கி = பட்டியல் உரிமையாளருக்கு (கள்) செய்தியை அனுப்பவும்.\n"
 " பாதுகாக்க = QFILES/BAD இல் செய்தியைச் சேமிக்கவும்.\n"
 
-#: forms/list_forms.py:806
+#: forms/list_forms.py:805
 msgid "Personalize"
 msgstr "தனிப்பயனாக்கு"
 
-#: forms/list_forms.py:813
+#: forms/list_forms.py:812
 msgid "Anonymous list"
 msgstr "அநாமதேய பட்டியல்"
 
-#: forms/list_forms.py:815
+#: forms/list_forms.py:814
 msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
@@ -1045,11 +1057,11 @@ msgstr ""
 "ஒரு செய்தியை அனுப்புநரை மறைக்கவும், அதை பட்டியல் முகவரியுடன் மாற்றவும் (அனுப்புநர் "
 "மற்றும் பதில்-புலங்கள் ஆகியவற்றிலிருந்து நீக்குகிறது)"
 
-#: forms/list_forms.py:824
+#: forms/list_forms.py:823
 msgid "Include RFC2369 headers"
 msgstr "RFC2369 தலைப்புகள் அடங்கும்"
 
-#: forms/list_forms.py:826
+#: forms/list_forms.py:825
 msgid ""
 "Yes is highly recommended. RFC 2369 defines a set of List-* headers that are "
 "normally added to every message sent to the list membership. These greatly "
@@ -1073,11 +1085,11 @@ msgstr ""
 "இந்த தலைப்புகளை முடக்கலாம், ஆனால் இது பரிந்துரைக்கப்படவில்லை (உண்மையில், இந்த தலைப்புகளை "
 "முடக்குவதற்கான உங்கள் திறன் இறுதியில் போகக்கூடும்)."
 
-#: forms/list_forms.py:844
+#: forms/list_forms.py:843
 msgid "Include the list post header"
 msgstr "பட்டியல் இடுகை தலைப்பு சேர்க்கவும்"
 
-#: forms/list_forms.py:846
+#: forms/list_forms.py:845
 msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
@@ -1085,11 +1097,11 @@ msgstr ""
 "பட்டியல்-போச்ட் தலைப்பை சேர்க்க விரும்பாத அறிவிப்பு பட்டியல்களுக்கு இதை அமைக்கலாம், ஏனெனில் "
 "பட்டியலில் இடுகையிடுவது ஊக்கமளிக்கிறது."
 
-#: forms/list_forms.py:852
+#: forms/list_forms.py:851
 msgid "Explicit reply-to address"
 msgstr "வெளிப்படையான பதில்-முகவரி"
 
-#: forms/list_forms.py:855
+#: forms/list_forms.py:854
 msgid ""
 "This option allows admins to set an explicit Reply-to address. It is only "
 "used if the reply-to is set to use an explicitly set header"
@@ -1098,11 +1110,11 @@ msgstr ""
 "வெளிப்படையாக அமைக்கப்பட்ட தலைப்பைப் பயன்படுத்த அமைக்கப்பட்டால் மட்டுமே இது "
 "பயன்படுத்தப்படுகிறது"
 
-#: forms/list_forms.py:864
+#: forms/list_forms.py:863
 msgid "First strip Reply-To"
 msgstr "முதல் துண்டு பதில்"
 
-#: forms/list_forms.py:866
+#: forms/list_forms.py:865
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explict Reply-"
@@ -1112,27 +1124,27 @@ msgstr ""
 "வேண்டுமா? அப்படியானால், ஒரு விளக்கமளிக்கும் பதிலைப் பொருட்படுத்தாமல் இது செய்யப்படும்: "
 "தலைப்பு மெயில்மேன் சேர்க்கப்பட்டதா இல்லையா."
 
-#: forms/list_forms.py:872 forms/list_forms.py:878
+#: forms/list_forms.py:871 forms/list_forms.py:877
 msgid "Reply goes to list"
 msgstr "பதில் பட்டியலுக்கு செல்கிறது"
 
-#: forms/list_forms.py:875
+#: forms/list_forms.py:874
 msgid "Please choose a reply-to action."
 msgstr "தயவுசெய்து ஒரு பதிலைத் தேர்வுசெய்க."
 
-#: forms/list_forms.py:877
+#: forms/list_forms.py:876
 msgid "No Munging"
 msgstr "முங்கிங் இல்லை"
 
-#: forms/list_forms.py:879
+#: forms/list_forms.py:878
 msgid "Explicit Reply-to header set"
 msgstr "வெளிப்படையான பதில்-தலைப்பு தொகுப்பு"
 
-#: forms/list_forms.py:880
+#: forms/list_forms.py:879
 msgid "Explicit Reply-to set; no Cc added"
 msgstr "வெளிப்படையான பதில்-அமைக்க; சிசி எதுவும் சேர்க்கப்படவில்லை"
 
-#: forms/list_forms.py:883
+#: forms/list_forms.py:882
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1184,19 +1196,19 @@ msgstr ""
 "நிகழ்கிறது. இந்த வகை அஞ்சல் பட்டியல்களை ஆதரிக்க, வெளிப்படையான பதிலைத் தேர்ந்தெடுத்து, "
 "பதிலை அமைக்கவும்: இணையான பட்டியலை சுட்டிக்காட்ட முகவரி விருப்பத்தை."
 
-#: forms/list_forms.py:917
+#: forms/list_forms.py:916
 msgid "Pipeline"
 msgstr "குழாய்"
 
-#: forms/list_forms.py:923
+#: forms/list_forms.py:922
 msgid "Type of pipeline you want to use for this mailing list"
 msgstr "இந்த அஞ்சல் பட்டியலுக்கு நீங்கள் பயன்படுத்த விரும்பும் குழாய் வகை"
 
-#: forms/list_forms.py:929
+#: forms/list_forms.py:928
 msgid "Filter content"
 msgstr "உள்ளடக்கத்தை வடிகட்டவும்"
 
-#: forms/list_forms.py:931
+#: forms/list_forms.py:930
 msgid ""
 "Should Mailman filter the content of list traffic according to the settings "
 "below?\n"
@@ -1206,11 +1218,11 @@ msgstr ""
 "வேண்டுமா?\n"
 " <b> இது இல்லையென்றால் கீழே உள்ள அமைப்புகள் எதுவும் எந்த விளைவையும் ஏற்படுத்தாது. </b>"
 
-#: forms/list_forms.py:937
+#: forms/list_forms.py:936
 msgid "Filter types"
 msgstr "வடிகட்டி வகைகள்"
 
-#: forms/list_forms.py:940
+#: forms/list_forms.py:939
 msgid ""
 "MIME types to filter from the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1219,19 +1231,19 @@ msgstr ""
 "உள்வரும் இடுகைகளிலிருந்து வடிகட்ட மைம் வகைகள். பொதுவான வகைகளின் பட்டியலைக் காணலாம் <a "
 "href = \""
 
-#: forms/list_forms.py:946
+#: forms/list_forms.py:945
 msgid "Filter extensions"
 msgstr "நீட்டிப்புகளை வடிகட்டவும்"
 
-#: forms/list_forms.py:948
+#: forms/list_forms.py:947
 msgid "Extensions to filter from the incoming posts."
 msgstr "உள்வரும் இடுகைகளிலிருந்து வடிகட்ட நீட்டிப்புகள்."
 
-#: forms/list_forms.py:951
+#: forms/list_forms.py:950
 msgid "Pass types"
 msgstr "பாச் வகைகள்"
 
-#: forms/list_forms.py:954
+#: forms/list_forms.py:953
 msgid ""
 "MIME types to allow in the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1240,32 +1252,32 @@ msgstr ""
 "உள்வரும் இடுகைகளில் அனுமதிக்க MIME வகைகள். பொதுவான வகைகளின் பட்டியலைக் காணலாம் <a "
 "href = \""
 
-#: forms/list_forms.py:960
+#: forms/list_forms.py:959
 msgid "Pass extensions"
 msgstr "நீட்டிப்புகளை கடந்து செல்லுங்கள்"
 
-#: forms/list_forms.py:962
+#: forms/list_forms.py:961
 msgid "Extensions to allow in the incoming posts."
 msgstr "உள்வரும் இடுகைகளில் அனுமதிக்க நீட்டிப்புகள்."
 
-#: forms/list_forms.py:968
+#: forms/list_forms.py:967
 msgid "Collapse alternatives"
 msgstr "மாற்று வழிகளை வீழ்த்துங்கள்"
 
-#: forms/list_forms.py:970
+#: forms/list_forms.py:969
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr "மெயில்மேன் அதன் முதல் பகுதி உள்ளடக்கத்திற்கு மல்டிபார்ட்/மாற்றீட்டை வீழ்த்த வேண்டுமா?"
 
-#: forms/list_forms.py:978
+#: forms/list_forms.py:977
 msgid "Filter Action"
 msgstr "வடிகட்டி செயல்"
 
-#: forms/list_forms.py:985
+#: forms/list_forms.py:984
 msgid "Convert html to plaintext"
 msgstr "உஉகுமொ ஐ எளிய உரையாக மாற்றவும்"
 
-#: forms/list_forms.py:987
+#: forms/list_forms.py:986
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
@@ -1273,58 +1285,58 @@ msgstr ""
 "மெயில்மேன் உரை/HTML பகுதிகளை எளிய உரையாக மாற்ற வேண்டுமா? மைம் இணைப்புகள் அகற்றப்பட்ட "
 "பிறகு இந்த மாற்றம் நிகழ்கிறது."
 
-#: forms/list_forms.py:1000
+#: forms/list_forms.py:999
 msgid "Respond and continue processing"
 msgstr "பதிலளித்து செயலாக்கத்தைத் தொடரவும்"
 
-#: forms/list_forms.py:1001
+#: forms/list_forms.py:1000
 msgid "Respond and discard message"
 msgstr "செய்திக்கு பதிலளிக்கவும் நிராகரிக்கவும்"
 
-#: forms/list_forms.py:1002
+#: forms/list_forms.py:1001
 msgid "No automatic response"
 msgstr "தானியங்கி பதில் இல்லை"
 
-#: forms/list_forms.py:1007
+#: forms/list_forms.py:1006
 msgid "Autorespond to list owner"
 msgstr "பட்டியல் உரிமையாளருக்கு தானே"
 
-#: forms/list_forms.py:1009
+#: forms/list_forms.py:1008
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
 "-உரிமையாளர் முகவரிக்கு அனுப்பப்பட்ட மின்னஞ்சல்களுக்கு மெயில்மேன் தானாக பதிலை அனுப்ப "
 "வேண்டுமா?"
 
-#: forms/list_forms.py:1014
+#: forms/list_forms.py:1013
 msgid "Autoresponse owner text"
 msgstr "AutoreSponse உரிமையாளர் உரை"
 
-#: forms/list_forms.py:1017
+#: forms/list_forms.py:1016
 msgid "Auto-response text to send to -owner emails."
 msgstr "-உரிமையாளர் மின்னஞ்சல்களுக்கு அனுப்ப தானாக மறுமொழி உரை."
 
-#: forms/list_forms.py:1022
+#: forms/list_forms.py:1021
 msgid "Autorespond postings"
 msgstr "Autorspond Potals"
 
-#: forms/list_forms.py:1024
+#: forms/list_forms.py:1023
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr "அஞ்சல் பட்டியல் சுவரொட்டிகளுக்கு மெயில்மேன் தானாக மறுமொழி அனுப்ப வேண்டுமா?"
 
-#: forms/list_forms.py:1028
+#: forms/list_forms.py:1027
 msgid "Autoresponse postings text"
 msgstr "ஆட்டோ மறுமொழி இடுகை உரை"
 
-#: forms/list_forms.py:1031
+#: forms/list_forms.py:1030
 msgid "Auto-response text to send to mailing list posters."
 msgstr "அஞ்சல் பட்டியல் சுவரொட்டிகளுக்கு அனுப்ப தானாக மறுமொழி உரை."
 
-#: forms/list_forms.py:1036
+#: forms/list_forms.py:1035
 msgid "Autorespond requests"
 msgstr "Autorospent கோரிக்கைகள்"
 
-#: forms/list_forms.py:1038
+#: forms/list_forms.py:1037
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -request address? "
 "If you choose yes, decide whether you want Mailman to discard the original "
@@ -1335,19 +1347,19 @@ msgstr ""
 "அல்லது சாதாரண அஞ்சல் கட்டளையாக கணினியில் அனுப்ப விரும்புகிறீர்களா என்பதை முடிவு "
 "செய்யுங்கள்."
 
-#: forms/list_forms.py:1045
+#: forms/list_forms.py:1044
 msgid "Autoresponse request text"
 msgstr "AutoreSponse கோரிக்கை உரை"
 
-#: forms/list_forms.py:1048
+#: forms/list_forms.py:1047
 msgid "Auto-response text to send to -request emails."
 msgstr "மின்னஞ்சல்களுக்கு அனுப்ப தானாக மறுமொழி உரை."
 
-#: forms/list_forms.py:1051
+#: forms/list_forms.py:1050
 msgid "Autoresponse grace period"
 msgstr "ஆட்டார்ச்போன்ச் கிரேச் காலம்"
 
-#: forms/list_forms.py:1053
+#: forms/list_forms.py:1052
 msgid ""
 "Number of days between auto-responses to either the mailing list or -"
 "request/-owner address from the same poster. Set to zero (or negative) for "
@@ -1357,11 +1369,11 @@ msgstr ""
 "பதில்களுக்கு இடையிலான நாட்கள் எண்ணிக்கை. எந்த சலுகைக் காலத்திற்கும் பூச்சியமாக (அல்லது "
 "எதிர்மறை) அமைக்கவும் (அதாவது ஒவ்வொரு செய்திக்கும் தானாக பதிலளிக்கவும்)."
 
-#: forms/list_forms.py:1063
+#: forms/list_forms.py:1062
 msgid "Notify users of held messages"
 msgstr "வைத்திருக்கும் செய்திகளின் பயனர்களுக்கு அறிவிக்கவும்"
 
-#: forms/list_forms.py:1065
+#: forms/list_forms.py:1064
 msgid ""
 "Should Mailman notify users about their messages held for approval. If you "
 "say 'No', no notifications will be sent to users about the pending approval "
@@ -1371,11 +1383,11 @@ msgstr ""
 "'இல்லை' என்று நீங்கள் சொன்னால், பயனர்கள் தங்கள் செய்திகளில் நிலுவையில் உள்ள ஒப்புதல் குறித்து "
 "எந்த அறிவிப்புகளும் அனுப்பப்படாது."
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1315
+#: forms/list_forms.py:1073 forms/list_forms.py:1314
 msgid "Send welcome message"
 msgstr "வரவேற்பு செய்தியை அனுப்பவும்"
 
-#: forms/list_forms.py:1076
+#: forms/list_forms.py:1075
 msgid ""
 "Send welcome message to newly subscribed members? Turn this off only if you "
 "plan on subscribing people manually and don't want them to know that you did "
@@ -1389,11 +1401,11 @@ msgstr ""
 "மேலாளரிடமிருந்து மெயில்மேனுக்கு வெளிப்படையாக இடம்பெயர மிகவும் பயனுள்ளதாக இருக்கும்.\n"
 " வரவேற்பு செய்தியின் உரையை வார்ப்புருக்கள் தாவல் வழியாக அமைக்கலாம்."
 
-#: forms/list_forms.py:1088
+#: forms/list_forms.py:1087
 msgid "Send goodbye message"
 msgstr "விடைபெறும் செய்தியை அனுப்பவும்"
 
-#: forms/list_forms.py:1090
+#: forms/list_forms.py:1089
 msgid ""
 "Send goodbye message to newly unsubscribed members? Turn this off only if "
 "you plan on unsubscribing people manually and don't want them to know that "
@@ -1405,11 +1417,11 @@ msgstr ""
 "என்பதை அவர்கள் அறிந்து கொள்ள விரும்பவில்லை.\n"
 " குட்பை செய்தியின் உரையை வார்ப்புருக்கள் தாவல் வழியாக அமைக்கலாம்."
 
-#: forms/list_forms.py:1099
+#: forms/list_forms.py:1098
 msgid "Admin immed notify"
 msgstr "நிர்வாகி உடனடி அறிவிப்பு"
 
-#: forms/list_forms.py:1101
+#: forms/list_forms.py:1100
 msgid ""
 "Should the list moderators get immediate notice of new requests, as well as "
 "daily notices about collected ones? List moderators (and list "
@@ -1425,47 +1437,47 @@ msgstr ""
 "நினைவூட்டல்களை அனுப்புகின்றன. இந்த விருப்பத்தை அமைப்பது புதிய கோரிக்கைகளின் வருகையின் "
 "போது உடனடியாக அறிவிப்புகளை அனுப்புகிறது. "
 
-#: forms/list_forms.py:1113
+#: forms/list_forms.py:1112
 msgid "Admin notify held with attachment"
 msgstr ""
 
-#: forms/list_forms.py:1115
+#: forms/list_forms.py:1114
 msgid ""
 "If the above Admin immed notify setting is Yes, should the notice of a held "
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
 
-#: forms/list_forms.py:1124
+#: forms/list_forms.py:1123
 msgid "Notify admin of membership changes"
 msgstr "உறுப்பினர் மாற்றங்களை நிர்வாகிக்கு அறிவிக்கவும்"
 
-#: forms/list_forms.py:1126
+#: forms/list_forms.py:1125
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr "நிர்வாகி சந்தாதாரர்கள் மற்றும் குழுவிலகங்களின் அறிவிப்பைப் பெற வேண்டுமா?"
 
-#: forms/list_forms.py:1133
+#: forms/list_forms.py:1132
 msgid "Not Moderated"
 msgstr "மிதமானதாக இல்லை"
 
-#: forms/list_forms.py:1134
+#: forms/list_forms.py:1133
 msgid "Moderated but allows for open posting"
 msgstr "மிதமான ஆனால் திறந்த இடுகையை அனுமதிக்கிறது"
 
-#: forms/list_forms.py:1135
+#: forms/list_forms.py:1134
 msgid "Moderated"
 msgstr "மிதமான"
 
-#: forms/list_forms.py:1147
+#: forms/list_forms.py:1146
 msgid "Show list on index page"
 msgstr "குறியீட்டு பக்கத்தில் பட்டியலைக் காட்டு"
 
-#: forms/list_forms.py:1149
+#: forms/list_forms.py:1148
 msgid "Choose whether to include this list on the list of all lists"
 msgstr ""
 "இந்த பட்டியலை அனைத்து பட்டியல்களின் பட்டியலிலும் சேர்க்க வேண்டுமா என்பதைத் தேர்வுசெய்க"
 
-#: forms/list_forms.py:1156
+#: forms/list_forms.py:1155
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1475,55 +1487,55 @@ msgstr ""
 "விளக்கம் பயன்படுத்தப்படுகிறது. பட்டியல் என்ன என்பதை அடையாளம் காணும் அதே வேளையில், நீங்கள் "
 "அதைப் பெறக்கூடிய அளவுக்கு சுருக்கமாக இருக்க வேண்டும்."
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1162
 msgid "Long Description"
 msgstr "நீண்ட விளக்கம்"
 
-#: forms/list_forms.py:1164
+#: forms/list_forms.py:1163
 msgid "A longer description of this mailing list."
 msgstr "இந்த அஞ்சல் பட்டியலின் நீண்ட விளக்கம்."
 
-#: forms/list_forms.py:1169
+#: forms/list_forms.py:1168
 msgid "Display name"
 msgstr "காட்சி பெயர்"
 
-#: forms/list_forms.py:1171
+#: forms/list_forms.py:1170
 msgid "Display name is the name shown in the web interface."
 msgstr "காட்சி பெயர் என்பது வலை இடைமுகத்தில் காட்டப்பட்டுள்ள பெயர்."
 
-#: forms/list_forms.py:1174
+#: forms/list_forms.py:1173
 msgid "Subject prefix"
 msgstr "பொருள் முன்னொட்டு"
 
-#: forms/list_forms.py:1179
+#: forms/list_forms.py:1178
 msgid "Preferred Language"
 msgstr "விருப்பமான மொழி"
 
-#: forms/list_forms.py:1185
+#: forms/list_forms.py:1184
 msgid "Members List Visibility"
 msgstr "உறுப்பினர்கள் பட்டியல் தெரிவுநிலை"
 
-#: forms/list_forms.py:1190
+#: forms/list_forms.py:1189
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr ""
 "இந்த அஞ்சல் பட்டியலுக்கான உறுப்பினர்கள் பட்டியலைப் பார்க்க யார் அனுமதிக்கப்படுகிறார்கள்?"
 
-#: forms/list_forms.py:1209
+#: forms/list_forms.py:1208
 msgid "Gateway to mail"
 msgstr "அஞ்சலுக்கான நுழைவாயில்"
 
-#: forms/list_forms.py:1211
+#: forms/list_forms.py:1210
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
 "இணைக்கப்பட்ட செய்திக்குழுவுடன் இடுகைகள் பட்டியலுக்கு வர வேண்டும் என்பதைக் குறிக்கும் கொடி"
 
-#: forms/list_forms.py:1218
+#: forms/list_forms.py:1217
 msgid "Gateway to news"
 msgstr "செய்திக்கு நுழைவாயில்"
 
-#: forms/list_forms.py:1220
+#: forms/list_forms.py:1219
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
@@ -1531,27 +1543,27 @@ msgstr ""
 "பட்டியலுக்கான இடுகைகள் இணைக்கப்பட்ட செய்திக்குழுவுடன் பெறப்பட வேண்டும் என்பதைக் குறிக்கும் "
 "கொடி."
 
-#: forms/list_forms.py:1225
+#: forms/list_forms.py:1224
 msgid "Linked Newsgroup"
 msgstr "இணைக்கப்பட்ட செய்திக்குழு"
 
-#: forms/list_forms.py:1227
+#: forms/list_forms.py:1226
 msgid "The name of the linked newsgroup."
 msgstr "இணைக்கப்பட்ட செய்திக்குழுவின் பெயர்."
 
-#: forms/list_forms.py:1230
+#: forms/list_forms.py:1229
 msgid "Newsgroup moderation"
 msgstr "செய்திக்குழு மிதமான"
 
-#: forms/list_forms.py:1235
+#: forms/list_forms.py:1234
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "ஒன்று இருந்தால், இணைக்கப்பட்ட செய்திக்குழுவிற்கான மிதமான கொள்கை."
 
-#: forms/list_forms.py:1242
+#: forms/list_forms.py:1241
 msgid "NNTP Include subject prefix "
 msgstr "என்.என்.டி.பி பொருள் முன்னொட்டு அடங்கும் "
 
-#: forms/list_forms.py:1244
+#: forms/list_forms.py:1243
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1559,11 +1571,11 @@ msgstr ""
 "பட்டியலின் \"பொருள் முன்னொட்டு\" பயனற்ற இடுகைகளில் சேர்க்கப்பட வேண்டுமா என்பதைக் குறிக்கும் "
 "கொடி."
 
-#: forms/list_forms.py:1254
+#: forms/list_forms.py:1253
 msgid "Emails to mass subscribe"
 msgstr "வெகுசன குழுசேர மின்னஞ்சல்கள்"
 
-#: forms/list_forms.py:1256
+#: forms/list_forms.py:1255
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1581,39 +1593,39 @@ msgstr ""
 " jdoe@example.com (சான் டோ)\n"
 " காட்சி பெயரை முகவரியுடன் இணைக்க கடைசி மூன்று பயன்படுத்தவும்\n"
 
-#: forms/list_forms.py:1267
+#: forms/list_forms.py:1266
 msgid "Pre confirm"
 msgstr "முன் உறுதிப்படுத்தவும்"
 
-#: forms/list_forms.py:1270
+#: forms/list_forms.py:1269
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "சரிபார்க்கப்பட்டால், பயனர்கள் தங்கள் சந்தாவை உறுதிப்படுத்த வேண்டியதில்லை."
 
-#: forms/list_forms.py:1276
+#: forms/list_forms.py:1275
 msgid "Pre approved"
 msgstr "முன் அங்கீகரிக்கப்பட்டது"
 
-#: forms/list_forms.py:1279
+#: forms/list_forms.py:1278
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr "சரிபார்க்கப்பட்டால், மதிப்பீட்டாளர்கள் சந்தா கோரிக்கையை அங்கீகரிக்க வேண்டியதில்லை."
 
-#: forms/list_forms.py:1286
+#: forms/list_forms.py:1285
 msgid "Pre Verified"
 msgstr "முன் சரிபார்க்கப்பட்டது"
 
-#: forms/list_forms.py:1289
+#: forms/list_forms.py:1288
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "சரிபார்க்கப்பட்டால், பயனர்கள் தங்கள் மின்னஞ்சல் முகவரி செல்லுபடியாகும் என்பதை சரிபார்க்க "
 "வேண்டியதில்லை."
 
-#: forms/list_forms.py:1296
+#: forms/list_forms.py:1295
 msgid "Invitation"
 msgstr "அழைப்பு"
 
-#: forms/list_forms.py:1299
+#: forms/list_forms.py:1298
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1621,7 +1633,7 @@ msgstr ""
 "சரிபார்க்கப்பட்டால், மற்ற தேர்வுப்பெட்டிகள் புறக்கணிக்கப்பட்டு பயனர்களுக்கு பட்டியலில் சேர "
 "அழைப்பு அனுப்பப்படும், அதை ஏற்றுக்கொண்டவுடன் சந்தா செலுத்தப்படும்."
 
-#: forms/list_forms.py:1317
+#: forms/list_forms.py:1316
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1631,67 +1643,67 @@ msgstr ""
 "இயல்புநிலை அமைப்பு புறக்கணிக்கப்படும், மேலும் வரவேற்பு செய்தி அனுப்பப்படும் அல்லது தேர்வின் "
 "அடிப்படையில் அனுப்பப்படாது."
 
-#: forms/list_forms.py:1357
+#: forms/list_forms.py:1356
 msgid "Emails to Unsubscribe"
 msgstr "குழுவிலகுவதற்கான மின்னஞ்சல்கள்"
 
-#: forms/list_forms.py:1358
+#: forms/list_forms.py:1357
 msgid "Add one email address on each line"
 msgstr "ஒவ்வொரு வரியிலும் ஒரு மின்னஞ்சல் முகவரியைச் சேர்க்கவும்"
 
-#: forms/list_forms.py:1374
+#: forms/list_forms.py:1373
 msgid "Default antispam action"
 msgstr "இயல்புநிலை ஆண்டிச்பாம் செயல்"
 
-#: forms/list_forms.py:1379
+#: forms/list_forms.py:1378
 msgid "Header"
 msgstr "தலைப்பி"
 
-#: forms/list_forms.py:1380
+#: forms/list_forms.py:1379
 msgid "Email header to filter on (case-insensitive)."
 msgstr "வடிகட்ட மின்னஞ்சல் தலைப்பு (வழக்கு-உணர்திறன்)."
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1381
 msgid "Please enter a header."
 msgstr "தயவுசெய்து ஒரு தலைப்பை உள்ளிடவும்."
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1382
 msgid "Please enter a valid header."
 msgstr "சரியான தலைப்பை உள்ளிடவும்."
 
-#: forms/list_forms.py:1387
+#: forms/list_forms.py:1386
 msgid "Pattern"
 msgstr "முறை"
 
-#: forms/list_forms.py:1389
+#: forms/list_forms.py:1388
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "தலைப்பின் மதிப்புடன் பொருந்தக்கூடிய வழக்கமான வெளிப்பாடு (வழக்கு-உணர்வற்றது)."
 
-#: forms/list_forms.py:1393
+#: forms/list_forms.py:1392
 msgid "Please enter a pattern."
 msgstr "தயவுசெய்து ஒரு வடிவத்தை உள்ளிடவும்."
 
-#: forms/list_forms.py:1394
+#: forms/list_forms.py:1393
 msgid "Please enter a valid pattern."
 msgstr "சரியான வடிவத்தை உள்ளிடவும்."
 
-#: forms/list_forms.py:1398 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1397 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "செயல்"
 
-#: forms/list_forms.py:1399
+#: forms/list_forms.py:1398
 msgid "Please enter a valid action."
 msgstr "சரியான செயலை உள்ளிடவும்."
 
-#: forms/list_forms.py:1402
+#: forms/list_forms.py:1401
 msgid "Action to take when a header matches"
 msgstr "ஒரு தலைப்பு பொருந்தும்போது எடுக்க நடவடிக்கை"
 
-#: forms/list_forms.py:1437
+#: forms/list_forms.py:1436
 msgid "Select Email"
 msgstr "மின்னஞ்சலைத் தேர்ந்தெடுக்கவும்"
 
-#: forms/list_forms.py:1463
+#: forms/list_forms.py:1462
 msgid "Data"
 msgstr "தகவல்கள்"
 

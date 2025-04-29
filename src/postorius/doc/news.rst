@@ -51,6 +51,8 @@ Features
   Requires mailmanclient>=3.3.6 and mailman core>=3.3.11.  (closes #594)
 * A list's ``admin_notify_held_with_attachment`` attribute is now displayed
   and can be set.  (closes #626)
+* A list's ``max_days_to_hold`` attribute is now displayed and can be set.
+  (closes #628)
 
 .. _NEWS-1.3.13:
 
