@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Oğuz Ersen <oguzersen@protonmail.com>, 2020, 2021, 2022.
 # Oğuz Ersen <oguz@ersen.moe>, 2022, 2023, 2024.
+# "M. Fatih Uluçam" <mulucam@gmail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-28 21:01-0700\n"
-"PO-Revision-Date: 2024-09-22 19:16+0000\n"
-"Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
+"PO-Revision-Date: 2025-05-06 08:05+0000\n"
+"Last-Translator: \"M. Fatih Uluçam\" <mulucam@gmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/tr/>\n"
 "Language: tr\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.8-dev\n"
+"X-Generator: Weblate 5.12-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -71,17 +72,15 @@ msgstr ""
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
-msgstr ""
+msgstr "Temel URL"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
-#, fuzzy
-#| msgid "Please enter a valid domain name or nothing."
 msgid "Please enter a valid URL for accessing Postorius or nothing."
 msgstr "Lütfen geçerli bir etki alanı adı girin veya hiçbir şey girmeyin."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "Erişim için temel bir etki alanı."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -129,7 +128,7 @@ msgstr "Geri Dönmeler Nedeniyle Devre Dışı Bırakıldı"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "MM<2.1'den itibaren devre dışı bırakıldı"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
@@ -762,16 +761,16 @@ msgstr ""
 "bırakır."
 
 #: forms/list_forms.py:560
-#, fuzzy
-#| msgid "Discard the message"
 msgid "Discard held posts after"
-msgstr "Mesajı at"
+msgstr "Tutulan görevleri iptal et"
 
 #: forms/list_forms.py:563
 msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
 msgstr ""
+"Tutulan mesajların otomatik olarak atılacağı gün sayısı. Otomatik atılma "
+"olmaması için sıfıra ayarlayın."
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -1461,7 +1460,7 @@ msgstr ""
 
 #: forms/list_forms.py:1112
 msgid "Admin notify held with attachment"
-msgstr ""
+msgstr "Yönetici bildirimi ek ile tutuldu"
 
 #: forms/list_forms.py:1114
 msgid ""
@@ -1469,6 +1468,9 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
+"Admin anında bildirim ayarı Evet ise, tutulan bir mesajın bildirimi mesajı "
+"ekli olarak içermelidir. Tutulan spam mesajlarının bildirimleri admin'in "
+"spam filtrelerinde yakalanırsa bunu Hayır olarak ayarlamak isteyebilirsiniz."
 
 #: forms/list_forms.py:1123
 msgid "Notify admin of membership changes"
@@ -2457,7 +2459,7 @@ msgstr "Tüm ayarlar ve üyelik verileri kaybolacak!"
 
 #: templates/postorius/lists/confirm_delete.html:15
 msgid "Archives will NOT be deleted."
-msgstr ""
+msgstr "Arşivler SİLİNMEYECEK."
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
@@ -2682,10 +2684,8 @@ msgid "Address"
 msgstr "Adres"
 
 #: templates/postorius/lists/members.html:82
-#, fuzzy
-#| msgid "Delivery status"
 msgid "Delivery Status"
-msgstr "Teslimat durumu"
+msgstr "Teslimat Durumu"
 
 #: templates/postorius/lists/members.html:85
 #: templates/postorius/user/subscriptions.html:24
