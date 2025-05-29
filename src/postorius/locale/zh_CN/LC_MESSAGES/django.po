@@ -9,13 +9,14 @@
 # Yang Yulin <yylteam@hotmail.com>, 2022.
 # Eric <hamburger1024@mailbox.org>, 2022.
 # LS-Shandong <LS-Shandong@users.noreply.hosted.weblate.org>, 2024.
+# "Cheng R.Zhu" <zcr@users.noreply.hosted.weblate.org>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-28 21:01-0700\n"
-"PO-Revision-Date: 2024-12-17 11:00+0000\n"
-"Last-Translator: LS-Shandong <LS-Shandong@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2025-05-29 15:50+0000\n"
+"Last-Translator: \"Cheng R.Zhu\" <zcr@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/gnu-mailman/postorius/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -23,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.9\n"
+"X-Generator: Weblate 5.12-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -74,8 +75,9 @@ msgid "Normally empty.  Used only for unusual Postfix configs."
 msgstr "通常为空。仅用于特别的 Postfix 配置。"
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
+#, fuzzy
 msgid "Base Url"
-msgstr ""
+msgstr "基地址"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
 #, fuzzy
@@ -85,7 +87,7 @@ msgstr "请输入有效的域名或不输入任何内容。"
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "用于访问Postorius的基地址。"
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
