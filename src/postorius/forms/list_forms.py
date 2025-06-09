@@ -864,7 +864,7 @@ class AlterMessagesForm(ListSettingsForm):
         help_text=_(
             'Should any existing Reply-To: header found in the original '
             'message be stripped? If so, this will be done regardless of '
-            'whether an explict Reply-To: header is added by Mailman or not.'
+            'whether an explicit Reply-To: header is added by Mailman or not.'
         ),
     )
     reply_goes_to_list = forms.ChoiceField(
