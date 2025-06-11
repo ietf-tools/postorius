@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-09 16:40+0000\n"
-"PO-Revision-Date: 2025-04-21 16:56+0000\n"
+"PO-Revision-Date: 2025-06-11 00:01+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.11.1-dev\n"
+"X-Generator: Weblate 5.12-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -738,21 +738,21 @@ msgid ""
 "will be held for moderation. This can be used to prevent mass mailings from "
 "being accepted. A value of 0 disables the check."
 msgstr ""
-"この数以上の宛先 (To: と Cc:) が明示されている場合、その投稿は審査のために保"
-"留されます。これは大量のメールを受け付けないようにするために使用できます。0 "
-"を設定するとチェックを無効にします。"
+"この数以上の宛先 (To: と Cc:) "
+"が明示されている場合、その投稿は審査のために保留されます。これは大量のメール"
+"を受け付けないようにするために使用できます。0 "
+"に設定するとチェックは無効になります。"
 
 #: forms/list_forms.py:560
-#, fuzzy
-#| msgid "Discard the message"
 msgid "Discard held posts after"
-msgstr "メッセージを破棄する"
+msgstr "古い保留メッセージを破棄"
 
 #: forms/list_forms.py:563
 msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
-msgstr ""
+msgstr "この日数より古い保留メッセージを自動的に削除します。0 "
+"に設定すると自動削除は無効になります。"
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -1106,11 +1106,6 @@ msgid "First strip Reply-To"
 msgstr "投稿の Reply-To: を除去"
 
 #: forms/list_forms.py:865
-#, fuzzy
-#| msgid ""
-#| "Should any existing Reply-To: header found in the original message be "
-#| "stripped? If so, this will be done regardless of whether an explict Reply-"
-#| "To: header is added by Mailman or not."
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
