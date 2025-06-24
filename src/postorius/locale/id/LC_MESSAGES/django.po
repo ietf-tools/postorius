@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 16:40+0000\n"
+"POT-Creation-Date: 2025-06-24 21:49+0000\n"
 "PO-Revision-Date: 2023-02-20 16:04+0000\n"
 "Last-Translator: Neko Nekowazarashi <kodra@nekoweb.my.id>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -190,7 +190,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Moderasi"
 
-#: forms/fields.py:191 forms/list_forms.py:1309
+#: forms/fields.py:191 forms/list_forms.py:1311
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Milis baku"
@@ -284,7 +284,7 @@ msgstr "Promosikan milis ini di indeks milis"
 msgid "Hide this list in list index"
 msgstr "Sembunyikan milis ini di indeks milis"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1152
+#: forms/list_forms.py:94 forms/list_forms.py:1154
 msgid "Short Description"
 msgstr "Deskripsi Singkat"
 
@@ -342,7 +342,7 @@ msgstr "Mohon masukkan alamat surel yang valid."
 msgid "Your name (optional)"
 msgstr "Nama Anda (opsional)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1455 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "Surel Utama ({})"
 
@@ -425,12 +425,12 @@ msgstr "Admin Situs"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
-#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
-#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
-#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
-#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
-#: forms/list_forms.py:1307 forms/user_forms.py:63
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
+#: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
+#: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
+#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
+#: forms/list_forms.py:1309 forms/user_forms.py:63
 msgid "Yes"
 msgstr "Ya"
 
@@ -438,12 +438,12 @@ msgstr "Ya"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
-#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
-#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
-#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
-#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
-#: forms/list_forms.py:1308 forms/user_forms.py:63
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
+#: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
+#: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
+#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
+#: forms/list_forms.py:1310 forms/user_forms.py:63
 msgid "No"
 msgstr "Tidak"
 
@@ -1125,40 +1125,42 @@ msgid ""
 "This option controls what Mailman does to the Reply-To: header in messages "
 "flowing through this mailing list. When set to No Munging, no Reply-To: "
 "header is added by Mailman, although if one is present in the original "
-"message, it is not stripped. Setting this value to either Reply to List, "
-"Explicit Reply, or Reply Only causes Mailman to insert a specific Reply-To: "
-"header in all messages, overriding the header in the original message if "
-"necessary (Explicit Reply inserts the value of reply_to_address). Explicit "
-"Reply-to set; no Cc added is useful forannounce-only lists where you want to "
-"avoid someone replying to the list address. There are many reasons not to "
-"introduce or override the Reply-To: header. One is that some posters depend "
-"on their own Reply-To: settings to convey their valid return address. "
-"Another is that modifying Reply-To: makes it much more difficult to send "
-"private replies. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
-"harmful.html\">`Reply-To' Munging Considered Harmful</a> for a general "
-"discussion of this issue. See <a href=\"http://marc.merlins.org/netrants/"
-"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> for a "
-"dissenting opinion. Some mailing lists have restricted posting privileges, "
-"with a parallel list devoted to discussions. Examples are `patches' or "
-"`checkin' lists, where software changes are posted by a revision control "
-"system, but discussion about the changes occurs on a developers mailing "
-"list. To support these types of mailing lists, select Explicit Reply and set "
-"the Reply-To: address option to point to the parallel list."
+"message, it may be stripped depending on First strip Reply-To. Setting this "
+"value to Reply to List or either of the Explicit Reply settings causes "
+"Mailman to insert a specific Reply-To: header in all messages, either adding "
+"to or overriding the header in the original message depending on First Strip "
+"Reply-To. Explicit Reply inserts the value of Explicit reply-to_address, "
+"Reply goes to list inserts the list posting address. Explicit Reply-to set; "
+"no Cc added is useful forannounce-only lists where you want to avoid someone "
+"replying to the list address. There are many reasons not to introduce or "
+"override the Reply-To: header. One is that some posters depend on their own "
+"Reply-To: settings to convey their valid return address. Another is that "
+"modifying Reply-To: makes it much more difficult to send private replies. "
+"See <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
+"\">`Reply-To' Munging Considered Harmful</a> for a general discussion of "
+"this issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
+"html\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+"Some mailing lists have restricted posting privileges, with a parallel list "
+"devoted to discussions. Examples are `patches' or `checkin' lists, where "
+"software changes are posted by a revision control system, but discussion "
+"about the changes occurs on a developers mailing list. To support these "
+"types of mailing lists, select Explicit Reply and set the Reply-To: address "
+"option to point to the parallel list."
 msgstr ""
 
-#: forms/list_forms.py:916
+#: forms/list_forms.py:918
 msgid "Pipeline"
 msgstr ""
 
-#: forms/list_forms.py:922
+#: forms/list_forms.py:924
 msgid "Type of pipeline you want to use for this mailing list"
 msgstr ""
 
-#: forms/list_forms.py:928
+#: forms/list_forms.py:930
 msgid "Filter content"
 msgstr "Filter konten"
 
-#: forms/list_forms.py:930
+#: forms/list_forms.py:932
 #, fuzzy
 #| msgid ""
 #| "Should Mailman filter the content of list traffic according to the "
@@ -1169,11 +1171,11 @@ msgid ""
 "<b>None of the settings below have any effect if this is No.</b>"
 msgstr "Haruskan Mailman filter konten milis berdasarkan pengaturan di bawah?"
 
-#: forms/list_forms.py:936
+#: forms/list_forms.py:938
 msgid "Filter types"
 msgstr "Filter jenis"
 
-#: forms/list_forms.py:939
+#: forms/list_forms.py:941
 #, fuzzy
 msgid ""
 "MIME types to filter from the incoming posts. A list of common types can be "
@@ -1184,19 +1186,19 @@ msgstr ""
 "di <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">sini </a>"
 
-#: forms/list_forms.py:945
+#: forms/list_forms.py:947
 msgid "Filter extensions"
 msgstr "Filter pengaya"
 
-#: forms/list_forms.py:947
+#: forms/list_forms.py:949
 msgid "Extensions to filter from the incoming posts."
 msgstr "Filter pengaya dari pos yang diterima."
 
-#: forms/list_forms.py:950
+#: forms/list_forms.py:952
 msgid "Pass types"
 msgstr "Jenis yang dibolehkan"
 
-#: forms/list_forms.py:953
+#: forms/list_forms.py:955
 msgid ""
 "MIME types to allow in the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1206,33 +1208,33 @@ msgstr ""
 "di <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">sini </a>"
 
-#: forms/list_forms.py:959
+#: forms/list_forms.py:961
 msgid "Pass extensions"
 msgstr "Pengaya yang dibolehkan"
 
-#: forms/list_forms.py:961
+#: forms/list_forms.py:963
 msgid "Extensions to allow in the incoming posts."
 msgstr "Pengaya yang dibolehkan di pos masuk."
 
-#: forms/list_forms.py:967
+#: forms/list_forms.py:969
 msgid "Collapse alternatives"
 msgstr ""
 
-#: forms/list_forms.py:969
+#: forms/list_forms.py:971
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr ""
 
-#: forms/list_forms.py:977
+#: forms/list_forms.py:979
 #, fuzzy
 msgid "Filter Action"
 msgstr "Filter Tindakan"
 
-#: forms/list_forms.py:984
+#: forms/list_forms.py:986
 msgid "Convert html to plaintext"
 msgstr "Konversi HTML ke teks polos"
 
-#: forms/list_forms.py:986
+#: forms/list_forms.py:988
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
@@ -1240,98 +1242,98 @@ msgstr ""
 "Haruskan Mailman mengonversi bagian teks/html ke teks polos? Konversi ini "
 "terjadi setelah lampiran MIME dilepaskan."
 
-#: forms/list_forms.py:999
+#: forms/list_forms.py:1001
 #, fuzzy
 msgid "Respond and continue processing"
 msgstr "Balas dan lanjut pemrosesan"
 
-#: forms/list_forms.py:1000
+#: forms/list_forms.py:1002
 msgid "Respond and discard message"
 msgstr "Balas dan hapus pesan"
 
-#: forms/list_forms.py:1001
+#: forms/list_forms.py:1003
 msgid "No automatic response"
 msgstr "Tidak ada balasan otomatis"
 
-#: forms/list_forms.py:1006
+#: forms/list_forms.py:1008
 msgid "Autorespond to list owner"
 msgstr ""
 
-#: forms/list_forms.py:1008
+#: forms/list_forms.py:1010
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
 
-#: forms/list_forms.py:1013
+#: forms/list_forms.py:1015
 msgid "Autoresponse owner text"
 msgstr ""
 
-#: forms/list_forms.py:1016
+#: forms/list_forms.py:1018
 msgid "Auto-response text to send to -owner emails."
 msgstr ""
 
-#: forms/list_forms.py:1021
+#: forms/list_forms.py:1023
 msgid "Autorespond postings"
 msgstr ""
 
-#: forms/list_forms.py:1023
+#: forms/list_forms.py:1025
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr ""
 
-#: forms/list_forms.py:1027
+#: forms/list_forms.py:1029
 msgid "Autoresponse postings text"
 msgstr ""
 
-#: forms/list_forms.py:1030
+#: forms/list_forms.py:1032
 msgid "Auto-response text to send to mailing list posters."
 msgstr ""
 
-#: forms/list_forms.py:1035
+#: forms/list_forms.py:1037
 msgid "Autorespond requests"
 msgstr "Permintaan balasan otomatis"
 
-#: forms/list_forms.py:1037
+#: forms/list_forms.py:1039
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -request address? "
 "If you choose yes, decide whether you want Mailman to discard the original "
 "email, or forward it on to the system as a normal mail command."
 msgstr ""
 
-#: forms/list_forms.py:1044
+#: forms/list_forms.py:1046
 msgid "Autoresponse request text"
 msgstr ""
 
-#: forms/list_forms.py:1047
+#: forms/list_forms.py:1049
 msgid "Auto-response text to send to -request emails."
 msgstr ""
 
-#: forms/list_forms.py:1050
+#: forms/list_forms.py:1052
 msgid "Autoresponse grace period"
 msgstr ""
 
-#: forms/list_forms.py:1052
+#: forms/list_forms.py:1054
 msgid ""
 "Number of days between auto-responses to either the mailing list or -"
 "request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 
-#: forms/list_forms.py:1062
+#: forms/list_forms.py:1064
 msgid "Notify users of held messages"
 msgstr ""
 
-#: forms/list_forms.py:1064
+#: forms/list_forms.py:1066
 msgid ""
 "Should Mailman notify users about their messages held for approval. If you "
 "say 'No', no notifications will be sent to users about the pending approval "
 "on their messages."
 msgstr ""
 
-#: forms/list_forms.py:1073 forms/list_forms.py:1314
+#: forms/list_forms.py:1075 forms/list_forms.py:1316
 msgid "Send welcome message"
 msgstr "Kirim pesan selamat datang"
 
-#: forms/list_forms.py:1075
+#: forms/list_forms.py:1077
 msgid ""
 "Send welcome message to newly subscribed members? Turn this off only if you "
 "plan on subscribing people manually and don't want them to know that you did "
@@ -1340,11 +1342,11 @@ msgid ""
 "The text of Welcome message can be set via the Templates tab."
 msgstr ""
 
-#: forms/list_forms.py:1087
+#: forms/list_forms.py:1089
 msgid "Send goodbye message"
 msgstr "Kirim pesan perpisahan"
 
-#: forms/list_forms.py:1089
+#: forms/list_forms.py:1091
 msgid ""
 "Send goodbye message to newly unsubscribed members? Turn this off only if "
 "you plan on unsubscribing people manually and don't want them to know that "
@@ -1352,11 +1354,11 @@ msgid ""
 "The text of Goodbye message can be set via the Templates tab."
 msgstr ""
 
-#: forms/list_forms.py:1098
+#: forms/list_forms.py:1100
 msgid "Admin immed notify"
 msgstr ""
 
-#: forms/list_forms.py:1100
+#: forms/list_forms.py:1102
 msgid ""
 "Should the list moderators get immediate notice of new requests, as well as "
 "daily notices about collected ones? List moderators (and list "
@@ -1366,139 +1368,139 @@ msgid ""
 "on the arrival of new requests as well. "
 msgstr ""
 
-#: forms/list_forms.py:1112
+#: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
 msgstr ""
 
-#: forms/list_forms.py:1114
+#: forms/list_forms.py:1116
 msgid ""
 "If the above Admin immed notify setting is Yes, should the notice of a held "
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
 
-#: forms/list_forms.py:1123
+#: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
 msgstr "Beritahu administrator pada perubahan langganan"
 
-#: forms/list_forms.py:1125
+#: forms/list_forms.py:1127
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr ""
 "Haruskah administrator mendapatkan pemberitahuan pada langganan dan "
 "pembatalan langganan?"
 
-#: forms/list_forms.py:1132
+#: forms/list_forms.py:1134
 msgid "Not Moderated"
 msgstr "Tidak Dimoderasi"
 
-#: forms/list_forms.py:1133
+#: forms/list_forms.py:1135
 msgid "Moderated but allows for open posting"
 msgstr "Dimoderasi tapi memperbolehkan pos terbuka"
 
-#: forms/list_forms.py:1134
+#: forms/list_forms.py:1136
 msgid "Moderated"
 msgstr "Dimoderasi"
 
-#: forms/list_forms.py:1146
+#: forms/list_forms.py:1148
 msgid "Show list on index page"
 msgstr ""
 
-#: forms/list_forms.py:1148
+#: forms/list_forms.py:1150
 msgid "Choose whether to include this list on the list of all lists"
 msgstr ""
 
-#: forms/list_forms.py:1155
+#: forms/list_forms.py:1157
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
 "it, while still identifying what the list is."
 msgstr ""
 
-#: forms/list_forms.py:1162
+#: forms/list_forms.py:1164
 msgid "Long Description"
 msgstr "Deskripsi Panjang"
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1165
 msgid "A longer description of this mailing list."
 msgstr "Deskripsi lebih panjang tentang milis ini."
 
-#: forms/list_forms.py:1168
+#: forms/list_forms.py:1170
 msgid "Display name"
 msgstr "Nama tampilan"
 
-#: forms/list_forms.py:1170
+#: forms/list_forms.py:1172
 msgid "Display name is the name shown in the web interface."
 msgstr "Nama tampilan adalah nama yang ditampilkan di tampilan web."
 
-#: forms/list_forms.py:1173
+#: forms/list_forms.py:1175
 msgid "Subject prefix"
 msgstr ""
 
-#: forms/list_forms.py:1178
+#: forms/list_forms.py:1180
 #, fuzzy
 msgid "Preferred Language"
 msgstr "Bahasa"
 
-#: forms/list_forms.py:1184
+#: forms/list_forms.py:1186
 msgid "Members List Visibility"
 msgstr "Visibilitas Daftar Anggota"
 
-#: forms/list_forms.py:1189
+#: forms/list_forms.py:1191
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "Siapa yang diperbolehkan untuk melihat daftar anggota milis ini?"
 
-#: forms/list_forms.py:1208
+#: forms/list_forms.py:1210
 msgid "Gateway to mail"
 msgstr ""
 
-#: forms/list_forms.py:1210
+#: forms/list_forms.py:1212
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
 
-#: forms/list_forms.py:1217
+#: forms/list_forms.py:1219
 msgid "Gateway to news"
 msgstr ""
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1221
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
 
-#: forms/list_forms.py:1224
+#: forms/list_forms.py:1226
 msgid "Linked Newsgroup"
 msgstr "Grup Berita yang Tersambung"
 
-#: forms/list_forms.py:1226
+#: forms/list_forms.py:1228
 msgid "The name of the linked newsgroup."
 msgstr "Nama grup berita yang tersambung."
 
-#: forms/list_forms.py:1229
+#: forms/list_forms.py:1231
 msgid "Newsgroup moderation"
 msgstr "Moderasi grup berita"
 
-#: forms/list_forms.py:1234
+#: forms/list_forms.py:1236
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "Kebijakan moderasi untuk grup berita, jika ada."
 
-#: forms/list_forms.py:1241
+#: forms/list_forms.py:1243
 msgid "NNTP Include subject prefix "
 msgstr ""
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1245
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr ""
 
-#: forms/list_forms.py:1253
+#: forms/list_forms.py:1255
 #, fuzzy
 msgid "Emails to mass subscribe"
 msgstr "Surel untuk langganan massal"
 
-#: forms/list_forms.py:1255
+#: forms/list_forms.py:1257
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1516,38 +1518,38 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "Gunakan tiga terakhir untuk menghubungkan nama tampilan dengan surel\n"
 
-#: forms/list_forms.py:1266
+#: forms/list_forms.py:1268
 msgid "Pre confirm"
 msgstr "Pre-konfirmasi"
 
-#: forms/list_forms.py:1269
+#: forms/list_forms.py:1271
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "Jika dicentang, pengguna tidak harus mengonfirmasi langganan mereka."
 
-#: forms/list_forms.py:1275
+#: forms/list_forms.py:1277
 msgid "Pre approved"
 msgstr "Pre-persetujuan"
 
-#: forms/list_forms.py:1278
+#: forms/list_forms.py:1280
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr "Jika dicentang, moderator tidak harus menyetujui permintaan langganan."
 
-#: forms/list_forms.py:1285
+#: forms/list_forms.py:1287
 msgid "Pre Verified"
 msgstr "Pre-verifikasi"
 
-#: forms/list_forms.py:1288
+#: forms/list_forms.py:1290
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "Jika dicentang, pengguna tidak harus memverifikasi bahwa surel mereka valid."
 
-#: forms/list_forms.py:1295
+#: forms/list_forms.py:1297
 msgid "Invitation"
 msgstr "Undangan"
 
-#: forms/list_forms.py:1298
+#: forms/list_forms.py:1300
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1556,7 +1558,7 @@ msgstr ""
 "undangan untuk bergabung ke milis dan akan langsung berlangganan ketika "
 "mereka menyetujuinya."
 
-#: forms/list_forms.py:1316
+#: forms/list_forms.py:1318
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1566,69 +1568,69 @@ msgstr ""
 "send_welcome_message akan diabaikan untuk anggota langganan tersebut dan "
 "pesan selamat datang akan dikirim atau tidak berdasarkan pilihan tersebut."
 
-#: forms/list_forms.py:1356
+#: forms/list_forms.py:1358
 msgid "Emails to Unsubscribe"
 msgstr "Surel untuk Membatalkan Langganan"
 
-#: forms/list_forms.py:1357
+#: forms/list_forms.py:1359
 msgid "Add one email address on each line"
 msgstr "Tambahkan satu surel per satu baris"
 
-#: forms/list_forms.py:1373
+#: forms/list_forms.py:1375
 msgid "Default antispam action"
 msgstr "Tindakan anti-spam baku"
 
-#: forms/list_forms.py:1378
+#: forms/list_forms.py:1380
 msgid "Header"
 msgstr "Tajuk"
 
-#: forms/list_forms.py:1379
+#: forms/list_forms.py:1381
 msgid "Email header to filter on (case-insensitive)."
 msgstr "Tajuk surel untuk difilter (sensitif huruf kapital/kecil)."
 
-#: forms/list_forms.py:1381
+#: forms/list_forms.py:1383
 msgid "Please enter a header."
 msgstr "Masukkan sebuah tajuk."
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1384
 msgid "Please enter a valid header."
 msgstr "Masukkan tajuk yang valid."
 
-#: forms/list_forms.py:1386
+#: forms/list_forms.py:1388
 msgid "Pattern"
 msgstr "Pola"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1390
 #, fuzzy
 #| msgid "Regular expression matching the header's value."
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "Ekspresi reguler (regex) yang cocok dengan tajuk."
 
-#: forms/list_forms.py:1392
+#: forms/list_forms.py:1394
 msgid "Please enter a pattern."
 msgstr "Mohon masukkan sebuah pola."
 
-#: forms/list_forms.py:1393
+#: forms/list_forms.py:1395
 msgid "Please enter a valid pattern."
 msgstr "Mohon masukkan pola yang valid."
 
-#: forms/list_forms.py:1397 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1399 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "Tindakan"
 
-#: forms/list_forms.py:1398
+#: forms/list_forms.py:1400
 msgid "Please enter a valid action."
 msgstr "Mohon masukkan tindakan yang valid."
 
-#: forms/list_forms.py:1401
+#: forms/list_forms.py:1403
 msgid "Action to take when a header matches"
 msgstr "Tindakan yang dilakukan ketika tajuk sesuai"
 
-#: forms/list_forms.py:1436
+#: forms/list_forms.py:1438
 msgid "Select Email"
 msgstr "Pilih Surel"
 
-#: forms/list_forms.py:1462
+#: forms/list_forms.py:1464
 msgid "Data"
 msgstr "Data"
 
