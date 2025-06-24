@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 16:40+0000\n"
+"POT-Creation-Date: 2025-06-24 21:49+0000\n"
 "PO-Revision-Date: 2024-11-22 03:50+0000\n"
 "Last-Translator: Ecron <ecron_89@hotmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -195,7 +195,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Moderació"
 
-#: forms/fields.py:191 forms/list_forms.py:1309
+#: forms/fields.py:191 forms/list_forms.py:1311
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Llista per omissió"
@@ -293,7 +293,7 @@ msgstr "Mostra aquesta llista en l'índex de llistes"
 msgid "Hide this list in list index"
 msgstr "Amagar aquesta llista en l'índex de llistes"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1152
+#: forms/list_forms.py:94 forms/list_forms.py:1154
 msgid "Short Description"
 msgstr "Descripció breu"
 
@@ -351,7 +351,7 @@ msgstr "Indicar una adreça de correu vàlida."
 msgid "Your name (optional)"
 msgstr "El seu nom (opcional)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1455 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "Adreça de correu electrònic principal ({})"
 
@@ -432,12 +432,12 @@ msgstr "Administrador del lloc"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
-#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
-#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
-#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
-#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
-#: forms/list_forms.py:1307 forms/user_forms.py:63
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
+#: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
+#: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
+#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
+#: forms/list_forms.py:1309 forms/user_forms.py:63
 msgid "Yes"
 msgstr "Sí"
 
@@ -445,12 +445,12 @@ msgstr "Sí"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
-#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
-#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
-#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
-#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
-#: forms/list_forms.py:1308 forms/user_forms.py:63
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
+#: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
+#: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
+#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
+#: forms/list_forms.py:1310 forms/user_forms.py:63
 msgid "No"
 msgstr "No"
 
@@ -1095,31 +1095,60 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "Capçalera Respondre (Reply-to) explícita; no s'ha afegit CC"
 
 #: forms/list_forms.py:882
+#, fuzzy
+#| msgid ""
+#| "Where are replies to list messages directed? No Munging is strongly "
+#| "recommended for most mailing lists. \n"
+#| "This option controls what Mailman does to the Reply-To: header in "
+#| "messages flowing through this mailing list. When set to No Munging, no "
+#| "Reply-To: header is added by Mailman, although if one is present in the "
+#| "original message, it is not stripped. Setting this value to either Reply "
+#| "to List, Explicit Reply, or Reply Only causes Mailman to insert a "
+#| "specific Reply-To: header in all messages, overriding the header in the "
+#| "original message if necessary (Explicit Reply inserts the value of "
+#| "reply_to_address). Explicit Reply-to set; no Cc added is useful "
+#| "forannounce-only lists where you want to avoid someone replying to the "
+#| "list address. There are many reasons not to introduce or override the "
+#| "Reply-To: header. One is that some posters depend on their own Reply-To: "
+#| "settings to convey their valid return address. Another is that modifying "
+#| "Reply-To: makes it much more difficult to send private replies. See <a "
+#| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
+#| "To' Munging Considered Harmful</a> for a general discussion of this "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
+#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+#| "Some mailing lists have restricted posting privileges, with a parallel "
+#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
+#| "where software changes are posted by a revision control system, but "
+#| "discussion about the changes occurs on a developers mailing list. To "
+#| "support these types of mailing lists, select Explicit Reply and set the "
+#| "Reply-To: address option to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
 "This option controls what Mailman does to the Reply-To: header in messages "
 "flowing through this mailing list. When set to No Munging, no Reply-To: "
 "header is added by Mailman, although if one is present in the original "
-"message, it is not stripped. Setting this value to either Reply to List, "
-"Explicit Reply, or Reply Only causes Mailman to insert a specific Reply-To: "
-"header in all messages, overriding the header in the original message if "
-"necessary (Explicit Reply inserts the value of reply_to_address). Explicit "
-"Reply-to set; no Cc added is useful forannounce-only lists where you want to "
-"avoid someone replying to the list address. There are many reasons not to "
-"introduce or override the Reply-To: header. One is that some posters depend "
-"on their own Reply-To: settings to convey their valid return address. "
-"Another is that modifying Reply-To: makes it much more difficult to send "
-"private replies. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
-"harmful.html\">`Reply-To' Munging Considered Harmful</a> for a general "
-"discussion of this issue. See <a href=\"http://marc.merlins.org/netrants/"
-"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> for a "
-"dissenting opinion. Some mailing lists have restricted posting privileges, "
-"with a parallel list devoted to discussions. Examples are `patches' or "
-"`checkin' lists, where software changes are posted by a revision control "
-"system, but discussion about the changes occurs on a developers mailing "
-"list. To support these types of mailing lists, select Explicit Reply and set "
-"the Reply-To: address option to point to the parallel list."
+"message, it may be stripped depending on First strip Reply-To. Setting this "
+"value to Reply to List or either of the Explicit Reply settings causes "
+"Mailman to insert a specific Reply-To: header in all messages, either adding "
+"to or overriding the header in the original message depending on First Strip "
+"Reply-To. Explicit Reply inserts the value of Explicit reply-to_address, "
+"Reply goes to list inserts the list posting address. Explicit Reply-to set; "
+"no Cc added is useful forannounce-only lists where you want to avoid someone "
+"replying to the list address. There are many reasons not to introduce or "
+"override the Reply-To: header. One is that some posters depend on their own "
+"Reply-To: settings to convey their valid return address. Another is that "
+"modifying Reply-To: makes it much more difficult to send private replies. "
+"See <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
+"\">`Reply-To' Munging Considered Harmful</a> for a general discussion of "
+"this issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
+"html\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+"Some mailing lists have restricted posting privileges, with a parallel list "
+"devoted to discussions. Examples are `patches' or `checkin' lists, where "
+"software changes are posted by a revision control system, but discussion "
+"about the changes occurs on a developers mailing list. To support these "
+"types of mailing lists, select Explicit Reply and set the Reply-To: address "
+"option to point to the parallel list."
 msgstr ""
 "A on es dirigeixen les respostes a missatges de la llista? Es recomana molt "
 "utilitzar «No Ofuscar» (No Munging) per a la majoria de les llistes de "
@@ -1151,20 +1180,20 @@ msgstr ""
 "Resposta Explícita i posar a l'opció Respondre-A: una direcció que apunti a "
 "la llista paral·lela."
 
-#: forms/list_forms.py:916
+#: forms/list_forms.py:918
 msgid "Pipeline"
 msgstr "Cadena de processament"
 
-#: forms/list_forms.py:922
+#: forms/list_forms.py:924
 msgid "Type of pipeline you want to use for this mailing list"
 msgstr ""
 "Tipus de cadena de processament que voleu utilitzar per a aquesta llista"
 
-#: forms/list_forms.py:928
+#: forms/list_forms.py:930
 msgid "Filter content"
 msgstr "Filtrar contingut"
 
-#: forms/list_forms.py:930
+#: forms/list_forms.py:932
 msgid ""
 "Should Mailman filter the content of list traffic according to the settings "
 "below?\n"
@@ -1174,64 +1203,64 @@ msgstr ""
 "configuració següent?\n"
 "<b>Cap dels paràmetres de sota té cap efecte si això és No.</b>"
 
-#: forms/list_forms.py:936
+#: forms/list_forms.py:938
 msgid "Filter types"
 msgstr "Filtra els tipus"
 
-#: forms/list_forms.py:939
+#: forms/list_forms.py:941
 msgid ""
 "MIME types to filter from the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
 
-#: forms/list_forms.py:945
+#: forms/list_forms.py:947
 msgid "Filter extensions"
 msgstr "Filtra extensions"
 
-#: forms/list_forms.py:947
+#: forms/list_forms.py:949
 msgid "Extensions to filter from the incoming posts."
 msgstr ""
 
-#: forms/list_forms.py:950
+#: forms/list_forms.py:952
 msgid "Pass types"
 msgstr ""
 
-#: forms/list_forms.py:953
+#: forms/list_forms.py:955
 msgid ""
 "MIME types to allow in the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
 
-#: forms/list_forms.py:959
+#: forms/list_forms.py:961
 msgid "Pass extensions"
 msgstr "Extensions actives"
 
-#: forms/list_forms.py:961
+#: forms/list_forms.py:963
 msgid "Extensions to allow in the incoming posts."
 msgstr ""
 
-#: forms/list_forms.py:967
+#: forms/list_forms.py:969
 msgid "Collapse alternatives"
 msgstr "Reduïr alternatives"
 
-#: forms/list_forms.py:969
+#: forms/list_forms.py:971
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr ""
 "Mailman ha de col·lapsar multipart/alternative al contingut de la seva "
 "primera part?"
 
-#: forms/list_forms.py:977
+#: forms/list_forms.py:979
 msgid "Filter Action"
 msgstr "Filtra l'acció"
 
-#: forms/list_forms.py:984
+#: forms/list_forms.py:986
 msgid "Convert html to plaintext"
 msgstr "Convertir html a text sense format"
 
-#: forms/list_forms.py:986
+#: forms/list_forms.py:988
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
@@ -1239,62 +1268,62 @@ msgstr ""
 "Hauria de convertir Mailman parts text/html en text sense format? Aquesta "
 "conversió passa després que s'hagin tret els adjunts MIME."
 
-#: forms/list_forms.py:999
+#: forms/list_forms.py:1001
 msgid "Respond and continue processing"
 msgstr "Respondre i continuar processant"
 
-#: forms/list_forms.py:1000
+#: forms/list_forms.py:1002
 msgid "Respond and discard message"
 msgstr "Respondre i descartar el missatge"
 
-#: forms/list_forms.py:1001
+#: forms/list_forms.py:1003
 msgid "No automatic response"
 msgstr "Sense resposta automàtica"
 
-#: forms/list_forms.py:1006
+#: forms/list_forms.py:1008
 msgid "Autorespond to list owner"
 msgstr "Resposta automàtica al propietari de la llista"
 
-#: forms/list_forms.py:1008
+#: forms/list_forms.py:1010
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
 "Mailman hauria d’enviar una resposta automàtica als correus electrònics "
 "enviats a l’adreça del propietari?"
 
-#: forms/list_forms.py:1013
+#: forms/list_forms.py:1015
 msgid "Autoresponse owner text"
 msgstr "Text del propietari de la resposta automàtica"
 
-#: forms/list_forms.py:1016
+#: forms/list_forms.py:1018
 msgid "Auto-response text to send to -owner emails."
 msgstr ""
 "Text de resposta automàtica per enviar correus electrònics al propietari."
 
-#: forms/list_forms.py:1021
+#: forms/list_forms.py:1023
 msgid "Autorespond postings"
 msgstr "Autorespond missatges"
 
-#: forms/list_forms.py:1023
+#: forms/list_forms.py:1025
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr ""
 "Mailman hauria d’enviar una resposta automàtica als que s'envien a la "
 "llista??"
 
-#: forms/list_forms.py:1027
+#: forms/list_forms.py:1029
 msgid "Autoresponse postings text"
 msgstr "Text de les missatges d'autoresposta"
 
-#: forms/list_forms.py:1030
+#: forms/list_forms.py:1032
 msgid "Auto-response text to send to mailing list posters."
 msgstr ""
 "Text de resposta automàtica per enviar-lo als que s'envien a la llista."
 
-#: forms/list_forms.py:1035
+#: forms/list_forms.py:1037
 msgid "Autorespond requests"
 msgstr "Respondre automàticament a les sol·licituds"
 
-#: forms/list_forms.py:1037
+#: forms/list_forms.py:1039
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -request address? "
 "If you choose yes, decide whether you want Mailman to discard the original "
@@ -1305,20 +1334,20 @@ msgstr ""
 "descarti el correu electrònic original o el reenvieu al sistema com a ordre "
 "de correu normal."
 
-#: forms/list_forms.py:1044
+#: forms/list_forms.py:1046
 msgid "Autoresponse request text"
 msgstr "Text de sol·licitud de resposta automàtica"
 
-#: forms/list_forms.py:1047
+#: forms/list_forms.py:1049
 msgid "Auto-response text to send to -request emails."
 msgstr ""
 "Text de resposta automàtica per enviar a correus de sol·licitud (-request)."
 
-#: forms/list_forms.py:1050
+#: forms/list_forms.py:1052
 msgid "Autoresponse grace period"
 msgstr "Període de gràcia per resposta automàtica"
 
-#: forms/list_forms.py:1052
+#: forms/list_forms.py:1054
 msgid ""
 "Number of days between auto-responses to either the mailing list or -"
 "request/-owner address from the same poster. Set to zero (or negative) for "
@@ -1329,11 +1358,11 @@ msgstr ""
 "negatiu) sense període de gràcia (és a dir, responen automàticament a tots "
 "els missatges)."
 
-#: forms/list_forms.py:1062
+#: forms/list_forms.py:1064
 msgid "Notify users of held messages"
 msgstr "Notifiqueu als usuaris de missatges retinguts"
 
-#: forms/list_forms.py:1064
+#: forms/list_forms.py:1066
 msgid ""
 "Should Mailman notify users about their messages held for approval. If you "
 "say 'No', no notifications will be sent to users about the pending approval "
@@ -1343,11 +1372,11 @@ msgstr ""
 "per a la seva aprovació. Si diuen \"No\", no s'enviarà cap notificació als "
 "usuaris sobre l'aprovació pendent dels seus missatges."
 
-#: forms/list_forms.py:1073 forms/list_forms.py:1314
+#: forms/list_forms.py:1075 forms/list_forms.py:1316
 msgid "Send welcome message"
 msgstr "Enviar missatge de benvinguda"
 
-#: forms/list_forms.py:1075
+#: forms/list_forms.py:1077
 msgid ""
 "Send welcome message to newly subscribed members? Turn this off only if you "
 "plan on subscribing people manually and don't want them to know that you did "
@@ -1362,11 +1391,11 @@ msgstr ""
 "El text de l'missatge de benvinguda es pot configurar a través de la "
 "pestanya Plantilles."
 
-#: forms/list_forms.py:1087
+#: forms/list_forms.py:1089
 msgid "Send goodbye message"
 msgstr "Envia missatge d'acomiadament"
 
-#: forms/list_forms.py:1089
+#: forms/list_forms.py:1091
 msgid ""
 "Send goodbye message to newly unsubscribed members? Turn this off only if "
 "you plan on unsubscribing people manually and don't want them to know that "
@@ -1379,11 +1408,11 @@ msgstr ""
 "El text del missatge d'acomiadament es pot configurar a través de la "
 "pestanya Plantilles."
 
-#: forms/list_forms.py:1098
+#: forms/list_forms.py:1100
 msgid "Admin immed notify"
 msgstr "Notificació immediata de l'administrador"
 
-#: forms/list_forms.py:1100
+#: forms/list_forms.py:1102
 msgid ""
 "Should the list moderators get immediate notice of new requests, as well as "
 "daily notices about collected ones? List moderators (and list "
@@ -1400,47 +1429,47 @@ msgstr ""
 "resulta en que s'enviaran avisos immediatament a l'arribada de peticions "
 "noves. "
 
-#: forms/list_forms.py:1112
+#: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
 msgstr ""
 
-#: forms/list_forms.py:1114
+#: forms/list_forms.py:1116
 msgid ""
 "If the above Admin immed notify setting is Yes, should the notice of a held "
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
 
-#: forms/list_forms.py:1123
+#: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
 msgstr "Notificar a l'administrador els canvis d'afiliació"
 
-#: forms/list_forms.py:1125
+#: forms/list_forms.py:1127
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr "L’administrador hauria de rebre avisos de subscripcions i de baixa?"
 
-#: forms/list_forms.py:1132
+#: forms/list_forms.py:1134
 msgid "Not Moderated"
 msgstr "No moderat"
 
-#: forms/list_forms.py:1133
+#: forms/list_forms.py:1135
 msgid "Moderated but allows for open posting"
 msgstr ""
 
-#: forms/list_forms.py:1134
+#: forms/list_forms.py:1136
 msgid "Moderated"
 msgstr "Moderat"
 
-#: forms/list_forms.py:1146
+#: forms/list_forms.py:1148
 msgid "Show list on index page"
 msgstr "Mostra la llista a la pàgina d'índex"
 
-#: forms/list_forms.py:1148
+#: forms/list_forms.py:1150
 msgid "Choose whether to include this list on the list of all lists"
 msgstr ""
 "Trieu si voleu incloure aquesta llista a la llista de totes les llistes"
 
-#: forms/list_forms.py:1155
+#: forms/list_forms.py:1157
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1450,89 +1479,89 @@ msgstr ""
 "llistes de distribució, o en capçaleres, etc. Hauria de ser tan succinta com "
 "es pot aconseguir, alhora que identifiques quina és la llista."
 
-#: forms/list_forms.py:1162
+#: forms/list_forms.py:1164
 msgid "Long Description"
 msgstr "Descripció llarga"
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1165
 msgid "A longer description of this mailing list."
 msgstr "Una descripció més llarga d'aquesta llista de correu."
 
-#: forms/list_forms.py:1168
+#: forms/list_forms.py:1170
 msgid "Display name"
 msgstr "Nom de visualització"
 
-#: forms/list_forms.py:1170
+#: forms/list_forms.py:1172
 msgid "Display name is the name shown in the web interface."
 msgstr "El nom de visualització és el nom que es mostra a la interfície web."
 
-#: forms/list_forms.py:1173
+#: forms/list_forms.py:1175
 msgid "Subject prefix"
 msgstr "Prefix de assumpte"
 
-#: forms/list_forms.py:1178
+#: forms/list_forms.py:1180
 msgid "Preferred Language"
 msgstr "Llengua preferida"
 
-#: forms/list_forms.py:1184
+#: forms/list_forms.py:1186
 msgid "Members List Visibility"
 msgstr "Visibilitat de la llista de membres"
 
-#: forms/list_forms.py:1189
+#: forms/list_forms.py:1191
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "Qui pot veure la llista de membres d'aquesta llista de correu?"
 
-#: forms/list_forms.py:1208
+#: forms/list_forms.py:1210
 msgid "Gateway to mail"
 msgstr ""
 
-#: forms/list_forms.py:1210
+#: forms/list_forms.py:1212
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
 
-#: forms/list_forms.py:1217
+#: forms/list_forms.py:1219
 msgid "Gateway to news"
 msgstr ""
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1221
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
 
-#: forms/list_forms.py:1224
+#: forms/list_forms.py:1226
 msgid "Linked Newsgroup"
 msgstr ""
 
-#: forms/list_forms.py:1226
+#: forms/list_forms.py:1228
 msgid "The name of the linked newsgroup."
 msgstr ""
 
-#: forms/list_forms.py:1229
+#: forms/list_forms.py:1231
 msgid "Newsgroup moderation"
 msgstr "Moderació de grup de notícies"
 
-#: forms/list_forms.py:1234
+#: forms/list_forms.py:1236
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr ""
 
-#: forms/list_forms.py:1241
+#: forms/list_forms.py:1243
 msgid "NNTP Include subject prefix "
 msgstr "NNTP inclou prefix d'assumpte "
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1245
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr ""
 
-#: forms/list_forms.py:1253
+#: forms/list_forms.py:1255
 msgid "Emails to mass subscribe"
 msgstr "Correus electrònics per subscriure's en bloc"
 
-#: forms/list_forms.py:1255
+#: forms/list_forms.py:1257
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1550,114 +1579,114 @@ msgstr ""
 "jdoe@example.com (Joan Doe)\n"
 "Feu servir els tres últims per associar un nom per mostrar amb l'adreça\n"
 
-#: forms/list_forms.py:1266
+#: forms/list_forms.py:1268
 msgid "Pre confirm"
 msgstr "Preconfirma"
 
-#: forms/list_forms.py:1269
+#: forms/list_forms.py:1271
 msgid "If checked, users will not have to confirm their subscription."
 msgstr ""
 
-#: forms/list_forms.py:1275
+#: forms/list_forms.py:1277
 msgid "Pre approved"
 msgstr ""
 
-#: forms/list_forms.py:1278
+#: forms/list_forms.py:1280
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 
-#: forms/list_forms.py:1285
+#: forms/list_forms.py:1287
 msgid "Pre Verified"
 msgstr ""
 
-#: forms/list_forms.py:1288
+#: forms/list_forms.py:1290
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 
-#: forms/list_forms.py:1295
+#: forms/list_forms.py:1297
 msgid "Invitation"
 msgstr "Invitació"
 
-#: forms/list_forms.py:1298
+#: forms/list_forms.py:1300
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
 msgstr ""
 
-#: forms/list_forms.py:1316
+#: forms/list_forms.py:1318
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
 "not sent based on the choice."
 msgstr ""
 
-#: forms/list_forms.py:1356
+#: forms/list_forms.py:1358
 msgid "Emails to Unsubscribe"
 msgstr "Correus electrònics per donar-se de baixa"
 
-#: forms/list_forms.py:1357
+#: forms/list_forms.py:1359
 msgid "Add one email address on each line"
 msgstr "Afegir una adreça de correu a cada línia"
 
-#: forms/list_forms.py:1373
+#: forms/list_forms.py:1375
 msgid "Default antispam action"
 msgstr "Acció antispam per defecte"
 
-#: forms/list_forms.py:1378
+#: forms/list_forms.py:1380
 msgid "Header"
 msgstr "Capçalera"
 
-#: forms/list_forms.py:1379
+#: forms/list_forms.py:1381
 msgid "Email header to filter on (case-insensitive)."
 msgstr ""
 "Capçalera de correu electrònic per filtrar (sensible a majúscules i "
 "minúscules)."
 
-#: forms/list_forms.py:1381
+#: forms/list_forms.py:1383
 msgid "Please enter a header."
 msgstr "Introduir una capçalera."
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1384
 msgid "Please enter a valid header."
 msgstr "Introduir una capçalera vàlida."
 
-#: forms/list_forms.py:1386
+#: forms/list_forms.py:1388
 msgid "Pattern"
 msgstr "Patró"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1390
 #, fuzzy
 #| msgid "Regular expression matching the header's value."
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "Expressió regular que coincideix amb el valor de la capçalera."
 
-#: forms/list_forms.py:1392
+#: forms/list_forms.py:1394
 msgid "Please enter a pattern."
 msgstr "Introduir un patró."
 
-#: forms/list_forms.py:1393
+#: forms/list_forms.py:1395
 msgid "Please enter a valid pattern."
 msgstr "Introduir un patró vàlid."
 
-#: forms/list_forms.py:1397 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1399 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "Acció"
 
-#: forms/list_forms.py:1398
+#: forms/list_forms.py:1400
 msgid "Please enter a valid action."
 msgstr "Introduir una acció vàlida."
 
-#: forms/list_forms.py:1401
+#: forms/list_forms.py:1403
 msgid "Action to take when a header matches"
 msgstr "Acció a prendre quan coincideix una capçalera"
 
-#: forms/list_forms.py:1436
+#: forms/list_forms.py:1438
 msgid "Select Email"
 msgstr "Seleccioneu correu electrònic"
 
-#: forms/list_forms.py:1462
+#: forms/list_forms.py:1464
 msgid "Data"
 msgstr "Dades"
 

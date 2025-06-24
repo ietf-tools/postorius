@@ -44,6 +44,7 @@ Security
 --------
 * Escape HTML in the message subject when rendering it in the Held messages
   pop-up. (See !972)
+* The help text for ``Reply goes to list`` is updated.  (Closes #630)
 
 Features
 --------

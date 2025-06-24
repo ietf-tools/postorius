@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-09 16:40+0000\n"
+"POT-Creation-Date: 2025-06-24 21:49+0000\n"
 "PO-Revision-Date: 2025-06-12 10:04+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -189,7 +189,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "פיקוח"
 
-#: forms/fields.py:191 forms/list_forms.py:1309
+#: forms/fields.py:191 forms/list_forms.py:1311
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "בררת המחדל של הרשימה"
@@ -284,7 +284,7 @@ msgstr "לפרסם את הרשימה הזאת במפתח הרשימות"
 msgid "Hide this list in list index"
 msgstr "להסתיר את הרשימה הזאת ממפתח הרשימות"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1152
+#: forms/list_forms.py:94 forms/list_forms.py:1154
 msgid "Short Description"
 msgstr "תיאור קצר"
 
@@ -341,7 +341,7 @@ msgstr "נא להקליד כתובת דוא״ל תקנית."
 msgid "Your name (optional)"
 msgstr "שמך (רשות)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1455 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "כתובת עיקרית ({})"
 
@@ -419,12 +419,12 @@ msgstr "הנהלת האתר"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
-#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
-#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
-#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
-#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
-#: forms/list_forms.py:1307 forms/user_forms.py:63
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
+#: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
+#: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
+#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
+#: forms/list_forms.py:1309 forms/user_forms.py:63
 msgid "Yes"
 msgstr "כן"
 
@@ -432,12 +432,12 @@ msgstr "כן"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:925
-#: forms/list_forms.py:964 forms/list_forms.py:981 forms/list_forms.py:1059
-#: forms/list_forms.py:1070 forms/list_forms.py:1084 forms/list_forms.py:1096
-#: forms/list_forms.py:1110 forms/list_forms.py:1121 forms/list_forms.py:1144
-#: forms/list_forms.py:1206 forms/list_forms.py:1215 forms/list_forms.py:1239
-#: forms/list_forms.py:1308 forms/user_forms.py:63
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
+#: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
+#: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
+#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
+#: forms/list_forms.py:1310 forms/user_forms.py:63
 msgid "No"
 msgstr "לא"
 
@@ -1118,31 +1118,60 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "מוגדר Reply-to (להגיב אל) מפורש, אין הוספת עותק (Cc)"
 
 #: forms/list_forms.py:882
+#, fuzzy
+#| msgid ""
+#| "Where are replies to list messages directed? No Munging is strongly "
+#| "recommended for most mailing lists. \n"
+#| "This option controls what Mailman does to the Reply-To: header in "
+#| "messages flowing through this mailing list. When set to No Munging, no "
+#| "Reply-To: header is added by Mailman, although if one is present in the "
+#| "original message, it is not stripped. Setting this value to either Reply "
+#| "to List, Explicit Reply, or Reply Only causes Mailman to insert a "
+#| "specific Reply-To: header in all messages, overriding the header in the "
+#| "original message if necessary (Explicit Reply inserts the value of "
+#| "reply_to_address). Explicit Reply-to set; no Cc added is useful "
+#| "forannounce-only lists where you want to avoid someone replying to the "
+#| "list address. There are many reasons not to introduce or override the "
+#| "Reply-To: header. One is that some posters depend on their own Reply-To: "
+#| "settings to convey their valid return address. Another is that modifying "
+#| "Reply-To: makes it much more difficult to send private replies. See <a "
+#| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
+#| "To' Munging Considered Harmful</a> for a general discussion of this "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
+#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+#| "Some mailing lists have restricted posting privileges, with a parallel "
+#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
+#| "where software changes are posted by a revision control system, but "
+#| "discussion about the changes occurs on a developers mailing list. To "
+#| "support these types of mailing lists, select Explicit Reply and set the "
+#| "Reply-To: address option to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
 "This option controls what Mailman does to the Reply-To: header in messages "
 "flowing through this mailing list. When set to No Munging, no Reply-To: "
 "header is added by Mailman, although if one is present in the original "
-"message, it is not stripped. Setting this value to either Reply to List, "
-"Explicit Reply, or Reply Only causes Mailman to insert a specific Reply-To: "
-"header in all messages, overriding the header in the original message if "
-"necessary (Explicit Reply inserts the value of reply_to_address). Explicit "
-"Reply-to set; no Cc added is useful forannounce-only lists where you want to "
-"avoid someone replying to the list address. There are many reasons not to "
-"introduce or override the Reply-To: header. One is that some posters depend "
-"on their own Reply-To: settings to convey their valid return address. "
-"Another is that modifying Reply-To: makes it much more difficult to send "
-"private replies. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
-"harmful.html\">`Reply-To' Munging Considered Harmful</a> for a general "
-"discussion of this issue. See <a href=\"http://marc.merlins.org/netrants/"
-"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> for a "
-"dissenting opinion. Some mailing lists have restricted posting privileges, "
-"with a parallel list devoted to discussions. Examples are `patches' or "
-"`checkin' lists, where software changes are posted by a revision control "
-"system, but discussion about the changes occurs on a developers mailing "
-"list. To support these types of mailing lists, select Explicit Reply and set "
-"the Reply-To: address option to point to the parallel list."
+"message, it may be stripped depending on First strip Reply-To. Setting this "
+"value to Reply to List or either of the Explicit Reply settings causes "
+"Mailman to insert a specific Reply-To: header in all messages, either adding "
+"to or overriding the header in the original message depending on First Strip "
+"Reply-To. Explicit Reply inserts the value of Explicit reply-to_address, "
+"Reply goes to list inserts the list posting address. Explicit Reply-to set; "
+"no Cc added is useful forannounce-only lists where you want to avoid someone "
+"replying to the list address. There are many reasons not to introduce or "
+"override the Reply-To: header. One is that some posters depend on their own "
+"Reply-To: settings to convey their valid return address. Another is that "
+"modifying Reply-To: makes it much more difficult to send private replies. "
+"See <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
+"\">`Reply-To' Munging Considered Harmful</a> for a general discussion of "
+"this issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
+"html\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+"Some mailing lists have restricted posting privileges, with a parallel list "
+"devoted to discussions. Examples are `patches' or `checkin' lists, where "
+"software changes are posted by a revision control system, but discussion "
+"about the changes occurs on a developers mailing list. To support these "
+"types of mailing lists, select Explicit Reply and set the Reply-To: address "
+"option to point to the parallel list."
 msgstr ""
 "לאן מופנות התגובות לרשימה? ללא הסוואה היא ההגדרה המומלצת עבור רוב רשימות "
 "הדיוור.\n"
@@ -1167,19 +1196,19 @@ msgstr ""
 "לתמוך בסוגים כאלה של רשימות דיוור, יש לבחור בתגובה מפורשת ולהגדיר את אפשרות "
 "כתובת ה־Reply-To:‎ כך שתצביע אל הרשימה המקבילה."
 
-#: forms/list_forms.py:916
+#: forms/list_forms.py:918
 msgid "Pipeline"
 msgstr "תצורת התמסרות"
 
-#: forms/list_forms.py:922
+#: forms/list_forms.py:924
 msgid "Type of pipeline you want to use for this mailing list"
 msgstr "סוג תצורת ההתמסרות בה ברצונך להשתמש עבור רשימת דיוור זו"
 
-#: forms/list_forms.py:928
+#: forms/list_forms.py:930
 msgid "Filter content"
 msgstr "סינון תוכן"
 
-#: forms/list_forms.py:930
+#: forms/list_forms.py:932
 msgid ""
 "Should Mailman filter the content of list traffic according to the settings "
 "below?\n"
@@ -1188,11 +1217,11 @@ msgstr ""
 "האם על Mailman לסנן את תוכן תעבורת הרשימה בהתאם להגדרות שלהלן?\n"
 "<b>לאף אחת מההגדרות שלהלן לא תהיה השפעה אם בחרת בלא.</b>"
 
-#: forms/list_forms.py:936
+#: forms/list_forms.py:938
 msgid "Filter types"
 msgstr "סוגי מסנן"
 
-#: forms/list_forms.py:939
+#: forms/list_forms.py:941
 msgid ""
 "MIME types to filter from the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1202,19 +1231,19 @@ msgstr ""
 "href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
 "MIME_types/Common_types\">כאן</a>"
 
-#: forms/list_forms.py:945
+#: forms/list_forms.py:947
 msgid "Filter extensions"
 msgstr "סינון סיומות"
 
-#: forms/list_forms.py:947
+#: forms/list_forms.py:949
 msgid "Extensions to filter from the incoming posts."
 msgstr "הרחבות לסינון מהרשומות הנכנסות."
 
-#: forms/list_forms.py:950
+#: forms/list_forms.py:952
 msgid "Pass types"
 msgstr "סוגי העברה"
 
-#: forms/list_forms.py:953
+#: forms/list_forms.py:955
 msgid ""
 "MIME types to allow in the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1224,32 +1253,32 @@ msgstr ""
 "href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
 "MIME_types/Common_types\">כאן</a>"
 
-#: forms/list_forms.py:959
+#: forms/list_forms.py:961
 msgid "Pass extensions"
 msgstr "העברת סיומות"
 
-#: forms/list_forms.py:961
+#: forms/list_forms.py:963
 msgid "Extensions to allow in the incoming posts."
 msgstr "הרחבות שיש להרשות ברשומות נכנסות."
 
-#: forms/list_forms.py:967
+#: forms/list_forms.py:969
 msgid "Collapse alternatives"
 msgstr "צמצום חלופות"
 
-#: forms/list_forms.py:969
+#: forms/list_forms.py:971
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr "האם על Mailman לצמצם ריבוי חלקים/חלופות לתוכן החלק הראשון?"
 
-#: forms/list_forms.py:977
+#: forms/list_forms.py:979
 msgid "Filter Action"
 msgstr "פעולת מסנן"
 
-#: forms/list_forms.py:984
+#: forms/list_forms.py:986
 msgid "Convert html to plaintext"
 msgstr "המרת html לטקסט פשוט"
 
-#: forms/list_forms.py:986
+#: forms/list_forms.py:988
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
@@ -1257,56 +1286,56 @@ msgstr ""
 "האם על Mailman להמיר חלקי טקסט/html לטקס פשוט? המרה זו מתבצעת לאחר הפשטת "
 "הקבצים המצורפים ב־MIME."
 
-#: forms/list_forms.py:999
+#: forms/list_forms.py:1001
 msgid "Respond and continue processing"
 msgstr "להשיב ולהמשיך בעיבוד"
 
-#: forms/list_forms.py:1000
+#: forms/list_forms.py:1002
 msgid "Respond and discard message"
 msgstr "להשיב ולהשליך את ההודעה"
 
-#: forms/list_forms.py:1001
+#: forms/list_forms.py:1003
 msgid "No automatic response"
 msgstr "ללא מענה אוטומטית"
 
-#: forms/list_forms.py:1006
+#: forms/list_forms.py:1008
 msgid "Autorespond to list owner"
 msgstr "להשיב אוטומטית לבעלי הרשימה"
 
-#: forms/list_forms.py:1008
+#: forms/list_forms.py:1010
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr "האם על Mailman לשלוח מענה אוטומטית להודעות שנשלחות לכתובת בעלי הקבוצה?"
 
-#: forms/list_forms.py:1013
+#: forms/list_forms.py:1015
 msgid "Autoresponse owner text"
 msgstr "טקסט מענה אוטומטי מול הבעלים"
 
-#: forms/list_forms.py:1016
+#: forms/list_forms.py:1018
 msgid "Auto-response text to send to -owner emails."
 msgstr "טקסט המענה האוטומטי מול דוא״ל מהבעלים (‎-owner)."
 
-#: forms/list_forms.py:1021
+#: forms/list_forms.py:1023
 msgid "Autorespond postings"
 msgstr "מענה אוטומטי על פרסומים"
 
-#: forms/list_forms.py:1023
+#: forms/list_forms.py:1025
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr "האם על Mailman לענות אוטומטית למפרסמים לרשימת הדיוור?"
 
-#: forms/list_forms.py:1027
+#: forms/list_forms.py:1029
 msgid "Autoresponse postings text"
 msgstr "טקסט המענה האוטומטי מול מפרסמים"
 
-#: forms/list_forms.py:1030
+#: forms/list_forms.py:1032
 msgid "Auto-response text to send to mailing list posters."
 msgstr "טקסט מענה אוטומטי שיישלח למפרסמים לרשימת הדיוור."
 
-#: forms/list_forms.py:1035
+#: forms/list_forms.py:1037
 msgid "Autorespond requests"
 msgstr "מענה אוטומטי לבקשות"
 
-#: forms/list_forms.py:1037
+#: forms/list_forms.py:1039
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -request address? "
 "If you choose yes, decide whether you want Mailman to discard the original "
@@ -1316,19 +1345,19 @@ msgstr ""
 "request)? בחירה בכן תציב בפניך את הבחירה האם על Mailman להתעלם מההודעה "
 "המקורית או להעביר אותה למערכת כפקודת דוא״ל רגילה."
 
-#: forms/list_forms.py:1044
+#: forms/list_forms.py:1046
 msgid "Autoresponse request text"
 msgstr "טקסט המענה האוטומטי מול בקשות"
 
-#: forms/list_forms.py:1047
+#: forms/list_forms.py:1049
 msgid "Auto-response text to send to -request emails."
 msgstr "טקסט מענה אוטומטי שיישלח כנגד בקשות (‎-request)."
 
-#: forms/list_forms.py:1050
+#: forms/list_forms.py:1052
 msgid "Autoresponse grace period"
 msgstr "תקופת חסד של תגובה אוטומטית"
 
-#: forms/list_forms.py:1052
+#: forms/list_forms.py:1054
 msgid ""
 "Number of days between auto-responses to either the mailing list or -"
 "request/-owner address from the same poster. Set to zero (or negative) for "
@@ -1338,11 +1367,11 @@ msgstr ""
 "request/-owner) מאותו המפרסם. יש להגדיר לאפס (או מספר שלילי) כדי לבטל את "
 "תקופת החסד (כלומר, להגיב אוטומטית לכל הודעה)."
 
-#: forms/list_forms.py:1062
+#: forms/list_forms.py:1064
 msgid "Notify users of held messages"
 msgstr "להודיע למשתמשים על הודעות מוחזקות"
 
-#: forms/list_forms.py:1064
+#: forms/list_forms.py:1066
 msgid ""
 "Should Mailman notify users about their messages held for approval. If you "
 "say 'No', no notifications will be sent to users about the pending approval "
@@ -1352,11 +1381,11 @@ msgstr ""
 "המפקחים. בחירה באפשרות ‚לא’ תרגום לכך שלא תישלחנה הודעות למשתמשים בנוגע "
 "לאישור על ההודעות שלהם."
 
-#: forms/list_forms.py:1073 forms/list_forms.py:1314
+#: forms/list_forms.py:1075 forms/list_forms.py:1316
 msgid "Send welcome message"
 msgstr "שליחת הודעת קבלת פנים"
 
-#: forms/list_forms.py:1075
+#: forms/list_forms.py:1077
 msgid ""
 "Send welcome message to newly subscribed members? Turn this off only if you "
 "plan on subscribing people manually and don't want them to know that you did "
@@ -1370,11 +1399,11 @@ msgstr ""
 "Mailman.\n"
 "את הטקסט שבהודעות קבלת הפנים ניתן לערוך דרך לשונית התבניות."
 
-#: forms/list_forms.py:1087
+#: forms/list_forms.py:1089
 msgid "Send goodbye message"
 msgstr "שליחת הודעת להתראות"
 
-#: forms/list_forms.py:1089
+#: forms/list_forms.py:1091
 msgid ""
 "Send goodbye message to newly unsubscribed members? Turn this off only if "
 "you plan on unsubscribing people manually and don't want them to know that "
@@ -1385,11 +1414,11 @@ msgstr ""
 "לבטל רישום לאנשים ידנית ואין לך עניין שהם ידעו מכך.\n"
 "את הטקסט שבהודעות להתראות ניתן לערוך דרך לשונית התבניות."
 
-#: forms/list_forms.py:1098
+#: forms/list_forms.py:1100
 msgid "Admin immed notify"
 msgstr "המנהלים יקבלו הודעה מיידית"
 
-#: forms/list_forms.py:1100
+#: forms/list_forms.py:1102
 msgid ""
 "Should the list moderators get immediate notice of new requests, as well as "
 "daily notices about collected ones? List moderators (and list "
@@ -1404,11 +1433,11 @@ msgstr ""
 "שמוחזקים מסיבה כזו או אחרת. הגדרת אפשרות זו גורמת לכך שההודעות תישלחנה "
 "מיידית עם הגעת הבקשה בנוסף על הדיווח היומי. "
 
-#: forms/list_forms.py:1112
+#: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
 msgstr "להודיע להנהלה על הודעות מוחזקות עם צרופה"
 
-#: forms/list_forms.py:1114
+#: forms/list_forms.py:1116
 msgid ""
 "If the above Admin immed notify setting is Yes, should the notice of a held "
 "message have the message attached.  You may want to set this to No if "
@@ -1418,35 +1447,35 @@ msgstr ""
 "המוחזקת תצורף ההודעה עצמה.  כנראה שכדאי להשאיר את ההגדרה הזאת על לא אם "
 "התראות של הודעות זבל מוחזקות נתפסות במסנני הזבל של ההנהלה."
 
-#: forms/list_forms.py:1123
+#: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
 msgstr "להודיע למנהלים על שינויים במינויים"
 
-#: forms/list_forms.py:1125
+#: forms/list_forms.py:1127
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr "האם על המנהלים לקבל הודעות על מינויים וביטולים מינויים?"
 
-#: forms/list_forms.py:1132
+#: forms/list_forms.py:1134
 msgid "Not Moderated"
 msgstr "לא בפיקוח"
 
-#: forms/list_forms.py:1133
+#: forms/list_forms.py:1135
 msgid "Moderated but allows for open posting"
 msgstr "מפוקחת אבל מרשה פרסום פתוח"
 
-#: forms/list_forms.py:1134
+#: forms/list_forms.py:1136
 msgid "Moderated"
 msgstr "בפיקוח"
 
-#: forms/list_forms.py:1146
+#: forms/list_forms.py:1148
 msgid "Show list on index page"
 msgstr "להציג את הרשימה בעמוד המפתח"
 
-#: forms/list_forms.py:1148
+#: forms/list_forms.py:1150
 msgid "Choose whether to include this list on the list of all lists"
 msgstr "ניתן לבחור אם לכלול את הרשימה הזאת ברשימה שמציגה את כל הרשימות"
 
-#: forms/list_forms.py:1155
+#: forms/list_forms.py:1157
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1455,79 +1484,79 @@ msgstr ""
 "תיאור זה משמש כאשר רשימת הדיוור מופיעה לצד רשימות דיוור נוספות או בכותרות "
 "וכן הלאה. הוא אמור להיות תמציתי ככל הניתן תוך מתן הסבר מסוים על אופי הרשימה."
 
-#: forms/list_forms.py:1162
+#: forms/list_forms.py:1164
 msgid "Long Description"
 msgstr "תיאור ארוך"
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1165
 msgid "A longer description of this mailing list."
 msgstr "תיאור ארוך יותר של רשימת הדיוור הזאת."
 
-#: forms/list_forms.py:1168
+#: forms/list_forms.py:1170
 msgid "Display name"
 msgstr "שם תצוגה"
 
-#: forms/list_forms.py:1170
+#: forms/list_forms.py:1172
 msgid "Display name is the name shown in the web interface."
 msgstr "שם התצוגה הוא השם שמופיע במנשק המשתמש בדפדפן."
 
-#: forms/list_forms.py:1173
+#: forms/list_forms.py:1175
 msgid "Subject prefix"
 msgstr "קידומת לנושא"
 
-#: forms/list_forms.py:1178
+#: forms/list_forms.py:1180
 msgid "Preferred Language"
 msgstr "שפה מועדפת"
 
-#: forms/list_forms.py:1184
+#: forms/list_forms.py:1186
 msgid "Members List Visibility"
 msgstr "חשיפת החברים ברשימה"
 
-#: forms/list_forms.py:1189
+#: forms/list_forms.py:1191
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "מי מורשה לראות את רשימת החברים של קבוצת הדיוור הזאת?"
 
-#: forms/list_forms.py:1208
+#: forms/list_forms.py:1210
 msgid "Gateway to mail"
 msgstr "שער גישה לדוא״ל"
 
-#: forms/list_forms.py:1210
+#: forms/list_forms.py:1212
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr "דגלון שמציין שפרסומים לקבוצות החדשות המקושרות צריכות להתנתב לרשימה"
 
-#: forms/list_forms.py:1217
+#: forms/list_forms.py:1219
 msgid "Gateway to news"
 msgstr "שער גישה לחדשות"
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1221
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr "דגלון שמציין שפרסומים לרשימה אמורים להתנתב לקבוצת החדשות המקושרת."
 
-#: forms/list_forms.py:1224
+#: forms/list_forms.py:1226
 msgid "Linked Newsgroup"
 msgstr "קבוצות חדשות מקושרות"
 
-#: forms/list_forms.py:1226
+#: forms/list_forms.py:1228
 msgid "The name of the linked newsgroup."
 msgstr "שם קבוצת החדשות המקושרת."
 
-#: forms/list_forms.py:1229
+#: forms/list_forms.py:1231
 msgid "Newsgroup moderation"
 msgstr "פיקוח על קבוצות דיון"
 
-#: forms/list_forms.py:1234
+#: forms/list_forms.py:1236
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "מדיניות הפיקוח של קבוצת החדשות המקושרת, אם יש אחת כזאת."
 
-#: forms/list_forms.py:1241
+#: forms/list_forms.py:1243
 msgid "NNTP Include subject prefix "
 msgstr "NNTP כולל קידומת נושא "
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1245
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1535,11 +1564,11 @@ msgstr ""
 "דגלון שמציין האם „קידומת הנושא” (Subject Prefix) צריכה להיכלל בפרסומים "
 "שמנותבים לרשת השימוש (usenet)."
 
-#: forms/list_forms.py:1253
+#: forms/list_forms.py:1255
 msgid "Emails to mass subscribe"
 msgstr "כתובות דוא״ל להוספת מנויים בכמות"
 
-#: forms/list_forms.py:1255
+#: forms/list_forms.py:1257
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1557,37 +1586,37 @@ msgstr ""
 "israel@israeli.com (Israel Israeli)\n"
 "שלושת האפשרויות האחרונות יכולות לשמש כדי לשייך שם תצוגה לכתובת\n"
 
-#: forms/list_forms.py:1266
+#: forms/list_forms.py:1268
 msgid "Pre confirm"
 msgstr "קדם אימות"
 
-#: forms/list_forms.py:1269
+#: forms/list_forms.py:1271
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "אם סומן, משתמשים לא יצטרכו לאמת את המינוי שלהם."
 
-#: forms/list_forms.py:1275
+#: forms/list_forms.py:1277
 msgid "Pre approved"
 msgstr "קדם אישור"
 
-#: forms/list_forms.py:1278
+#: forms/list_forms.py:1280
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr "אם סומן, המפקחים לא יצטרכו לאשר את בקשות המינוי."
 
-#: forms/list_forms.py:1285
+#: forms/list_forms.py:1287
 msgid "Pre Verified"
 msgstr "טרום תיקוף"
 
-#: forms/list_forms.py:1288
+#: forms/list_forms.py:1290
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr "אם סומן, על המשתמשים יהיה לתקף את כתובת הדוא״ל שלהם."
 
-#: forms/list_forms.py:1295
+#: forms/list_forms.py:1297
 msgid "Invitation"
 msgstr "הזמנה"
 
-#: forms/list_forms.py:1298
+#: forms/list_forms.py:1300
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1595,7 +1624,7 @@ msgstr ""
 "אם האפשרות סומנה, לשאר התיבות שסומנו לא תהיה משמעות ותישלח הזמנה למשתמשים "
 "להצטרף לרשימה כיוון שהם יצורפו עם קבלת ההזמנה."
 
-#: forms/list_forms.py:1316
+#: forms/list_forms.py:1318
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1605,67 +1634,67 @@ msgstr ""
 "הודעת קבלת פנים) לא תהיה בתוקף עבור המנויים והודעת קבלת פנים לא תישלח או "
 "ששליחתה תבוטל בהתאם לבחירה."
 
-#: forms/list_forms.py:1356
+#: forms/list_forms.py:1358
 msgid "Emails to Unsubscribe"
 msgstr "כתובות דוא״ל לביטול מינוי"
 
-#: forms/list_forms.py:1357
+#: forms/list_forms.py:1359
 msgid "Add one email address on each line"
 msgstr "יש להוסיף כתובת דוא״ל אחת בכל שורה"
 
-#: forms/list_forms.py:1373
+#: forms/list_forms.py:1375
 msgid "Default antispam action"
 msgstr "פעולת מניעת ספאם כבררת מחדל"
 
-#: forms/list_forms.py:1378
+#: forms/list_forms.py:1380
 msgid "Header"
 msgstr "כותרת"
 
-#: forms/list_forms.py:1379
+#: forms/list_forms.py:1381
 msgid "Email header to filter on (case-insensitive)."
 msgstr "כותרת דוא״ל לסימון (ללא תלות ברישיות)."
 
-#: forms/list_forms.py:1381
+#: forms/list_forms.py:1383
 msgid "Please enter a header."
 msgstr "נא למלא כותרת."
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1384
 msgid "Please enter a valid header."
 msgstr "נא למלא כותרת תקנית."
 
-#: forms/list_forms.py:1386
+#: forms/list_forms.py:1388
 msgid "Pattern"
 msgstr "תבנית"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1390
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "ביטוי רגולרי שלוכד את ערך הכותרת (לא תלוי רישיות)."
 
-#: forms/list_forms.py:1392
+#: forms/list_forms.py:1394
 msgid "Please enter a pattern."
 msgstr "נא למלא תבנית."
 
-#: forms/list_forms.py:1393
+#: forms/list_forms.py:1395
 msgid "Please enter a valid pattern."
 msgstr "נא למלא תבנית תקנית."
 
-#: forms/list_forms.py:1397 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1399 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "פעולה"
 
-#: forms/list_forms.py:1398
+#: forms/list_forms.py:1400
 msgid "Please enter a valid action."
 msgstr "נא למלא פעולה תקנית."
 
-#: forms/list_forms.py:1401
+#: forms/list_forms.py:1403
 msgid "Action to take when a header matches"
 msgstr "פעולה שיש לנקוט כאשר יש התאמה של כותרת"
 
-#: forms/list_forms.py:1436
+#: forms/list_forms.py:1438
 msgid "Select Email"
 msgstr "בחירת דוא״ל"
 
-#: forms/list_forms.py:1462
+#: forms/list_forms.py:1464
 msgid "Data"
 msgstr "נתונים"
 
