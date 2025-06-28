@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-06-26 04:01+0000\n"
+"PO-Revision-Date: 2025-06-28 13:05+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -1089,7 +1089,7 @@ msgstr ""
 
 #: forms/list_forms.py:851
 msgid "Explicit reply-to address"
-msgstr "返信先メールアドレス"
+msgstr "指定の返信先メールアドレス"
 
 #: forms/list_forms.py:854
 msgid ""
@@ -1097,8 +1097,9 @@ msgid ""
 "used if the reply-to is set to use an explicitly set header"
 msgstr ""
 "このオプションにより管理者は明示的な Reply-To: "
-"アドレスを設定できます。このメールアドレスは「返信先メールアドレスを追加」設"
-"定を「返信先メールアドレスを追加」に設定したときにのみ使われます"
+"アドレスを設定できます。このメールアドレスは「返信先にリストアドレスを追加」"
+"設定を「指定の返信先メールアドレスを追加する "
+"(...)」に設定したときにのみ使われます"
 
 #: forms/list_forms.py:863
 msgid "First strip Reply-To"
@@ -1111,11 +1112,11 @@ msgid ""
 "To: header is added by Mailman or not."
 msgstr ""
 "元のメッセージにある既存の Reply-To: ヘッダーを取り除きますか? これは "
-"Mailman による「返信先メールアドレスを追加」設定の処理より前に行われます。"
+"Mailman による「返信先にリストアドレスを追加」設定の処理より前に行われます。"
 
 #: forms/list_forms.py:871 forms/list_forms.py:877
 msgid "Reply goes to list"
-msgstr "返信先メールアドレスを追加"
+msgstr "返信先にリストアドレスを追加"
 
 #: forms/list_forms.py:874
 msgid "Please choose a reply-to action."
@@ -1123,15 +1124,15 @@ msgstr "返信先メールアドレスの追加設定を選択してください
 
 #: forms/list_forms.py:876
 msgid "No Munging"
-msgstr "返信設定を変更しない"
+msgstr "返信設定メールアドレスを追加しない"
 
 #: forms/list_forms.py:878
 msgid "Explicit Reply-to header set"
-msgstr "返信先メールアドレスを追加 (Cc: にリストアドレスを追加)"
+msgstr "指定の返信先メールアドレスを追加する (Cc: にリストアドレスを追加する)"
 
 #: forms/list_forms.py:879
 msgid "Explicit Reply-to set; no Cc added"
-msgstr "返信先メールアドレスを追加 (Cc: は追加しない)"
+msgstr "指定の返信先メールアドレスを追加する (Cc: は追加しない)"
 
 #: forms/list_forms.py:882
 msgid ""
@@ -1168,10 +1169,10 @@ msgstr ""
 "このオプションは、メーリングリストを流れるメッセージの Reply-To: "
 "ヘッダーに返信先メールアドレスを追加するかどうかを制御します。「返信先メール"
 "アドレスを追加しない」に設定すると、Mailman は Reply-To: "
-"ヘッダーを追加しません。「メーリングリストアドレスを追加」設定ではメーリング"
-"リストの投稿アドレスを、「返信先メールアドレスを追加」設定では「返信先メール"
-"アドレス」の設定値を Reply-To: ヘッダーに追加します。「"
-"返信先メールアドレスを追加 (Cc: "
+"ヘッダーを追加しません。「返信先にリストアドレスを追加」設定ではメーリングリ"
+"ストの投稿アドレスを、「指定の返信先メールアドレスを追加する "
+"(...)」設定では「指定の返信先メールアドレス」の設定値を Reply-To: "
+"ヘッダーに追加します。「指定の返信先メールアドレスを追加 (Cc: "
 "は追加しない)」設定は、リストアドレスへの返信を避けたいアナウンス専用リストに"
 "便利です。\n"
 "\n"
