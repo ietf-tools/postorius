@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-06-28 13:05+0000\n"
+"PO-Revision-Date: 2025-06-30 14:03+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -1124,7 +1124,7 @@ msgstr "返信先メールアドレスの追加設定を選択してください
 
 #: forms/list_forms.py:876
 msgid "No Munging"
-msgstr "返信設定メールアドレスを追加しない"
+msgstr "返信先メールアドレスを追加しない"
 
 #: forms/list_forms.py:878
 msgid "Explicit Reply-to header set"
