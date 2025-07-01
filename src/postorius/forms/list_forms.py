@@ -847,15 +847,6 @@ class AlterMessagesForm(ListSettingsForm):
             'discouraged.'
         ),
     )
-    reply_to_address = forms.CharField(
-        label=_('Explicit reply-to address'),
-        required=False,
-        help_text=_(
-            'This option allows admins to set an explicit Reply-to address. '
-            'It is only used if the reply-to is set to use an explicitly set '
-            'header'
-        ),
-    )
     first_strip_reply_to = forms.ChoiceField(
         choices=((True, _('Yes')), (False, _('No'))),
         widget=forms.RadioSelect,
@@ -912,6 +903,15 @@ class AlterMessagesForm(ListSettingsForm):
             'about the changes occurs on a developers mailing list. To '
             'support these types of mailing lists, select Explicit Reply and '
             'set the Reply-To: address option to point to the parallel list.'
+        ),
+    )
+    reply_to_address = forms.CharField(
+        label=_('Explicit reply-to address'),
+        required=False,
+        help_text=_(
+            'This option allows admins to set an explicit Reply-to address. '
+            'It is only used if the reply-to is set to use an explicitly set '
+            'header'
         ),
     )
     posting_pipeline = forms.ChoiceField(
