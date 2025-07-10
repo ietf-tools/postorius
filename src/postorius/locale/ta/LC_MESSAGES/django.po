@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-07-03 01:01+0000\n"
+"PO-Revision-Date: 2025-07-10 00:01+0000\n"
 "Last-Translator: தமிழ்நேரம் <anishprabu.t@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ta/>\n"
@@ -54,7 +54,7 @@ msgstr ""
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
 #: templates/postorius/index.html:89
 msgid "Description"
-msgstr ""
+msgstr "விவரம்"
 
 #: forms/domain_forms.py:59 templates/postorius/domain/index.html:23
 msgid "Alias Domain"
@@ -72,17 +72,16 @@ msgstr ""
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
-msgstr ""
+msgstr "அடிப்படை முகவரி"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
-#, fuzzy
-#| msgid "Please enter a valid domain name or nothing."
 msgid "Please enter a valid URL for accessing Postorius or nothing."
-msgstr "செல்லுபடியாகும் டொமைன் பெயர் அல்லது எதுவும் உள்ளிடவும்."
+msgstr ""
+"போச்டோரியசை அணுக அல்லது ஒன்றும் செய்ய செல்லுபடியாகும் முகவரி ஐ உள்ளிடவும்."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "போச்டோரியசை அணுகுவதற்கான அடிப்படை URL."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -334,7 +333,7 @@ msgid ""
 "Subscribing via \"Primary Address\" will change subscription address when "
 "you change your primary address."
 msgstr ""
-"உங்கள் முதன்மை முகவரியை மாற்றும்போது \"முதன்மை முகவரி\" வழியாக சந்தா சந்தா முகவரியை "
+"உங்கள் முதன்மை முகவரியை மாற்றும்போது \"முதன்மை முகவரி\" வழியாகச் சந்தா முகவரியை "
 "மாற்றும்."
 
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
@@ -362,7 +361,7 @@ msgstr "திற"
 #: forms/list_forms.py:234 templates/postorius/domain/template_delete.html:27
 #: templates/postorius/lists/template_delete.html:24
 msgid "Confirm"
-msgstr ""
+msgstr "உறுதிப்படுத்தவும்"
 
 #: forms/list_forms.py:235
 msgid "Moderate"
@@ -584,7 +583,7 @@ msgstr "இந்த பட்டியலை காப்பகப்படு�
 
 #: forms/list_forms.py:393
 msgid "Plain text"
-msgstr "எளிய உரை"
+msgstr "சாதாரண எழுத்து"
 
 #: forms/list_forms.py:394
 msgid "Markdown text"
@@ -754,16 +753,16 @@ msgstr ""
 "தடுக்க இதைப் பயன்படுத்தலாம். 0 இன் மதிப்பு காசோலையை முடக்குகிறது."
 
 #: forms/list_forms.py:560
-#, fuzzy
-#| msgid "Discard the message"
 msgid "Discard held posts after"
-msgstr "செய்தியை நிராகரிக்கவும்"
+msgstr "பின்னர் இடுகைகளை நிராகரிக்கவும்"
 
 #: forms/list_forms.py:563
 msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
 msgstr ""
+"வைத்திருக்கும் செய்திகள் தானாகவே நிராகரிக்கப்படும். தானியங்கி நிராகரிக்கப்படாமல் பூச்சியமா"
+"க அமைக்கவும்."
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -1115,19 +1114,14 @@ msgid "First strip Reply-To"
 msgstr "முதல் துண்டு பதில்"
 
 #: forms/list_forms.py:865
-#, fuzzy
-#| msgid ""
-#| "Should any existing Reply-To: header found in the original message be "
-#| "stripped? If so, this will be done regardless of whether an explict Reply-"
-#| "To: header is added by Mailman or not."
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
 "To: header is added by Mailman or not."
 msgstr ""
 "தற்போதுள்ள ஏதேனும் பதில் இருக்க வேண்டுமா: அசல் செய்தியில் காணப்படும் தலைப்பு அகற்றப்பட "
-"வேண்டுமா? அப்படியானால், ஒரு விளக்கமளிக்கும் பதிலைப் பொருட்படுத்தாமல் இது செய்யப்படும்: "
-"தலைப்பு மெயில்மேன் சேர்க்கப்பட்டதா இல்லையா."
+"வேண்டுமா? அப்படியானால், வெளிப்படையான பதில்-க்கு இருந்தாலும் இது செய்யப்படும்: தலைப்பு "
+"மெயில்மேனால் சேர்க்கப்பட்டதா இல்லையா."
 
 #: forms/list_forms.py:871 forms/list_forms.py:877
 msgid "Reply goes to list"
@@ -1150,33 +1144,6 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "வெளிப்படையான பதில்-அமைக்க; சிசி எதுவும் சேர்க்கப்படவில்லை"
 
 #: forms/list_forms.py:882
-#, fuzzy
-#| msgid ""
-#| "Where are replies to list messages directed? No Munging is strongly "
-#| "recommended for most mailing lists. \n"
-#| "This option controls what Mailman does to the Reply-To: header in "
-#| "messages flowing through this mailing list. When set to No Munging, no "
-#| "Reply-To: header is added by Mailman, although if one is present in the "
-#| "original message, it is not stripped. Setting this value to either Reply "
-#| "to List, Explicit Reply, or Reply Only causes Mailman to insert a "
-#| "specific Reply-To: header in all messages, overriding the header in the "
-#| "original message if necessary (Explicit Reply inserts the value of "
-#| "reply_to_address). Explicit Reply-to set; no Cc added is useful "
-#| "forannounce-only lists where you want to avoid someone replying to the "
-#| "list address. There are many reasons not to introduce or override the "
-#| "Reply-To: header. One is that some posters depend on their own Reply-To: "
-#| "settings to convey their valid return address. Another is that modifying "
-#| "Reply-To: makes it much more difficult to send private replies. See <a "
-#| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
-#| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-#| "Some mailing lists have restricted posting privileges, with a parallel "
-#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
-#| "where software changes are posted by a revision control system, but "
-#| "discussion about the changes occurs on a developers mailing list. To "
-#| "support these types of mailing lists, select Explicit Reply and set the "
-#| "Reply-To: address option to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1206,29 +1173,32 @@ msgid ""
 "option to point to the parallel list."
 msgstr ""
 "பட்டியல் செய்திகளுக்கான பதில்கள் எங்கே? பெரும்பாலான அஞ்சல் பட்டியல்களுக்கு எந்த "
-"முணுமுணுப்பும் கடுமையாக பரிந்துரைக்கப்படவில்லை.\n"
-" இந்த விருப்பம் பதிலுக்கு மெயில்மேன் என்ன செய்கிறார் என்பதைக் கட்டுப்படுத்துகிறது: இந்த "
-"அஞ்சல் பட்டியல் மூலம் பாயும் செய்திகளில் தலைப்பு. எந்த முணுமுணுப்புக்கும் அமைக்கும்போது, "
-"பதில் இல்லை: தலைப்பு மெயில்மேன் சேர்க்கப்படுகிறது, இருப்பினும் அசல் செய்தியில் ஒருவர் "
-"இருந்தால், அது அகற்றப்படாது. இந்த மதிப்பை பட்டியலுக்கு பதிலளிக்க, வெளிப்படையான பதில் "
-"அல்லது பதில் மட்டுமே மெயில்மேன் ஒரு குறிப்பிட்ட பதிலைச் செருகுவதற்கு காரணமாகிறது: "
-"எல்லா செய்திகளிலும் தலைப்பு, தேவைப்பட்டால் அசல் செய்தியில் தலைப்பை மீறுகிறது "
-"(வெளிப்படையான பதில் Reply_TO_ADDRESS இன் மதிப்பைச் செருகுகிறது). வெளிப்படையான பதில்-"
-"அமைக்க; பட்டியல் முகவரிக்கு யாராவது பதிலளிப்பதைத் தவிர்க்க விரும்பும் எந்தவொரு சி.சி "
-"சேர்க்கும் பயனுள்ள முன்னறிவிப்பு-மட்டும் பட்டியல்கள். பதிலை அறிமுகப்படுத்தவோ அல்லது "
-"மேலெழுதவோ கூடாது என்பதற்கு பல காரணங்கள் உள்ளன: தலைப்பு. ஒன்று, சில சுவரொட்டிகள் தங்கள் "
-"சொந்த பதிலைப் பொறுத்தது: அவர்களின் சரியான வருவாய் முகவரியை தெரிவிக்க அமைப்புகள். "
-"மற்றொன்று, பதிலை மாற்றியமைப்பது: தனிப்பட்ட பதில்களை அனுப்புவது மிகவும் கடினம். <A href "
-"= \"http://marc.merlins.org/netrants/reply-to-to-harmful.html\"> `பதில்-to "
-"'மங்கிங் தீங்கு விளைவிப்பதாகக் கருதப்படுகிறது </a> இந்த பிரச்சினையின் பொதுவான "
-"கலந்துரையாடலுக்கு. <A href = \"http://marc.merlins.org/netrants/reply-to-"
-"useful.html\"> `பதில்-க்கு 'சுறுசுறுப்பாக கருதப்படுகிறது </a> ஒரு கருத்து "
-"வேறுபாடுக்கு. சில அஞ்சல் பட்டியல்கள் விவாதங்களுக்கு அர்ப்பணிக்கப்பட்ட ஒரு இணையான "
-"பட்டியலுடன், இடுகையிடும் சலுகைகளை தடை செய்துள்ளன. எடுத்துக்காட்டுகள் `திட்டுகள் 'அல்லது` "
-"செக்கின்' பட்டியல்கள், அங்கு மென்பொருள் மாற்றங்கள் திருத்தக் கட்டுப்பாட்டு அமைப்பு மூலம் "
-"வெளியிடப்படுகின்றன, ஆனால் உருவாக்குபவர்கள் அஞ்சல் பட்டியலில் மாற்றங்கள் குறித்த விவாதம் "
-"நிகழ்கிறது. இந்த வகை அஞ்சல் பட்டியல்களை ஆதரிக்க, வெளிப்படையான பதிலைத் தேர்ந்தெடுத்து, "
-"பதிலை அமைக்கவும்: இணையான பட்டியலை சுட்டிக்காட்ட முகவரி விருப்பத்தை."
+"முணுமுணுப்பும் கடுமையாகப் பரிந்துரைக்கப்படவில்லை. \n"
+"இந்த விருப்பம் பதிலுக்கு மெயில்மேன் என்ன செய்கிறார் என்பதைக் கட்டுப்படுத்துகிறது: இந்த அஞ்சல் "
+"பட்டியல்மூலம் பாயும் செய்திகளில் தலைப்பு. எந்த முணுமுணுப்பும் அமைக்கப்படும்போது, பதில் "
+"இல்லை: தலைப்பு மெயில்மேன் சேர்க்கப்படுகிறது, இருப்பினும் அசல் செய்தியில் ஒருவர் இருந்தால், "
+"அது முதல் துண்டு பதிலைப் பொறுத்து அகற்றப்படலாம். பட்டியலுக்குப் பதிலளிக்க இந்த மதிப்பை "
+"அமைப்பது அல்லது வெளிப்படையான பதில் அமைப்புகளில் ஒன்று மெயில்மேன் ஒரு குறிப்பிட்ட பதிலைச் "
+"செருகுவதற்கு காரணமாகிறது: எல்லா செய்திகளிலும் தலைப்பு, முதல் துண்டு பதிலைப் பொறுத்து "
+"அசல் செய்தியில் தலைப்பைச் சேர்ப்பது அல்லது மேலெழுதும். வெளிப்படையான பதில் வெளிப்படையான "
+"பதில்-to_address இன் மதிப்பைச் செருகுகிறது, பதில் பட்டியல் இடுகையிடும் முகவரியைச் "
+"செருகும். வெளிப்படையான பதில்-அமைக்க; பட்டியல் முகவரிக்கு யாராவது பதிலளிப்பதைத் தவிர்க்க "
+"விரும்பும் எந்தவொரு சி.சி சேர்க்கும் பயனுள்ள முன்னறிவிப்பு-மட்டும் பட்டியல்கள். பதிலை "
+"அறிமுகப்படுத்தவோ அல்லது மேலெழுதவோ கூடாது என்பதற்கு பல காரணங்கள் உள்ளன: தலைப்பு. ஒன்று, "
+"சில சுவரொட்டிகள் தங்கள் சொந்த பதிலைப் பொறுத்தது: அவர்களின் சரியான வருவாய் முகவரியைத் "
+"தெரிவிக்க அமைப்புகள். மற்றொன்று பதிலை மாற்றியமைப்பது: தனிப்பட்ட பதில்களை அனுப்புவது "
+"மிகவும் கடினம். <A href = "
+"\"http://marc.merlins.org/netrants/reply-to-to-harmful.html\"> `பதில்-to "
+"'மங்கிங் தீங்கு விளைவிப்பதாகக் கருதப்படுகிறது </a> இந்தப் பிரச்சினையின் பொதுவான "
+"கலந்துரையாடலுக்கு. <A href = "
+"\"http://marc.merlins.org/netrants/reply-to-useful.html\"> `பதில்-க்கு "
+"'சுறுசுறுப்பாகக் கருதப்படுகிறது </a> ஒரு கருத்து வேறுபாடுக்கு. சில அஞ்சல் பட்டியல்கள் "
+"விவாதங்களுக்கு அர்ப்பணிக்கப்பட்ட ஒரு இணையான பட்டியலுடன், இடுகையிடும் சலுகைகளைத் தடை "
+"செய்துள்ளன. எடுத்துக்காட்டுகள் `திட்டுகள் 'அல்லது` செக்கின்' பட்டியல்கள், அங்கு மென்பொருள் "
+"மாற்றங்கள் திருத்தக் கட்டுப்பாட்டு அமைப்புமூலம் வெளியிடப்படுகின்றன, ஆனால் உருவாக்குபவர்கள் "
+"அஞ்சல் பட்டியலில் மாற்றங்கள்குறித்த விவாதம் நிகழ்கிறது. இந்த வகை அஞ்சல் பட்டியல்களை ஆதரிக்க, "
+"வெளிப்படையான பதிலைத் தேர்ந்தெடுத்து, பதிலை அமைக்கவும்: இணையான பட்டியலைச் சுட்டிக்காட்ட "
+"முகவரி விருப்பத்தை."
 
 #: forms/list_forms.py:918
 msgid "Pipeline"
@@ -1263,7 +1233,8 @@ msgid ""
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
 "உள்வரும் இடுகைகளிலிருந்து வடிகட்ட மைம் வகைகள். பொதுவான வகைகளின் பட்டியலைக் காணலாம் <a "
-"href = \""
+"href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
+"MIME_types/Common_types\">இங்கே</a>"
 
 #: forms/list_forms.py:947
 msgid "Filter extensions"
@@ -1284,7 +1255,8 @@ msgid ""
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
 "உள்வரும் இடுகைகளில் அனுமதிக்க MIME வகைகள். பொதுவான வகைகளின் பட்டியலைக் காணலாம் <a "
-"href = \""
+"href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
+"MIME_types/Common_types\">இங்கே</a>"
 
 #: forms/list_forms.py:961
 msgid "Pass extensions"
@@ -1473,7 +1445,7 @@ msgstr ""
 
 #: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
-msgstr ""
+msgstr "நிர்வாகி அறிவிப்புடன் நடைபெற்றது"
 
 #: forms/list_forms.py:1116
 msgid ""
@@ -1481,6 +1453,9 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
+"மேலே உள்ள நிர்வாகி உடனடி அறிவிப்பு அமைப்பு ஆம் எனில், ஒரு வைத்திருக்கும் செய்தியின் "
+"அறிவிப்பில் செய்தி இணைக்கப்பட்டிருந்தால். நிர்வாகியின் ச்பேம் வடிப்பான்களில் வைத்திருக்கும் "
+"ச்பேமி செய்திகளின் அறிவிப்புகள் சிக்கினால் இதை நீங்கள் அமைக்க விரும்பலாம்."
 
 #: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
@@ -2112,7 +2087,7 @@ msgstr "மெயில்மேன் லோகோ"
 #: templates/postorius/base.html:34 templates/postorius/base.html:117
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
-msgstr "புகுபதிகை"
+msgstr "விடுபதிகை"
 
 #: templates/postorius/base.html:38 templates/postorius/base.html:121
 msgid "Sign Up"
@@ -2126,7 +2101,7 @@ msgstr "கணக்கு"
 #: templates/postorius/base.html:57 templates/postorius/base.html:134
 #: templates/postorius/base.html:162
 msgid "Mailman settings"
-msgstr "அஞ்சல்மனிதன் அமைப்புகள்"
+msgstr "அஞ்சல் அமைப்புகள்"
 
 #: templates/postorius/base.html:62 templates/postorius/base.html:139
 #: templates/postorius/base.html:167
@@ -2136,7 +2111,7 @@ msgstr "செயல்பாட்டை இடுகையிடுதல்"
 #: templates/postorius/base.html:68 templates/postorius/base.html:144
 #: templates/postorius/base.html:173
 msgid "Sign Out"
-msgstr ""
+msgstr "விடுபதிகை"
 
 #: templates/postorius/base.html:78
 msgid "Lists"
@@ -2231,7 +2206,7 @@ msgstr "டொமைனைத் திருத்து"
 #: templates/postorius/user/manage.html:46
 #: templates/postorius/user/manage.html:82
 msgid "Update"
-msgstr ""
+msgstr "புதுப்பிப்பு"
 
 #: templates/postorius/domain/index.html:14
 msgid "Add Domain"
@@ -2461,7 +2436,7 @@ msgstr "அனைத்து அமைப்புகளும் உறுப�
 
 #: templates/postorius/lists/confirm_delete.html:15
 msgid "Archives will NOT be deleted."
-msgstr ""
+msgstr "காப்பகங்கள் நீக்கப்படாது."
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
@@ -2743,7 +2718,7 @@ msgstr "அமைப்புகள்"
 
 #: templates/postorius/lists/subscription_requests.html:22
 msgid "Date"
-msgstr ""
+msgstr "திகதி"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
@@ -3005,7 +2980,7 @@ msgstr ""
 
 #: templates/postorius/user/all.html:20
 msgid "Search"
-msgstr "தேடு"
+msgstr "தேடல்"
 
 #: templates/postorius/user/all.html:35
 msgid "User"
@@ -3019,9 +2994,8 @@ msgstr "உருவாக்கப்பட்டது"
 #: templates/postorius/user/confirm_delete.html:13
 #: templates/postorius/user/confirm_delete.html:22
 #: templates/postorius/user/manage.html:141
-#, fuzzy
 msgid "Delete Account"
-msgstr "பயனர் கணக்கு"
+msgstr "கணக்கை நீக்கு"
 
 #: templates/postorius/user/confirm_delete.html:17
 msgid ""
@@ -3606,4 +3580,4 @@ msgstr "கடவுச்சொல் வெற்றிகரமாக பு�
 
 #: views/user.py:528
 msgid "Successfully deleted account"
-msgstr ""
+msgstr "கணக்கை வெற்றிகரமாக நீக்கியது"
