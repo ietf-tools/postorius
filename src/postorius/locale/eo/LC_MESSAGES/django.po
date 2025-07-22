@@ -1,13 +1,13 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# phlostically <phlostically@mailinator.com>, 2024.
+# phlostically <phlostically@mailinator.com>, 2024, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2024-08-06 04:38+0000\n"
+"PO-Revision-Date: 2025-07-22 17:18+0000\n"
 "Last-Translator: phlostically <phlostically@mailinator.com>\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/eo/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.7-dev\n"
+"X-Generator: Weblate 5.13-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -64,7 +64,7 @@ msgstr ""
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
-msgstr ""
+msgstr "Baza retadreso"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
 msgid "Please enter a valid URL for accessing Postorius or nothing."
@@ -84,7 +84,7 @@ msgstr ""
 
 #: forms/domain_forms.py:133
 msgid "Owner's Email"
-msgstr ""
+msgstr "Retpoŝta adreso de la posedanto"
 
 #: forms/fields.py:36
 msgid "Regular"
@@ -100,7 +100,7 @@ msgstr ""
 
 #: forms/fields.py:39
 msgid "Summary Digests"
-msgstr ""
+msgstr "Resumoj"
 
 #: forms/fields.py:44 forms/list_forms.py:164
 msgid "Enabled"
@@ -112,7 +112,7 @@ msgstr "Malŝaltita"
 
 #: forms/fields.py:46
 msgid "Disabled by Owner"
-msgstr ""
+msgstr "Malŝaltita de la posedanto"
 
 #: forms/fields.py:47
 msgid "Disabled by Bounces"
@@ -161,7 +161,7 @@ msgstr ""
 
 #: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
-msgstr ""
+msgstr "Stato de livero"
 
 #: forms/fields.py:176
 msgid ""
@@ -179,7 +179,7 @@ msgstr ""
 #: forms/fields.py:191 forms/list_forms.py:1311
 #: templatetags/membership_helpers.py:93
 msgid "List default"
-msgstr ""
+msgstr "Aprioro de listo"
 
 #: forms/fields.py:193
 msgid ""
@@ -249,7 +249,7 @@ msgstr ""
 
 #: forms/list_forms.py:85
 msgid "Advertise this list?"
-msgstr ""
+msgstr "Ĉu reklami ĉi tiun liston?"
 
 #: forms/list_forms.py:86
 msgid "Please choose a list type."
@@ -905,7 +905,7 @@ msgstr ""
 
 #: forms/list_forms.py:823
 msgid "Include RFC2369 headers"
-msgstr ""
+msgstr "Inkluzivi ĉapojn RFC 2369"
 
 #: forms/list_forms.py:825
 msgid ""
@@ -933,7 +933,7 @@ msgstr ""
 
 #: forms/list_forms.py:851
 msgid "Explicit reply-to address"
-msgstr ""
+msgstr "Eksplici adreson Reply-To"
 
 #: forms/list_forms.py:854
 msgid ""
@@ -1183,7 +1183,7 @@ msgstr ""
 
 #: forms/list_forms.py:1089
 msgid "Send goodbye message"
-msgstr ""
+msgstr "Sendi adiaŭan mesaĝon"
 
 #: forms/list_forms.py:1091
 msgid ""
@@ -1263,7 +1263,7 @@ msgstr ""
 
 #: forms/list_forms.py:1170
 msgid "Display name"
-msgstr ""
+msgstr "Montra nomo"
 
 #: forms/list_forms.py:1172
 msgid "Display name is the name shown in the web interface."
@@ -1271,7 +1271,7 @@ msgstr ""
 
 #: forms/list_forms.py:1175
 msgid "Subject prefix"
-msgstr ""
+msgstr "Prefikso de temo"
 
 #: forms/list_forms.py:1180
 msgid "Preferred Language"
@@ -1374,7 +1374,7 @@ msgstr ""
 
 #: forms/list_forms.py:1297
 msgid "Invitation"
-msgstr ""
+msgstr "Invito"
 
 #: forms/list_forms.py:1300
 msgid ""
@@ -1411,11 +1411,11 @@ msgstr ""
 
 #: forms/list_forms.py:1383
 msgid "Please enter a header."
-msgstr ""
+msgstr "Bonvolu tajpi ĉapon."
 
 #: forms/list_forms.py:1384
 msgid "Please enter a valid header."
-msgstr ""
+msgstr "Bonvolu tajpi validan ĉapon."
 
 #: forms/list_forms.py:1388
 msgid "Pattern"
@@ -1447,7 +1447,7 @@ msgstr ""
 
 #: forms/list_forms.py:1438
 msgid "Select Email"
-msgstr ""
+msgstr "Elekti retpoŝtan adreson"
 
 #: forms/list_forms.py:1464
 msgid "Data"
@@ -1459,15 +1459,15 @@ msgstr "Retpoŝta adreso"
 
 #: forms/member_forms.py:35 forms/user_forms.py:341
 msgid "Display Name"
-msgstr ""
+msgstr "Montra nomo"
 
 #: forms/member_forms.py:37
 msgid "Please enter a display name."
-msgstr ""
+msgstr "Bonvolu tajpi montran nomon."
 
 #: forms/system.py:32
 msgid "Add ban"
-msgstr ""
+msgstr "Aldoni malpermeson"
 
 #: forms/system.py:34
 msgid ""
@@ -1487,7 +1487,7 @@ msgstr ""
 
 #: forms/user_forms.py:80
 msgid "Acknowledge posts"
-msgstr ""
+msgstr "Agnoski afiŝojn"
 
 #: forms/user_forms.py:82
 msgid "Receive acknowledgement mail when you send mail to the list?"
@@ -1752,7 +1752,7 @@ msgstr ""
 
 #: templates/postorius/bans.html:5 templates/postorius/bans.html:10
 msgid "Global Bans"
-msgstr ""
+msgstr "Mallokaj malpermesoj"
 
 #: templates/postorius/base.html:28
 msgid "Mailman logo"
@@ -1798,7 +1798,7 @@ msgstr ""
 
 #: templates/postorius/base.html:90
 msgid "Bans"
-msgstr ""
+msgstr "Forbaroj"
 
 #: templates/postorius/base.html:96
 msgid "System Information"
@@ -1831,7 +1831,7 @@ msgstr ""
 
 #: templates/postorius/domain/confirm_delete.html:13
 msgid "Confirm deletion"
-msgstr ""
+msgstr "Konfirmi forviŝon"
 
 #: templates/postorius/domain/confirm_delete.html:17
 msgid "Are you sure you want to permanently delete"
@@ -1986,23 +1986,23 @@ msgstr "Neniu ŝablono."
 
 #: templates/postorius/errors/generic.html:5
 msgid "Something went wrong"
-msgstr ""
+msgstr "Io fiaskis"
 
 #: templates/postorius/fragments/bans.html:14
 msgid "Ban email"
-msgstr ""
+msgstr "Forbari retpoŝtan adreson"
 
 #: templates/postorius/fragments/bans.html:22
 msgid "Currently banned addresses"
-msgstr ""
+msgstr "Aktuale malpermesitaj adresoj"
 
 #: templates/postorius/fragments/bans.html:35
 msgid "Un-ban this address"
-msgstr ""
+msgstr "Permesi ĉi tiun adreson"
 
 #: templates/postorius/fragments/bans.html:46
 msgid "No addresses are currently banned."
-msgstr ""
+msgstr "Neniu adreso estas aktuale malpermesita."
 
 #: templates/postorius/index.html:7
 msgid "List Index"
@@ -2042,7 +2042,7 @@ msgstr ""
 
 #: templates/postorius/index.html:75
 msgid "Create New List"
-msgstr ""
+msgstr "Krei novan liston"
 
 #: templates/postorius/index.html:87
 msgid "List name"
@@ -2088,7 +2088,7 @@ msgstr ""
 
 #: templates/postorius/lists/bans.html:8
 msgid "Banned addresses"
-msgstr ""
+msgstr "Malpermesitaj adresoj"
 
 #: templates/postorius/lists/confirm_delete.html:13
 msgid "Are you sure you want to permanently delete this list?"
@@ -2237,7 +2237,7 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:112
 msgid "Rejection reason:"
-msgstr ""
+msgstr "Kialo de malakcepto:"
 
 #: templates/postorius/lists/held_messages.html:115
 msgid ""
@@ -2265,7 +2265,7 @@ msgstr ""
 #: templates/postorius/menu/list_nav.html:93
 #: templates/postorius/menu/list_nav.html:97
 msgid "Mass subscribe"
-msgstr ""
+msgstr "Amasa abono"
 
 #: templates/postorius/lists/mass_subscribe.html:16
 msgid "Subscribe users"
@@ -2308,10 +2308,8 @@ msgid "Address"
 msgstr "Adreso"
 
 #: templates/postorius/lists/members.html:82
-#, fuzzy
-#| msgid "Delivery mode"
 msgid "Delivery Status"
-msgstr "Livera reĝimo"
+msgstr "Stato de livero"
 
 #: templates/postorius/lists/members.html:85
 #: templates/postorius/user/subscriptions.html:24
@@ -2489,7 +2487,7 @@ msgstr ""
 
 #: templates/postorius/lists/summary.html:159
 msgid "Volume"
-msgstr ""
+msgstr "Volumeno"
 
 #: templates/postorius/lists/template_delete.html:19
 #, python-format
@@ -2536,7 +2534,7 @@ msgstr "Amasa forigado"
 
 #: templates/postorius/menu/list_nav.html:101
 msgid "Ban List"
-msgstr ""
+msgstr "Listo de malpermesoj"
 
 #: templates/postorius/menu/user_nav.html:4
 msgid "Mailman Settings"
@@ -2562,7 +2560,7 @@ msgstr ""
 
 #: templates/postorius/system_information.html:6
 msgid "System Configuration"
-msgstr ""
+msgstr "Sistemaj agordoj"
 
 #: templates/postorius/system_information.html:11
 msgid "Mailman System"
@@ -2627,7 +2625,7 @@ msgstr ""
 
 #: templates/postorius/user/list_options.html:14
 msgid "Subscription options for"
-msgstr ""
+msgstr "Abonaj opcioj por"
 
 #: templates/postorius/user/list_options.html:15
 #: templates/postorius/user/subscription_preferences.html:22
@@ -2646,7 +2644,7 @@ msgstr ""
 
 #: templates/postorius/user/mailman_settings.html:7
 msgid "Subscription settings"
-msgstr ""
+msgstr "Agordoj pri abono"
 
 #: templates/postorius/user/manage.html:8
 msgid "Manage user"
@@ -2730,7 +2728,7 @@ msgstr ""
 
 #: templatetags/nav_helpers.py:28
 msgid "Banned Addresses"
-msgstr ""
+msgstr "Malpermesitaj adresoj"
 
 #: templatetags/nav_helpers.py:29
 msgid "Delete List"
@@ -2742,15 +2740,15 @@ msgstr "Detenitaj mesaĝoj"
 
 #: templatetags/nav_helpers.py:31
 msgid "Mass Removal"
-msgstr ""
+msgstr "Amasa forigo"
 
 #: templatetags/nav_helpers.py:32
 msgid "Mass Subscription"
-msgstr ""
+msgstr "Amasa abono"
 
 #: templatetags/nav_helpers.py:33
 msgid "Subscription Options"
-msgstr ""
+msgstr "Opcioj pri abono"
 
 #: templatetags/nav_helpers.py:34
 msgid "List Settings"
@@ -2766,7 +2764,7 @@ msgstr ""
 
 #: templatetags/nav_helpers.py:40
 msgid "Address-based Settings"
-msgstr ""
+msgstr "Agordoj pri adresoj"
 
 #: templatetags/nav_helpers.py:41
 msgid "Subscription Settings"
@@ -2774,7 +2772,7 @@ msgstr "Agordoj pri abonado"
 
 #: templatetags/nav_helpers.py:42
 msgid "Global Settings"
-msgstr ""
+msgstr "Mallokaj agordoj"
 
 #: utils.py:42
 msgid "Mailman REST API not available. Please start Mailman core."
@@ -2817,7 +2815,7 @@ msgstr ""
 
 #: views/generic.py:116
 msgid "The email {} has been banned."
-msgstr ""
+msgstr "La retpoŝta adreso {} estas malpermesita."
 
 #: views/generic.py:122 views/generic.py:137 views/list.py:1576
 #, python-format
@@ -2831,7 +2829,7 @@ msgstr "Nevalida dateno: %s"
 
 #: views/generic.py:132
 msgid "The email {} has been un-banned"
-msgstr ""
+msgstr "La retpoŝta adreso {} estas permesita"
 
 #: views/list.py:151
 msgid "List {}s"
@@ -2860,7 +2858,7 @@ msgstr ""
 
 #: views/list.py:255
 msgid "Member does not exist"
-msgstr ""
+msgstr "Ano ne ekzistas"
 
 #: views/list.py:281
 msgid "The member's preferences have been updated."
@@ -2899,7 +2897,7 @@ msgstr ""
 #: views/list.py:616
 #, python-format
 msgid "You are subscribed to %s."
-msgstr ""
+msgstr "Vi abonis %s."
 
 #: views/list.py:621 views/list.py:657
 msgid "Something went wrong. Please try again."
@@ -2911,7 +2909,7 @@ msgstr ""
 
 #: views/list.py:677
 msgid "You can only unsubscribe yourself."
-msgstr ""
+msgstr "Vi nur rajtas malabonigi vin mem."
 
 #: views/list.py:683
 msgid ""
@@ -2977,15 +2975,15 @@ msgstr ""
 
 #: views/list.py:903
 msgid "The message was accepted"
-msgstr ""
+msgstr "La mesaĝo estis akceptita"
 
 #: views/list.py:906
 msgid "The message was rejected"
-msgstr ""
+msgstr "La mesaĝo estis malakceptita"
 
 #: views/list.py:909
 msgid "The message was discarded"
-msgstr ""
+msgstr "La mesaĝo estis forĵetita"
 
 #: views/list.py:912
 msgid "Held message was not found."
@@ -3009,7 +3007,7 @@ msgstr ""
 
 #: views/list.py:1026
 msgid "Mailing List already exists."
-msgstr ""
+msgstr "Dissendolisto jam ekzistas."
 
 #: views/list.py:1206
 msgid "Subscriptions pending user confirmation"
@@ -3055,7 +3053,7 @@ msgstr ""
 
 #: views/list.py:1323
 msgid "Automatic Responses"
-msgstr ""
+msgstr "Aŭtomataj respondoj"
 
 #: views/list.py:1324
 msgid "Alter Messages"
@@ -3130,7 +3128,7 @@ msgstr ""
 
 #: views/list.py:1587
 msgid "New header"
-msgstr ""
+msgstr "Nova ĉapo"
 
 #: views/list.py:1588
 msgid "New pattern"
@@ -3150,19 +3148,19 @@ msgstr "Mesaĝo ne ekzistas"
 
 #: views/rest.py:106
 msgid "Attachment does not exist"
-msgstr ""
+msgstr "Alkroĉaĵo ne ekzistas"
 
 #: views/system.py:31
 msgid "Mailman Core Version"
-msgstr ""
+msgstr "Versio de Mailman Core"
 
 #: views/system.py:32
 msgid "Mailman Core API Version"
-msgstr ""
+msgstr "Versio de Mailman Core API"
 
 #: views/system.py:33
 msgid "Mailman Core Python Version"
-msgstr ""
+msgstr "Versio de Mailman Core Python"
 
 #: views/user.py:103
 msgid "Your preferences have been updated."
