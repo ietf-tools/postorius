@@ -41,6 +41,8 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 * CSV Export now includes all the data from the List Members page (Closes #625)
 * Move ``Explicit reply-to address`` setting item under ``Reply goes to list``
   in the ``Alter messages`` list settings page. (Closes #631)
+* Add support for Python 3.13.
+* Add support for Django 5.2 (LTS).
 
 Security
 --------

@@ -1,39 +1,38 @@
----
 image: ghcr.io/maxking/mailman-ci-runner
 
 include:
   - template: 'Workflows/MergeRequest-Pipelines.gitlab-ci.yml'
 
-py39-django42:
-  stage: test
-  script:
-    - tox -e py39-django42-git
+stages:
+  - quality-assurance
+  - test
 
-py310-django42:
-  stage: test
+qa:
+  stage: quality-assurance
   script:
-    - tox -e py310-django42-git
+    - tox -e qa
 
-py311-django42:
+test-django52:
   stage: test
+  parallel:
+    matrix:
+      - PYTHON_VER: ["310", "311", "312", "313"]
   script:
-    - tox -e py311-django42-git
+    - tox -e "py$PYTHON_VER-django52-git"
 
-py312-django42:
+test-django42:
   stage: test
+  parallel:
+    matrix:
+      - PYTHON_VER: ["39", "310", "311", "312"]
   script:
-    - tox -e py312-django42-git
-
-py312-django50:
-  stage: test
-  script:
-    - tox -e py312-django50-git
+    - tox -e "py$PYTHON_VER-django42-git"
 
 released:
   stage: test
   allow_failure: true
   script:
-    - tox -e py312-django50
+    - tox -e py313-django52
 
 # Uncomment when we have a better way to run tests against the
 # master. Currently, there are version constraints in all the
@@ -54,11 +53,6 @@ coverage:
     paths:
       - coverage
     expire_in: 5 days
-
-qa:
-  stage: test
-  script:
-    - tox -e qa
 
 upstream-client:
   stage: test
