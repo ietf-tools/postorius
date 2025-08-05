@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-06-30 14:03+0000\n"
+"PO-Revision-Date: 2025-08-05 14:02+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -3020,7 +3020,7 @@ msgstr "メールアドレス"
 #: templates/postorius/user/manage.html:60
 #: templates/postorius/user/manage.html:96
 msgid "List"
-msgstr "リスト"
+msgstr "メーリングリスト"
 
 #: templates/postorius/user/manage.html:62
 #: templates/postorius/user/manage.html:98
