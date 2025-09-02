@@ -6,7 +6,7 @@ var loadjs = function(rest_url, error_message) {
   $('.show-modal-btn').click(function() {
     var msgid = $(this).data('msgid');
     $.ajax({
-      url: rest_url + msgid,
+      url: rest_url + msgid + '/',
       success: function(data) {
         $('#message-source-btn').attr('href', rest_url + msgid + '?raw')
         $('#message-title').text(data.subject);
