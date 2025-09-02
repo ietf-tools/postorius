@@ -17,7 +17,6 @@ General Public License for more details.
 You should have received a copy of the GNU Lesser General Public License
 along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 
-
 .. _NEWS-1.3.14:
 
 1.3.14
@@ -43,6 +42,8 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
   in the ``Alter messages`` list settings page. (Closes #631)
 * Add support for Python 3.13.
 * Add support for Django 5.2 (LTS).
+* Added a trailing slash to the link to held messages. The missing trailing
+  slash was forcing a 301 redirect by Django. (Fixes #604)
 
 Security
 --------
