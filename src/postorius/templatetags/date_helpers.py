@@ -18,16 +18,23 @@
 #
 from django import template
 from django.utils.dateparse import parse_datetime
+from django.utils import timezone
+from zoneinfo import ZoneInfo
 
 
 register = template.Library()
-
+SOURCE_TZ = ZoneInfo("UTC")
 
 @register.filter
 def datetime_parse(value):
     """Parse string value into datetime object."""
     try:
-        return parse_datetime(value)
+        dt = parse_datetime(value)
+        if dt is None:
+            return None
+        if timezone.is_naive(dt):
+            dt = timezone.make_aware(dt, SOURCE_TZ)
+        return dt
     except ValueError:
         # If they are invalid dates, just return them back.
         return value
