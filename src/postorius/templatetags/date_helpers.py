@@ -25,6 +25,7 @@ from zoneinfo import ZoneInfo
 register = template.Library()
 SOURCE_TZ = ZoneInfo("UTC")
 
+
 @register.filter
 def datetime_parse(value):
     """Parse string value into datetime object."""
