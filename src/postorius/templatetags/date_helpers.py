@@ -16,10 +16,11 @@
 # You should have received a copy of the GNU General Public License along with
 # Postorius.  If not, see <http://www.gnu.org/licenses/>.
 #
-from django import template
-from django.utils.dateparse import parse_datetime
-from django.utils import timezone
 from zoneinfo import ZoneInfo
+
+from django import template
+from django.utils import timezone
+from django.utils.dateparse import parse_datetime
 
 
 register = template.Library()
