@@ -555,14 +555,13 @@ class MessageAcceptanceForm(ListSettingsForm):
         ),
     )
 
-    # TODO: Expose after this functionality actually works in Core.
-    # max_days_to_hold = forms.IntegerField(
-    #     min_value=0,
-    #     label=_('Discard held posts after'),
-    #     required=False,
-    #     help_text=_(
-    #         'No. of days after which held messages will be automatically'
-    #         ' discarded.'))
+    max_days_to_hold = forms.IntegerField(
+        min_value=0,
+        label=_('Discard held posts after'),
+        required=False,
+        help_text=_(
+            'No. of days after which held messages will be automatically'
+            ' discarded.  Set to zero for no automatic discard.'))
 
     accept_these_nonmembers = ListOfStringsField(
         label=_('Accept these non-members'),
@@ -848,15 +847,6 @@ class AlterMessagesForm(ListSettingsForm):
             'discouraged.'
         ),
     )
-    reply_to_address = forms.CharField(
-        label=_('Explicit reply-to address'),
-        required=False,
-        help_text=_(
-            'This option allows admins to set an explicit Reply-to address. '
-            'It is only used if the reply-to is set to use an explicitly set '
-            'header'
-        ),
-    )
     first_strip_reply_to = forms.ChoiceField(
         choices=((True, _('Yes')), (False, _('No'))),
         widget=forms.RadioSelect,
@@ -865,7 +855,7 @@ class AlterMessagesForm(ListSettingsForm):
         help_text=_(
             'Should any existing Reply-To: header found in the original '
             'message be stripped? If so, this will be done regardless of '
-            'whether an explict Reply-To: header is added by Mailman or not.'
+            'whether an explicit Reply-To: header is added by Mailman or not.'
         ),
     )
     reply_goes_to_list = forms.ChoiceField(
@@ -884,14 +874,16 @@ class AlterMessagesForm(ListSettingsForm):
             'strongly recommended for most mailing lists. \nThis option '
             'controls what Mailman does to the Reply-To: header in messages '
             'flowing through this mailing list. When set to No Munging, no '
-            'Reply-To: header is '
-            'added by Mailman, although if one is present in the original '
-            'message, it is not stripped. Setting this value to either Reply '
-            'to List, Explicit Reply, or Reply Only causes Mailman to insert '
-            'a specific Reply-To: header in all messages, overriding the '
-            'header in the original message if necessary '
-            '(Explicit Reply inserts the value of reply_to_address). '
-            'Explicit Reply-to set; no Cc added is useful for'
+            'Reply-To: header is added by Mailman, although if one is '
+            'present in the original '
+            'message, it may be stripped depending on First strip Reply-To. '
+            'Setting this value to Reply to List or either of the Explicit '
+            'Reply settings causes Mailman to insert '
+            'a specific Reply-To: header in all messages, either adding to or '
+            'overriding the header in the original message depending on First '
+            'Strip Reply-To. Explicit Reply inserts the value of Explicit '
+            'reply-to_address, Reply goes to list inserts the list posting '
+            'address. Explicit Reply-to set; no Cc added is useful for'
             'announce-only lists where you want to avoid someone replying '
             'to the list address. There are many reasons not to introduce or '
             'override the Reply-To: header. One is that some posters depend '
@@ -911,6 +903,15 @@ class AlterMessagesForm(ListSettingsForm):
             'about the changes occurs on a developers mailing list. To '
             'support these types of mailing lists, select Explicit Reply and '
             'set the Reply-To: address option to point to the parallel list.'
+        ),
+    )
+    reply_to_address = forms.CharField(
+        label=_('Explicit reply-to address'),
+        required=False,
+        help_text=_(
+            'This option allows admins to set an explicit Reply-to address. '
+            'It is only used if the reply-to is set to use an explicitly set '
+            'header'
         ),
     )
     posting_pipeline = forms.ChoiceField(

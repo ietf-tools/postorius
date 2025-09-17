@@ -9,13 +9,14 @@
 # Yang Yulin <yylteam@hotmail.com>, 2022.
 # Eric <hamburger1024@mailbox.org>, 2022.
 # LS-Shandong <LS-Shandong@users.noreply.hosted.weblate.org>, 2024.
+# "Cheng R.Zhu" <zcr@users.noreply.hosted.weblate.org>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-06 18:46+0000\n"
-"PO-Revision-Date: 2024-12-17 11:00+0000\n"
-"Last-Translator: LS-Shandong <LS-Shandong@users.noreply.hosted.weblate.org>\n"
+"POT-Creation-Date: 2025-06-24 21:49+0000\n"
+"PO-Revision-Date: 2025-05-29 15:50+0000\n"
+"Last-Translator: \"Cheng R.Zhu\" <zcr@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/gnu-mailman/postorius/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -23,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.9\n"
+"X-Generator: Weblate 5.12-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -74,8 +75,9 @@ msgid "Normally empty.  Used only for unusual Postfix configs."
 msgstr "通常为空。仅用于特别的 Postfix 配置。"
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
+#, fuzzy
 msgid "Base Url"
-msgstr ""
+msgstr "基地址"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
 #, fuzzy
@@ -85,7 +87,7 @@ msgstr "请输入有效的域名或不输入任何内容。"
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "用于访问Postorius的基地址。"
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -196,7 +198,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "审核"
 
-#: forms/fields.py:191 forms/list_forms.py:1310
+#: forms/fields.py:191 forms/list_forms.py:1311
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "列表默认"
@@ -291,7 +293,7 @@ msgstr "在列表索引中公布此列表"
 msgid "Hide this list in list index"
 msgstr "在列表索引中隐藏此列表"
 
-#: forms/list_forms.py:94 forms/list_forms.py:1153
+#: forms/list_forms.py:94 forms/list_forms.py:1154
 msgid "Short Description"
 msgstr "简短描述"
 
@@ -347,7 +349,7 @@ msgstr "请输入有效的电子邮件地址。"
 msgid "Your name (optional)"
 msgstr "你的名称（可选）"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1456 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
 msgid "Primary Address ({})"
 msgstr "主要地址（{}）"
 
@@ -404,7 +406,7 @@ msgstr ""
 "审核：版主将需要手动授权每个退订。\n"
 "确认后审核：退订首先需要确认，然后需要版主授权。"
 
-#: forms/list_forms.py:278 forms/list_forms.py:780
+#: forms/list_forms.py:278 forms/list_forms.py:779
 #: templates/postorius/lists/held_messages.html:31
 #: templates/postorius/lists/held_messages.html:122
 #: templates/postorius/lists/pending_confirmations.html:37
@@ -422,27 +424,27 @@ msgstr "站点管理员"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
-#: forms/list_forms.py:526 forms/list_forms.py:660 forms/list_forms.py:667
-#: forms/list_forms.py:720 forms/list_forms.py:810 forms/list_forms.py:821
-#: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
-#: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
-#: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
-#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
-#: forms/list_forms.py:1308 forms/user_forms.py:63
+#: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
+#: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
+#: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
+#: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
+#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
+#: forms/list_forms.py:1309 forms/user_forms.py:63
 msgid "Yes"
 msgstr "是"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
-#: forms/list_forms.py:526 forms/list_forms.py:660 forms/list_forms.py:667
-#: forms/list_forms.py:720 forms/list_forms.py:810 forms/list_forms.py:821
-#: forms/list_forms.py:841 forms/list_forms.py:861 forms/list_forms.py:926
-#: forms/list_forms.py:965 forms/list_forms.py:982 forms/list_forms.py:1060
-#: forms/list_forms.py:1071 forms/list_forms.py:1085 forms/list_forms.py:1097
-#: forms/list_forms.py:1111 forms/list_forms.py:1122 forms/list_forms.py:1145
-#: forms/list_forms.py:1207 forms/list_forms.py:1216 forms/list_forms.py:1240
-#: forms/list_forms.py:1309 forms/user_forms.py:63
+#: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
+#: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
+#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
+#: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
+#: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
+#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
+#: forms/list_forms.py:1310 forms/user_forms.py:63
 msgid "No"
 msgstr "否"
 
@@ -728,11 +730,23 @@ msgstr ""
 "如果发帖有超过或等于这个数量的收件人（To: 和 Cc:），发帖将被搁置等待审核。此"
 "选项可用于阻止群发邮件被接受。值设为 0 则禁用该检查。"
 
-#: forms/list_forms.py:568
+#: forms/list_forms.py:560
+#, fuzzy
+#| msgid "Discard the message"
+msgid "Discard held posts after"
+msgstr "丢弃此消息"
+
+#: forms/list_forms.py:563
+msgid ""
+"No. of days after which held messages will be automatically discarded.  Set "
+"to zero for no automatic discard."
+msgstr ""
+
+#: forms/list_forms.py:567
 msgid "Accept these non-members"
 msgstr "接受这些非成员"
 
-#: forms/list_forms.py:571
+#: forms/list_forms.py:570
 msgid ""
 "This is a list, one per line, of regexps matching addresses or other lists "
 "on this server whose members are allowed to post to this mailing list "
@@ -749,11 +763,11 @@ msgstr ""
 "虽然可以在此处输入非正则表达式地址，但建议将该地址作为非成员添加，并将非成员"
 "的审核设置为默认处理。"
 
-#: forms/list_forms.py:586
+#: forms/list_forms.py:585
 msgid "Hold these non-members"
 msgstr "搁置这些非成员"
 
-#: forms/list_forms.py:589
+#: forms/list_forms.py:588
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are held automatically. Entries are regexps beginning with `^' "
@@ -766,11 +780,11 @@ msgstr ""
 "在这里输入非正则表达式的地址，这时这些地址会被添加为非成员，并设定这些非成员"
 "的审核动作为搁置。"
 
-#: forms/list_forms.py:600
+#: forms/list_forms.py:599
 msgid "Reject these non-members"
 msgstr "拒绝这些非成员"
 
-#: forms/list_forms.py:603
+#: forms/list_forms.py:602
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are rejected with notice to the sender. Entries are regexps "
@@ -783,11 +797,11 @@ msgstr ""
 "可以在这里输入非正则表达式的地址，这时这些地址会被添加为非成员，并设定这些非"
 "成员的审核动作为拒绝。"
 
-#: forms/list_forms.py:615
+#: forms/list_forms.py:614
 msgid "Discard these non-members"
 msgstr "丢弃这些非成员"
 
-#: forms/list_forms.py:618
+#: forms/list_forms.py:617
 msgid ""
 "This is a list, one per line, of regexps matching nonmember addresses, posts "
 "from which are discarded automatically. Entries are regexps beginning with "
@@ -800,77 +814,77 @@ msgstr ""
 "里输入非正则表达式的地址，这时这些地址会被添加为非成员，并设定这些非成员的审"
 "核动作为丢弃。"
 
-#: forms/list_forms.py:642
+#: forms/list_forms.py:641
 msgid "Invalid alias regexp: {}: {}"
 msgstr "无效的别名正则表达式：{}：{}"
 
-#: forms/list_forms.py:649
+#: forms/list_forms.py:648
 msgid "Invalid alias email: {}"
 msgstr "无效的别名电子邮件：{}"
 
-#: forms/list_forms.py:663
+#: forms/list_forms.py:662
 msgid "Enable Digests"
 msgstr "启用摘要"
 
-#: forms/list_forms.py:664
+#: forms/list_forms.py:663
 msgid "Should Mailman enable digests for this MailingList?"
 msgstr "Mailman 是否要在此邮件列表启用摘要？"
 
-#: forms/list_forms.py:670
+#: forms/list_forms.py:669
 msgid "Send Digest Periodically"
 msgstr "定期发送摘要"
 
-#: forms/list_forms.py:671
+#: forms/list_forms.py:670
 msgid "Should Mailman send out digests periodically?"
 msgstr "Mailman 是否要定期发送摘要？"
 
-#: forms/list_forms.py:677
+#: forms/list_forms.py:676
 msgid "Digest Volume Frequency"
 msgstr "摘要卷号频率"
 
-#: forms/list_forms.py:679
+#: forms/list_forms.py:678
 msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
 msgstr "Mailman 要使用什么频率来增加摘要卷号和重置期数？"
 
-#: forms/list_forms.py:684
+#: forms/list_forms.py:683
 msgid "Digest size threshold"
 msgstr "摘要大小阈值"
 
-#: forms/list_forms.py:686
+#: forms/list_forms.py:685
 msgid "How big in Kb should a digest be before it gets sent out?"
 msgstr "摘要被发出前应该达到的大小？以 Kb 为单位。"
 
-#: forms/list_forms.py:697
+#: forms/list_forms.py:696
 msgid "DMARC mitigation action"
 msgstr "DMARC 缓解动作"
 
-#: forms/list_forms.py:701
+#: forms/list_forms.py:700
 msgid "Please choose a DMARC mitigation action."
 msgstr "请选择 DMARC 缓解措施的动作。"
 
-#: forms/list_forms.py:704
+#: forms/list_forms.py:703
 msgid "No DMARC mitigations"
 msgstr "不用 DMARC 缓解措施"
 
-#: forms/list_forms.py:705
+#: forms/list_forms.py:704
 msgid "Replace From: with list address"
 msgstr "替换发件人为列表地址"
 
-#: forms/list_forms.py:708
+#: forms/list_forms.py:707
 msgid "Wrap the message in an outer message From: the list."
 msgstr "将消息包装在发件人（From:）为列表的外部信息内。"
 
-#: forms/list_forms.py:710
+#: forms/list_forms.py:709
 msgid "Reject the message"
 msgstr "拒绝此消息"
 
-#: forms/list_forms.py:711
+#: forms/list_forms.py:710
 msgid "Discard the message"
 msgstr "丢弃此消息"
 
-#: forms/list_forms.py:714
+#: forms/list_forms.py:713
 msgid ""
 "The action to apply to messages From: a domain publishing a DMARC policy of "
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
@@ -879,11 +893,11 @@ msgstr ""
 "发件人（From:）为发布了拒绝或隔离 DMARC 策略的域的消息，或者 DMARC 缓解措施设"
 "为无条件启用时的所有消息，将会应用的动作。"
 
-#: forms/list_forms.py:723
+#: forms/list_forms.py:722
 msgid "DMARC Mitigate unconditionally"
 msgstr "DMARC 无条件缓解措施"
 
-#: forms/list_forms.py:725
+#: forms/list_forms.py:724
 msgid ""
 "If DMARC mitigation action is munge_from or wrap_message, should it apply to "
 "all messages regardless of the DMARC policy of the From: domain."
@@ -891,11 +905,11 @@ msgstr ""
 "如果 DMARC 缓解动作是 munge_from 或 wrap_message，它是否要应用于所有消息，而"
 "不管发件人（From:）域的 DMARC 策略如何。"
 
-#: forms/list_forms.py:731
+#: forms/list_forms.py:730
 msgid "DMARC Addresses"
 msgstr "DMARC 地址"
 
-#: forms/list_forms.py:734
+#: forms/list_forms.py:733
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
@@ -903,11 +917,11 @@ msgid ""
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
 
-#: forms/list_forms.py:742
+#: forms/list_forms.py:741
 msgid "DMARC rejection notice"
 msgstr "DMARC 拒绝通知"
 
-#: forms/list_forms.py:746
+#: forms/list_forms.py:745
 msgid ""
 "Text to replace the default reason in any rejection notice to be sent when "
 "DMARC mitigation action of reject applies."
@@ -915,11 +929,11 @@ msgstr ""
 "当应用了拒绝的 DMARC 缓解动作时，用于替换要发送的任何拒绝通知中的默认原因的文"
 "本。"
 
-#: forms/list_forms.py:751
+#: forms/list_forms.py:750
 msgid "DMARC wrapped message text"
 msgstr "DMARC 包装消息文本"
 
-#: forms/list_forms.py:755
+#: forms/list_forms.py:754
 msgid ""
 "Text to be added as a separate text/plain MIME part preceding the original "
 "message part in the wrapped message when DMARC mitigation action of wrap "
@@ -928,21 +942,21 @@ msgstr ""
 "当应用了包装消息的 DMARC 缓解动作时，包装消息中前插到原始消息前作为单独的纯文"
 "本（text/plain）MIME 部分添加的文本。"
 
-#: forms/list_forms.py:763 templates/postorius/lists/summary.html:146
+#: forms/list_forms.py:762 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
 #: templatetags/membership_helpers.py:81 templatetags/membership_helpers.py:87
 msgid "None"
 msgstr "无"
 
-#: forms/list_forms.py:764
+#: forms/list_forms.py:763
 msgid "Individual"
 msgstr "个人"
 
-#: forms/list_forms.py:765
+#: forms/list_forms.py:764
 msgid "Full"
 msgstr "完全"
 
-#: forms/list_forms.py:769
+#: forms/list_forms.py:768
 msgid ""
 "\n"
 "    None: No personalization.\n"
@@ -960,21 +974,21 @@ msgstr ""
 "\n"
 "    完全：“个人”个性化的所有设置加上寄件人首部修改。 "
 
-#: forms/list_forms.py:781 templates/postorius/lists/held_messages.html:30
+#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:30
 #: templates/postorius/lists/held_messages.html:121
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "拒绝"
 
-#: forms/list_forms.py:782
+#: forms/list_forms.py:781
 msgid "Forward"
 msgstr "转发"
 
-#: forms/list_forms.py:783
+#: forms/list_forms.py:782
 msgid "Preserve"
 msgstr "保留"
 
-#: forms/list_forms.py:787
+#: forms/list_forms.py:786
 msgid ""
 "Action to take on messages which have no content\n"
 "after filtering.\n"
@@ -989,25 +1003,25 @@ msgstr ""
 " 转发 = 转发消息至列表所有者。\n"
 " 保留 = 保存消息到 qfiles/bad。\n"
 
-#: forms/list_forms.py:806
+#: forms/list_forms.py:805
 msgid "Personalize"
 msgstr "个性化"
 
-#: forms/list_forms.py:813
+#: forms/list_forms.py:812
 msgid "Anonymous list"
 msgstr "匿名列表"
 
-#: forms/list_forms.py:815
+#: forms/list_forms.py:814
 msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
 msgstr "隐藏消息的发件人，替换它为列表地址（移除发件人、收件人和回复字段）"
 
-#: forms/list_forms.py:824
+#: forms/list_forms.py:823
 msgid "Include RFC2369 headers"
 msgstr "包含 RFC2369 首部"
 
-#: forms/list_forms.py:826
+#: forms/list_forms.py:825
 msgid ""
 "Yes is highly recommended. RFC 2369 defines a set of List-* headers that are "
 "normally added to every message sent to the list membership. These greatly "
@@ -1027,11 +1041,11 @@ msgstr ""
 "这些首部存在，以及如何将它们隐藏在他们的邮件客户端中。你最后的手段才是禁用这"
 "些首部，但不建议这样做（事实上，禁用这些首部的功能最终也可能消失）。"
 
-#: forms/list_forms.py:844
+#: forms/list_forms.py:843
 msgid "Include the list post header"
 msgstr "包含列表邮寄首部"
 
-#: forms/list_forms.py:846
+#: forms/list_forms.py:845
 msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
@@ -1039,76 +1053,110 @@ msgstr ""
 "对于不想包含 List-Post 首部的通知列表，此选项可以设为否，因为不鼓励往这些列表"
 "发帖。"
 
-#: forms/list_forms.py:852
+#: forms/list_forms.py:851
 msgid "Explicit reply-to address"
 msgstr "指定回复地址"
 
-#: forms/list_forms.py:855
+#: forms/list_forms.py:854
 msgid ""
 "This option allows admins to set an explicit Reply-to address. It is only "
 "used if the reply-to is set to use an explicitly set header"
 msgstr ""
 "此选项允许管理员设定一个明确的回复地址。它只用于回复设为使用明确设定首部时。"
 
-#: forms/list_forms.py:864
+#: forms/list_forms.py:863
 msgid "First strip Reply-To"
 msgstr ""
 
-#: forms/list_forms.py:866
+#: forms/list_forms.py:865
+#, fuzzy
+#| msgid ""
+#| "Should any existing Reply-To: header found in the original message be "
+#| "stripped? If so, this will be done regardless of whether an explict Reply-"
+#| "To: header is added by Mailman or not."
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
-"stripped? If so, this will be done regardless of whether an explict Reply-"
+"stripped? If so, this will be done regardless of whether an explicit Reply-"
 "To: header is added by Mailman or not."
 msgstr ""
 "是否剥除在原始消息中找到的任何已有的 Reply-To: 首部？如果是这样，无论 "
 "Mailman 是否添加了明确的 Reply-To: 首部，此操作都将进行。"
 
-#: forms/list_forms.py:872 forms/list_forms.py:878
+#: forms/list_forms.py:871 forms/list_forms.py:877
 msgid "Reply goes to list"
 msgstr "回复转至列表"
 
-#: forms/list_forms.py:875
+#: forms/list_forms.py:874
 msgid "Please choose a reply-to action."
 msgstr "请选择回复动作。"
 
-#: forms/list_forms.py:877
+#: forms/list_forms.py:876
 msgid "No Munging"
 msgstr "不伪装"
 
-#: forms/list_forms.py:879
+#: forms/list_forms.py:878
 msgid "Explicit Reply-to header set"
 msgstr "设定明确回复首部"
 
-#: forms/list_forms.py:880
+#: forms/list_forms.py:879
 msgid "Explicit Reply-to set; no Cc added"
 msgstr "设定明确回复；不添加抄送"
 
-#: forms/list_forms.py:883
+#: forms/list_forms.py:882
+#, fuzzy
+#| msgid ""
+#| "Where are replies to list messages directed? No Munging is strongly "
+#| "recommended for most mailing lists. \n"
+#| "This option controls what Mailman does to the Reply-To: header in "
+#| "messages flowing through this mailing list. When set to No Munging, no "
+#| "Reply-To: header is added by Mailman, although if one is present in the "
+#| "original message, it is not stripped. Setting this value to either Reply "
+#| "to List, Explicit Reply, or Reply Only causes Mailman to insert a "
+#| "specific Reply-To: header in all messages, overriding the header in the "
+#| "original message if necessary (Explicit Reply inserts the value of "
+#| "reply_to_address). Explicit Reply-to set; no Cc added is useful "
+#| "forannounce-only lists where you want to avoid someone replying to the "
+#| "list address. There are many reasons not to introduce or override the "
+#| "Reply-To: header. One is that some posters depend on their own Reply-To: "
+#| "settings to convey their valid return address. Another is that modifying "
+#| "Reply-To: makes it much more difficult to send private replies. See <a "
+#| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
+#| "To' Munging Considered Harmful</a> for a general discussion of this "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
+#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+#| "Some mailing lists have restricted posting privileges, with a parallel "
+#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
+#| "where software changes are posted by a revision control system, but "
+#| "discussion about the changes occurs on a developers mailing list. To "
+#| "support these types of mailing lists, select Explicit Reply and set the "
+#| "Reply-To: address option to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
 "This option controls what Mailman does to the Reply-To: header in messages "
 "flowing through this mailing list. When set to No Munging, no Reply-To: "
 "header is added by Mailman, although if one is present in the original "
-"message, it is not stripped. Setting this value to either Reply to List, "
-"Explicit Reply, or Reply Only causes Mailman to insert a specific Reply-To: "
-"header in all messages, overriding the header in the original message if "
-"necessary (Explicit Reply inserts the value of reply_to_address). Explicit "
-"Reply-to set; no Cc added is useful forannounce-only lists where you want to "
-"avoid someone replying to the list address. There are many reasons not to "
-"introduce or override the Reply-To: header. One is that some posters depend "
-"on their own Reply-To: settings to convey their valid return address. "
-"Another is that modifying Reply-To: makes it much more difficult to send "
-"private replies. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
-"harmful.html\">`Reply-To' Munging Considered Harmful</a> for a general "
-"discussion of this issue. See <a href=\"http://marc.merlins.org/netrants/"
-"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> for a "
-"dissenting opinion. Some mailing lists have restricted posting privileges, "
-"with a parallel list devoted to discussions. Examples are `patches' or "
-"`checkin' lists, where software changes are posted by a revision control "
-"system, but discussion about the changes occurs on a developers mailing "
-"list. To support these types of mailing lists, select Explicit Reply and set "
-"the Reply-To: address option to point to the parallel list."
+"message, it may be stripped depending on First strip Reply-To. Setting this "
+"value to Reply to List or either of the Explicit Reply settings causes "
+"Mailman to insert a specific Reply-To: header in all messages, either adding "
+"to or overriding the header in the original message depending on First Strip "
+"Reply-To. Explicit Reply inserts the value of Explicit reply-to_address, "
+"Reply goes to list inserts the list posting address. Explicit Reply-to set; "
+"no Cc added is useful forannounce-only lists where you want to avoid someone "
+"replying to the list address. There are many reasons not to introduce or "
+"override the Reply-To: header. One is that some posters depend on their own "
+"Reply-To: settings to convey their valid return address. Another is that "
+"modifying Reply-To: makes it much more difficult to send private replies. "
+"See <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
+"\">`Reply-To' Munging Considered Harmful</a> for a general discussion of "
+"this issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
+"html\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+"Some mailing lists have restricted posting privileges, with a parallel list "
+"devoted to discussions. Examples are `patches' or `checkin' lists, where "
+"software changes are posted by a revision control system, but discussion "
+"about the changes occurs on a developers mailing list. To support these "
+"types of mailing lists, select Explicit Reply and set the Reply-To: address "
+"option to point to the parallel list."
 msgstr ""
 "回复列表的消息定向到哪里？对于大多数邮件列表，强烈建议不使用伪装"
 "（Munging）。\n"
@@ -1128,19 +1176,19 @@ msgstr ""
 "在开发人员邮件列表中。要支持这些类型的邮件列表，请选择“明确回复”并将 Reply-"
 "To: 地址选项设置为指向并行列表。"
 
-#: forms/list_forms.py:917
+#: forms/list_forms.py:918
 msgid "Pipeline"
 msgstr "管道"
 
-#: forms/list_forms.py:923
+#: forms/list_forms.py:924
 msgid "Type of pipeline you want to use for this mailing list"
 msgstr "你想用于此邮件列表的管道类型"
 
-#: forms/list_forms.py:929
+#: forms/list_forms.py:930
 msgid "Filter content"
 msgstr "过滤内容"
 
-#: forms/list_forms.py:931
+#: forms/list_forms.py:932
 msgid ""
 "Should Mailman filter the content of list traffic according to the settings "
 "below?\n"
@@ -1149,11 +1197,11 @@ msgstr ""
 "Mailman 是否应根据以下设置过滤列表流量内容？\n"
 "<b>如果为否，则以下设置均无任何作用。</b>"
 
-#: forms/list_forms.py:937
+#: forms/list_forms.py:938
 msgid "Filter types"
 msgstr "过滤类型"
 
-#: forms/list_forms.py:940
+#: forms/list_forms.py:941
 msgid ""
 "MIME types to filter from the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1163,19 +1211,19 @@ msgstr ""
 "developer.mozilla.org/zh-CN/docs/Web/HTTP/Basics_of_HTTP/MIME_types/"
 "Common_types\">这里</a>找到。"
 
-#: forms/list_forms.py:946
+#: forms/list_forms.py:947
 msgid "Filter extensions"
 msgstr "过滤扩展名"
 
-#: forms/list_forms.py:948
+#: forms/list_forms.py:949
 msgid "Extensions to filter from the incoming posts."
 msgstr "要从来信中过滤掉的扩展名。"
 
-#: forms/list_forms.py:951
+#: forms/list_forms.py:952
 msgid "Pass types"
 msgstr "许可类型"
 
-#: forms/list_forms.py:954
+#: forms/list_forms.py:955
 msgid ""
 "MIME types to allow in the incoming posts. A list of common types can be "
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
@@ -1185,88 +1233,88 @@ msgstr ""
 "mozilla.org/zh-CN/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types\">这里"
 "</a>找到"
 
-#: forms/list_forms.py:960
+#: forms/list_forms.py:961
 msgid "Pass extensions"
 msgstr "允许扩展名"
 
-#: forms/list_forms.py:962
+#: forms/list_forms.py:963
 msgid "Extensions to allow in the incoming posts."
 msgstr "在来信中允许的扩展名。"
 
-#: forms/list_forms.py:968
+#: forms/list_forms.py:969
 msgid "Collapse alternatives"
 msgstr "折叠替代形式"
 
-#: forms/list_forms.py:970
+#: forms/list_forms.py:971
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr "Mailman 是否要折叠 multipart/alternative 直到它的第一部分内容？"
 
-#: forms/list_forms.py:978
+#: forms/list_forms.py:979
 msgid "Filter Action"
 msgstr "过滤动作"
 
-#: forms/list_forms.py:985
+#: forms/list_forms.py:986
 msgid "Convert html to plaintext"
 msgstr "转换 HTML 为纯文本"
 
-#: forms/list_forms.py:987
+#: forms/list_forms.py:988
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
 msgstr ""
 "Mailman 是否要转换 text/html 部分为纯文本？此转换在 MIME 附件剥离后进行。"
 
-#: forms/list_forms.py:1000
+#: forms/list_forms.py:1001
 msgid "Respond and continue processing"
 msgstr "响应后继续处理"
 
-#: forms/list_forms.py:1001
+#: forms/list_forms.py:1002
 msgid "Respond and discard message"
 msgstr "响应后丢弃消息"
 
-#: forms/list_forms.py:1002
+#: forms/list_forms.py:1003
 msgid "No automatic response"
 msgstr "不自动响应"
 
-#: forms/list_forms.py:1007
+#: forms/list_forms.py:1008
 msgid "Autorespond to list owner"
 msgstr "自动响应给列表所有者"
 
-#: forms/list_forms.py:1009
+#: forms/list_forms.py:1010
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr "Mailman 是否要对发送至 -owner 地址的电子邮件发送自动响应？"
 
-#: forms/list_forms.py:1014
+#: forms/list_forms.py:1015
 msgid "Autoresponse owner text"
 msgstr "自动响应所有者文本"
 
-#: forms/list_forms.py:1017
+#: forms/list_forms.py:1018
 msgid "Auto-response text to send to -owner emails."
 msgstr "发送至 -owner 电子邮件的自动响应文本。"
 
-#: forms/list_forms.py:1022
+#: forms/list_forms.py:1023
 msgid "Autorespond postings"
 msgstr "自动响应发帖"
 
-#: forms/list_forms.py:1024
+#: forms/list_forms.py:1025
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr "Mailman 是否要发送自动反应给邮件列表发帖人？"
 
-#: forms/list_forms.py:1028
+#: forms/list_forms.py:1029
 msgid "Autoresponse postings text"
 msgstr "自动响应发帖文本"
 
-#: forms/list_forms.py:1031
+#: forms/list_forms.py:1032
 msgid "Auto-response text to send to mailing list posters."
 msgstr "发送至邮件列表发帖人的自动响应文本。"
 
-#: forms/list_forms.py:1036
+#: forms/list_forms.py:1037
 msgid "Autorespond requests"
 msgstr "自动响应请求"
 
-#: forms/list_forms.py:1038
+#: forms/list_forms.py:1039
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -request address? "
 "If you choose yes, decide whether you want Mailman to discard the original "
@@ -1275,19 +1323,19 @@ msgstr ""
 "Mailman 是否对发至 -request 地址的电子邮件发送自动响应？如果你选择是，你需要"
 "确定要 Mailman 丢弃原始电子邮件，还是将其作为普通的邮件命令转发到系统。"
 
-#: forms/list_forms.py:1045
+#: forms/list_forms.py:1046
 msgid "Autoresponse request text"
 msgstr "自动响应请求文本"
 
-#: forms/list_forms.py:1048
+#: forms/list_forms.py:1049
 msgid "Auto-response text to send to -request emails."
 msgstr "发送至 -request 电子邮件的自动响应文本。"
 
-#: forms/list_forms.py:1051
+#: forms/list_forms.py:1052
 msgid "Autoresponse grace period"
 msgstr "自动响应宽限期"
 
-#: forms/list_forms.py:1053
+#: forms/list_forms.py:1054
 msgid ""
 "Number of days between auto-responses to either the mailing list or -"
 "request/-owner address from the same poster. Set to zero (or negative) for "
@@ -1296,11 +1344,11 @@ msgstr ""
 "发至邮件列表或同个发帖人的 -request/-owner 地址的自动响应之间的天数。设为 "
 "0（或负值）则无宽限期（即对每条消息都自动响应）。"
 
-#: forms/list_forms.py:1063
+#: forms/list_forms.py:1064
 msgid "Notify users of held messages"
 msgstr "通知用户搁置消息"
 
-#: forms/list_forms.py:1065
+#: forms/list_forms.py:1066
 msgid ""
 "Should Mailman notify users about their messages held for approval. If you "
 "say 'No', no notifications will be sent to users about the pending approval "
@@ -1309,11 +1357,11 @@ msgstr ""
 "Mailman 是否要通知用户他们的消息被搁置等待批准。如果选择“否”，则不会向用户发"
 "送有关其消息待批准的通知。"
 
-#: forms/list_forms.py:1074 forms/list_forms.py:1315
+#: forms/list_forms.py:1075 forms/list_forms.py:1316
 msgid "Send welcome message"
 msgstr "发送欢迎消息"
 
-#: forms/list_forms.py:1076
+#: forms/list_forms.py:1077
 msgid ""
 "Send welcome message to newly subscribed members? Turn this off only if you "
 "plan on subscribing people manually and don't want them to know that you did "
@@ -1326,11 +1374,11 @@ msgstr ""
 "透明地迁移到 Mailman 很有用。\n"
 "欢迎消息的文本可以通过模板标签页设定。"
 
-#: forms/list_forms.py:1088
+#: forms/list_forms.py:1089
 msgid "Send goodbye message"
 msgstr "发送告别消息"
 
-#: forms/list_forms.py:1090
+#: forms/list_forms.py:1091
 msgid ""
 "Send goodbye message to newly unsubscribed members? Turn this off only if "
 "you plan on unsubscribing people manually and don't want them to know that "
@@ -1341,11 +1389,11 @@ msgstr ""
 "知道，才需要关闭此选项。\n"
 "告别消息的文本可以通过模板标签页设定。"
 
-#: forms/list_forms.py:1099
+#: forms/list_forms.py:1100
 msgid "Admin immed notify"
 msgstr "管理员即时通知"
 
-#: forms/list_forms.py:1101
+#: forms/list_forms.py:1102
 msgid ""
 "Should the list moderators get immediate notice of new requests, as well as "
 "daily notices about collected ones? List moderators (and list "
@@ -1358,46 +1406,46 @@ msgstr ""
 "管理员）会每天收到待批准请求的提醒，比如对受审核列表的订阅，或者由于某种原因"
 "搁置的发帖。设置此选项会导致新请求到达时立即发送通知。 "
 
-#: forms/list_forms.py:1113
+#: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
 msgstr ""
 
-#: forms/list_forms.py:1115
+#: forms/list_forms.py:1116
 msgid ""
 "If the above Admin immed notify setting is Yes, should the notice of a held "
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
 
-#: forms/list_forms.py:1124
+#: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
 msgstr "通知管理员成员关系变更"
 
-#: forms/list_forms.py:1126
+#: forms/list_forms.py:1127
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr "管理员是否要获得订阅和退订的通知？"
 
-#: forms/list_forms.py:1133
+#: forms/list_forms.py:1134
 msgid "Not Moderated"
 msgstr "不审核"
 
-#: forms/list_forms.py:1134
+#: forms/list_forms.py:1135
 msgid "Moderated but allows for open posting"
 msgstr "受审核但允许公开发帖"
 
-#: forms/list_forms.py:1135
+#: forms/list_forms.py:1136
 msgid "Moderated"
 msgstr "受审核"
 
-#: forms/list_forms.py:1147
+#: forms/list_forms.py:1148
 msgid "Show list on index page"
 msgstr "显示列表于索引页"
 
-#: forms/list_forms.py:1149
+#: forms/list_forms.py:1150
 msgid "Choose whether to include this list on the list of all lists"
 msgstr "选择是否在全部列表中包含此列表"
 
-#: forms/list_forms.py:1156
+#: forms/list_forms.py:1157
 msgid ""
 "This description is used when the mailing list is listed with other mailing "
 "lists, or in headers, and so forth. It should be as succinct as you can get "
@@ -1406,89 +1454,89 @@ msgstr ""
 "此描述用于邮件列表与其他邮件列表一起列出，或者在标题中，等等的场景。它应该尽"
 "可能的简洁，同时也要写明白它是什么列表。"
 
-#: forms/list_forms.py:1163
+#: forms/list_forms.py:1164
 msgid "Long Description"
 msgstr "详细描述"
 
-#: forms/list_forms.py:1164
+#: forms/list_forms.py:1165
 msgid "A longer description of this mailing list."
 msgstr "此邮件列表的较长描述。"
 
-#: forms/list_forms.py:1169
+#: forms/list_forms.py:1170
 msgid "Display name"
 msgstr "显示名称"
 
-#: forms/list_forms.py:1171
+#: forms/list_forms.py:1172
 msgid "Display name is the name shown in the web interface."
 msgstr "显示名称时展示在 web 界面的名称。"
 
-#: forms/list_forms.py:1174
+#: forms/list_forms.py:1175
 msgid "Subject prefix"
 msgstr "主题前缀"
 
-#: forms/list_forms.py:1179
+#: forms/list_forms.py:1180
 msgid "Preferred Language"
 msgstr "首选语言"
 
-#: forms/list_forms.py:1185
+#: forms/list_forms.py:1186
 msgid "Members List Visibility"
 msgstr "成员列表可见性"
 
-#: forms/list_forms.py:1190
+#: forms/list_forms.py:1191
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "允许谁可以查看此邮件列表的成员列表？"
 
-#: forms/list_forms.py:1209
+#: forms/list_forms.py:1210
 msgid "Gateway to mail"
 msgstr "邮件的网关"
 
-#: forms/list_forms.py:1211
+#: forms/list_forms.py:1212
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr "标志，指示发至链接的新闻组的帖子应该为通向列表。"
 
-#: forms/list_forms.py:1218
+#: forms/list_forms.py:1219
 msgid "Gateway to news"
 msgstr "新闻的网关"
 
-#: forms/list_forms.py:1220
+#: forms/list_forms.py:1221
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr "标志，指示发至列表的帖子应该通向链接的新闻组。"
 
-#: forms/list_forms.py:1225
+#: forms/list_forms.py:1226
 msgid "Linked Newsgroup"
 msgstr "链接的新闻组"
 
-#: forms/list_forms.py:1227
+#: forms/list_forms.py:1228
 msgid "The name of the linked newsgroup."
 msgstr "链接的新闻组的名称。"
 
-#: forms/list_forms.py:1230
+#: forms/list_forms.py:1231
 msgid "Newsgroup moderation"
 msgstr "新闻组审核"
 
-#: forms/list_forms.py:1235
+#: forms/list_forms.py:1236
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "用于链接的新闻组的审核策略，如果存在的话。"
 
-#: forms/list_forms.py:1242
+#: forms/list_forms.py:1243
 msgid "NNTP Include subject prefix "
 msgstr "NNTP 包含主题前缀 "
 
-#: forms/list_forms.py:1244
+#: forms/list_forms.py:1245
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr "标志，指示列表的“主题前缀”是否要包含在通向 usenet 的发帖中。"
 
-#: forms/list_forms.py:1254
+#: forms/list_forms.py:1255
 msgid "Emails to mass subscribe"
 msgstr "要批量订阅的电子邮件"
 
-#: forms/list_forms.py:1256
+#: forms/list_forms.py:1257
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1506,37 +1554,37 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "使用后三个格式可以关联显示名称与地址\n"
 
-#: forms/list_forms.py:1267
+#: forms/list_forms.py:1268
 msgid "Pre confirm"
 msgstr "预确认"
 
-#: forms/list_forms.py:1270
+#: forms/list_forms.py:1271
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "如果勾选，用户将不用确认他们的订阅。"
 
-#: forms/list_forms.py:1276
+#: forms/list_forms.py:1277
 msgid "Pre approved"
 msgstr "预批准"
 
-#: forms/list_forms.py:1279
+#: forms/list_forms.py:1280
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr "如果勾选，版主将不用批准订阅请求。"
 
-#: forms/list_forms.py:1286
+#: forms/list_forms.py:1287
 msgid "Pre Verified"
 msgstr "预验证"
 
-#: forms/list_forms.py:1289
+#: forms/list_forms.py:1290
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr "如果勾选，用户将不用验证他们的电子邮件是否有效。"
 
-#: forms/list_forms.py:1296
+#: forms/list_forms.py:1297
 msgid "Invitation"
 msgstr "邀请"
 
-#: forms/list_forms.py:1299
+#: forms/list_forms.py:1300
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1544,7 +1592,7 @@ msgstr ""
 "如果勾选，将忽略其他复选框并且用户将被发送邀请以加入列表，然后在接受后完成订"
 "阅。"
 
-#: forms/list_forms.py:1317
+#: forms/list_forms.py:1318
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1553,67 +1601,67 @@ msgstr ""
 "如果设为“是”或“否”，将对这些订阅者忽略列表的 send_welcome_message 默认设置，"
 "并且根据选择发送或不发送欢迎消息。"
 
-#: forms/list_forms.py:1357
+#: forms/list_forms.py:1358
 msgid "Emails to Unsubscribe"
 msgstr "要退订的电子邮件"
 
-#: forms/list_forms.py:1358
+#: forms/list_forms.py:1359
 msgid "Add one email address on each line"
 msgstr "没一行添加一个电子邮件地址"
 
-#: forms/list_forms.py:1374
+#: forms/list_forms.py:1375
 msgid "Default antispam action"
 msgstr "默认反垃圾动作"
 
-#: forms/list_forms.py:1379
+#: forms/list_forms.py:1380
 msgid "Header"
 msgstr "首部"
 
-#: forms/list_forms.py:1380
+#: forms/list_forms.py:1381
 msgid "Email header to filter on (case-insensitive)."
 msgstr "要过滤的电子邮件首部（区分大小写）。"
 
-#: forms/list_forms.py:1382
+#: forms/list_forms.py:1383
 msgid "Please enter a header."
 msgstr "请输入首部。"
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1384
 msgid "Please enter a valid header."
 msgstr "请输入有效的首部。"
 
-#: forms/list_forms.py:1387
+#: forms/list_forms.py:1388
 msgid "Pattern"
 msgstr "模式"
 
-#: forms/list_forms.py:1389
+#: forms/list_forms.py:1390
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "匹配首部值的正则表达式 (不区分大小写）。"
 
-#: forms/list_forms.py:1393
+#: forms/list_forms.py:1394
 msgid "Please enter a pattern."
 msgstr "请输入模式。"
 
-#: forms/list_forms.py:1394
+#: forms/list_forms.py:1395
 msgid "Please enter a valid pattern."
 msgstr "请输入游戏的模式。"
 
-#: forms/list_forms.py:1398 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1399 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "动作"
 
-#: forms/list_forms.py:1399
+#: forms/list_forms.py:1400
 msgid "Please enter a valid action."
 msgstr "请输入有效的动作。"
 
-#: forms/list_forms.py:1402
+#: forms/list_forms.py:1403
 msgid "Action to take when a header matches"
 msgstr "当首部匹配时采取的动作"
 
-#: forms/list_forms.py:1437
+#: forms/list_forms.py:1438
 msgid "Select Email"
 msgstr "选择电子邮件"
 
-#: forms/list_forms.py:1463
+#: forms/list_forms.py:1464
 msgid "Data"
 msgstr "数据"
 

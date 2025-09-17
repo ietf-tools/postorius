@@ -17,7 +17,6 @@ General Public License for more details.
 You should have received a copy of the GNU Lesser General Public License
 along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 
-
 .. _NEWS-1.3.14:
 
 1.3.14
@@ -39,11 +38,18 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
   empty alerts are no longer displayed. (See !962)
 * Added note to list deletion confirmation that archives won't be deleted.
 * CSV Export now includes all the data from the List Members page (Closes #625)
+* Move ``Explicit reply-to address`` setting item under ``Reply goes to list``
+  in the ``Alter messages`` list settings page. (Closes #631)
+* Add support for Python 3.13.
+* Add support for Django 5.2 (LTS).
+* Added a trailing slash to the link to held messages. The missing trailing
+  slash was forcing a 301 redirect by Django. (Fixes #604)
 
 Security
 --------
 * Escape HTML in the message subject when rendering it in the Held messages
   pop-up. (See !972)
+* The help text for ``Reply goes to list`` is updated.  (Closes #630)
 
 Features
 --------
@@ -51,6 +57,8 @@ Features
   Requires mailmanclient>=3.3.6 and mailman core>=3.3.11.  (closes #594)
 * A list's ``admin_notify_held_with_attachment`` attribute is now displayed
   and can be set.  (closes #626)
+* A list's ``max_days_to_hold`` attribute is now displayed and can be set.
+  (closes #628)
 
 .. _NEWS-1.3.13:
 
