@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-08-05 14:02+0000\n"
+"PO-Revision-Date: 2025-09-18 18:02+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.14-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -605,9 +605,9 @@ msgid ""
 "formatting based on markup in the email.\n"
 "Currently, this option is only supported by Hyperkitty."
 msgstr ""
-"このオプションを使用すると、メール内のマークアップに基づく書式設定で、アーカ"
-"イブ内のメールをリッチテキストとしてレンダリングできます。\n"
-"現在、このオプションはハイパーキティでのみサポートされています。"
+"このオプションを使用すると、メール内のマークアップに基づく書式によるリッチテ"
+"キストとしてアーカイブに表示します。\n"
+"現在、このオプションは HyperKitty でのみサポートされています。"
 
 #: forms/list_forms.py:453
 msgid "Acceptable aliases"
@@ -2300,7 +2300,7 @@ msgstr "メールアドレスをブロック"
 
 #: templates/postorius/fragments/bans.html:22
 msgid "Currently banned addresses"
-msgstr "現在ブロックしているアドレス"
+msgstr "現在ブロックしているメールアドレス"
 
 #: templates/postorius/fragments/bans.html:35
 msgid "Un-ban this address"
@@ -2308,7 +2308,7 @@ msgstr "このアドレスのブロックを解除します"
 
 #: templates/postorius/fragments/bans.html:46
 msgid "No addresses are currently banned."
-msgstr "現在、ブロックしているアドレスはありません。"
+msgstr "ブロックしているメールアドレスはありません。"
 
 #: templates/postorius/index.html:7
 msgid "List Index"
@@ -2395,7 +2395,7 @@ msgstr ""
 
 #: templates/postorius/index.html:151
 msgid "There are currently no mailing lists."
-msgstr "現在メーリングリストは存在しません。"
+msgstr "該当するメーリングリストはありません。"
 
 #: templates/postorius/lists/bans.html:8
 msgid "Banned addresses"
@@ -2580,7 +2580,7 @@ msgstr "ヘッダーを表示する"
 
 #: templates/postorius/lists/held_messages.html:137
 msgid "There are currently no held messages."
-msgstr "現在、保留されているメッセージはありません。"
+msgstr "保留されているメッセージはありません。"
 
 #: templates/postorius/lists/held_messages.html:144
 msgid "Message could not be retrieved"
@@ -2683,7 +2683,7 @@ msgstr "ブロック"
 #: templates/postorius/lists/pending_confirmations.html:48
 #: templates/postorius/lists/subscription_requests.html:57
 msgid "There are currently no subscription requests for this list."
-msgstr "現在このメーリングリストへの入会申請はありません。"
+msgstr "メーリングリストへの入会申請はありません。"
 
 #: templates/postorius/lists/settings.html:7
 #: templates/postorius/menu/list_nav.html:86
@@ -3477,7 +3477,7 @@ msgstr "ユーザー %(address)s を %(role)s グループから削除しまし�
 
 #: views/list.py:1488
 msgid "No member is subscribed to the list currently."
-msgstr "現在、メーリングリストに入会しているメンバーはいません。"
+msgstr "メーリングリストに入会しているメンバーはいません。"
 
 #: views/list.py:1501
 msgid "All members have been unsubscribed from the list."
