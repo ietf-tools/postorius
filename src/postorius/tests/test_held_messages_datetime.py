@@ -40,21 +40,28 @@ class TestHeldMessagesDatetimeRendering(SimpleTestCase):
     @override_settings(
         TIME_ZONE="UTC",
         USE_TZ=True,
-        DATETIME_FORMAT="N j, Y, P"
+        USE_L10N=False,
+        DATETIME_FORMAT="Y-m-d H:i",
     )
     def test_held_date_renders_in_utc(self):
         reset_format_cache()
-        held_date_utc = "2024-03-10T01:30:00"
-        rendered = self._render(held_date_utc)
-        self.assertEqual(rendered, "March 10, 2024, 1:30 a.m.")
+        # Input is naive ISO-like string (Mailman API typical),
+        # assumed UTC by filter
+        held_date = "2024-03-10T01:30:00"
+        rendered = self._render(held_date)
+        self.assertEqual(rendered, "2024-03-10 01:30")
 
     @override_settings(
         TIME_ZONE="America/New_York",
         USE_TZ=True,
-        DATETIME_FORMAT="N j, Y, P",
+        USE_L10N=False,
+        DATETIME_FORMAT="Y-m-d H:i",
     )
     def test_held_date_renders_in_america_new_york(self):
         reset_format_cache()
+        # Choose a UTC time that crosses DST boundary when converted
+        # to New York time 2024-03-10 06:30 UTC -> 2024-03-10 01:30 EST
+        # (before spring forward at 02:00)
         held_date_utc = "2024-03-10T06:30:00"
         rendered = self._render(held_date_utc)
-        self.assertEqual(rendered, "March 10, 2024, 1:30 a.m.")
+        self.assertEqual(rendered, "2024-03-10 01:30")
