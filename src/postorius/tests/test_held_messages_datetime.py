@@ -18,6 +18,7 @@
 #
 from django.template import Context, Template
 from django.test import SimpleTestCase, override_settings
+from django.utils import timezone
 from django.utils.formats import reset_format_cache
 
 
@@ -48,7 +49,8 @@ class TestHeldMessagesDatetimeRendering(SimpleTestCase):
         # Input is naive ISO-like string (Mailman API typical),
         # assumed UTC by filter
         held_date = "2024-03-10T01:30:00"
-        rendered = self._render(held_date)
+        with timezone.override("UTC"):
+            rendered = self._render(held_date)
         self.assertEqual(rendered, "2024-03-10 01:30")
 
     @override_settings(
@@ -63,5 +65,6 @@ class TestHeldMessagesDatetimeRendering(SimpleTestCase):
         # to New York time 2024-03-10 06:30 UTC -> 2024-03-10 01:30 EST
         # (before spring forward at 02:00)
         held_date_utc = "2024-03-10T06:30:00"
-        rendered = self._render(held_date_utc)
+        with timezone.override("America/New_York"):
+            rendered = self._render(held_date_utc)
         self.assertEqual(rendered, "2024-03-10 01:30")
