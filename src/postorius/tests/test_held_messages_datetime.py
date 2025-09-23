@@ -27,7 +27,7 @@ TEMPLATE_SRC = (
     {% load date_helpers %}
     {% load tz %}
     {% with value=held_date %}
-      {{ value|datetime_parse|localtime|date:"DATETIME_FORMAT" }}
+      {{ value|datetime_parse|localtime|date:"Y-m-d H:i" }}
     {% endwith %}
     """
 )
@@ -38,12 +38,7 @@ class TestHeldMessagesDatetimeRendering(SimpleTestCase):
         tpl = Template(TEMPLATE_SRC)
         return tpl.render(Context({"held_date": held_date_str})).strip()
 
-    @override_settings(
-        TIME_ZONE="UTC",
-        USE_TZ=True,
-        USE_L10N=False,
-        DATETIME_FORMAT="Y-m-d H:i",
-    )
+    @override_settings(TIME_ZONE="UTC", USE_TZ=True)
     def test_held_date_renders_in_utc(self):
         reset_format_cache()
         # Input is naive ISO-like string (Mailman API typical),
@@ -53,12 +48,7 @@ class TestHeldMessagesDatetimeRendering(SimpleTestCase):
             rendered = self._render(held_date)
         self.assertEqual(rendered, "2024-03-10 01:30")
 
-    @override_settings(
-        TIME_ZONE="America/New_York",
-        USE_TZ=True,
-        USE_L10N=False,
-        DATETIME_FORMAT="Y-m-d H:i",
-    )
+    @override_settings(TIME_ZONE="America/New_York", USE_TZ=True)
     def test_held_date_renders_in_america_new_york(self):
         reset_format_cache()
         # Choose a UTC time that crosses DST boundary when converted
