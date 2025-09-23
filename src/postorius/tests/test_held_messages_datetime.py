@@ -37,12 +37,15 @@ class TestHeldMessagesDatetimeRendering(SimpleTestCase):
         tpl = Template(TEMPLATE_SRC)
         return tpl.render(Context({"held_date": held_date_str})).strip()
 
-    @override_settings(TIME_ZONE="UTC", USE_TZ=True,
-                       DATETIME_FORMAT="N j, Y, P")
+    @override_settings(
+        TIME_ZONE="UTC",
+        USE_TZ=True,
+        DATETIME_FORMAT="N j, Y, P"
+    )
     def test_held_date_renders_in_utc(self):
         reset_format_cache()
-        held_date = "2024-03-10T01:30:00"
-        rendered = self._render(held_date)
+        held_date_utc = "2024-03-10T01:30:00"
+        rendered = self._render(held_date_utc)
         self.assertEqual(rendered, "March 10, 2024, 1:30 a.m.")
 
     @override_settings(
