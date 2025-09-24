@@ -17,7 +17,11 @@
 # Postorius.  If not, see <http://www.gnu.org/licenses/>.
 #
 
+import sys
 import time
+from unittest import skipIf
+
+from django import __version__
 
 from postorius.templatetags.nav_helpers import (
     held_count,
@@ -26,6 +30,8 @@ from postorius.templatetags.nav_helpers import (
 from postorius.tests.utils import ViewTestCase
 
 
+@skipIf(sys.version >= '3.13.0' and __version__ >= '5.2.0',
+        'This test hangs with Python 3.13 and Django 5.2.')
 class TestNavigationHelpers(ViewTestCase):
     def setUp(self):
         super().setUp()
