@@ -44,12 +44,14 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 * Add support for Django 5.2 (LTS).
 * Added a trailing slash to the link to held messages. The missing trailing
   slash was forcing a 301 redirect by Django. (Fixes #604)
+* The help text for ``Reply goes to list`` is updated.  (Closes #630)
+* The date and time of held messages is displayed correctly when ``TIME_ZONE``
+  is set to a value other than ``UTC``.  (Closes #637)
 
 Security
 --------
 * Escape HTML in the message subject when rendering it in the Held messages
   pop-up. (See !972)
-* The help text for ``Reply goes to list`` is updated.  (Closes #630)
 
 Features
 --------
