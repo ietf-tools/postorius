@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 # srkrishna <srkrishna412@gmail.com>, 2022.
 # தமிழ்நேரம் <anishprabu.t@gmail.com>, 2024, 2025.
+# தமிழ்நேரம் <tamilneram247@gmail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-07-11 01:01+0000\n"
-"Last-Translator: தமிழ்நேரம் <anishprabu.t@gmail.com>\n"
+"PO-Revision-Date: 2025-10-03 03:02+0000\n"
+"Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ta/>\n"
 "Language: ta\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.14-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1187,18 +1188,17 @@ msgstr ""
 "அறிமுகப்படுத்தவோ அல்லது மேலெழுதவோ கூடாது என்பதற்கு பல காரணங்கள் உள்ளன: தலைப்பு. ஒன்று, "
 "சில சுவரொட்டிகள் தங்கள் சொந்த பதிலைப் பொறுத்தது: அவர்களின் சரியான வருவாய் முகவரியைத் "
 "தெரிவிக்க அமைப்புகள். மற்றொன்று பதிலை மாற்றியமைப்பது: தனிப்பட்ட பதில்களை அனுப்புவது "
-"மிகவும் கடினம். <A href = "
-"\"http://marc.merlins.org/netrants/reply-to-to-harmful.html\"> `பதில்-to "
-"'மங்கிங் தீங்கு விளைவிப்பதாகக் கருதப்படுகிறது </a> இந்தப் பிரச்சினையின் பொதுவான "
-"கலந்துரையாடலுக்கு. <A href = "
-"\"http://marc.merlins.org/netrants/reply-to-useful.html\"> `பதில்-க்கு "
-"'சுறுசுறுப்பாகக் கருதப்படுகிறது </a> ஒரு கருத்து வேறுபாடுக்கு. சில அஞ்சல் பட்டியல்கள் "
-"விவாதங்களுக்கு அர்ப்பணிக்கப்பட்ட ஒரு இணையான பட்டியலுடன், இடுகையிடும் சலுகைகளைத் தடை "
-"செய்துள்ளன. எடுத்துக்காட்டுகள் `திட்டுகள் 'அல்லது` செக்கின்' பட்டியல்கள், அங்கு மென்பொருள் "
-"மாற்றங்கள் திருத்தக் கட்டுப்பாட்டு அமைப்புமூலம் வெளியிடப்படுகின்றன, ஆனால் உருவாக்குபவர்கள் "
-"அஞ்சல் பட்டியலில் மாற்றங்கள்குறித்த விவாதம் நிகழ்கிறது. இந்த வகை அஞ்சல் பட்டியல்களை ஆதரிக்க, "
-"வெளிப்படையான பதிலைத் தேர்ந்தெடுத்து, பதிலை அமைக்கவும்: இணையான பட்டியலைச் சுட்டிக்காட்ட "
-"முகவரி விருப்பத்தை."
+"மிகவும் கடினம். <a href="
+"\"http://marc.merlins.org/netrants/reply-to-harmful.html\"> `பதில்-to 'மங்கிங் "
+"தீங்கு விளைவிப்பதாகக் கருதப்படுகிறது </a> இந்தப் பிரச்சினையின் பொதுவான கலந்துரையாடலுக்கு"
+". <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html\"> "
+"`பதில்-க்கு 'சுறுசுறுப்பாகக் கருதப்படுகிறது </a> ஒரு கருத்து வேறுபாடுக்கு. சில அஞ்சல் "
+"பட்டியல்கள் விவாதங்களுக்கு அர்ப்பணிக்கப்பட்ட ஒரு இணையான பட்டியலுடன், இடுகையிடும் சலுகைகளைத்"
+" தடை செய்துள்ளன. எடுத்துக்காட்டுகள் `திட்டுகள் 'அல்லது` செக்கின்' பட்டியல்கள், அங்கு "
+"மென்பொருள் மாற்றங்கள் திருத்தக் கட்டுப்பாட்டு அமைப்புமூலம் வெளியிடப்படுகின்றன, ஆனால் "
+"உருவாக்குபவர்கள் அஞ்சல் பட்டியலில் மாற்றங்கள்குறித்த விவாதம் நிகழ்கிறது. இந்த வகை அஞ்சல் "
+"பட்டியல்களை ஆதரிக்க, வெளிப்படையான பதிலைத் தேர்ந்தெடுத்து, பதிலை அமைக்கவும்: இணையான "
+"பட்டியலைச் சுட்டிக்காட்ட முகவரி விருப்பத்தை."
 
 #: forms/list_forms.py:918
 msgid "Pipeline"
@@ -1844,11 +1844,11 @@ msgid ""
 "html#templated-texts\">this doc</a> \n"
 msgstr ""
 "குறிப்பு: எந்தவொரு ரகசிய உள்ளடக்கத்தையும் வார்ப்புருக்கள் பகிரங்கமாக அணுகக்கூடியதால் "
-"அவற்றை சேர்க்க வேண்டாம்.\n"
+"அவற்றைச் சேர்க்க வேண்டாம்.\n"
 " இந்த மாறிகள் வார்ப்புருக்களில் பயன்படுத்தலாம்.\n"
-" $ ஐபர்கிட்டி_ஆர்ல்: ஐபர்கிட்டியில் காப்பகப்படுத்தப்பட்ட செய்திக்கு பெர்மாலின்க் - பட்டியலில் "
-"மட்டும்: உறுப்பினர்: வழக்கமான: அடிக்குறிப்பு மற்றும் பட்டியல்: உறுப்பினர்: வழக்கமான: "
-"தலைப்பு\n"
+" $ ஐபர்கிட்டி_ஆர்ல்: ஐபர்கிட்டியில் காப்பகப்படுத்தப்பட்ட செய்திக்குப் பெர்மாலின்க் - பட்டியலில் "
+"மட்டும்: உறுப்பினர்: வழக்கமான: அடிக்குறிப்பு மற்றும் பட்டியல்: உறுப்பினர்: வழக்கமான: தலைப்பு"
+"\n"
 " $ பட்டியல் பெயர்: அஞ்சல் பட்டியலின் பெயர் எ.கா. ant@example.com\n"
 " $ list_id: பட்டியல்-ஐடி தலைப்பு எ.கா. ant.example.com\n"
 " $ display_name: அஞ்சல் பட்டியலின் காட்சி பெயர் எ.கா. எறும்பு\n"
@@ -1861,9 +1861,9 @@ msgstr ""
 " $ site_email: தளத்தின் உரிமையாளர்களை அடைய மின்னஞ்சல் முகவரி\n"
 " $ மொழி: பட்டியலின் விருப்பமான மொழிக்கான இரண்டு கடித மொழி குறியீடு எ.கா. fr, en, "
 "de\n"
-" சில வார்ப்புருக்கள் கூடுதல் மாறிகளை ஏற்றுக்கொள்கின்றன. <A href = \"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\"> இந்த ஆவணம் </a> \n"
+" சில வார்ப்புருக்கள் கூடுதல் மாறிகளை ஏற்றுக்கொள்கின்றன. <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\"> இந்த ஆவணம் </a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -1875,7 +1875,7 @@ msgstr "உறுப்பினர்"
 
 #: models.py:82
 msgid "nonmember"
-msgstr "nonmember"
+msgstr "உறுப்பினர் அல்லாதவர்"
 
 #: models.py:83
 msgid "moderator"
@@ -2161,7 +2161,7 @@ msgstr "நீக்குதலை உறுதிப்படுத்தவ�
 
 #: templates/postorius/domain/confirm_delete.html:17
 msgid "Are you sure you want to permanently delete"
-msgstr "நீங்கள் நிரந்தரமாக நீக்க விரும்புகிறீர்களா?"
+msgstr "நீங்கள் நிரந்தரமாக நீக்க விரும்புகிறீர்களா"
 
 #: templates/postorius/domain/confirm_delete.html:21
 #, python-format
@@ -2363,7 +2363,7 @@ msgstr "உறுப்பினர்"
 
 #: templates/postorius/index.html:57
 msgid "Non-member"
-msgstr "உறுப்பினர் அல்லாதவர்"
+msgstr "உறுப்பினர்-அல்லாதவர்"
 
 #: templates/postorius/index.html:60
 msgid "All"
@@ -2383,7 +2383,7 @@ msgstr "பட்டியல் பெயர்"
 
 #: templates/postorius/index.html:88
 msgid "Post address"
-msgstr "முகவரி முகவரி"
+msgstr "அஞ்சல் முகவரி"
 
 #: templates/postorius/index.html:91 templates/postorius/menu/list_nav.html:68
 #: templates/postorius/menu/list_nav.html:74
@@ -2411,8 +2411,8 @@ msgid ""
 "Click to <a href=\"?all-lists\"> see all lists</a>."
 msgstr ""
 "நீங்கள் உரிமையாளர், மதிப்பீட்டாளர் அல்லது சந்தாதாரர் என்று பட்டியல்கள் மட்டுமே இங்கே "
-"காட்டப்பட்டுள்ளன. <A href = \"? அனைத்து பட்டியல்களுக்கும்” என்பதைக் சொடுக்கு செய்க> எல்லா "
-"பட்டியல்களையும் காண்க </a>."
+"காட்டப்பட்டுள்ளன. <a href=\"?all-lists\">எல்லா பட்டியல்களையும் காண</a> என்பதைக் "
+"சொடுக்குக."
 
 #: templates/postorius/index.html:145
 msgid "Only admins see unadvertised lists in the list index."
@@ -2747,8 +2747,8 @@ msgid ""
 "          "
 msgstr ""
 "\n"
-"            <a வகுப்பு = \"btn btn-primary\" href = \"%(hyperkitty_list_url)s"
-"\"> காப்பகங்கள் </a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s\"> "
+"காப்பகங்கள் </a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -3194,7 +3194,7 @@ msgstr "{} {for க்கு உரிமையாளர் அல்ல"
 
 #: views/domain.py:230
 msgid "Removed {} as an owner for {}"
-msgstr "{} க்கு க்கு உரிமையாளராக {} அகற்றப்பட்டது"
+msgstr "{} அகற்றப்பட்டது {} க்கு உரிமையாளராக"
 
 #: views/generic.py:116
 msgid "The email {} has been banned."
