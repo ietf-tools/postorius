@@ -14,13 +14,14 @@
 # Thorgrimsson <shop.news@posteo.de>, 2021.
 # Ettore Atalan <atalanttore@googlemail.com>, 2022, 2023, 2025.
 # Gian Klug <gian.klug@ict-scouts.ch>, 2024.
+# Thomas Zell <t.zell@gmx.de>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-02-05 20:02+0000\n"
-"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
+"PO-Revision-Date: 2025-10-07 21:02+0000\n"
+"Last-Translator: Thomas Zell <t.zell@gmx.de>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/de/>\n"
 "Language: de\n"
@@ -28,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 5.10-dev\n"
+"X-Generator: Weblate 5.14-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -84,7 +85,7 @@ msgstr ""
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
-msgstr ""
+msgstr "Basis-URL"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
 #, fuzzy
@@ -95,7 +96,7 @@ msgstr ""
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "Die Basis-URL um auf Postorius zuzugreifen."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -143,7 +144,7 @@ msgstr "Deaktiviert durch Unzustellbarkeitsnachrichten"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "Seit MM<2.1 deaktiviert"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
@@ -2712,7 +2713,7 @@ msgstr "Grund"
 
 #: templates/postorius/lists/held_messages.html:44
 msgid "Size"
-msgstr ""
+msgstr "Größe"
 
 #: templates/postorius/lists/held_messages.html:45
 msgid "Hold Date"
@@ -2757,7 +2758,7 @@ msgstr "Nachricht konnte nicht abgerufen werden"
 
 #: templates/postorius/lists/mass_removal.html:14
 msgid "Remove listed users"
-msgstr ""
+msgstr "Aufgelistete Benutzer entfernen"
 
 #: templates/postorius/lists/mass_subscribe.html:7
 #: templates/postorius/menu/list_nav.html:93
@@ -2796,7 +2797,7 @@ msgstr "CSV-Export"
 
 #: templates/postorius/lists/members.html:62
 msgid "Remove Selected"
-msgstr ""
+msgstr "Ausgewählte entfernen"
 
 #: templates/postorius/lists/members.html:78
 #: templates/postorius/user/address_preferences.html:32
