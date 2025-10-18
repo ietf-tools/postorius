@@ -1,0 +1,7 @@
+{% extends "postorius/base.html" %}
+{% load i18n %}
+
+{% block content %}
+    <h1>{% trans 'Too Many Requests' %}</h1>
+    <div class="alert alert-danger">{% trans "You are making too many requests." %}</div>
+{% endblock %}
