@@ -15,13 +15,14 @@
 # Ettore Atalan <atalanttore@googlemail.com>, 2022, 2023, 2025.
 # Gian Klug <gian.klug@ict-scouts.ch>, 2024.
 # Thomas Zell <t.zell@gmx.de>, 2025.
+# Christa Tabara <christa.tabara@googlemail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-10-07 21:02+0000\n"
-"Last-Translator: Thomas Zell <t.zell@gmx.de>\n"
+"PO-Revision-Date: 2025-10-24 03:02+0000\n"
+"Last-Translator: Christa Tabara <christa.tabara@googlemail.com>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/de/>\n"
 "Language: de\n"
@@ -29,7 +30,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 5.14.1-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -88,11 +89,10 @@ msgid "Base Url"
 msgstr "Basis-URL"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
-#, fuzzy
-#| msgid "Please enter a valid domain name or nothing."
 msgid "Please enter a valid URL for accessing Postorius or nothing."
 msgstr ""
-"Bitte geben Sie einen gültigen Domain-Namen an oder lassen Sie das Feld frei."
+"Bitte geben Sie eine gültigen URL für den Zugriff auf Postorius an oder "
+"lassen Sie das Feld frei."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
@@ -781,16 +781,17 @@ msgstr ""
 "von 0 unterdrückt diese Prüfung."
 
 #: forms/list_forms.py:560
-#, fuzzy
-#| msgid "Discard the message"
 msgid "Discard held posts after"
-msgstr "Nachricht verwerfen"
+msgstr "Zurückgehaltene Beiträge verwerfen nach"
 
 #: forms/list_forms.py:563
 msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
 msgstr ""
+"Anzahl der Tage, nach denen gespeicherte Nachrichten automatisch gelöscht "
+"werden. Setzen Sie den Wert auf Null, um die automatische Löschung zu "
+"deaktivieren."
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -991,6 +992,11 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
+"E-Mail-Adressen und reguläre Ausdrücke, die mit E-Mail-Adressen "
+"übereinstimmen, jeweils eine pro Zeile. Reguläre Ausdrücke beginnen mit „^“, "
+"wie in „^.*@example\\.com“. Die DMARC-Abhilfemaßnahme gilt für Beiträge, "
+"deren Absenderadresse mit einer dieser Adressen oder Mustern übereinstimmt, "
+"unabhängig von der DMARC-Richtlinie der Absenderdomain."
 
 #: forms/list_forms.py:741
 msgid "DMARC rejection notice"
@@ -1291,16 +1297,15 @@ msgid "Filter content"
 msgstr "Inhalt filtern"
 
 #: forms/list_forms.py:932
-#, fuzzy
-#| msgid ""
-#| "Should Mailman filter the content of list traffic according to the "
-#| "settings below?"
 msgid ""
 "Should Mailman filter the content of list traffic according to the settings "
 "below?\n"
 "<b>None of the settings below have any effect if this is No.</b>"
 msgstr ""
 "Soll Mailman den Inhalt der Liste anhand der Einstellungen unterhalb filtern?"
+"\n"
+"<b>Keine der folgenden Einstellungen hat eine Auswirkung, wenn diese Option "
+"auf Nein gesetzt ist.</b>"
 
 #: forms/list_forms.py:938
 msgid "Filter types"
@@ -1540,6 +1545,11 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
+"Wenn die oben genannte Einstellung „Admin sofort benachrichtigen“ auf „Ja“ "
+"gesetzt ist, sollte die Benachrichtigung über eine zurückgehaltene Nachricht "
+"die Nachricht im Anhang enthalten.  Sie sollten diese Einstellung auf „Nein“ "
+"setzen, wenn Benachrichtigungen über zurückgehaltene Spam-Nachrichten in den "
+"Spam-Filtern des Administrators abgefangen werden."
 
 #: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
@@ -1773,10 +1783,10 @@ msgid "Pattern"
 msgstr "Muster"
 
 #: forms/list_forms.py:1390
-#, fuzzy
-#| msgid "Regular expression matching the header's value."
 msgid "Regular expression matching the header's value (case-insensitive)."
-msgstr "Regulärer Ausdruck, der gegen den Header-Wert geprüft wird."
+msgstr ""
+"Regulärer Ausdruck, der mit dem Wert der Kopfzeile übereinstimmt "
+"(Groß-/Kleinschreibung wird nicht berücksichtigt)."
 
 #: forms/list_forms.py:1394
 msgid "Please enter a pattern."
@@ -1920,23 +1930,6 @@ msgid "Invalid: \"{0}\" should be either email or UUID"
 msgstr "Ungültig: \"{0}\" sollte entweder eine E-Mail oder eine UUID sein"
 
 #: models.py:43
-#, fuzzy
-#| msgid ""
-#| "Note: Do not add any secret content in templates as they are publicly "
-#| "accessible.\n"
-#| "You can use these variables in the templates. \n"
-#| "$hyperkitty_url: Permalink to archived message in Hyperkitty\n"
-#| "$listname: Name of the Mailing List e.g. ant@example.com \n"
-#| "$list_id: The List-ID header e.g. ant.example.com \n"
-#| "$display_name: Display name of the mailing list e.g. Ant \n"
-#| "$short_listname: Local part of the listname e.g. ant \n"
-#| "$domain: The domain part of the listname e.g. example.com \n"
-#| "$info: The mailing list's longer descriptive text \n"
-#| "$request_email: The email address for -request address \n"
-#| "$owner_email: The email address for -owner address \n"
-#| "$site_email: The email address to reach the owners of the site \n"
-#| "$language: The two letter language code for list's preferred language e."
-#| "g. fr, en, de \n"
 msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
@@ -1962,18 +1955,22 @@ msgstr ""
 "Hinweis: Fügen Sie keine vertraulichen Inhalte in Vorlagen hinzu, da diese "
 "öffentlich verfügbar sind.\n"
 "Sie können folgende Variablen in Vorlagen verwenden.\n"
-"$hyperkitty_url: Permalink zur archivierten Nachricht in Hyperkitty\n"
-"$listname: Name der Mailingliste, z.B. ant@example.com \n"
-"$list_id: Die List-ID Kopfzeile, z.B. ant.example.com \n"
-"$display_name: Anzeigename der Mailingliste, z.B. Ant \n"
-"$short_listname: Lokalteil des Listennamens, z.B. ant \n"
-"$domain: Der Domainteil des Listennamens, z.B. example.com \n"
+"$hyperkitty_url: Permalink zur archivierten Nachricht in Hyperkitty - nur in "
+"list:member:regular:footer und list:member:regular:header\n"
+"$listname: Name der Mailingliste, z. B. ant@example.com \n"
+"$list_id: Die List-ID Kopfzeile, z. B. ant.example.com \n"
+"$display_name: Anzeigename der Mailingliste, z. B. Ant \n"
+"$short_listname: Lokalteil des Listennamens, z. B. ant \n"
+"$domain: Der Domainteil des Listennamens, z. B. example.com \n"
 "$info: Der ausführliche Beschreibungstext der Liste\n"
 "$request_email: Die -request E-Mail-Adresse\n"
 "$owner_email: Die -owner E-Mail-Adresse\n"
 "$site_email: Die E-Mail-Adresse, um den Seitenbetreiber zu erreichen\n"
 "$language: Der zweistellige Sprachcode für die bevorzugte Sprache der Liste, "
-"z.B. fr, en, de \n"
+"z. B. fr, en, de \n"
+"Einige Vorlagen akzeptieren zusätzliche Variablen. Siehe <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">dieses Dokument</a>. \n"
 
 #: models.py:80
 msgid "owner"
@@ -2698,6 +2695,7 @@ msgstr "Akzeptieren"
 #: templates/postorius/lists/held_messages.html:34
 msgid "Click the message's subject for more options."
 msgstr ""
+"Klicken Sie auf den Betreff der Nachricht, um weitere Optionen anzuzeigen."
 
 #: templates/postorius/lists/held_messages.html:41
 msgid "Subject"
@@ -2829,7 +2827,7 @@ msgstr "Schwellwert für Bounces"
 
 #: templates/postorius/lists/members.html:119
 msgid "Masked per the user request"
-msgstr ""
+msgstr "Gemäß Benutzeranforderung maskiert"
 
 #: templates/postorius/lists/new.html:6 templates/postorius/lists/new.html:17
 msgid "Create list"
@@ -3178,6 +3176,8 @@ msgid ""
 "Are you sure you want to delete this account? This will remove the account "
 "along with all its subscriptions."
 msgstr ""
+"Möchten Sie dieses Konto wirklich löschen? Dadurch wird das Konto zusammen "
+"mit allen Abonnements entfernt."
 
 #: templates/postorius/user/list_options.html:14
 msgid "Subscription options for"
