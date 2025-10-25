@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# Ecron <ecron_89@hotmail.com>, 2021, 2023, 2024.
+# Ecron <ecron_89@hotmail.com>, 2021, 2023, 2024, 2025.
 # Ivan Fustero <ifustero@gmail.com>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2024-11-22 03:50+0000\n"
+"PO-Revision-Date: 2025-10-25 08:02+0000\n"
 "Last-Translator: Ecron <ecron_89@hotmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ca/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9-dev\n"
+"X-Generator: Weblate 5.14.1-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -74,10 +74,8 @@ msgid "Base Url"
 msgstr ""
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
-#, fuzzy
-#| msgid "Please enter a valid domain name or nothing."
 msgid "Please enter a valid URL for accessing Postorius or nothing."
-msgstr "Indiqui un domini vàlid o res."
+msgstr "Introduïu un URL vàlid per a accedir al Postorius o res."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
@@ -733,10 +731,8 @@ msgstr ""
 "s'acceptin enviaments en bloc. Un valor de 0 inhabilita la comprovació."
 
 #: forms/list_forms.py:560
-#, fuzzy
-#| msgid "Discard the message"
 msgid "Discard held posts after"
-msgstr "Descartar el missatge"
+msgstr "Descarta els missatges retinguts després de"
 
 #: forms/list_forms.py:563
 msgid ""
@@ -895,10 +891,8 @@ msgstr ""
 "domini From:."
 
 #: forms/list_forms.py:730
-#, fuzzy
-#| msgid "Addresses"
 msgid "DMARC Addresses"
-msgstr "Adreces"
+msgstr "Adreces DMARC"
 
 #: forms/list_forms.py:733
 msgid ""
@@ -1060,19 +1054,14 @@ msgid "First strip Reply-To"
 msgstr ""
 
 #: forms/list_forms.py:865
-#, fuzzy
-#| msgid ""
-#| "Should any existing Reply-To: header found in the original message be "
-#| "stripped? If so, this will be done regardless of whether an explict Reply-"
-#| "To: header is added by Mailman or not."
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
 "To: header is added by Mailman or not."
 msgstr ""
-"S'hauria de ser treure qualsevol capçalera Respondre-A: (Reply-To:) que es "
-"trobi en el missatge original? Si és així, això es farà sense considerar si "
-"Mailman afegeix o no una capçalera explícita d'Respondre-A: (Reply-To :)."
+"S'hauria de ser treure qualsevol capçalera Reply-To: que es trobi en el "
+"missatge original? Si és així, es farà sense considerar si Mailman afegeix o "
+"no una capçalera explícita de Reply-To:."
 
 #: forms/list_forms.py:871 forms/list_forms.py:877
 msgid "Reply goes to list"
@@ -1657,10 +1646,10 @@ msgid "Pattern"
 msgstr "Patró"
 
 #: forms/list_forms.py:1390
-#, fuzzy
-#| msgid "Regular expression matching the header's value."
 msgid "Regular expression matching the header's value (case-insensitive)."
-msgstr "Expressió regular que coincideix amb el valor de la capçalera."
+msgstr ""
+"Expressió regular que coincideix amb el valor de la capçalera "
+"(no diferencia majúscules i minúscules)."
 
 #: forms/list_forms.py:1394
 msgid "Please enter a pattern."
@@ -2646,8 +2635,6 @@ msgid "Address"
 msgstr "Adreça"
 
 #: templates/postorius/lists/members.html:82
-#, fuzzy
-#| msgid "Delivery status"
 msgid "Delivery Status"
 msgstr "Estat d'entrega"
 
@@ -3050,16 +3037,12 @@ msgid "User has no subscriptions."
 msgstr "L'usuari no té cap subscripció."
 
 #: templates/postorius/user/manage.html:88
-#, fuzzy
-#| msgid "Owners"
 msgid "Ownerships"
 msgstr "Propietaris"
 
 #: templates/postorius/user/manage.html:111
-#, fuzzy
-#| msgid "User has no subscriptions."
 msgid "User has no ownerships."
-msgstr "L'usuari no té cap subscripció."
+msgstr "L'usuari no té cap propietat."
 
 #: templates/postorius/user/manage.html:115
 msgid "Web Account"
@@ -3471,10 +3454,8 @@ msgid "Bounce Processing"
 msgstr "Processament de rebots"
 
 #: views/list.py:1331
-#, fuzzy
-#| msgid "Newsgroup moderation"
 msgid "Newsgroup Gateway"
-msgstr "Moderació de grup de notícies"
+msgstr "Porta d'accés grups de notícies"
 
 #: views/list.py:1399
 msgid "The settings have been updated."
