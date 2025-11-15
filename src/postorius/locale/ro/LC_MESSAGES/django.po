@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-11-12 08:51+0000\n"
+"PO-Revision-Date: 2025-11-15 19:28+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ro/>\n"
@@ -49,7 +49,7 @@ msgstr ""
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
 #: templates/postorius/index.html:89
 msgid "Description"
-msgstr ""
+msgstr "Descriere"
 
 #: forms/domain_forms.py:59 templates/postorius/domain/index.html:23
 msgid "Alias Domain"
@@ -520,7 +520,7 @@ msgstr ""
 
 #: forms/list_forms.py:393
 msgid "Plain text"
-msgstr ""
+msgstr "Text simplu"
 
 #: forms/list_forms.py:394
 msgid "Markdown text"
@@ -1774,12 +1774,12 @@ msgstr "Cont"
 #: templates/postorius/base.html:57 templates/postorius/base.html:134
 #: templates/postorius/base.html:162
 msgid "Mailman settings"
-msgstr ""
+msgstr "Configurare Mailman"
 
 #: templates/postorius/base.html:62 templates/postorius/base.html:139
 #: templates/postorius/base.html:167
 msgid "Posting activity"
-msgstr ""
+msgstr "Activitate de publicare"
 
 #: templates/postorius/base.html:68 templates/postorius/base.html:144
 #: templates/postorius/base.html:173
@@ -1853,7 +1853,7 @@ msgstr ""
 #: templates/postorius/lists/template_list.html:33
 #: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
-msgstr ""
+msgstr "Șterge"
 
 #: templates/postorius/domain/confirm_delete.html:34
 #: templates/postorius/domain/template_delete.html:28
@@ -1901,7 +1901,7 @@ msgstr ""
 
 #: templates/postorius/domain/index.html:56
 msgid "Add"
-msgstr ""
+msgstr "Adaugă"
 
 #: templates/postorius/domain/index.html:59
 #: templates/postorius/domain/template_add.html:6
@@ -2203,7 +2203,7 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:41
 msgid "Subject"
-msgstr ""
+msgstr "Subiect"
 
 #: templates/postorius/lists/held_messages.html:42
 msgid "Sender"
@@ -2362,7 +2362,7 @@ msgstr ""
 
 #: templates/postorius/lists/subscription_requests.html:22
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
@@ -2539,7 +2539,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:49
 #: templates/postorius/user/subscriptions.html:8 templatetags/nav_helpers.py:43
 msgid "Subscriptions"
-msgstr ""
+msgstr "Abonamente"
 
 #: templates/postorius/menu/user_nav.html:8
 msgid "Global Mailman preferences"
@@ -2595,7 +2595,7 @@ msgstr ""
 
 #: templates/postorius/user/all.html:20
 msgid "Search"
-msgstr ""
+msgstr "Caută"
 
 #: templates/postorius/user/all.html:35
 msgid "User"
@@ -2656,7 +2656,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:60
 #: templates/postorius/user/manage.html:96
 msgid "List"
-msgstr ""
+msgstr "Listă"
 
 #: templates/postorius/user/manage.html:62
 #: templates/postorius/user/manage.html:98
