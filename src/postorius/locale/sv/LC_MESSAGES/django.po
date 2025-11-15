@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-09-18 18:02+0000\n"
+"PO-Revision-Date: 2025-11-15 19:28+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/sv/>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 5.15-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -636,12 +636,12 @@ msgid ""
 "meaning they are anchored to the start of the string."
 msgstr ""
 "Detta är en lista, en per rad, med adresser och regexps-matchande adresser "
-"som kan accepteras i To: eller Cc: i stället för adressen till listans "
-"postning när `require_explicit_destination' är aktiverat.  Posterna är "
-"antingen e-postadresser eller regexps som matchar e-postadresser.  Regexps "
-"är poster som börjar med `^' och matchas mot varje mottagaradress i "
-"meddelandet. Matchningen utförs med Pythons re.match()-funktion, vilket "
-"innebär att de är förankrade i början av strängen."
+"som kan accepteras i To: eller Cc: i stället för adressen till listan när `"
+"require_explicit_destination' är aktiverat.  Posterna är antingen e-"
+"postadresser eller regexps som matchar e-postadresser.  Regexps är poster "
+"som börjar med `^' och matchas mot varje mottagaradress i meddelandet. "
+"Matchningen utförs med Pythons re.match()-funktion, vilket innebär att de är "
+"förankrade i början av strängen."
 
 #: forms/list_forms.py:469
 msgid "Require Explicit Destination"
@@ -652,8 +652,8 @@ msgid ""
 "This checks to ensure that the list posting address or an acceptable alias "
 "explicitly appears in a To: or Cc: header in the post."
 msgstr ""
-"Detta kontrollerar att postningsadressen för listan eller ett godtagbart "
-"alias uttryckligen visas i en To: eller Cc: rubrik i inlägget."
+"Detta kontrollerar att inläggsadressen för listan eller ett godtagbart alias "
+"uttryckligen visas i en To: eller Cc: rubrik i inlägget."
 
 #: forms/list_forms.py:479
 msgid "Administrivia"
@@ -1340,7 +1340,7 @@ msgstr "Automatisk svarstext som skickas till -owner (ägaren)."
 
 #: forms/list_forms.py:1023
 msgid "Autorespond postings"
-msgstr "Postningar med automatiska svar"
+msgstr "Inlägg med automatiska svar"
 
 #: forms/list_forms.py:1025
 msgid "Should Mailman send an auto-response to mailing list posters?"
@@ -1348,7 +1348,7 @@ msgstr "Bör Mailman skicka ett automatiskt svar till postare på sändlistan?"
 
 #: forms/list_forms.py:1029
 msgid "Autoresponse postings text"
-msgstr "Text för postningar för automatiska svar"
+msgstr "Text för inlägg med automatiska svar"
 
 #: forms/list_forms.py:1032
 msgid "Auto-response text to send to mailing list posters."
@@ -1764,7 +1764,7 @@ msgstr ""
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
-msgstr "Få egna postningar"
+msgstr "Få egna inlägg"
 
 #: forms/user_forms.py:72
 msgid ""
@@ -2142,7 +2142,7 @@ msgstr "Mailman-inställningar"
 #: templates/postorius/base.html:62 templates/postorius/base.html:139
 #: templates/postorius/base.html:167
 msgid "Posting activity"
-msgstr "Postningsaktivitet"
+msgstr "Inläggsaktivitet"
 
 #: templates/postorius/base.html:68 templates/postorius/base.html:144
 #: templates/postorius/base.html:173
