@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-11-16 20:59+0000\n"
+"PO-Revision-Date: 2025-11-18 23:43+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ro/>\n"
@@ -1292,66 +1292,76 @@ msgstr ""
 
 #: forms/list_forms.py:979
 msgid "Filter Action"
-msgstr ""
+msgstr "Acțiune filtru"
 
 #: forms/list_forms.py:986
 msgid "Convert html to plaintext"
-msgstr ""
+msgstr "Convertește html în text simplu"
 
 #: forms/list_forms.py:988
 msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
 msgstr ""
+"Trebuie Mailman să convertească părțile text/html în text simplu? Această "
+"conversie are loc după ce atașamentele MIME au fost înlăturate."
 
 #: forms/list_forms.py:1001
 msgid "Respond and continue processing"
-msgstr ""
+msgstr "Răspunde și continuă procesarea"
 
 #: forms/list_forms.py:1002
 msgid "Respond and discard message"
-msgstr ""
+msgstr "Răspunde și elimină mesajul"
 
 #: forms/list_forms.py:1003
 msgid "No automatic response"
-msgstr ""
+msgstr "Fără răspuns automat"
 
 #: forms/list_forms.py:1008
 msgid "Autorespond to list owner"
-msgstr ""
+msgstr "Răspuns automat către proprietarul listei"
 
 #: forms/list_forms.py:1010
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
+"Trebuie Mailman să trimită un răspuns automat la mesajele trimise la adresa "
+"proprietarului listei specificat de opțiunea „ -owner”?"
 
 #: forms/list_forms.py:1015
 msgid "Autoresponse owner text"
-msgstr ""
+msgstr "Textul de răspuns automat al proprietarului"
 
 #: forms/list_forms.py:1018
 msgid "Auto-response text to send to -owner emails."
 msgstr ""
+"Textul de răspuns automat pentru a fi trimis la mesajele adresate "
+"proprietarului."
 
 #: forms/list_forms.py:1023
 msgid "Autorespond postings"
-msgstr ""
+msgstr "Răspuns automat la publicări"
 
 #: forms/list_forms.py:1025
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr ""
+"Trebuie Mailman să trimită un răspuns automat celor care publică pe lista de "
+"discuții?"
 
 #: forms/list_forms.py:1029
 msgid "Autoresponse postings text"
-msgstr ""
+msgstr "Textul răspunsului automat la publicări"
 
 #: forms/list_forms.py:1032
 msgid "Auto-response text to send to mailing list posters."
 msgstr ""
+"Textul de răspuns automat pentru a fi trimis către autorii publicărilor de "
+"pe lista de discuții."
 
 #: forms/list_forms.py:1037
 msgid "Autorespond requests"
-msgstr ""
+msgstr "Răspuns automat la solicitări"
 
 #: forms/list_forms.py:1039
 msgid ""
@@ -1359,18 +1369,24 @@ msgid ""
 "If you choose yes, decide whether you want Mailman to discard the original "
 "email, or forward it on to the system as a normal mail command."
 msgstr ""
+"Trebuie Mailman să trimită un răspuns automat la mesajele trimise, la adresa "
+"„-request” a solicitantului? Dacă alegeți da, decideți dacă doriți ca "
+"Mailman să elimine mesajul original sau să îl redirecționeze către sistem ca "
+"o comandă normală de poștă electronică."
 
 #: forms/list_forms.py:1046
 msgid "Autoresponse request text"
-msgstr ""
+msgstr "Textul răspunsului automat la solicitări"
 
 #: forms/list_forms.py:1049
 msgid "Auto-response text to send to -request emails."
 msgstr ""
+"Textul răspunsului automat care va fi trimis la adresele de poștă "
+"electronică ale solicitanților „-request”."
 
 #: forms/list_forms.py:1052
 msgid "Autoresponse grace period"
-msgstr ""
+msgstr "Perioada de grație pentru răspunsul automat"
 
 #: forms/list_forms.py:1054
 msgid ""
@@ -1378,10 +1394,14 @@ msgid ""
 "request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
+"Numărul de zile între răspunsurile automate către lista de discuții sau "
+"adresa -request/-owner de la același autor. Stabiliți valoarea la zero "
+"(sau negativă) pentru a elimina perioada de grație "
+"(adică răspuns automat la fiecare mesaj)."
 
 #: forms/list_forms.py:1064
 msgid "Notify users of held messages"
-msgstr ""
+msgstr "Notifică utilizatorii cu privire la mesajele reținute"
 
 #: forms/list_forms.py:1066
 msgid ""
@@ -1389,10 +1409,13 @@ msgid ""
 "say 'No', no notifications will be sent to users about the pending approval "
 "on their messages."
 msgstr ""
+"Trebuie Mailman să notifice utilizatorii cu privire la mesajele lor care "
+"așteaptă aprobarea? Dacă răspundeți „Nu”, utilizatorii nu vor primi nicio "
+"notificare cu privire la aprobarea în așteptare a mesajelor lor."
 
 #: forms/list_forms.py:1075 forms/list_forms.py:1316
 msgid "Send welcome message"
-msgstr ""
+msgstr "Trimite mesaj de bun venit"
 
 #: forms/list_forms.py:1077
 msgid ""
@@ -1402,10 +1425,16 @@ msgid ""
 "some other mailing list manager to Mailman.\n"
 "The text of Welcome message can be set via the Templates tab."
 msgstr ""
+"Trimiteți mesaj de bun venit membrilor nou abonați? Dezactivați această "
+"opțiune numai dacă intenționați să abonați manual persoanele și nu doriți ca "
+"acestea să știe că ați făcut acest lucru. Stabilirea acestei opțiuni la Nu "
+"este cea mai utilă pentru migrarea transparentă a listelor de la un alt "
+"gestionar de liste de discuții către Mailman.\n"
+"Textul mesajului de bun venit poate fi definit prin fila «Șabloane»."
 
 #: forms/list_forms.py:1089
 msgid "Send goodbye message"
-msgstr ""
+msgstr "Trimite mesaj de rămas bun"
 
 #: forms/list_forms.py:1091
 msgid ""
@@ -1414,10 +1443,14 @@ msgid ""
 "you did so.\n"
 "The text of Goodbye message can be set via the Templates tab."
 msgstr ""
+"Trimiteți un mesaj de rămas bun membrilor care s-au dezabonat recent? "
+"Dezactivați această opțiune numai dacă intenționați să dezabonați manual "
+"persoanele și nu doriți ca acestea să afle că ați făcut acest lucru.\n"
+"Textul mesajului de rămas bun poate fi stabilit prin fila «Șabloane»."
 
 #: forms/list_forms.py:1100
 msgid "Admin immed notify"
-msgstr ""
+msgstr "Notificare imediată către administrator"
 
 #: forms/list_forms.py:1102
 msgid ""
@@ -1428,10 +1461,17 @@ msgid ""
 "reason or another. Setting this option causes notices to be sent immediately "
 "on the arrival of new requests as well. "
 msgstr ""
+"Moderatorii listei ar trebui să primească notificări imediate cu privire la "
+"cererile noi, precum și notificări zilnice cu privire la cele colectate? "
+"Moderatorii listei (și administratorii listei) primesc zilnic notificări de "
+"reamintire cu privire la cererile în așteptare pentru aprobare, cum ar fi "
+"abonamentele la o listă moderată sau publicările care sunt reținute dintr-un "
+"motiv sau altul. Activarea acestei opțiuni determină trimiterea imediată a "
+"notificărilor la primirea cererilor noi. "
 
 #: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
-msgstr ""
+msgstr "Notificarea administratorilor de mesajele reținute, cu un atașament"
 
 #: forms/list_forms.py:1116
 msgid ""
@@ -1439,34 +1479,44 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
+"Dacă opțiunea «Notificare imediată către administrator» de mai sus este "
+"stabilită la „Da”, notificarea privind un mesaj reținut trebuie să conțină "
+"mesajul atașat. Este posibil să doriți să stabiliți această opțiune la „Nu ”"
+"dacă notificările privind mesajele spam reținute sunt captate de filtrele de "
+"spam ale administratorului."
 
 #: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
 msgstr ""
+"Notificarea administratorului cu privire la modificările privind calitatea "
+"de membru"
 
 #: forms/list_forms.py:1127
 msgid "Should administrator get notices of subscribes and unsubscribes?"
 msgstr ""
+"Administratorul trebuie să primească notificări privind abonările și "
+"dezabonările?"
 
 #: forms/list_forms.py:1134
 msgid "Not Moderated"
-msgstr ""
+msgstr "Nemoderată"
 
 #: forms/list_forms.py:1135
 msgid "Moderated but allows for open posting"
-msgstr ""
+msgstr "Moderată, dar permite publicarea liberă"
 
 #: forms/list_forms.py:1136
 msgid "Moderated"
-msgstr ""
+msgstr "Moderată"
 
 #: forms/list_forms.py:1148
 msgid "Show list on index page"
-msgstr ""
+msgstr "Afișează lista pe pagina index"
 
 #: forms/list_forms.py:1150
 msgid "Choose whether to include this list on the list of all lists"
 msgstr ""
+"Alegeți dacă doriți să includeți această listă în lista tuturor listelor"
 
 #: forms/list_forms.py:1157
 msgid ""
@@ -1474,6 +1524,9 @@ msgid ""
 "lists, or in headers, and so forth. It should be as succinct as you can get "
 "it, while still identifying what the list is."
 msgstr ""
+"Această descriere este utilizată atunci când lista de discuții este listată "
+"împreună cu alte liste de discuții, sau în antete etc. Ar trebui să fie cât "
+"mai succintă posibil, identificând în același timp natura listei."
 
 #: forms/list_forms.py:1164
 msgid "Long Description"
@@ -1481,81 +1534,87 @@ msgstr "Descriere lungă"
 
 #: forms/list_forms.py:1165
 msgid "A longer description of this mailing list."
-msgstr ""
+msgstr "O descriere mai detaliată a acestei liste de discuții."
 
 #: forms/list_forms.py:1170
 msgid "Display name"
-msgstr "Afișează numele"
+msgstr "Numele afișat"
 
 #: forms/list_forms.py:1172
 msgid "Display name is the name shown in the web interface."
-msgstr ""
+msgstr "Numele afișat este numele afișat în interfața web."
 
 #: forms/list_forms.py:1175
 msgid "Subject prefix"
-msgstr ""
+msgstr "Prefixul subiectului"
 
 #: forms/list_forms.py:1180
 msgid "Preferred Language"
-msgstr ""
+msgstr "Limba preferată"
 
 #: forms/list_forms.py:1186
 msgid "Members List Visibility"
-msgstr ""
+msgstr "Vizibilitatea listei de membri"
 
 #: forms/list_forms.py:1191
 msgid "Who is allowed to see members list for this MailingList?"
-msgstr ""
+msgstr "Cine are dreptul să vadă lista membrilor acestei liste de discuții?"
 
 #: forms/list_forms.py:1210
 msgid "Gateway to mail"
-msgstr ""
+msgstr "Pasarela către poșta electronică"
 
 #: forms/list_forms.py:1212
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
+"Opțiune care indică faptul că mesajele către grupul de știri conectat "
+"trebuie să fie direcționate către listă"
 
 #: forms/list_forms.py:1219
 msgid "Gateway to news"
-msgstr ""
+msgstr "Pasarela către știri"
 
 #: forms/list_forms.py:1221
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
+"Opțiune care indică faptul că mesajele trimise către listă trebuie "
+"redirecționate către grupul de știri asociat."
 
 #: forms/list_forms.py:1226
 msgid "Linked Newsgroup"
-msgstr ""
+msgstr "Grup de știri conectat"
 
 #: forms/list_forms.py:1228
 msgid "The name of the linked newsgroup."
-msgstr ""
+msgstr "Numele grupului de știri conectat."
 
 #: forms/list_forms.py:1231
 msgid "Newsgroup moderation"
-msgstr ""
+msgstr "Moderarea grupului de știri"
 
 #: forms/list_forms.py:1236
 msgid "The moderation policy for the linked newsgroup, if there is one."
-msgstr ""
+msgstr "Politica de moderare pentru grupul de știri conectat, dacă există."
 
 #: forms/list_forms.py:1243
 msgid "NNTP Include subject prefix "
-msgstr ""
+msgstr "Prefixul subiectului inclus în NNTP "
 
 #: forms/list_forms.py:1245
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr ""
+"Opțiune care indică dacă „Prefixul subiectului” din listă trebuie inclus în "
+"mesajele trimise către Usenet."
 
 #: forms/list_forms.py:1255
 msgid "Emails to mass subscribe"
-msgstr ""
+msgstr "Adrese de poștă electronică pentru abonare în masă"
 
 #: forms/list_forms.py:1257
 msgid ""
@@ -1567,42 +1626,58 @@ msgid ""
 "jdoe@example.com (John Doe)\n"
 "Use the last three to associate a display name with the address\n"
 msgstr ""
+"Sunt acceptate următoarele formate:\n"
+"adibaciul@example.com\n"
+"&lt;adibaciul@example.com&gt;\n"
+"Adrian Dibaciul &lt;adibaciul@example.com&gt;\n"
+"\"Adrian Dibaciul\" &lt;adibaciul@example.com&gt;\n"
+"adibaciul@example.com (Adrian Dibaciul)\n"
+"Utilizați ultimele trei pentru a asocia un nume afișat cu adresa.\n"
 
 #: forms/list_forms.py:1268
 msgid "Pre confirm"
-msgstr ""
+msgstr "Pre confirmare"
 
 #: forms/list_forms.py:1271
 msgid "If checked, users will not have to confirm their subscription."
 msgstr ""
+"Dacă această opțiune este bifată, utilizatorii nu vor mai trebui să confirme "
+"abonamentul."
 
 #: forms/list_forms.py:1277
 msgid "Pre approved"
-msgstr ""
+msgstr "Pre-aprobată"
 
 #: forms/list_forms.py:1280
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
+"Dacă această opțiune este bifată, moderatorii nu vor mai trebui să aprobe "
+"cererea de abonare."
 
 #: forms/list_forms.py:1287
 msgid "Pre Verified"
-msgstr ""
+msgstr "Pre-verificată"
 
 #: forms/list_forms.py:1290
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
+"Dacă această opțiune este bifată, utilizatorii nu vor mai trebui să verifice "
+"dacă adresa lor de poștă electronică este validă."
 
 #: forms/list_forms.py:1297
 msgid "Invitation"
-msgstr ""
+msgstr "Invitație"
 
 #: forms/list_forms.py:1300
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
 msgstr ""
+"Dacă această opțiune este bifată, celelalte casete de selectare sunt "
+"ignorate, iar utilizatorii vor primi o invitație de a se alătura listei și "
+"vor fi abonați după acceptarea acesteia."
 
 #: forms/list_forms.py:1318
 msgid ""
@@ -1610,18 +1685,21 @@ msgid ""
 "will be ignored for these subscribers and a welcome message will be sent or "
 "not sent based on the choice."
 msgstr ""
+"Dacă este stabilită la „Da” sau „Nu”, configurația implicită a listei pentru "
+"send_welcome_message va fi ignorată pentru acești abonați, iar mesajul de "
+"bun venit va fi trimis sau nu, în funcție de alegere."
 
 #: forms/list_forms.py:1358
 msgid "Emails to Unsubscribe"
-msgstr ""
+msgstr "Adrese electronice pentru dezabonare"
 
 #: forms/list_forms.py:1359
 msgid "Add one email address on each line"
-msgstr ""
+msgstr "Adaugă o adresă de poștă electronică pe fiecare linie"
 
 #: forms/list_forms.py:1375
 msgid "Default antispam action"
-msgstr ""
+msgstr "Acțiune antispam implicită"
 
 #: forms/list_forms.py:1380
 msgid "Header"
@@ -1630,14 +1708,16 @@ msgstr "Antet"
 #: forms/list_forms.py:1381
 msgid "Email header to filter on (case-insensitive)."
 msgstr ""
+"Antetul mesajului pe care se aplică filtrul "
+"(nu se ține cont de majuscule/minuscule)."
 
 #: forms/list_forms.py:1383
 msgid "Please enter a header."
-msgstr ""
+msgstr "Introduceți un antet."
 
 #: forms/list_forms.py:1384
 msgid "Please enter a valid header."
-msgstr ""
+msgstr "Vă rugăm să introduceți un antet valid."
 
 #: forms/list_forms.py:1388
 msgid "Pattern"
@@ -1646,14 +1726,16 @@ msgstr "Model"
 #: forms/list_forms.py:1390
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
+"Expresie regulată care se potrivește cu valoarea antetului "
+"(nu ține cont de majuscule/minuscule)."
 
 #: forms/list_forms.py:1394
 msgid "Please enter a pattern."
-msgstr ""
+msgstr "Introduceți un model."
 
 #: forms/list_forms.py:1395
 msgid "Please enter a valid pattern."
-msgstr ""
+msgstr "Vă rugăm să introduceți un model valid."
 
 #: forms/list_forms.py:1399 templates/postorius/domain/index.html:27
 msgid "Action"
@@ -1661,15 +1743,15 @@ msgstr "Acțiune"
 
 #: forms/list_forms.py:1400
 msgid "Please enter a valid action."
-msgstr ""
+msgstr "Vă rugăm să introduceți o acțiune validă."
 
 #: forms/list_forms.py:1403
 msgid "Action to take when a header matches"
-msgstr ""
+msgstr "Acțiuni de întreprins atunci când un antet se potrivește"
 
 #: forms/list_forms.py:1438
 msgid "Select Email"
-msgstr ""
+msgstr "Selectează mesaj"
 
 #: forms/list_forms.py:1464
 msgid "Data"
@@ -1677,47 +1759,53 @@ msgstr "Date"
 
 #: forms/member_forms.py:28
 msgid "Email Address"
-msgstr ""
+msgstr "Adresa electronică"
 
 #: forms/member_forms.py:35 forms/user_forms.py:341
 msgid "Display Name"
-msgstr ""
+msgstr "Numele afișat"
 
 #: forms/member_forms.py:37
 msgid "Please enter a display name."
-msgstr ""
+msgstr "Introduceți un nume de afișat."
 
 #: forms/system.py:32
 msgid "Add ban"
-msgstr ""
+msgstr "Adăugați interdicție"
 
 #: forms/system.py:34
 msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
 msgstr ""
+"Puteți interzice o singură adresă electronică sau puteți utiliza o expresie "
+"regulată pentru a identifica adrese electronice similare."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
-msgstr ""
+msgstr "Primiți propriile mesaje"
 
 #: forms/user_forms.py:72
 msgid ""
 "Ordinarily, you will get a copy of every message you post to the list. If "
 "you don't want to receive this copy, set this option to No."
 msgstr ""
+"În mod normal, veți primi o copie a fiecărui mesaj pe care îl publicați pe "
+"listă. Dacă nu doriți să primiți această copie, stabiliți această opțiune la "
+"„Nu”."
 
 #: forms/user_forms.py:80
 msgid "Acknowledge posts"
-msgstr ""
+msgstr "Confirmare publicare"
 
 #: forms/user_forms.py:82
 msgid "Receive acknowledgement mail when you send mail to the list?"
 msgstr ""
+"Doriți să primiți un mesaj de confirmare când trimiteți un mesaj către listă?"
 
 #: forms/user_forms.py:88
 msgid "Hide address"
-msgstr ""
+msgstr "Ascunde adresa"
 
 #: forms/user_forms.py:90
 msgid ""
@@ -1725,10 +1813,14 @@ msgid ""
 "is normally shown. If you do not want your email address to show up on this "
 "membership roster, select Yes for this option."
 msgstr ""
+"Când alți membri au permisiunea de a vizualiza lista membrilor, adresa dvs. "
+"electronică este afișată în mod normal. Dacă nu doriți ca adresa dvs. "
+"electronică să apară pe această listă de membri, selectați „Da” pentru "
+"această opțiune."
 
 #: forms/user_forms.py:99
 msgid "Receive list copies (possible duplicates)"
-msgstr ""
+msgstr "Primire copii ale listei (posibile duplicate)"
 
 #: forms/user_forms.py:101
 msgid ""
@@ -1736,10 +1828,14 @@ msgid ""
 "you can opt to not receive another copy from the mailing list. Select Yes to "
 "receive copies. Select No to avoid receiving copies from the mailing list"
 msgstr ""
+"Când sunteți menționat în mod explicit în antetele „Către:” sau „Cc:” ale "
+"unui mesaj din listă, puteți opta să nu primiți o altă copie de la lista de "
+"discuții. Selectați „Da” pentru a primi copii. Selectați „Nu” pentru a evita "
+"primirea de copii de la lista de discuții."
 
 #: forms/user_forms.py:112
 msgid "Preferred language"
-msgstr ""
+msgstr "Limba preferată"
 
 #: forms/user_forms.py:114
 msgid ""
@@ -1747,10 +1843,14 @@ msgid ""
 "will override the MailingList's preferred language. This affects which "
 "language is used for your email notifications and such."
 msgstr ""
+"Limba preferată pentru interacțiunile dvs. cu Mailman. Când această opțiune "
+"este selectată, ea va prevala asupra limbii preferate a listei de discuții. "
+"Aceasta afectează limba utilizată pentru notificările dvs. prin poșta "
+"electronică și altele asemenea."
 
 #: forms/user_forms.py:170
 msgid "Cannot set delivery_status to {}"
-msgstr ""
+msgstr "Nu se poate configura delivery_status la {}"
 
 #: forms/user_forms.py:268
 msgid "Verified"
@@ -1758,12 +1858,14 @@ msgstr "Verificată"
 
 #: forms/user_forms.py:269
 msgid "Specifies whether or not this email address is verified"
-msgstr ""
+msgstr "Specifică dacă această adresă electronică este verificată sau nu"
 
 #: forms/validators.py:39
 #, python-brace-format
 msgid "Invalid: \"{0}\" should be either email or UUID"
 msgstr ""
+"Nevalidă: „{0}” trebuie să fie, fie o adresă de poștă electronică, fie un "
+"UUID"
 
 #: models.py:43
 msgid ""
@@ -1791,170 +1893,210 @@ msgstr ""
 
 #: models.py:80
 msgid "owner"
-msgstr ""
+msgstr "proprietar"
 
 #: models.py:81
 msgid "member"
-msgstr ""
+msgstr "membru"
 
 #: models.py:82
 msgid "nonmember"
-msgstr ""
+msgstr "ne-membru"
 
 #: models.py:83
 msgid "moderator"
-msgstr ""
+msgstr "moderator"
 
 #: models.py:261
 msgid "Choose the template you want to customize."
-msgstr ""
+msgstr "Alegeți șablonul pe care doriți să îl personalizați."
 
 #: models.py:271
 msgid ""
 "Language for the template, this should be the list's preferred language."
-msgstr ""
+msgstr "Limba pentru șablon, aceasta ar trebui să fie limba preferată a listei."
 
 #: template_list.py:28
 msgid ""
 "Sent to the list administrators when moderator approval for a posting is "
 "required."
 msgstr ""
+"Trimis administratorilor listei atunci când este necesară aprobarea "
+"moderatorului pentru o publicare."
 
 #: template_list.py:34
 msgid ""
 "Sent to the list administrators when moderator approval for a subscription "
 "request is required."
 msgstr ""
+"Trimis administratorilor listei atunci când este necesară aprobarea "
+"moderatorului pentru o cerere de abonare."
 
 #: template_list.py:40
 msgid ""
 "Sent to the list administrators when moderator approval for an "
 "unsubscription request is required."
 msgstr ""
+"Trimis administratorilor listei atunci când este necesară aprobarea "
+"moderatorului pentru o cerere de dezabonare."
 
 #: template_list.py:46
 msgid ""
 "Sent to the list administrators to notify them when a new member has been "
 "subscribed."
 msgstr ""
+"Trimis administratorilor listei pentru a-i notifica când un nou membru s-a "
+"abonat."
 
 #: template_list.py:52
 msgid ""
 "Sent to the list administrators when a bounce message in an unrecognized "
 "format has been received."
 msgstr ""
+"Trimis administratorilor listei atunci când a fost primit un mesaj respins "
+"într-un format necunoscut."
 
 #: template_list.py:58
 msgid "Sent to the list administrators from the 'mailman notify' command."
-msgstr ""
+msgstr "Trimis administratorilor listei din comanda «mailman notify»."
 
 #: template_list.py:64
 msgid ""
 "Sent to the list administrators to notify them when a member's bounce score "
 "is incremented."
 msgstr ""
+"Trimis administratorilor listei pentru a-i notifica atunci când punctajul de "
+"respingere al unui membru crește."
 
 #: template_list.py:70
 msgid ""
 "Sent to the list administrators to notify them when a member's delivery is "
 "disabled due to excessive bounces."
 msgstr ""
+"Trimis administratorilor listei pentru a-i notifica atunci când livrarea "
+"unui membru este dezactivată din cauza numărului excesiv de respingeri."
 
 #: template_list.py:76
 msgid ""
 "Sent to the list administrators to notify them when a member has been "
 "unsubscribed."
 msgstr ""
+"Trimis administratorilor listei pentru a-i notifica atunci când un membru s-"
+"a dezabonat."
 
 #: template_list.py:79
 msgid "The footer for a digest message."
-msgstr ""
+msgstr "Piciorul de pagină pentru un mesaj rezumat."
 
 #: template_list.py:80
 msgid "The header for a digest message."
-msgstr ""
+msgstr "Antetul pentru un mesaj rezumat."
 
 #: template_list.py:84
 msgid ""
 "The digest “masthead”; i.e. a common introduction for all digest messages."
 msgstr ""
+"„Antetul-model” al rezumatului; adică o introducere comună pentru toate "
+"mesajele de rezumat."
 
 #: template_list.py:89
 msgid "The footer for a regular (non-digest) message."
-msgstr ""
+msgstr "Piciorul de pagină pentru un mesaj obișnuit (non-rezumat)."
 
 #: template_list.py:93
 msgid "The header for a regular (non-digest) message."
-msgstr ""
+msgstr "Antetul pentru un mesaj obișnuit (non-rezumat)."
 
 #: template_list.py:98
 msgid ""
 "The message sent to subscribers when a subscription confirmation is required."
 msgstr ""
+"Mesajul trimis abonaților atunci când este necesară confirmarea "
+"abonamentului."
 
 #: template_list.py:104
 msgid ""
 "The message sent to subscribers when an unsubscription confirmation is "
 "required."
 msgstr ""
+"Mesajul trimis abonaților atunci când este necesară confirmarea dezabonării."
 
 #: template_list.py:110
 msgid "The message sent to subscribers when they are invited to join a list."
 msgstr ""
+"Mesajul trimis abonaților atunci când sunt invitați să se alăture unei liste."
 
 #: template_list.py:116
 msgid "The notice sent to a member when they unsubscribe from a mailing list."
 msgstr ""
+"Notificarea trimisă unui membru atunci când se dezabonează de la o listă de "
+"discuții."
 
 #: template_list.py:122
 msgid ""
 "The notice sent to a poster when their message is being held for moderator "
 "approval."
 msgstr ""
+"Notificarea trimisă unui utilizator atunci când mesajul său este reținut "
+"pentru aprobarea moderatorului."
 
 #: template_list.py:128
 msgid ""
 "Sent to a user when the maximum number of autoresponses has been reached for "
 "that day."
 msgstr ""
+"Trimis utilizatorului atunci când s-a atins numărul maxim de răspunsuri "
+"automate pentru ziua respectivă."
 
 #: template_list.py:134
 msgid ""
 "Notice sent to a poster when their message has been received by the mailing "
 "list."
 msgstr ""
+"Notificare trimisă autorului unui mesaj atunci când mesajul său a fost "
+"primit de lista de discuții."
 
 #: template_list.py:140
 msgid ""
 "A bounce probe sent to a member when their subscription has been disabled "
 "due to bounces."
 msgstr ""
+"Un mesaj de test de respingere trimis unui membru atunci când abonamentul "
+"său a fost dezactivat din cauza respingerilor."
 
 #: template_list.py:146
 msgid ""
 "Notice sent to a poster when their message has been rejected by the list’s "
 "moderator."
 msgstr ""
+"Notificare trimisă autorului unui mesaj atunci când mesajul său a fost "
+"respins de moderatorul listei."
 
 #: template_list.py:152
 msgid ""
 "Notice sent to a poster when their message has been rejected automatically."
 msgstr ""
+"Notificare trimisă autorului unui mesaj atunci când mesajul său a fost "
+"respins automat."
 
 #: template_list.py:158
 msgid ""
 "The notice sent to a member when they are subscribed to the mailing list."
 msgstr ""
+"Notificarea trimisă unui membru atunci când se abonează la lista de "
+"distribuție."
 
 #: template_list.py:164
 msgid ""
 "The notice sent to a member when their membership has been disabled due to "
 "excessive bounces."
 msgstr ""
+"Notificarea trimisă unui membru atunci când calitatea sa de membru a fost "
+"dezactivată din cauza unui număr excesiv de respingeri."
 
 #: templates/403.html:5
 msgid "Forbidden"
-msgstr ""
+msgstr "Interzis"
 
 #: templates/404.html:5
 msgid "Page not found"
@@ -1962,23 +2104,23 @@ msgstr "Pagina nu a fost găsită"
 
 #: templates/404.html:6
 msgid "This page either doesn't exist, or it moved somewhere else."
-msgstr ""
+msgstr "Această pagină fie nu există, fie a fost mutată în altă parte."
 
 #: templates/500.html:18
 msgid "Server error"
-msgstr ""
+msgstr "Eroare a serverului"
 
 #: templates/500.html:19
 msgid "An error occurred while processing your request."
-msgstr ""
+msgstr "A apărut o eroare la procesarea cererii dumneavoastră."
 
 #: templates/postorius/bans.html:5 templates/postorius/bans.html:10
 msgid "Global Bans"
-msgstr ""
+msgstr "Interdicții globale"
 
 #: templates/postorius/base.html:28
 msgid "Mailman logo"
-msgstr ""
+msgstr "Logo Mailman"
 
 #: templates/postorius/base.html:34 templates/postorius/base.html:117
 #: templates/postorius/lists/summary.html:110
@@ -2016,11 +2158,11 @@ msgstr "Liste"
 #: templates/postorius/base.html:84 templates/postorius/domain/index.html:5
 #: templates/postorius/domain/index.html:11
 msgid "Domains"
-msgstr ""
+msgstr "Domenii"
 
 #: templates/postorius/base.html:90
 msgid "Bans"
-msgstr ""
+msgstr "Interdicții"
 
 #: templates/postorius/base.html:96
 msgid "System Information"
@@ -2033,31 +2175,31 @@ msgstr "Utilizatori"
 
 #: templates/postorius/base.html:109 templates/postorius/lists/summary.html:33
 msgid "Archives"
-msgstr ""
+msgstr "Arhive"
 
 #: templates/postorius/base.html:197
 msgid "Postorius Documentation"
-msgstr ""
+msgstr "Documentația Postorius"
 
 #: templates/postorius/base.html:201
 msgid "Postorius Version"
-msgstr ""
+msgstr "Versiunea Postorius"
 
 #: templates/postorius/base.html:204
 msgid "Happy Mailman Day!"
-msgstr ""
+msgstr "O zi fericită, Mailman!"
 
 #: templates/postorius/domain/confirm_delete.html:5
 msgid "Confirm domain removal"
-msgstr ""
+msgstr "Confirmă eliminarea domeniului"
 
 #: templates/postorius/domain/confirm_delete.html:13
 msgid "Confirm deletion"
-msgstr ""
+msgstr "Confirmă ștergerea"
 
 #: templates/postorius/domain/confirm_delete.html:17
 msgid "Are you sure you want to permanently delete"
-msgstr ""
+msgstr "Sunteți sigur că doriți să ștergeți definitiv"
 
 #: templates/postorius/domain/confirm_delete.html:21
 #, python-format
@@ -2066,6 +2208,9 @@ msgid ""
 "        This would delete %(size)s lists, some of which are:\n"
 "      "
 msgstr ""
+"\n"
+"        Aceasta ar șterge %(size)s liste, dintre care unele sunt:\n"
+"      "
 
 #: templates/postorius/domain/confirm_delete.html:33
 #: templates/postorius/domain/index.html:61
@@ -2086,12 +2231,12 @@ msgstr "Șterge"
 #: templates/postorius/lists/template_delete.html:25
 #: templates/postorius/user/confirm_delete.html:23
 msgid "Cancel"
-msgstr ""
+msgstr "Renunță"
 
 #: templates/postorius/domain/edit.html:6
 #: templates/postorius/domain/edit.html:12
 msgid "Edit domain"
-msgstr ""
+msgstr "Editează domeniul"
 
 #: templates/postorius/domain/edit.html:17
 #: templates/postorius/lists/template_update.html:20
@@ -2103,13 +2248,13 @@ msgstr "Actualizare"
 
 #: templates/postorius/domain/index.html:14
 msgid "Add Domain"
-msgstr ""
+msgstr "Adaugă domeniu"
 
 #: templates/postorius/domain/index.html:26
 #: templates/postorius/menu/list_nav.html:71
 #: templates/postorius/menu/list_nav.html:77
 msgid "Owners"
-msgstr ""
+msgstr "Proprietari"
 
 #: templates/postorius/domain/index.html:40
 #: templates/postorius/domain/index.html:60
@@ -2120,7 +2265,7 @@ msgstr "Editare"
 
 #: templates/postorius/domain/index.html:52
 msgid "remove"
-msgstr ""
+msgstr "eliminare"
 
 #: templates/postorius/domain/index.html:56
 msgid "Add"
@@ -2141,27 +2286,27 @@ msgstr "Șabloane"
 
 #: templates/postorius/domain/index.html:69
 msgid "No domains yet."
-msgstr ""
+msgstr "Nu există încă domenii."
 
 #: templates/postorius/domain/new.html:6
 msgid "Add domain"
-msgstr ""
+msgstr "Adaugă domeniu"
 
 #: templates/postorius/domain/new.html:12
 msgid "Add a new domain"
-msgstr ""
+msgstr "Adaugă un domeniu nou"
 
 #: templates/postorius/domain/new.html:17
 msgid "Create domain"
-msgstr ""
+msgstr "Creează domeniu"
 
 #: templates/postorius/domain/owners.html:6
 msgid "Add domain owner "
-msgstr ""
+msgstr "Adaugă proprietarul domeniului "
 
 #: templates/postorius/domain/owners.html:12
 msgid "Add a new owner to"
-msgstr ""
+msgstr "Adaugă un nou proprietar la"
 
 #: templates/postorius/domain/template_add.html:17
 #: templates/postorius/domain/template_delete.html:16
@@ -2169,7 +2314,7 @@ msgstr ""
 #: templates/postorius/lists/template_update.html:13
 #, python-format
 msgid "Template '%(name)s'"
-msgstr ""
+msgstr "Șablon „%(name)s”"
 
 #: templates/postorius/domain/template_add.html:25
 #: templates/postorius/lists/template_add.html:16
@@ -2180,7 +2325,7 @@ msgstr "Salvează"
 
 #: templates/postorius/domain/template_delete.html:11
 msgid "Delete Template"
-msgstr ""
+msgstr "Șterge șablonul"
 
 #: templates/postorius/domain/template_delete.html:22
 #, python-format
@@ -2190,41 +2335,45 @@ msgid ""
 "           for domain \"%(identifier)s\"?\n"
 "           "
 msgstr ""
+"\n"
+"           Sunteți sigur că doriți să ștergeți șablonul „%(name)s”\n"
+"           pentru domeniul „%(identifier)s”?\n"
+"           "
 
 #: templates/postorius/domain/template_index.html:16
 #: templates/postorius/lists/template_list.html:15
 msgid "New Template"
-msgstr ""
+msgstr "Șablon nou"
 
 #: templates/postorius/domain/template_index.html:25
 #: templates/postorius/lists/template_list.html:24
 msgid "Template Name"
-msgstr ""
+msgstr "Numele șablonului"
 
 #: templates/postorius/domain/template_index.html:45
 #: templates/postorius/lists/template_list.html:41
 msgid "No Templates."
-msgstr ""
+msgstr "Fără șabloane."
 
 #: templates/postorius/errors/generic.html:5
 msgid "Something went wrong"
-msgstr ""
+msgstr "Ceva a mers prost"
 
 #: templates/postorius/fragments/bans.html:14
 msgid "Ban email"
-msgstr ""
+msgstr "Interzicere adresă electronică"
 
 #: templates/postorius/fragments/bans.html:22
 msgid "Currently banned addresses"
-msgstr ""
+msgstr "Adrese interzise în prezent"
 
 #: templates/postorius/fragments/bans.html:35
 msgid "Un-ban this address"
-msgstr ""
+msgstr "Anulați interdicția pentru această adresă"
 
 #: templates/postorius/fragments/bans.html:46
 msgid "No addresses are currently banned."
-msgstr ""
+msgstr "În prezent, nicio adresă nu este interzisă."
 
 #: templates/postorius/index.html:7
 msgid "List Index"
