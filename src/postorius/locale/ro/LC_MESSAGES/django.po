@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-11-18 23:43+0000\n"
+"PO-Revision-Date: 2025-11-20 10:26+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ro/>\n"
@@ -1327,7 +1327,7 @@ msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
 "Trebuie Mailman să trimită un răspuns automat la mesajele trimise la adresa "
-"proprietarului listei specificat de opțiunea „ -owner”?"
+"proprietarului listei specificat de opțiunea „-owner”?"
 
 #: forms/list_forms.py:1015
 msgid "Autoresponse owner text"
@@ -2377,15 +2377,15 @@ msgstr "În prezent, nicio adresă nu este interzisă."
 
 #: templates/postorius/index.html:7
 msgid "List Index"
-msgstr ""
+msgstr "Index listă"
 
 #: templates/postorius/index.html:13
 msgid "Mailing Lists"
-msgstr ""
+msgstr "Liste de discuții"
 
 #: templates/postorius/index.html:21
 msgid "Role: "
-msgstr ""
+msgstr "Rol: "
 
 #: templates/postorius/index.html:42
 msgid "Owner"
@@ -2393,7 +2393,7 @@ msgstr "Proprietar"
 
 #: templates/postorius/index.html:47
 msgid "Moderator"
-msgstr ""
+msgstr "Moderator"
 
 #: templates/postorius/index.html:52
 msgid "Member"
@@ -2401,77 +2401,79 @@ msgstr "Membru"
 
 #: templates/postorius/index.html:57
 msgid "Non-member"
-msgstr ""
+msgstr "Non-membru"
 
 #: templates/postorius/index.html:60
 msgid "All"
-msgstr ""
+msgstr "Toate"
 
 #: templates/postorius/index.html:73
 msgid "Create New Domain"
-msgstr ""
+msgstr "Creează un domeniu nou"
 
 #: templates/postorius/index.html:75
 msgid "Create New List"
-msgstr ""
+msgstr "Creează o nouă listă"
 
 #: templates/postorius/index.html:87
 msgid "List name"
-msgstr ""
+msgstr "Numele listei"
 
 #: templates/postorius/index.html:88
 msgid "Post address"
-msgstr ""
+msgstr "Adresa poștală"
 
 #: templates/postorius/index.html:91 templates/postorius/menu/list_nav.html:68
 #: templates/postorius/menu/list_nav.html:74
 #: templates/postorius/menu/list_nav.html:81
 msgid "Members"
-msgstr ""
+msgstr "Membri"
 
 #: templates/postorius/index.html:92
 #: templates/postorius/lists/held_messages.html:11
 #: templates/postorius/menu/list_nav.html:53
 msgid "Held messages"
-msgstr ""
+msgstr "Mesaje reținute"
 
 #: templates/postorius/index.html:93 templates/postorius/menu/list_nav.html:14
 msgid "Subscription requests"
-msgstr ""
+msgstr "Cereri de abonare"
 
 #: templates/postorius/index.html:105
 msgid "unadvertised"
-msgstr ""
+msgstr "fără publicitate"
 
 #: templates/postorius/index.html:141
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
 msgstr ""
+"Aici sunt afișate numai listele de care sunteți proprietar, moderator sau "
+"abonat. Faceți clic pentru a <a href=\"?all-lists\"> vedea toate listele</a>."
 
 #: templates/postorius/index.html:145
 msgid "Only admins see unadvertised lists in the list index."
-msgstr ""
+msgstr "Numai administratorii pot vedea listele neanunțate în indexul listei."
 
 #: templates/postorius/index.html:151
 msgid "There are currently no mailing lists."
-msgstr ""
+msgstr "În prezent nu există liste de discuții."
 
 #: templates/postorius/lists/bans.html:8
 msgid "Banned addresses"
-msgstr ""
+msgstr "Adrese interzise"
 
 #: templates/postorius/lists/confirm_delete.html:13
 msgid "Are you sure you want to permanently delete this list?"
-msgstr ""
+msgstr "Sunteți sigur că doriți să ștergeți definitiv această listă?"
 
 #: templates/postorius/lists/confirm_delete.html:14
 msgid "All settings and membership data will be lost!"
-msgstr ""
+msgstr "Toate configurările și datele de membru vor fi pierdute!"
 
 #: templates/postorius/lists/confirm_delete.html:15
 msgid "Archives will NOT be deleted."
-msgstr ""
+msgstr "Arhivele NU vor fi șterse."
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
@@ -2480,15 +2482,18 @@ msgid ""
 "                Delete %(listname)s\n"
 "                "
 msgstr ""
+"\n"
+"                Șterge %(listname)s\n"
+"                "
 
 #: templates/postorius/lists/confirm_remove_role.html:5
 msgid "Confirm remove role"
-msgstr ""
+msgstr "Confirmă eliminarea rolului"
 
 #: templates/postorius/lists/confirm_remove_role.html:15
 #, python-format
 msgid "Remove %(address)s as %(role_translated)s?"
-msgstr ""
+msgstr "Eliminați %(address)s ca %(role_translated)s?"
 
 #: templates/postorius/lists/confirm_remove_role.html:19
 msgid "Are you sure?"
@@ -2497,11 +2502,11 @@ msgstr "Sunteți sigur?"
 #: templates/postorius/lists/confirm_remove_role.html:22
 #, python-format
 msgid " Remove %(role_translated)s"
-msgstr ""
+msgstr " Elimină %(role_translated)s"
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:6
 msgid "Unsubscribe all members"
-msgstr ""
+msgstr "Dezabonează toți membrii"
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:14
 #, python-format
@@ -2510,12 +2515,15 @@ msgid ""
 "        Warning! This will remove every member from %(listname)s!\n"
 "    "
 msgstr ""
+"\n"
+"        Atenție! Aceasta va elimina toți membrii din %(listname)s!\n"
+"    "
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:21
 #: templates/postorius/lists/mass_removal.html:17
 #: templates/postorius/lists/members.html:63
 msgid "Remove ALL members"
-msgstr ""
+msgstr "Elimină TOȚI membrii"
 
 #: templates/postorius/lists/confirm_token.html:12
 #, python-format
@@ -2524,6 +2532,9 @@ msgid ""
 "    Confirm subscription of %(addr)s to %(name)s(%(listid)s):\n"
 "    "
 msgstr ""
+"\n"
+"    Confirmă abonarea a %(addr)s la %(name)s(%(listid)s):\n"
+"    "
 
 #: templates/postorius/lists/confirm_token.html:16
 #, python-format
@@ -2532,6 +2543,9 @@ msgid ""
 "    Confirm unsubscription of %(addr)s from %(name)s(%(listid)s):\n"
 "    "
 msgstr ""
+"\n"
+"    Confirmă dezabonarea adresei %(addr)s de la %(name)s(%(listid)s):\n"
+"    "
 
 #: templates/postorius/lists/confirm_token.html:20
 #, python-format
@@ -2540,11 +2554,14 @@ msgid ""
 "    Confirm token %(token)s:\n"
 "    "
 msgstr ""
+"\n"
+"    Confirmă jetonul %(token)s:\n"
+"    "
 
 #: templates/postorius/lists/header_matches.html:7
 #: templates/postorius/menu/list_nav.html:102
 msgid "Header filters"
-msgstr ""
+msgstr "Filtre antet"
 
 #: templates/postorius/lists/header_matches.html:68
 #: templates/postorius/lists/memberoptions.html:20
@@ -2557,21 +2574,21 @@ msgstr "Salvează modificările"
 
 #: templates/postorius/lists/header_matches.html:70
 msgid "Changes pending, click on the button to save them."
-msgstr ""
+msgstr "Modificările sunt în așteptare, apăsați butonul pentru a le salva."
 
 #: templates/postorius/lists/held_messages.html:27
 msgid "Perform action on selected messages"
-msgstr ""
+msgstr "Efectuați acțiuni asupra mesajelor selectate"
 
 #: templates/postorius/lists/held_messages.html:29
 #: templates/postorius/lists/held_messages.html:120
 #: templates/postorius/lists/subscription_requests.html:42
 msgid "Accept"
-msgstr ""
+msgstr "Acceptă"
 
 #: templates/postorius/lists/held_messages.html:34
 msgid "Click the message's subject for more options."
-msgstr ""
+msgstr "Faceți clic pe subiectul mesajului pentru mai multe opțiuni."
 
 #: templates/postorius/lists/held_messages.html:41
 msgid "Subject"
@@ -2583,93 +2600,95 @@ msgstr "Expeditor"
 
 #: templates/postorius/lists/held_messages.html:43
 msgid "Reason"
-msgstr ""
+msgstr "Motivul"
 
 #: templates/postorius/lists/held_messages.html:44
 msgid "Size"
-msgstr ""
+msgstr "Dimensiune"
 
 #: templates/postorius/lists/held_messages.html:45
 msgid "Hold Date"
-msgstr ""
+msgstr "Data reținerii"
 
 #: templates/postorius/lists/held_messages.html:57
 #: templates/postorius/lists/held_messages.html:65
 msgid "No Subject"
-msgstr ""
+msgstr "Fără subiect"
 
 #: templates/postorius/lists/held_messages.html:95
 msgid "Attachments"
-msgstr ""
+msgstr "Atașamente"
 
 #: templates/postorius/lists/held_messages.html:106
 msgid "Set member moderation"
-msgstr ""
+msgstr "Configurarea moderării membrilor"
 
 #: templates/postorius/lists/held_messages.html:112
 msgid "Rejection reason:"
-msgstr ""
+msgstr "Motivul respingerii:"
 
 #: templates/postorius/lists/held_messages.html:115
 msgid ""
 "Reason sent to the sender for message rejection. For other actions, this is "
 "ignored."
 msgstr ""
+"Motivul trimis expeditorului pentru respingerea mesajului. Pentru alte "
+"acțiuni, acest motiv este ignorat."
 
 #: templates/postorius/lists/held_messages.html:129
 msgid "Show Headers"
-msgstr ""
+msgstr "Afișează antetele"
 
 #: templates/postorius/lists/held_messages.html:137
 msgid "There are currently no held messages."
-msgstr ""
+msgstr "În prezent nu există mesaje reținute."
 
 #: templates/postorius/lists/held_messages.html:144
 msgid "Message could not be retrieved"
-msgstr ""
+msgstr "Mesajul nu a putut fi recuperat"
 
 #: templates/postorius/lists/mass_removal.html:14
 msgid "Remove listed users"
-msgstr ""
+msgstr "Elimină utilizatorii listați"
 
 #: templates/postorius/lists/mass_subscribe.html:7
 #: templates/postorius/menu/list_nav.html:93
 #: templates/postorius/menu/list_nav.html:97
 msgid "Mass subscribe"
-msgstr ""
+msgstr "Abonare în masă"
 
 #: templates/postorius/lists/mass_subscribe.html:16
 msgid "Subscribe users"
-msgstr ""
+msgstr "Abonare utilizatori"
 
 #: templates/postorius/lists/memberoptions.html:7
 #: templates/postorius/user/list_options.html:7
 msgid "Member options"
-msgstr ""
+msgstr "Opțiuni pentru membri"
 
 #: templates/postorius/lists/memberoptions.html:15
 msgid "No Preferences Available"
-msgstr ""
+msgstr "Nu există preferințe disponibile"
 
 #: templates/postorius/lists/memberoptions.html:16
 msgid "You are not the owner for this list"
-msgstr ""
+msgstr "Nu sunteți proprietarul acestei liste"
 
 #: templates/postorius/lists/members.html:8
 msgid "List members"
-msgstr ""
+msgstr "Membrii listei"
 
 #: templates/postorius/lists/members.html:44
 msgid "Search members..."
-msgstr ""
+msgstr "Căutare membri..."
 
 #: templates/postorius/lists/members.html:60
 msgid "CSV Export"
-msgstr ""
+msgstr "Export în format CSV"
 
 #: templates/postorius/lists/members.html:62
 msgid "Remove Selected"
-msgstr ""
+msgstr "Elimină selecția"
 
 #: templates/postorius/lists/members.html:78
 #: templates/postorius/user/address_preferences.html:32
@@ -2680,32 +2699,32 @@ msgstr "Adresă"
 
 #: templates/postorius/lists/members.html:82
 msgid "Delivery Status"
-msgstr ""
+msgstr "Starea livrării"
 
 #: templates/postorius/lists/members.html:85
 #: templates/postorius/user/subscriptions.html:24
 msgid "Delivery Mode"
-msgstr ""
+msgstr "Modul de livrare"
 
 #: templates/postorius/lists/members.html:88
 msgid "Moderation Action"
-msgstr ""
+msgstr "Acțiunea de moderare"
 
 #: templates/postorius/lists/members.html:93
 msgid "Bounce Score"
-msgstr ""
+msgstr "Punctajul de respingere"
 
 #: templates/postorius/lists/members.html:119
 msgid "Masked per the user request"
-msgstr ""
+msgstr "Mascat la cererea utilizatorului"
 
 #: templates/postorius/lists/new.html:6 templates/postorius/lists/new.html:17
 msgid "Create list"
-msgstr ""
+msgstr "Creare listă"
 
 #: templates/postorius/lists/new.html:12
 msgid "Create a new list"
-msgstr ""
+msgstr "Creează o nouă listă"
 
 #: templates/postorius/lists/pending_confirmations.html:19
 #: templates/postorius/lists/subscription_requests.html:21
@@ -2715,7 +2734,7 @@ msgstr "Adresă de poștă electronică"
 #: templates/postorius/lists/pending_confirmations.html:20
 #: templates/postorius/lists/subscription_requests.html:23
 msgid "Actions"
-msgstr ""
+msgstr "Acţiuni"
 
 #: templates/postorius/lists/pending_confirmations.html:38
 #: templates/postorius/lists/subscription_requests.html:44
@@ -2725,12 +2744,12 @@ msgstr "Interdicție"
 #: templates/postorius/lists/pending_confirmations.html:48
 #: templates/postorius/lists/subscription_requests.html:57
 msgid "There are currently no subscription requests for this list."
-msgstr ""
+msgstr "În prezent nu există cereri de abonare pentru această listă."
 
 #: templates/postorius/lists/settings.html:7
 #: templates/postorius/menu/list_nav.html:86
 msgid "Settings"
-msgstr ""
+msgstr "Opțiuni"
 
 #: templates/postorius/lists/subscription_requests.html:22
 msgid "Date"
@@ -2738,20 +2757,22 @@ msgstr "Data"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
-msgstr ""
+msgstr "Motivul respingerii"
 
 #: templates/postorius/lists/summary.html:10
 #: templates/postorius/menu/list_nav.html:10
 msgid "Info"
-msgstr ""
+msgstr "Informații"
 
 #: templates/postorius/lists/summary.html:23
 msgid "To contact the list owners, use the following email address:"
 msgstr ""
+"Pentru a contacta proprietarii listei, utilizați următoarea adresă "
+"electronică:"
 
 #: templates/postorius/lists/summary.html:29
 msgid "You have to sign in to visit the archives of this list."
-msgstr ""
+msgstr "Trebuie să vă autentificați pentru a vizita arhivele acestei liste."
 
 #: templates/postorius/lists/summary.html:35
 #, python-format
@@ -2761,16 +2782,20 @@ msgid ""
 "\">Archives</a>\n"
 "          "
 msgstr ""
+"\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s\""
+">Arhive</a>\n"
+"          "
 
 #: templates/postorius/lists/summary.html:47
 #: templates/postorius/lists/summary.html:104
 msgid "Subscription / Unsubscription"
-msgstr ""
+msgstr "Abonare / Dezabonare"
 
 #: templates/postorius/lists/summary.html:52
 #: templates/postorius/user/subscriptions.html:23
 msgid "Subscription Address"
-msgstr ""
+msgstr "Adresa de abonament"
 
 #: templates/postorius/lists/summary.html:55
 #: templates/postorius/user/all.html:37
@@ -2785,15 +2810,15 @@ msgstr "Dezabonați-vă"
 #: templates/postorius/lists/summary.html:63
 #: templates/postorius/user/subscription_preferences.html:49
 msgid "Primary Address"
-msgstr ""
+msgstr "Adresa principală"
 
 #: templates/postorius/lists/summary.html:71
 msgid "Manage Subscription"
-msgstr ""
+msgstr "Gestionare abonament"
 
 #: templates/postorius/lists/summary.html:86
 msgid "Subscribe to this list"
-msgstr ""
+msgstr "Abonați-vă la această listă"
 
 #: templates/postorius/lists/summary.html:88
 #, python-format
@@ -2806,6 +2831,13 @@ msgid ""
 "                or use the form below:\n"
 "            "
 msgstr ""
+"\n"
+"                Pentru a vă abona, puteți trimite un mesaj cu „subscribe” în "
+"subiect la\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">%(address)"
+"s</a>\n"
+"                sau utilizați formularul de mai jos:\n"
+"            "
 
 #: templates/postorius/lists/summary.html:96
 #: templates/postorius/lists/summary.html:124
@@ -2817,6 +2849,8 @@ msgid ""
 "You have a subscription request pending. If you don't hear back soon, please "
 "contact the list owners."
 msgstr ""
+"Aveți o cerere de abonare în așteptare. Dacă nu primiți un răspuns în "
+"curând, vă rugăm să contactați proprietarii listei."
 
 #: templates/postorius/lists/summary.html:105
 msgid ""
@@ -2827,6 +2861,12 @@ msgid ""
 "        with the appropriate email address.\n"
 "        "
 msgstr ""
+"\n"
+"        Pentru a vă abona sau dezabona de la această listă, vă rugăm să vă\n"
+"        autentificați mai întâi.\n"
+"        Dacă nu v-ați autentificat anterior, poate fi necesar să vă creați\n"
+"        un cont cu adresa electronică corespunzătoare.\n"
+"        "
 
 #: templates/postorius/lists/summary.html:116
 msgid ""
@@ -2835,22 +2875,27 @@ msgid ""
 "          If you wish to do so, please use the form below.\n"
 "          "
 msgstr ""
+"\n"
+"          Vă puteți abona și fără a crea un cont.\n"
+"          Dacă doriți să faceți acest lucru, utilizați formularul de mai jos."
+"\n"
+"          "
 
 #: templates/postorius/lists/summary.html:134
 msgid "List metrics"
-msgstr ""
+msgstr "Indicatori listă"
 
 #: templates/postorius/lists/summary.html:136
 msgid "Created at"
-msgstr ""
+msgstr "Creat la"
 
 #: templates/postorius/lists/summary.html:141
 msgid "Last post at"
-msgstr ""
+msgstr "Ultimul mesaj la"
 
 #: templates/postorius/lists/summary.html:150
 msgid "Digest last sent at"
-msgstr ""
+msgstr "Ultimul rezumat trimis la"
 
 #: templates/postorius/lists/summary.html:159
 msgid "Volume"
@@ -2864,48 +2909,52 @@ msgid ""
 "     from list \"%(identifier)s\"?\n"
 "     "
 msgstr ""
+"\n"
+"     Sunteți sigur că doriți să ștergeți șablonul „%(name)s”\n"
+"     din lista „%(identifier)s”?\n"
+"     "
 
 #: templates/postorius/menu/list_nav.html:24
 #: templates/postorius/menu/list_nav.html:41
 msgid "Pending Approval"
-msgstr ""
+msgstr "În așteptarea aprobării"
 
 #: templates/postorius/menu/list_nav.html:30
 #: templates/postorius/menu/list_nav.html:44
 msgid "Pending Confirmation"
-msgstr ""
+msgstr "În așteptarea confirmării"
 
 #: templates/postorius/menu/list_nav.html:33
 #: templates/postorius/menu/list_nav.html:47
 msgid "Unsubscription Requests"
-msgstr ""
+msgstr "Cereri de dezabonare"
 
 #: templates/postorius/menu/list_nav.html:69
 #: templates/postorius/menu/list_nav.html:75
 msgid "Non-Members"
-msgstr ""
+msgstr "Non-membri"
 
 #: templates/postorius/menu/list_nav.html:70
 #: templates/postorius/menu/list_nav.html:76
 msgid "Moderators"
-msgstr ""
+msgstr "Moderatori"
 
 #: templates/postorius/menu/list_nav.html:90
 msgid "Mass operations"
-msgstr ""
+msgstr "Operații în masă"
 
 #: templates/postorius/menu/list_nav.html:94
 #: templates/postorius/menu/list_nav.html:98
 msgid "Mass removal"
-msgstr ""
+msgstr "Eliminare în masă"
 
 #: templates/postorius/menu/list_nav.html:101
 msgid "Ban List"
-msgstr ""
+msgstr "Lista interdicțiilor"
 
 #: templates/postorius/menu/user_nav.html:4
 msgid "Mailman Settings"
-msgstr ""
+msgstr "Configurare Mailman"
 
 #: templates/postorius/menu/user_nav.html:7
 #: templates/postorius/user/manage.html:49
@@ -2915,38 +2964,38 @@ msgstr "Abonamente"
 
 #: templates/postorius/menu/user_nav.html:8
 msgid "Global Mailman preferences"
-msgstr ""
+msgstr "Preferințe globale Mailman"
 
 #: templates/postorius/menu/user_nav.html:9
 msgid "Address-based preferences"
-msgstr ""
+msgstr "Preferințe bazate pe adresă"
 
 #: templates/postorius/menu/user_nav.html:10
 msgid "List-based preferences"
-msgstr ""
+msgstr "Preferințe bazate pe liste"
 
 #: templates/postorius/system_information.html:6
 msgid "System Configuration"
-msgstr ""
+msgstr "Configurarea sistemului"
 
 #: templates/postorius/system_information.html:11
 msgid "Mailman System"
-msgstr ""
+msgstr "Sistemul Mailman"
 
 #: templates/postorius/system_information.html:23
 msgid "Queues"
-msgstr ""
+msgstr "Cozi"
 
 #: templates/postorius/user/address_preferences.html:8
 #: templates/postorius/user/subscription_preferences.html:7
 msgid "Subscription preferences"
-msgstr ""
+msgstr "Preferințe de abonament"
 
 #: templates/postorius/user/address_preferences.html:17
 #: templates/postorius/user/mailman_settings.html:17
 #: templates/postorius/user/subscription_preferences.html:17
 msgid "No preferences available"
-msgstr ""
+msgstr "Nu există preferințe disponibile"
 
 #: templates/postorius/user/address_preferences.html:18
 #: templates/postorius/user/mailman_settings.html:19
@@ -2954,16 +3003,20 @@ msgstr ""
 msgid ""
 "You are not yet subscribed to any lists, so you have no Mailman preferences."
 msgstr ""
+"Nu sunteți încă abonat la nicio listă, deci nu aveți preferințe Mailman."
 
 #: templates/postorius/user/address_preferences.html:20
 msgid "Each email address can have specific Mailman preferences."
 msgstr ""
+"Fiecare adresă de poștă electronică poate avea preferințe Mailman specifice."
 
 #: templates/postorius/user/address_preferences.html:21
 msgid ""
 "Any options showing as not set here inherit at runtime from your global "
 "preferences (viewable on other tab)"
 msgstr ""
+"Orice opțiuni afișate ca neconfigurate aici sunt moștenite în timpul rulării "
+"din preferințele globale (vizibile în altă filă)"
 
 #: templates/postorius/user/all.html:20
 msgid "Search"
@@ -2971,7 +3024,7 @@ msgstr "Caută"
 
 #: templates/postorius/user/all.html:35
 msgid "User"
-msgstr ""
+msgstr "Utilizator"
 
 #: templates/postorius/user/all.html:36
 msgid "Created"
@@ -2989,10 +3042,12 @@ msgid ""
 "Are you sure you want to delete this account? This will remove the account "
 "along with all its subscriptions."
 msgstr ""
+"Sunteți sigur că doriți să ștergeți acest cont? Aceasta va șterge contul "
+"împreună cu toate abonamentele sale."
 
 #: templates/postorius/user/list_options.html:14
 msgid "Subscription options for"
-msgstr ""
+msgstr "Opțiuni de abonament pentru"
 
 #: templates/postorius/user/list_options.html:15
 #: templates/postorius/user/subscription_preferences.html:22
@@ -3000,22 +3055,26 @@ msgid ""
 "Any options showing as not set inherit at runtime from your global or "
 "address specific preferences (viewable on other tabs)"
 msgstr ""
+"Orice opțiuni afișate ca neconfigurate moștenesc în timpul rulării "
+"preferințele globale sau specifice adresei (vizibile în alte file)"
 
 #: templates/postorius/user/list_options.html:19
 msgid "Use this form to change the email used for this subscription"
 msgstr ""
+"Utilizați acest formular pentru a modifica adresa electronică utilizată "
+"pentru acest abonament"
 
 #: templates/postorius/user/list_options.html:23
 msgid "Change email used for subscription"
-msgstr ""
+msgstr "Schimbați adresa electronică utilizată pentru abonament"
 
 #: templates/postorius/user/mailman_settings.html:7
 msgid "Subscription settings"
-msgstr ""
+msgstr "Configurări abonament"
 
 #: templates/postorius/user/manage.html:8
 msgid "Manage user"
-msgstr ""
+msgstr "Gestionare utilizator"
 
 #: templates/postorius/user/manage.html:18
 msgid "Addresses"
@@ -3023,7 +3082,7 @@ msgstr "Adrese"
 
 #: templates/postorius/user/manage.html:28
 msgid "Email"
-msgstr ""
+msgstr "Poșta electronică"
 
 #: templates/postorius/user/manage.html:60
 #: templates/postorius/user/manage.html:96
@@ -3038,19 +3097,19 @@ msgstr "Rol"
 
 #: templates/postorius/user/manage.html:85
 msgid "User has no subscriptions."
-msgstr ""
+msgstr "Utilizatorul nu are abonamente."
 
 #: templates/postorius/user/manage.html:88
 msgid "Ownerships"
-msgstr ""
+msgstr "Proprietăți"
 
 #: templates/postorius/user/manage.html:111
 msgid "User has no ownerships."
-msgstr ""
+msgstr "Utilizatorul nu are nicio proprietate."
 
 #: templates/postorius/user/manage.html:115
 msgid "Web Account"
-msgstr ""
+msgstr "Cont web"
 
 #: templates/postorius/user/manage.html:118
 msgid "Username"
@@ -3058,7 +3117,7 @@ msgstr "Numele utilizatorului"
 
 #: templates/postorius/user/manage.html:122
 msgid "Superuser"
-msgstr ""
+msgstr "Superutilizator"
 
 #: templates/postorius/user/manage.html:126
 msgid "Last login"
@@ -3066,7 +3125,7 @@ msgstr "Ultima autentificare"
 
 #: templates/postorius/user/manage.html:130
 msgid "Date joined"
-msgstr ""
+msgstr "Data înscrierii"
 
 #: templates/postorius/user/manage.html:135
 #: templates/postorius/user/manage.html:138
@@ -3075,79 +3134,79 @@ msgstr "Schimbarea parolei"
 
 #: templates/postorius/user/subscription_preferences.html:21
 msgid "Each list subscription can have specific Mailman preferences."
-msgstr ""
+msgstr "Fiecare abonament la listă poate avea preferințe Mailman specifice."
 
 #: templates/postorius/user/subscription_preferences.html:32
 msgid "Subscription"
-msgstr ""
+msgstr "Abonament"
 
 #: templates/postorius/user/subscriptions.html:17
 msgid "You are subscribed to the following mailing lists:"
-msgstr ""
+msgstr "Sunteți abonat la următoarele liste de discuții:"
 
 #: templates/postorius/user/subscriptions.html:41
 msgid "You are not yet subscribed to any lists."
-msgstr ""
+msgstr "Nu sunteți încă abonat la nicio listă."
 
 #: templatetags/nav_helpers.py:27
 msgid "Header Filters"
-msgstr ""
+msgstr "Filtre antet"
 
 #: templatetags/nav_helpers.py:28
 msgid "Banned Addresses"
-msgstr ""
+msgstr "Adrese interzise"
 
 #: templatetags/nav_helpers.py:29
 msgid "Delete List"
-msgstr ""
+msgstr "Ștergere listă"
 
 #: templatetags/nav_helpers.py:30
 msgid "Held Messages"
-msgstr ""
+msgstr "Mesaje reținute"
 
 #: templatetags/nav_helpers.py:31
 msgid "Mass Removal"
-msgstr ""
+msgstr "Eliminare în masă"
 
 #: templatetags/nav_helpers.py:32
 msgid "Mass Subscription"
-msgstr ""
+msgstr "Abonament în masă"
 
 #: templatetags/nav_helpers.py:33
 msgid "Subscription Options"
-msgstr ""
+msgstr "Opțiuni de abonament"
 
 #: templatetags/nav_helpers.py:34
 msgid "List Settings"
-msgstr ""
+msgstr "Configurări listă"
 
 #: templatetags/nav_helpers.py:35
 msgid "Summary"
-msgstr ""
+msgstr "Rezumat"
 
 #: templatetags/nav_helpers.py:37
 msgid "Confirm Removal of All Members"
-msgstr ""
+msgstr "Confirmă eliminarea tuturor membrilor"
 
 #: templatetags/nav_helpers.py:40
 msgid "Address-based Settings"
-msgstr ""
+msgstr "Configurări bazate pe adresă"
 
 #: templatetags/nav_helpers.py:41
 msgid "Subscription Settings"
-msgstr ""
+msgstr "Configurări abonament"
 
 #: templatetags/nav_helpers.py:42
 msgid "Global Settings"
-msgstr ""
+msgstr "Configurări globale"
 
 #: utils.py:42
 msgid "Mailman REST API not available. Please start Mailman core."
-msgstr ""
+msgstr "API-ul REST Mailman nu este disponibil. Inițiații nucleul Mailman."
 
 #: views/domain.py:87
 msgid "New Domain registered"
-msgstr ""
+msgstr "Domeniu nou înregistrat"
 
 #: views/domain.py:129
 #, python-format
