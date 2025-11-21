@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-11-18 23:43+0000\n"
+"PO-Revision-Date: 2025-11-21 17:51+0000\n"
 "Last-Translator: Andi Chandler <andi@gowling.com>\n"
 "Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
 "gnu-mailman/postorius/en_GB/>\n"
@@ -32,11 +32,11 @@ msgstr ""
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
 msgid "Mail Host"
-msgstr ""
+msgstr "Mail Host"
 
 #: forms/domain_forms.py:48 forms/domain_forms.py:79
 msgid "Please enter a domain name"
-msgstr ""
+msgstr "Please enter a domain name"
 
 #: forms/domain_forms.py:49 forms/domain_forms.py:80
 msgid "Please enter a valid domain name."
