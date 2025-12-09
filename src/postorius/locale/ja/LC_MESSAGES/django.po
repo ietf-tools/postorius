@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-11-26 01:51+0000\n"
+"PO-Revision-Date: 2025-12-09 14:00+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -3133,7 +3133,7 @@ msgstr "全体設定"
 
 #: utils.py:42
 msgid "Mailman REST API not available. Please start Mailman core."
-msgstr "Mailman REST APIが利用できません。Mailman coreを起動してください。"
+msgstr "Mailman REST APIが利用できません。Mailman Coreを起動してください。"
 
 #: views/domain.py:87
 msgid "New Domain registered"
