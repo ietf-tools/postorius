@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Ecron <ecron_89@hotmail.com>, 2021, 2023, 2024, 2025.
 # Ivan Fustero <ifustero@gmail.com>, 2023.
+# Leandro Navarro <leandro@pangea.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-11-06 13:51+0000\n"
-"Last-Translator: Ecron <ecron_89@hotmail.com>\n"
+"PO-Revision-Date: 2026-01-02 22:01+0000\n"
+"Last-Translator: Leandro Navarro <leandro@pangea.org>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ca/>\n"
 "Language: ca\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -28,7 +29,7 @@ msgid ""
 msgstr ""
 "El domini des del qual vol que es serveixi el UI. Pot ser el mateix que el "
 "Servidor de Correu o un altre diferent. Podeu editar la llista de servidors "
-"web disponibles <a href=\"%s\"> aquí </a>."
+"web disponibles <a href=\"%s\">aquí</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -71,7 +72,7 @@ msgstr ""
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
-msgstr ""
+msgstr "URL base"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
 msgid "Please enter a valid URL for accessing Postorius or nothing."
@@ -79,7 +80,7 @@ msgstr "Introduïu un URL vàlid per a accedir al Postorius o res."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "L’URL base per accedir a Postorius."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -95,7 +96,7 @@ msgstr "Correu del propietari"
 
 #: forms/fields.py:36
 msgid "Regular"
-msgstr "Regular"
+msgstr "Normal"
 
 #: forms/fields.py:37
 msgid "Plain Text Digests"
@@ -127,7 +128,7 @@ msgstr "Desactivat pels rebots"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "Desactivat a partir de MM<2.1"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
@@ -486,6 +487,9 @@ msgid ""
 "stale. If no new bounces have been received in the interim, the bounce score "
 "is reset to zero. This value must be an integer. "
 msgstr ""
+"El nombre de dies després dels quals la informació de rebots d’un membre es "
+"considera obsoleta. Si durant aquest període no s’han rebut nous rebots, la "
+"puntuació de rebots es restableix a zero. Aquest valor ha de ser un enter. "
 
 #: forms/list_forms.py:318
 msgid "Notify owner on bounce increment"
@@ -497,6 +501,9 @@ msgid ""
 "member's bounce score is incremented, but to a value less than their bounce "
 "threshold. "
 msgstr ""
+"Aquesta opció controla si el propietari de la llista és notificat o no quan "
+"la puntuació de rebots d’un membre s’incrementa, però fins a un valor "
+"inferior al seu llindar de rebots. "
 
 #: forms/list_forms.py:329
 msgid "Notify owner on disable"
@@ -508,6 +515,9 @@ msgid ""
 "member's subscription is automatically disabled due to their bounce "
 "threshold being reached. "
 msgstr ""
+"Aquesta opció controla si el propietari de la llista és notificat o no quan "
+"la subscripció d’un membre es desactiva automàticament en assolir-se el seu "
+"llindar de rebots. "
 
 #: forms/list_forms.py:340
 msgid "Notify owner on removal"
@@ -519,10 +529,13 @@ msgid ""
 "is removed from the list after their disabled notifications have been "
 "exhausted. "
 msgstr ""
+"Aquesta opció controla si el propietari de la llista és notificat o no quan "
+"un membre és eliminat de la llista després d’haver-se exhaurit les "
+"notificacions de desactivació. "
 
 #: forms/list_forms.py:351
 msgid "Forward unrecognized bounces"
-msgstr ""
+msgstr "Reenvia els rebots no reconeguts"
 
 #: forms/list_forms.py:353
 msgid ""
@@ -530,18 +543,22 @@ msgid ""
 "List Admins: Send to the list owners and moderators\n"
 "Site Admin: Send to the site's configured site_owner"
 msgstr ""
+"Descartar: els rebots no reconeguts es descartaran\n"
+"Administradors de la llista: s’enviaran als propietaris i moderadors de la "
+"llista\n"
+"Administrador del lloc: s’enviaran al site_owner configurat del lloc"
 
 #: forms/list_forms.py:360
 msgid "Bounce disabled warnings interval"
-msgstr ""
+msgstr "Interval dels avisos de desactivació per rebots"
 
 #: forms/list_forms.py:362
 msgid "The number of days between each disabled notification."
-msgstr ""
+msgstr "El nombre de dies entre cada notificació de desactivació."
 
 #: forms/list_forms.py:367
 msgid "Bounce disable warnings"
-msgstr ""
+msgstr "Avisos de desactivació per rebots"
 
 #: forms/list_forms.py:370
 msgid ""
@@ -550,6 +567,10 @@ msgid ""
 "an address from the list once their bounce score exceeds the threshold. This "
 "value must be an integer. "
 msgstr ""
+"El nombre d’avisos que rebrà un membre desactivat abans que la seva adreça "
+"s’elimini del registre de la llista de correu. Establiu-ho a 0 per eliminar "
+"immediatament una adreça de la llista un cop la seva puntuació de rebots "
+"superi el llindar. Aquest valor ha de ser un enter. "
 
 #: forms/list_forms.py:387
 msgid "Public archives"
@@ -569,7 +590,7 @@ msgstr "Text sense format"
 
 #: forms/list_forms.py:394
 msgid "Markdown text"
-msgstr ""
+msgstr "Text en markdown"
 
 #: forms/list_forms.py:400
 msgid "Archive policy"
@@ -585,7 +606,7 @@ msgstr "Arxivadors actius"
 
 #: forms/list_forms.py:414
 msgid "Archive Rendering mode"
-msgstr ""
+msgstr "Mode de renderització de l’arxiu"
 
 #: forms/list_forms.py:416
 msgid ""
@@ -593,6 +614,9 @@ msgid ""
 "formatting based on markup in the email.\n"
 "Currently, this option is only supported by Hyperkitty."
 msgstr ""
+"Aquesta opció permet presentar els correus electrònics a l’arxivador com a "
+"text enriquit, amb format basat en el marcatge del correu.\n"
+"Actualment, aquesta opció només és compatible amb HyperKitty."
 
 #: forms/list_forms.py:453
 msgid "Acceptable aliases"
@@ -703,6 +727,10 @@ msgid ""
 "held for moderation. Turn this option on when your list is experiencing a "
 "flamewar and you want a cooling off period. "
 msgstr ""
+"Quan aquesta opció està activada, tot el trànsit de la llista es modera en "
+"mode d’emergència, és a dir, queda retingut per a moderació. Activeu aquesta "
+"opció quan la llista estigui patint una guerra de flames i vulgueu un "
+"període de refredament. "
 
 #: forms/list_forms.py:538
 msgid "Maximum message size"
@@ -739,10 +767,12 @@ msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
 msgstr ""
+"Nombre de dies després dels quals els missatges retinguts es descartaran "
+"automàticament.  Establiu-ho a zero per no descartar-los automàticament."
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
-msgstr ""
+msgstr "Acceptar aquests no membres"
 
 #: forms/list_forms.py:570
 msgid ""
@@ -755,10 +785,20 @@ msgid ""
 "add the address as a nonmember and set the nonmember's Moderation to Default "
 "Processing."
 msgstr ""
+"Aquesta és una llista, una per línia, d’expressions regulars que "
+"coincideixen amb adreces o amb altres llistes d’aquest servidor, els membres "
+"de les quals poden publicar en aquesta llista de correu sense subscriure-"
+"s’hi. Les entrades que comencen amb `^' són expressions regulars i es "
+"comparen amb les adreces del remitent del missatge. Les entrades que "
+"comencen amb `@' són altres llistes de Mailman d’aquest servidor, els "
+"membres de les quals es tindran en compte. Tot i que aquí es poden introduir "
+"adreces que no siguin expressions regulars, és preferible afegir l’adreça "
+"com a no membre i establir la moderació del no membre a Processament per "
+"defecte."
 
 #: forms/list_forms.py:585
 msgid "Hold these non-members"
-msgstr ""
+msgstr "Retenció d'aquests no membres"
 
 #: forms/list_forms.py:588
 msgid ""
@@ -768,6 +808,13 @@ msgid ""
 "regexp addresses can be entered here, it is preferred to add the address as "
 "a nonmember and set the nonmember's Moderation to Hold."
 msgstr ""
+"Aquesta és una llista, una per línia, d’expressions regulars que "
+"coincideixen amb adreces de no membres, els missatges dels quals es retenen "
+"automàticament. Les entrades són expressions regulars que comencen amb `^' i "
+"es comparen amb les adreces del remitent del missatge. Tot i que aquí es "
+"poden introduir adreces que no siguin expressions regulars, és preferible "
+"afegir l’adreça com a no membre i establir la moderació del no membre a "
+"Retenir."
 
 #: forms/list_forms.py:599
 msgid "Reject these non-members"
@@ -781,6 +828,13 @@ msgid ""
 "message. While non-regexp addresses can be entered here, it is preferred to "
 "add the address as a nonmember and set the nonmember's Moderation to Reject."
 msgstr ""
+"Aquesta és una llista, una per línia, d’expressions regulars que "
+"coincideixen amb adreces de no membres, els missatges dels quals es rebutgen "
+"amb una notificació al remitent. Les entrades són expressions regulars que "
+"comencen amb `^' i es comparen amb les adreces del remitent del missatge. "
+"Tot i que aquí es poden introduir adreces que no siguin expressions "
+"regulars, és preferible afegir l’adreça com a no membre i establir la "
+"moderació del no membre a Rebutjar."
 
 #: forms/list_forms.py:614
 msgid "Discard these non-members"
@@ -794,6 +848,13 @@ msgid ""
 "regexp addresses can be entered here, it is preferred to add the address as "
 "a nonmember and set the nonmember's Moderation to Discard."
 msgstr ""
+"Aquesta és una llista, una per línia, d’expressions regulars que "
+"coincideixen amb adreces de no membres, els missatges dels quals es "
+"descarten automàticament. Les entrades són expressions regulars que comencen "
+"amb `^' i es comparen amb les adreces del remitent del missatge. Tot i que "
+"aquí es poden introduir adreces que no siguin expressions regulars, és "
+"preferible afegir l’adreça com a no membre i establir la moderació del no "
+"membre a Descartar."
 
 #: forms/list_forms.py:641
 msgid "Invalid alias regexp: {}: {}"
@@ -901,6 +962,12 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
+"Adreces de correu electrònic i expressions regulars que coincideixen amb "
+"adreces de correu electrònic, una per línia. Les expressions regulars "
+"comencen amb '^', com ara '^.*@example\\.com'. L’acció de mitigació de DMARC "
+"s’aplicarà als missatges publicats amb una adreça al camp De: que "
+"coincideixi, sense distingir majúscules i minúscules, amb una d’aquestes "
+"adreces o patrons, independentment de la política DMARC del domini del De:."
 
 #: forms/list_forms.py:741
 msgid "DMARC rejection notice"
@@ -932,15 +999,15 @@ msgstr ""
 #: templates/postorius/lists/summary.html:155
 #: templatetags/membership_helpers.py:81 templatetags/membership_helpers.py:87
 msgid "None"
-msgstr ""
+msgstr "Cap"
 
 #: forms/list_forms.py:763
 msgid "Individual"
-msgstr ""
+msgstr "Individual"
 
 #: forms/list_forms.py:764
 msgid "Full"
-msgstr ""
+msgstr "Complet"
 
 #: forms/list_forms.py:768
 msgid ""
@@ -953,6 +1020,15 @@ msgid ""
 "    Full: All of the 'individual' personalization plus recipient "
 "header           modification. "
 msgstr ""
+"\n"
+"    Cap: Sense personalització.\n"
+"\n"
+"    Individual: Tothom rep una còpia única del missatge, i hi ha             "
+"algunes variables de substitució addicionals, però no es modifica cap "
+"capçalera.\n"
+"\n"
+"    Completa: Tota la personalització 'individual', més             la "
+"modificació de les capçaleres del destinatari. "
 
 #: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:30
 #: templates/postorius/lists/held_messages.html:121
@@ -962,11 +1038,11 @@ msgstr "Rebutjar"
 
 #: forms/list_forms.py:781
 msgid "Forward"
-msgstr ""
+msgstr "Reenvia"
 
 #: forms/list_forms.py:782
 msgid "Preserve"
-msgstr ""
+msgstr "Conservar"
 
 #: forms/list_forms.py:786
 msgid ""
@@ -977,10 +1053,16 @@ msgid ""
 " Forward = forward the message to the list owner(s).\n"
 " Preserve = save the message in qfiles/bad.\n"
 msgstr ""
+"Acció a prendre amb els missatges que no tenen contingut \n"
+"després del filtratge.\n"
+" Descartar = descartar sense soroll el missatge.\n"
+" Rebutjar = descartar el missatge i notificar el remitent.\n"
+" Reenviar = reenviar el missatge als propietaris de la llista.\n"
+" Conservar = desar el missatge a qfiles/bad.\n"
 
 #: forms/list_forms.py:805
 msgid "Personalize"
-msgstr ""
+msgstr "Personalitza"
 
 #: forms/list_forms.py:812
 msgid "Anonymous list"
@@ -1051,7 +1133,7 @@ msgstr ""
 
 #: forms/list_forms.py:863
 msgid "First strip Reply-To"
-msgstr ""
+msgstr "Primer Reply-To a eliminar"
 
 #: forms/list_forms.py:865
 msgid ""
@@ -1084,33 +1166,6 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "Capçalera Respondre (Reply-to) explícita; no s'ha afegit CC"
 
 #: forms/list_forms.py:882
-#, fuzzy
-#| msgid ""
-#| "Where are replies to list messages directed? No Munging is strongly "
-#| "recommended for most mailing lists. \n"
-#| "This option controls what Mailman does to the Reply-To: header in "
-#| "messages flowing through this mailing list. When set to No Munging, no "
-#| "Reply-To: header is added by Mailman, although if one is present in the "
-#| "original message, it is not stripped. Setting this value to either Reply "
-#| "to List, Explicit Reply, or Reply Only causes Mailman to insert a "
-#| "specific Reply-To: header in all messages, overriding the header in the "
-#| "original message if necessary (Explicit Reply inserts the value of "
-#| "reply_to_address). Explicit Reply-to set; no Cc added is useful "
-#| "forannounce-only lists where you want to avoid someone replying to the "
-#| "list address. There are many reasons not to introduce or override the "
-#| "Reply-To: header. One is that some posters depend on their own Reply-To: "
-#| "settings to convey their valid return address. Another is that modifying "
-#| "Reply-To: makes it much more difficult to send private replies. See <a "
-#| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
-#| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-#| "Some mailing lists have restricted posting privileges, with a parallel "
-#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
-#| "where software changes are posted by a revision control system, but "
-#| "discussion about the changes occurs on a developers mailing list. To "
-#| "support these types of mailing lists, select Explicit Reply and set the "
-#| "Reply-To: address option to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1141,33 +1196,35 @@ msgid ""
 msgstr ""
 "A on es dirigeixen les respostes a missatges de la llista? Es recomana molt "
 "utilitzar «No Ofuscar» (No Munging) per a la majoria de les llistes de "
-"correu.\n"
-"Aquesta opció controla el que Mailman li fa a la capçalera «Respondre-"
-"A:» (Reply-To:) en els missatges que passen per aquesta llista de correu. "
-"Quan s'habilita «No Ofuscar», Mailman no afegeix una capçalera de «Respondre-"
-"A:», encara que si el missatge original ja n'incloïa una, aquesta no "
-"s'elimina. Posar aquest valor a «Respon a la Llista», «Resposta Explícita» o "
-"«Respondre Només» fa que Mailman insereixi una capçalera específica de "
-"«Respondre-A:» a tots els missatges, anul·lant la capçalera del missatge "
-"original si cal (l'opció «Resposta Explícita» insereix el valor de "
-"reply_to_address). Resposta Explícita; no afegeix Cc és útil per a llistes "
-"només per anuncis on es vol evitar que algú respongui a l'adreça de la "
-"llista. Hi ha moltes raons per no introduir o forçar la capçalera Reply-To:. "
-"Una és que alguns remitents depenen de la seva pròpia configuració de "
-"Respondre-A: per declarar la seva adreça de retorn vàlida. Una altra és que "
-"modificar el Respondre-A: fa que sigui molt més difícil enviar respostes "
-"privades. Consulteu <a href=\"http://marc.merlins.org/netrants/reply-to-"
-"harmful.html\">`Reply-To' Munging Considered Harmful</a> si voleu veure una "
-"discussió general sobre aquest tema. Consulteu <a href=\"http://marc.merlins."
-"org/netrants/reply-to-useful.html\">`Reply-To' Munging Considered Usefull</"
-"a> per una opinió discordant. Algunes llistes de correu tenen privilegis "
-"d'enviament restringits, amb una llista paral·lela dedicada a discussions. "
-"Exemples d'això són les llistes de `pegats 'o` checkin', a on els canvis en "
-"programes es publiquen per un sistema de control de revisions, però la "
-"discussió sobre els canvis es dóna en una llista de correu de "
-"desenvolupadors. Per admetre aquests tipus de llistes de correu, seleccionar "
-"Resposta Explícita i posar a l'opció Respondre-A: una direcció que apunti a "
-"la llista paral·lela."
+"correu. \n"
+"Aquesta opció controla el que Mailman li fa a la capçalera «Respondre-A:» "
+"(Reply-To:) en els missatges que passen per aquesta llista de correu. Quan "
+"s'habilita «No Ofuscar», Mailman no afegeix una capçalera de «Respondre-A:», "
+"encara que si el missatge original ja n'incloïa una, aquesta es pot eliminar "
+"depenent del primer «Respondre-A:». Posar aquest valor a «Respon a la Llista"
+"», o qualsevol de les opcions de «Resposta Explícita» fa que Mailman "
+"insereixi una capçalera específica de «Respondre-A:» a tots els missatges, "
+"ja sigui afegint o anul·lant la capçalera del missatge original depenent del "
+"primer «Respondre-A:». L'opció «Resposta Explícita» insereix el valor de "
+"l'adreça «Respondre-A:» explícita, i la Resposta que va a la llista insereix "
+"l’adreça d’enviament de la llista. Resposta Explícita; no afegeix Cc és útil "
+"per a llistes només per anuncis on es vol evitar que algú respongui a "
+"l'adreça de la llista. Hi ha moltes raons per no introduir o forçar la "
+"capçalera Reply-To:. Una és que alguns remitents depenen de la seva pròpia "
+"configuració de Respondre-A: per declarar la seva adreça de retorn vàlida. "
+"Una altra és que modificar el Respondre-A: fa que sigui molt més difícil "
+"enviar respostes privades. Consulteu <a href=\"http://marc.merlins.org/"
+"netrants/reply-to-harmful.html\">`Reply-To' Munging Considered Harmful</a> "
+"si voleu veure una discussió general sobre aquest tema. Consulteu <a "
+"href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
+"Munging Considered Usefull</a> per una opinió discordant. Algunes llistes de "
+"correu tenen privilegis d'enviament restringits, amb una llista paral·lela "
+"dedicada a discussions. Exemples d'això són les llistes de `pegats 'o` "
+"checkin', a on els canvis en programes es publiquen per un sistema de "
+"control de revisions, però la discussió sobre els canvis es dóna en una "
+"llista de correu de desenvolupadors. Per admetre aquests tipus de llistes de "
+"correu, seleccionar Resposta Explícita i posar a l'opció Respondre-A: una "
+"direcció que apunti a la llista paral·lela."
 
 #: forms/list_forms.py:918
 msgid "Pipeline"
@@ -1202,6 +1259,9 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
+"Tipus MIME que s’han de filtrar dels missatges entrants. Es pot trobar una "
+"llista de tipus habituals <a href=\"https://developer.mozilla.org/en-US/docs/"
+"Web/HTTP/Basics_of_HTTP/MIME_types/Common_types\">aquí</a>"
 
 #: forms/list_forms.py:947
 msgid "Filter extensions"
@@ -1209,11 +1269,11 @@ msgstr "Filtra extensions"
 
 #: forms/list_forms.py:949
 msgid "Extensions to filter from the incoming posts."
-msgstr ""
+msgstr "Extensions que s’han de filtrar dels missatges entrants."
 
 #: forms/list_forms.py:952
 msgid "Pass types"
-msgstr ""
+msgstr "Tipus a deixar passar"
 
 #: forms/list_forms.py:955
 msgid ""
@@ -1221,6 +1281,9 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
+"Tipus MIME que s’han de permetre dels missatges entrants. Es pot trobar una "
+"llista de tipus habituals <a href=\"https://developer.mozilla.org/en-US/docs/"
+"Web/HTTP/Basics_of_HTTP/MIME_types/Common_types\">aquí</a>"
 
 #: forms/list_forms.py:961
 msgid "Pass extensions"
@@ -1228,7 +1291,7 @@ msgstr "Extensions actives"
 
 #: forms/list_forms.py:963
 msgid "Extensions to allow in the incoming posts."
-msgstr ""
+msgstr "Extensions que s’han de permetre dels missatges entrants."
 
 #: forms/list_forms.py:969
 msgid "Collapse alternatives"
@@ -1420,7 +1483,7 @@ msgstr ""
 
 #: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
-msgstr ""
+msgstr "Notificar l’administrador dels missatges retinguts amb adjunts"
 
 #: forms/list_forms.py:1116
 msgid ""
@@ -1428,6 +1491,11 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
+"Si la configuració anterior de notificació immediata a l’administrador és "
+"Sí, s’ha d’incloure el missatge com a adjunt a l’avís d’un missatge "
+"retingut.   És possible que vulgueu establir-ho a No si els avisos de "
+"missatges retinguts amb contingut brossa queden atrapats pels filtres de "
+"correu brossa de l’administrador."
 
 #: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
@@ -1443,7 +1511,7 @@ msgstr "No moderat"
 
 #: forms/list_forms.py:1135
 msgid "Moderated but allows for open posting"
-msgstr ""
+msgstr "Moderat però permet la publicació oberta"
 
 #: forms/list_forms.py:1136
 msgid "Moderated"
@@ -1502,31 +1570,35 @@ msgstr "Qui pot veure la llista de membres d'aquesta llista de correu?"
 
 #: forms/list_forms.py:1210
 msgid "Gateway to mail"
-msgstr ""
+msgstr "Passarel·la cap al correu"
 
 #: forms/list_forms.py:1212
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
+"Indicador que els missatges enviats al grup de notícies enllaçat s’han de "
+"fer passar cap a la llista"
 
 #: forms/list_forms.py:1219
 msgid "Gateway to news"
-msgstr ""
+msgstr "Passarel·la cap a notícies"
 
 #: forms/list_forms.py:1221
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
+"Indicador que els missatges enviats a la llista s’han de fer passar cap al "
+"grup de notícies enllaçat."
 
 #: forms/list_forms.py:1226
 msgid "Linked Newsgroup"
-msgstr ""
+msgstr "Grup de notícies enllaçat"
 
 #: forms/list_forms.py:1228
 msgid "The name of the linked newsgroup."
-msgstr ""
+msgstr "El nom del grup de notícies enllaçat."
 
 #: forms/list_forms.py:1231
 msgid "Newsgroup moderation"
@@ -1534,7 +1606,7 @@ msgstr "Moderació de grup de notícies"
 
 #: forms/list_forms.py:1236
 msgid "The moderation policy for the linked newsgroup, if there is one."
-msgstr ""
+msgstr "La política de moderació del grup de notícies enllaçat, si n’hi ha cap."
 
 #: forms/list_forms.py:1243
 msgid "NNTP Include subject prefix "
@@ -1545,6 +1617,8 @@ msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr ""
+"Indicador que especifica si el \"prefix del Tema\" de la llista s’ha "
+"d’incloure en els missatges passats a usenet."
 
 #: forms/list_forms.py:1255
 msgid "Emails to mass subscribe"
@@ -1574,25 +1648,29 @@ msgstr "Preconfirma"
 
 #: forms/list_forms.py:1271
 msgid "If checked, users will not have to confirm their subscription."
-msgstr ""
+msgstr "Si està marcat, els usuaris no hauran de confirmar la seva subscripció."
 
 #: forms/list_forms.py:1277
 msgid "Pre approved"
-msgstr ""
+msgstr "Preaprovat"
 
 #: forms/list_forms.py:1280
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
+"Si està marcat, els moderadors no hauran d’aprovar la sol·licitud de "
+"subscripció."
 
 #: forms/list_forms.py:1287
 msgid "Pre Verified"
-msgstr ""
+msgstr "Preverificat"
 
 #: forms/list_forms.py:1290
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
+"Si està marcat, els usuaris no hauran de verificar que la seva adreça de "
+"correu electrònic sigui vàlida."
 
 #: forms/list_forms.py:1297
 msgid "Invitation"
@@ -1603,6 +1681,9 @@ msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
 msgstr ""
+"Si està marcat, les altres caselles de selecció s’ignoraran i s’enviarà una "
+"invitació als usuaris perquè s’uneixin a la llista, i quedaran subscrits en "
+"acceptar-la."
 
 #: forms/list_forms.py:1318
 msgid ""
@@ -1610,6 +1691,9 @@ msgid ""
 "will be ignored for these subscribers and a welcome message will be sent or "
 "not sent based on the choice."
 msgstr ""
+"Si s’estableix a \"Sí\" o \"No\", la configuració per defecte de la llista "
+"de send_welcome_message s’ignorarà per a aquests subscriptors i s’enviarà o "
+"no un missatge de benvinguda segons l’opció escollida."
 
 #: forms/list_forms.py:1358
 msgid "Emails to Unsubscribe"
@@ -1763,10 +1847,14 @@ msgid ""
 "will override the MailingList's preferred language. This affects which "
 "language is used for your email notifications and such."
 msgstr ""
+"Llengua preferida per a les vostres interaccions amb Mailman. Quan "
+"s’estableix, substituirà la llengua preferida de la llista de correu. Això "
+"afecta la llengua utilitzada en les notificacions per correu electrònic i "
+"similars."
 
 #: forms/user_forms.py:170
 msgid "Cannot set delivery_status to {}"
-msgstr ""
+msgstr "No es pot establir delivery_status a {}"
 
 #: forms/user_forms.py:268
 msgid "Verified"
@@ -1779,7 +1867,7 @@ msgstr "Especifica si aquesta adreça de correu és verificada o no"
 #: forms/validators.py:39
 #, python-brace-format
 msgid "Invalid: \"{0}\" should be either email or UUID"
-msgstr ""
+msgstr "No vàlid: \"{0}\" ha de ser una adreça de correu electrònic o un UUID"
 
 #: models.py:43
 msgid ""
@@ -2097,7 +2185,7 @@ msgstr "Dominis"
 
 #: templates/postorius/base.html:90
 msgid "Bans"
-msgstr ""
+msgstr "Prohibicions"
 
 #: templates/postorius/base.html:96
 msgid "System Information"
@@ -2221,7 +2309,7 @@ msgstr "Plantilles"
 
 #: templates/postorius/domain/index.html:69
 msgid "No domains yet."
-msgstr ""
+msgstr "Encara no hi ha dominis."
 
 #: templates/postorius/domain/new.html:6
 msgid "Add domain"
@@ -2340,7 +2428,7 @@ msgstr "No-membre"
 
 #: templates/postorius/index.html:60
 msgid "All"
-msgstr ""
+msgstr "Tots"
 
 #: templates/postorius/index.html:73
 msgid "Create New Domain"
@@ -2409,7 +2497,7 @@ msgstr "Es perdran totes les configuracions i dades de membres!"
 
 #: templates/postorius/lists/confirm_delete.html:15
 msgid "Archives will NOT be deleted."
-msgstr ""
+msgstr "Els arxius NO s'eliminaran."
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
@@ -2438,7 +2526,7 @@ msgstr "N'esteu segur?"
 #: templates/postorius/lists/confirm_remove_role.html:22
 #, python-format
 msgid " Remove %(role_translated)s"
-msgstr ""
+msgstr " Suprimeix %(role_translated)s"
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:6
 msgid "Unsubscribe all members"
@@ -2468,6 +2556,9 @@ msgid ""
 "    Confirm subscription of %(addr)s to %(name)s(%(listid)s):\n"
 "    "
 msgstr ""
+"\n"
+"    Confirmer l'inscripció de %(addr)s a %(name)s(%(listid)s) :\n"
+"    "
 
 #: templates/postorius/lists/confirm_token.html:16
 #, python-format
@@ -2476,6 +2567,9 @@ msgid ""
 "    Confirm unsubscription of %(addr)s from %(name)s(%(listid)s):\n"
 "    "
 msgstr ""
+"\n"
+"    Confirmer la desubscripció de %(addr)s a %(name)s(%(listid)s) :\n"
+"    "
 
 #: templates/postorius/lists/confirm_token.html:20
 #, python-format
@@ -2484,6 +2578,9 @@ msgid ""
 "    Confirm token %(token)s:\n"
 "    "
 msgstr ""
+"\n"
+"    Confirmar el testimoni %(token)s:\n"
+"    "
 
 #: templates/postorius/lists/header_matches.html:7
 #: templates/postorius/menu/list_nav.html:102
@@ -2515,7 +2612,7 @@ msgstr "Acceptar"
 
 #: templates/postorius/lists/held_messages.html:34
 msgid "Click the message's subject for more options."
-msgstr ""
+msgstr "Feu clic a l’assumpte del missatge per més opcions."
 
 #: templates/postorius/lists/held_messages.html:41
 msgid "Subject"
@@ -2531,7 +2628,7 @@ msgstr "Raó"
 
 #: templates/postorius/lists/held_messages.html:44
 msgid "Size"
-msgstr ""
+msgstr "Mida"
 
 #: templates/postorius/lists/held_messages.html:45
 msgid "Hold Date"
@@ -2552,13 +2649,15 @@ msgstr "Establir moderació de membres"
 
 #: templates/postorius/lists/held_messages.html:112
 msgid "Rejection reason:"
-msgstr ""
+msgstr "Motiu del rebuig:"
 
 #: templates/postorius/lists/held_messages.html:115
 msgid ""
 "Reason sent to the sender for message rejection. For other actions, this is "
 "ignored."
 msgstr ""
+"Raó enviada al remitent per al rebuig del missatge. Per a altres accions, "
+"s’ignora."
 
 #: templates/postorius/lists/held_messages.html:129
 msgid "Show Headers"
@@ -2574,7 +2673,7 @@ msgstr "El missatge no s'ha pogut recuperar"
 
 #: templates/postorius/lists/mass_removal.html:14
 msgid "Remove listed users"
-msgstr ""
+msgstr "Elimina els usuaris llistats"
 
 #: templates/postorius/lists/mass_subscribe.html:7
 #: templates/postorius/menu/list_nav.html:93
@@ -2613,7 +2712,7 @@ msgstr "Exportar CSV"
 
 #: templates/postorius/lists/members.html:62
 msgid "Remove Selected"
-msgstr ""
+msgstr "Elimina els seleccionats"
 
 #: templates/postorius/lists/members.html:78
 #: templates/postorius/user/address_preferences.html:32
@@ -2641,7 +2740,7 @@ msgstr "Puntuació de rebots"
 
 #: templates/postorius/lists/members.html:119
 msgid "Masked per the user request"
-msgstr ""
+msgstr "Emmascarat a petició de l’usuari"
 
 #: templates/postorius/lists/new.html:6 templates/postorius/lists/new.html:17
 msgid "Create list"
@@ -2682,7 +2781,7 @@ msgstr "Data"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
-msgstr ""
+msgstr "Motiu de rebuig"
 
 #: templates/postorius/lists/summary.html:10
 #: templates/postorius/menu/list_nav.html:10
@@ -2725,7 +2824,7 @@ msgstr "Adreça de subscripció"
 #: templates/postorius/lists/summary.html:55
 #: templates/postorius/user/all.html:37
 msgid "Manage"
-msgstr ""
+msgstr "Gestionar"
 
 #: templates/postorius/lists/summary.html:56
 #: templates/postorius/lists/summary.html:77
@@ -2909,7 +3008,7 @@ msgstr "Sistema de Mailman"
 
 #: templates/postorius/system_information.html:23
 msgid "Queues"
-msgstr ""
+msgstr "Cues"
 
 #: templates/postorius/user/address_preferences.html:8
 #: templates/postorius/user/subscription_preferences.html:7
@@ -2968,6 +3067,8 @@ msgid ""
 "Are you sure you want to delete this account? This will remove the account "
 "along with all its subscriptions."
 msgstr ""
+"Esteu segur que voleu eliminar aquest compte? Això suprimirà el compte "
+"juntament amb totes les seves subscripcions."
 
 #: templates/postorius/user/list_options.html:14
 msgid "Subscription options for"
@@ -3007,7 +3108,7 @@ msgstr "Adreces"
 
 #: templates/postorius/user/manage.html:28
 msgid "Email"
-msgstr ""
+msgstr "Correu electrònic"
 
 #: templates/postorius/user/manage.html:60
 #: templates/postorius/user/manage.html:96
@@ -3042,7 +3143,7 @@ msgstr "Nom d'usuari"
 
 #: templates/postorius/user/manage.html:122
 msgid "Superuser"
-msgstr ""
+msgstr "Superusuari"
 
 #: templates/postorius/user/manage.html:126
 msgid "Last login"
@@ -3050,12 +3151,12 @@ msgstr "Últim inici de sessió"
 
 #: templates/postorius/user/manage.html:130
 msgid "Date joined"
-msgstr ""
+msgstr "Data d'incorporació"
 
 #: templates/postorius/user/manage.html:135
 #: templates/postorius/user/manage.html:138
 msgid "Change password"
-msgstr ""
+msgstr "Canvi de contrasenya"
 
 #: templates/postorius/user/subscription_preferences.html:21
 msgid "Each list subscription can have specific Mailman preferences."
@@ -3300,6 +3401,8 @@ msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
 msgstr ""
+" La subscripció pot estar pendent de verificació de l’adreça, de confirmació "
+"o d’aprovació, segons correspongui."
 
 #: views/list.py:767 views/list.py:837
 #, python-format
@@ -3498,7 +3601,7 @@ msgstr "Token de confirmació no vàlid"
 
 #: views/list.py:1630 views/list.py:1646
 msgid "Token expired or invalid."
-msgstr ""
+msgstr "El testimoni ha caducat o no és vàlid."
 
 #: views/rest.py:59
 msgid "Message does not exist"
@@ -3514,11 +3617,11 @@ msgstr "Versió del nucli de Mailman"
 
 #: views/system.py:32
 msgid "Mailman Core API Version"
-msgstr ""
+msgstr "Versió de l’API del nucli de Mailman"
 
 #: views/system.py:33
 msgid "Mailman Core Python Version"
-msgstr ""
+msgstr "Versió de Python del nucli de Mailman"
 
 #: views/user.py:103
 msgid "Your preferences have been updated."
@@ -3538,15 +3641,15 @@ msgstr "Adreces actualitzades correctament {}"
 
 #: views/user.py:471
 msgid "Successfully updated memberships for {}"
-msgstr ""
+msgstr "S’han actualitzat correctament les subscripcions per a {}"
 
 #: views/user.py:480
 msgid "Successfully updated user."
-msgstr ""
+msgstr "L’usuari s’ha actualitzat correctament."
 
 #: views/user.py:490
 msgid "Password updated successfully"
-msgstr ""
+msgstr "La contrasenya s’ha actualitzat correctament"
 
 #: views/user.py:528
 msgid "Successfully deleted account"
