@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Victoriano Giralt <victoriano@uma.es>, 2020.
 # Guillermo Hernandez <guillermo@querysoft.es>, 2021.
-# Francisco Serrador <fserrador@gmail.com>, 2022, 2023.
+# Francisco Serrador <fserrador@gmail.com>, 2022, 2023, 2026.
 # gallegonovato <fran-carro@hotmail.es>, 2023, 2024.
 # Leandro Navarro <leandro@pangea.org>, 2026.
 msgid ""
@@ -12,7 +12,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
 "PO-Revision-Date: 2026-01-02 22:01+0000\n"
-"Last-Translator: Leandro Navarro <leandro@pangea.org>\n"
+"Last-Translator: Francisco Serrador <fserrador@gmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/es/>\n"
 "Language: es\n"
@@ -1255,10 +1255,9 @@ msgid ""
 "below?\n"
 "<b>None of the settings below have any effect if this is No.</b>"
 msgstr ""
-"¿Debe Mailman filtrar el contenido del tráfico de la lista de acuerdo con la "
-"siguiente configuración?\n"
-"<b>Ninguna de las configuraciones a continuación tiene ningún efecto si es "
-"No.</b>"
+"¿Debería Mailman filtrar el contenido del tráfico del listado de acuerdo con "
+"la siguiente configuración?\n"
+"<b>Ninguno del los parámetros de abajo tiene ningún efecto de esto es No.</b>"
 
 #: forms/list_forms.py:938
 msgid "Filter types"
