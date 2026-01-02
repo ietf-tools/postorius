@@ -5,13 +5,14 @@
 # Guillermo Hernandez <guillermo@querysoft.es>, 2021.
 # Francisco Serrador <fserrador@gmail.com>, 2022, 2023.
 # gallegonovato <fran-carro@hotmail.es>, 2023, 2024.
+# Leandro Navarro <leandro@pangea.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2024-12-17 11:00+0000\n"
-"Last-Translator: gallegonovato <fran-carro@hotmail.es>\n"
+"PO-Revision-Date: 2026-01-02 22:01+0000\n"
+"Last-Translator: Leandro Navarro <leandro@pangea.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/es/>\n"
 "Language: es\n"
@@ -19,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9\n"
+"X-Generator: Weblate 5.15.1\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -74,17 +75,15 @@ msgstr ""
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
-msgstr ""
+msgstr "URL base"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
-#, fuzzy
-#| msgid "Please enter a valid domain name or nothing."
 msgid "Please enter a valid URL for accessing Postorius or nothing."
-msgstr "Indique un dominio válido o nada."
+msgstr "Por favor introduzca una URL válida para acceder a Postorius o nada."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "El URL base para acceder a Postorius."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -771,16 +770,16 @@ msgstr ""
 "acepten correos masivos. Un valor de 0 deshabilita la verificación."
 
 #: forms/list_forms.py:560
-#, fuzzy
-#| msgid "Discard the message"
 msgid "Discard held posts after"
-msgstr "Descartar el mensaje"
+msgstr "Descarta los mensaje retenidos después"
 
 #: forms/list_forms.py:563
 msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
 msgstr ""
+"N.º de días después de los cuales los mensajes retenidos serán descartados "
+"automáticamente.  Se establece en cero sin descarte automático."
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -1147,18 +1146,13 @@ msgid "First strip Reply-To"
 msgstr "Primera franja Responder a"
 
 #: forms/list_forms.py:865
-#, fuzzy
-#| msgid ""
-#| "Should any existing Reply-To: header found in the original message be "
-#| "stripped? If so, this will be done regardless of whether an explict Reply-"
-#| "To: header is added by Mailman or not."
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
 "To: header is added by Mailman or not."
 msgstr ""
-"¿Debería ser eliminada cualquier cabecera existente de Responder-A: (Reply-"
-"To:) que se encuentre en el mensaje original? Si es así, esto se hará sin "
+"¿Debería eliminarse cualquier cabecera existente de Responder-A: (Reply-To:) "
+"que se encuentre en el mensaje original? Si es así, esto se hará sin "
 "considerar si Mailman agrega o no una cabecera explícita de Responder-A: "
 "(Reply-To:)."
 
@@ -1183,33 +1177,6 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "Cabecera Responder a (Reply-to) definida; no añadir Cc"
 
 #: forms/list_forms.py:882
-#, fuzzy
-#| msgid ""
-#| "Where are replies to list messages directed? No Munging is strongly "
-#| "recommended for most mailing lists. \n"
-#| "This option controls what Mailman does to the Reply-To: header in "
-#| "messages flowing through this mailing list. When set to No Munging, no "
-#| "Reply-To: header is added by Mailman, although if one is present in the "
-#| "original message, it is not stripped. Setting this value to either Reply "
-#| "to List, Explicit Reply, or Reply Only causes Mailman to insert a "
-#| "specific Reply-To: header in all messages, overriding the header in the "
-#| "original message if necessary (Explicit Reply inserts the value of "
-#| "reply_to_address). Explicit Reply-to set; no Cc added is useful "
-#| "forannounce-only lists where you want to avoid someone replying to the "
-#| "list address. There are many reasons not to introduce or override the "
-#| "Reply-To: header. One is that some posters depend on their own Reply-To: "
-#| "settings to convey their valid return address. Another is that modifying "
-#| "Reply-To: makes it much more difficult to send private replies. See <a "
-#| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
-#| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-#| "Some mailing lists have restricted posting privileges, with a parallel "
-#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
-#| "where software changes are posted by a revision control system, but "
-#| "discussion about the changes occurs on a developers mailing list. To "
-#| "support these types of mailing lists, select Explicit Reply and set the "
-#| "Reply-To: address option to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1238,35 +1205,37 @@ msgid ""
 "types of mailing lists, select Explicit Reply and set the Reply-To: address "
 "option to point to the parallel list."
 msgstr ""
-"¿A dónde se dirigen las respuestas a mensajes de la lista? Se recomienda "
+"¿A dónde se dirigen las respuestas a los mensajes de la lista? Se recomienda "
 "encarecidamente usar No Ofuscar (No Munging) para la mayoría de listas de "
 "correo.\n"
-"Esta opción controla lo que Mailman le hace a la cabecera Reply-To: "
+"Esta opción controla lo que Mailman hace con la cabecera Reply-To: "
 "(Responder-A:) en los mensajes que pasan por esta lista de correo. Cuando se "
-"habilita No Ofuscar, Mailman no agrega una cabecera de Responder-A:, aunque "
-"si el mensaje original ya incluía uno, éste no se elimina. Establecer este "
-"valor en Responder a la Lista, Respuesta Explícita o Responder Solo hace que "
+"habilita No Ofuscar, Mailman no agrega una cabecera de Responder-A:, aunque, "
+"si existe una en el mensaje original, puede eliminarse dependiendo del "
+"primer segmento de Responder-A. Establecer este valor en Responder a la "
+"Lista o en cualquiera de las opciones de Respuesta Explícita hace que "
 "Mailman inserte una cabecera específica de Responder-A: en todos los "
-"mensajes, anulando la cabecera del mensaje original si es necesario (la "
-"opción Respuesta Explícita inserta el valor de reply_to_address). Respuesta "
-"Explícita, No Añadir Cc es útil para listas de solo anuncios donde se desea "
-"evitar que alguien responda a la dirección de la lista. Hay muchas razones "
-"para no introducir o forzar la cabecera Reply-To:. Una es que algunos "
-"remitentes dependen de su propia configuración de Responder-A: para "
-"transmitir su dirección de retorno válida. Otra es que modificar el "
-"Responder-A: hace que sea mucho más difícil enviar respuestas privadas. "
-"Consulta <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
-"\">`Reply-To' Munging Considered Harmful</a>si deseas ver una discusión "
-"general sobre este tema. Consulta <a href=\"http://marc.merlins.org/netrants/"
-"reply-to-useful.html\"> `Reply-To' Munging Considered Useful</a>para una "
-"opinión discordante. Algunas listas de correo tienen privilegios de envío "
-"restringidos, con una lista paralela dedicada a las discusiones. Ejemplos de "
-"ello son las listas de `parches' o `checkin', donde los cambios en programas "
-"se publicados por un sistema de control de revisiones, pero la discusión "
-"sobre los cambios se da en una lista de correo de desarrolladores. Para "
-"admitir estos tipos de listas de correo, selecciona Respuesta Explícita y "
-"configura la opción Responder-A: una dirección que apunte a la lista "
-"paralela."
+"mensajes, ya sea añadiendo o sustituyendo la cabecera del mensaje original "
+"según el primer segmento de Responder-A. La Respuesta Explícita inserta el "
+"valor de la dirección de Respuesta Explícita, la respuesta va a la dirección "
+"de la lista. La opción Respuesta-A explícita; no Añadir Cc es útil para "
+"listas de solo anuncios donde se desea evitar que alguien responda a la "
+"dirección de la lista. Hay muchas razones para no introducir o forzar la "
+"cabecera Reply-To:. Una es que algunos remitentes dependen de su propia "
+"configuración de Responder-A: para transmitir su dirección de retorno "
+"válida. Otra es que modificar el Responder-A: hace que sea mucho más difícil "
+"enviar respuestas privadas. Consulta <a href=\"http://marc.merlins.org/"
+"netrants/reply-to-harmful.html\">`Reply-To' Munging Considered Harmful</a>si "
+"deseas ver una discusión general sobre este tema. Consulta <a href=\"http://"
+"marc.merlins.org/netrants/reply-to-useful.html\"> `Reply-To' Munging "
+"Considered Useful</a>para una opinión discordante. Algunas listas de correo "
+"tienen privilegios de envío restringidos, con una lista paralela dedicada a "
+"las discusiones. Ejemplos de ello son las listas de `parches' o `checkin', "
+"donde los cambios en programas se publican por un sistema de control de "
+"revisiones, pero la discusión sobre los cambios se da en una lista de correo "
+"de desarrolladores. Para admitir estos tipos de listas de correo, selecciona "
+"Respuesta Explícita y configura la opción Responder-A: una dirección que "
+"apunte a la lista paralela."
 
 #: forms/list_forms.py:918
 msgid "Pipeline"
@@ -1517,7 +1486,7 @@ msgstr ""
 
 #: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
-msgstr ""
+msgstr "Notificación al administrador de los missatges retenidos con adjunto"
 
 #: forms/list_forms.py:1116
 msgid ""
@@ -1525,6 +1494,10 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
+"Si la configuración anterior de notificación inmediata al administrador es "
+"Sí, el aviso de un mensaje retenido debe incluir el mensaje como adjunto.  "
+"Puede que desee establecerlo en No si los avisos de mensajes retenidos por "
+"spam quedan atrapados por los filtros de spam del administrador."
 
 #: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
@@ -2527,7 +2500,7 @@ msgstr "¡Todos los ajustes y datos de los miembros se perderán!"
 
 #: templates/postorius/lists/confirm_delete.html:15
 msgid "Archives will NOT be deleted."
-msgstr ""
+msgstr "Los archivos NO serán borrados."
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
