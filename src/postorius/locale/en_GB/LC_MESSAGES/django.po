@@ -1,13 +1,13 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# Andi Chandler <andi@gowling.com>, 2023, 2024, 2025.
+# Andi Chandler <andi@gowling.com>, 2023, 2024, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-11-21 17:51+0000\n"
+"PO-Revision-Date: 2026-01-22 10:34+0000\n"
 "Last-Translator: Andi Chandler <andi@gowling.com>\n"
 "Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
 "gnu-mailman/postorius/en_GB/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 5.16-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1776,12 +1776,12 @@ msgstr "Account"
 #: templates/postorius/base.html:57 templates/postorius/base.html:134
 #: templates/postorius/base.html:162
 msgid "Mailman settings"
-msgstr ""
+msgstr "Mailman settings"
 
 #: templates/postorius/base.html:62 templates/postorius/base.html:139
 #: templates/postorius/base.html:167
 msgid "Posting activity"
-msgstr ""
+msgstr "Posting activity"
 
 #: templates/postorius/base.html:68 templates/postorius/base.html:144
 #: templates/postorius/base.html:173
