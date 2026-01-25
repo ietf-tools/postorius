@@ -1,13 +1,13 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# BoneNI <bounkirdni@gmail.com>, 2025.
+# BoneNI <bounkirdni@gmail.com>, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-11-26 01:51+0000\n"
+"PO-Revision-Date: 2026-01-25 04:01+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/lo/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 5.16-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2147,7 +2147,7 @@ msgstr "ເອົາອອກ"
 
 #: templates/postorius/domain/index.html:56
 msgid "Add"
-msgstr "ເພີ່ມ"
+msgstr "Add"
 
 #: templates/postorius/domain/index.html:59
 #: templates/postorius/domain/template_add.html:6
