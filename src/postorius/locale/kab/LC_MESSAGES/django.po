@@ -1,13 +1,13 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>, 2025.
+# ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-05-22 04:04+0000\n"
+"PO-Revision-Date: 2026-01-28 11:00+0000\n"
 "Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Kabyle <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/kab/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 5.16-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1913,7 +1913,7 @@ msgstr "Rnu"
 #: templates/postorius/lists/template_update.html:7
 #: templates/postorius/menu/list_nav.html:85 templatetags/nav_helpers.py:39
 msgid "Templates"
-msgstr ""
+msgstr "Timudmiwin"
 
 #: templates/postorius/domain/index.html:69
 msgid "No domains yet."
@@ -2012,11 +2012,11 @@ msgstr ""
 
 #: templates/postorius/index.html:21
 msgid "Role: "
-msgstr ""
+msgstr "Tamlilt: "
 
 #: templates/postorius/index.html:42
 msgid "Owner"
-msgstr ""
+msgstr "Bab-is"
 
 #: templates/postorius/index.html:47
 msgid "Moderator"
@@ -2668,7 +2668,7 @@ msgstr "Tabdart"
 #: templates/postorius/user/manage.html:98
 #: templates/postorius/user/subscriptions.html:25
 msgid "Role"
-msgstr ""
+msgstr "Tamlilt"
 
 #: templates/postorius/user/manage.html:85
 msgid "User has no subscriptions."
