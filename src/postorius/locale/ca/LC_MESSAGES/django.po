@@ -4,13 +4,14 @@
 # Ecron <ecron_89@hotmail.com>, 2021, 2023, 2024, 2025.
 # Ivan Fustero <ifustero@gmail.com>, 2023.
 # Leandro Navarro <leandro@pangea.org>, 2026.
+# Gerard Ricart Castells <gerard.ricart@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2026-01-02 22:01+0000\n"
-"Last-Translator: Leandro Navarro <leandro@pangea.org>\n"
+"PO-Revision-Date: 2026-02-10 07:09+0000\n"
+"Last-Translator: Gerard Ricart Castells <gerard.ricart@gmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ca/>\n"
 "Language: ca\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.16-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -634,9 +635,9 @@ msgid ""
 msgstr ""
 "Aquesta és una llista, una per línia, d'adreces i expressions regexp que "
 "encaixen amb les adreces que són acceptables per A: o CC: en lloc de "
-"l'adreça de publicació de la llista quan `require_explicit_destination' està "
+"l'adreça de publicació de la llista quan 'require_explicit_destination' està "
 "activat.  Les entrades són adreces de correu o regexps que encaixen amb "
-"adreces de correu.  Els regexps són entrades que comencen amb \"^\" i "
+"adreces de correus.  Els regexps són entrades que comencen amb \"^\" i "
 "s'apliquen a cada adreça de destinatari del missatge. La coincidència es "
 "realitza amb la funció re.match() de Python, el que significa que estan "
 "alineades a l'inici de la cadena."
