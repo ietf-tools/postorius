@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2026-01-02 22:01+0000\n"
+"PO-Revision-Date: 2026-03-07 11:09+0000\n"
 "Last-Translator: Francisco Serrador <fserrador@gmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/es/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.17-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -127,7 +127,7 @@ msgstr "Deshabilitado por el propietario"
 
 #: forms/fields.py:47
 msgid "Disabled by Bounces"
-msgstr "Deshabilitado/a por rebotes"
+msgstr "Deshabilitado por rebotes"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
@@ -1210,23 +1210,23 @@ msgstr ""
 "correo.\n"
 "Esta opción controla lo que Mailman hace con la cabecera Reply-To: "
 "(Responder-A:) en los mensajes que pasan por esta lista de correo. Cuando se "
-"habilita No Ofuscar, Mailman no agrega una cabecera de Responder-A:, aunque, "
+"habilita No Ofuscar, Mailman no agrega una cabecera de Reply-To: :, aunque, "
 "si existe una en el mensaje original, puede eliminarse dependiendo del "
-"primer segmento de Responder-A. Establecer este valor en Responder a la "
-"Lista o en cualquiera de las opciones de Respuesta Explícita hace que "
-"Mailman inserte una cabecera específica de Responder-A: en todos los "
-"mensajes, ya sea añadiendo o sustituyendo la cabecera del mensaje original "
-"según el primer segmento de Responder-A. La Respuesta Explícita inserta el "
-"valor de la dirección de Respuesta Explícita, la respuesta va a la dirección "
-"de la lista. La opción Respuesta-A explícita; no Añadir Cc es útil para "
-"listas de solo anuncios donde se desea evitar que alguien responda a la "
-"dirección de la lista. Hay muchas razones para no introducir o forzar la "
-"cabecera Reply-To:. Una es que algunos remitentes dependen de su propia "
-"configuración de Responder-A: para transmitir su dirección de retorno "
-"válida. Otra es que modificar el Responder-A: hace que sea mucho más difícil "
-"enviar respuestas privadas. Consulta <a href=\"http://marc.merlins.org/"
-"netrants/reply-to-harmful.html\">`Reply-To' Munging Considered Harmful</a>si "
-"deseas ver una discusión general sobre este tema. Consulta <a href=\"http://"
+"primer segmento de Reply-To. Establecer este valor en Responder a la Lista o "
+"en cualquiera de las opciones de Respuesta Explícita hace que Mailman "
+"inserte una cabecera específica de Reply-To: en todos los mensajes, ya sea "
+"añadiendo o sustituyendo la cabecera del mensaje original según el primer "
+"segmento de Reply-To: . La Respuesta Explícita inserta el valor de la "
+"dirección de Respuesta Explícita, la respuesta va a la dirección de la "
+"lista. La opción Reply-To: explícita; no Añadir Cc es útil para listas de "
+"solo anuncios donde se desea evitar que alguien responda a la dirección de "
+"la lista. Hay muchas razones para no introducir o forzar la cabecera Reply-"
+"To:. Una es que algunos remitentes dependen de su propia configuración de "
+"Reply-To: para transmitir su dirección de retorno válida. Otra es que "
+"modificar el Reply-To: : hace que sea mucho más difícil enviar respuestas "
+"privadas. Consulta <a href=\"http://marc.merlins.org/netrants/reply-to-"
+"harmful.html\">`Reply-To' El munging se Considera Perjudicial</a>si deseas "
+"ver una discusión general sobre este tema. Consulta <a href=\"http://"
 "marc.merlins.org/netrants/reply-to-useful.html\"> `Reply-To' Munging "
 "Considered Useful</a>para una opinión discordante. Algunas listas de correo "
 "tienen privilegios de envío restringidos, con una lista paralela dedicada a "
@@ -1271,7 +1271,7 @@ msgid ""
 msgstr ""
 "Filtrar tipos MIME en los mensajes entrantes. Puede encontrar una lista de "
 "tipos comunes <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-"Basics_of_HTTP/MIME_types/Common_types\">aquí</a>"
+"Basics_of_HTTP/MIME_types/Common_types\">aquí </a>"
 
 #: forms/list_forms.py:947
 msgid "Filter extensions"
@@ -1293,7 +1293,7 @@ msgid ""
 msgstr ""
 "Tipos MIME habilitados en los mensajes entrantes. Puede encontrar una lista "
 "de tipos comunes <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-"Basics_of_HTTP/MIME_types/Common_types\">aquí</a>"
+"Basics_of_HTTP/MIME_types/Common_types\">aquí </a>"
 
 #: forms/list_forms.py:961
 msgid "Pass extensions"
@@ -1619,8 +1619,8 @@ msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr ""
-"Opción que indica si se incluirá el \"Prefijo de Asunto\" de la lista en los "
-"mensajes enviados a NNTP."
+"Indicador que si se incluirá el listado \"Prefijo de Asunto\" sería incluido "
+"en los mensajes enviados por la puesta de red."
 
 #: forms/list_forms.py:1255
 msgid "Emails to mass subscribe"
@@ -3600,11 +3600,11 @@ msgstr "Nuevo patrón"
 
 #: views/list.py:1620
 msgid "Invalid confirmation token"
-msgstr "\"Token\" de confirmación inválido"
+msgstr "Vale de confirmación no válido"
 
 #: views/list.py:1630 views/list.py:1646
 msgid "Token expired or invalid."
-msgstr "\"Token\" inválido o ya ha expirado."
+msgstr "Vale inválido o ya ha expirado."
 
 #: views/rest.py:59
 msgid "Message does not exist"
@@ -3620,7 +3620,7 @@ msgstr "Versión principal de Mailman"
 
 #: views/system.py:32
 msgid "Mailman Core API Version"
-msgstr "Versión de la API de Mailman Core"
+msgstr "Versión del API de Mailman Core"
 
 #: views/system.py:33
 msgid "Mailman Core Python Version"
@@ -3640,23 +3640,23 @@ msgstr "La suscripción no existe"
 
 #: views/user.py:457
 msgid "Successfully updated addresses {}"
-msgstr "Direcciones modificadas satisfactoriamente"
+msgstr "Direcciones modificadas correctamente"
 
 #: views/user.py:471
 msgid "Successfully updated memberships for {}"
-msgstr "Membresías actualizadas con éxito para {}"
+msgstr "Membresías actualizadas correctamente para {}"
 
 #: views/user.py:480
 msgid "Successfully updated user."
-msgstr "Usuario modificado satisfactoriamente."
+msgstr "Usuario modificado correctamente."
 
 #: views/user.py:490
 msgid "Password updated successfully"
-msgstr "Contraseña modificada satisfactoriamente"
+msgstr "Contraseña modificada correctamente"
 
 #: views/user.py:528
 msgid "Successfully deleted account"
-msgstr "Cuenta eliminada con éxito"
+msgstr "Cuenta eliminada correctamente"
 
 #~ msgid "You do not have permissions to visit this page."
 #~ msgstr "No tiene permiso para visitar esta página."
