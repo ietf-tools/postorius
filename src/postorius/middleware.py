@@ -88,7 +88,7 @@ class APICountingMiddleware:
         self.request = request
         response = self.get_response(request)
         logger.debug('=======================')
-        logger.debug('Handle reqsponse for %s', request.path)
+        logger.debug('Handle response for %s', request.path)
         logger.debug('View function was %s', self.view_func)
         logger.debug('%s calls to API', len(self.api_call_counter))
         for each in self.api_call_counter:
