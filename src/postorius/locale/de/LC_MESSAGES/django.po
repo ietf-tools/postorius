@@ -16,13 +16,14 @@
 # Gian Klug <gian.klug@ict-scouts.ch>, 2024.
 # Thomas Zell <t.zell@gmx.de>, 2025.
 # Christa Tabara <christa.tabara@googlemail.com>, 2025.
+# Timotheus Pokorra <mailinglists@tpokorra.de>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-10-24 03:02+0000\n"
-"Last-Translator: Christa Tabara <christa.tabara@googlemail.com>\n"
+"PO-Revision-Date: 2026-03-18 20:09+0000\n"
+"Last-Translator: Timotheus Pokorra <mailinglists@tpokorra.de>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/de/>\n"
 "Language: de\n"
@@ -30,7 +31,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 5.14.1-dev\n"
+"X-Generator: Weblate 5.17-dev\n"
 
 #: forms/domain_forms.py:34
 #, python-format
