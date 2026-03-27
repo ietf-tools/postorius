@@ -33,6 +33,7 @@ from django.http import Http404, HttpResponse
 from django.shortcuts import redirect, render
 from django.urls import reverse
 from django.utils.decorators import method_decorator
+from django.utils.http import urlencode
 from django.utils.translation import gettext_lazy as _
 from django.views.decorators.http import require_http_methods
 
@@ -264,6 +265,13 @@ def list_member_options(request, list_id, email):
     )
 
     if request.method == 'POST':
+        redirect_url = reverse(
+            'list_member_options',
+            kwargs={'list_id': list_id, 'email': email},
+        )
+        if role:
+            redirect_url = f'{redirect_url}?{urlencode({"role": role})}'
+
         if request.POST.get('formname') == 'preferences':
             preferences_form = UserPreferences(
                 request.POST,
@@ -280,7 +288,8 @@ def list_member_options(request, list_id, email):
                         request,
                         _("The member's preferences" ' have been updated.'),
                     )
-            return redirect('list_member_options', list_id, email)
+            return redirect(redirect_url)
+
         elif request.POST.get('formname') == 'moderation':
             moderation_form = MemberModeration(
                 request.POST, initial=initial_moderation
@@ -290,7 +299,7 @@ def list_member_options(request, list_id, email):
                     messages.info(
                         request, _("No change to the member's moderation.")
                     )
-                    return redirect('list_member_options', list_id, email)
+                    return redirect(redirect_url)
                 for key in list(moderation_form.fields.keys()):
                     # In general, it would be a very bad idea to loop over the
                     # fields and try to set them one by one, However,
@@ -308,7 +317,7 @@ def list_member_options(request, list_id, email):
                             'settings have been updated.'
                         ),
                     )
-                return redirect('list_member_options', list_id, email)
+                return redirect(redirect_url)
     else:
         preferences_form = UserPreferences(
             preferences=member_prefs,
@@ -323,6 +332,7 @@ def list_member_options(request, list_id, email):
             'list': mm_list,
             'preferences_form': preferences_form,
             'moderation_form': moderation_form,
+            'role': role,
         },
     )
 

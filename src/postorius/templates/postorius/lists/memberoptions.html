@@ -15,7 +15,8 @@
         <h1>{% trans 'No Preferences Available' %}</h1>
         <p>{% trans 'You are not the owner for this list' %}</p>
     {% else %}
-        <form action="{% url 'list_member_options' list.list_id mm_member.email %}" method="post" class="form-horizontal">
+        <form action="{% url 'list_member_options' list.list_id mm_member.email %}{% if role %}?role={{ role }}{% endif %}"
+            method="post" class="form-horizontal">
             {% bootstrap_form_horizontal preferences_form 3 8 'Save changes' %}
             <p hidden>{% trans 'Save changes' %}</p>
             <input type="hidden" name="formname" value="preferences" />
@@ -23,7 +24,9 @@
         <div class="panel panel-default">
             <div class="panel-heading">Administration options</div>
             <div class="panel-body">
-                <form action="{% url 'list_member_options' list.list_id mm_member.email %}" method="post" class="form-horizontal">
+                <form
+                    action="{% url 'list_member_options' list.list_id mm_member.email %}{% if role %}?role={{ role }}{% endif %}"
+                    method="post" class="form-horizontal">
                     {% bootstrap_form_horizontal moderation_form 3 8 'Save changes' %}
                     <p hidden>{% trans 'Save changes' %}</p>
                     <input type="hidden" name="formname" value="moderation" />
