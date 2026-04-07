@@ -67,7 +67,7 @@
                         </a>
                       </noscript>
                     </td>
-                    <td>{{ msg.sender }}</td>
+                    <td><a href="{% url 'list_member_options' list.list_id msg.sender %}">{{ msg.sender }}</a></td>
                     <td>{{ msg.reason }}</td>
                     <td>{{ msg.msg|length|filesizeformat }}</td>
                     <td>{{ msg.hold_date|datetime_parse|localtime|date:"DATETIME_FORMAT"}}</td>

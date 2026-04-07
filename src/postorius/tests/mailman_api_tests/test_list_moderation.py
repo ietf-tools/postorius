@@ -86,6 +86,32 @@ This is a test message.
         )
         self.assertEqual(response.status_code, 302)
 
+    def test_sender_email_is_clickable_in_held_messages(self):
+        # Test that the held message sender is a clickable link.
+        mlist = self.domain.create_list('test-link')
+        test_msg = """\
+From: aperson@example.com
+To: test-link@example.com
+Subject: This is a test message
+Message-ID: <test-msg-link@id>
+
+This is a test message.
+
+"""
+        inque = self.mm_client.queues['in']
+        inque.inject('test-link.example.com', test_msg)
+        self._wait_for_processing(inque)
+        self._wait_for_held_message(mlist)
+
+        # Verify page renders with an anchor tag for the sender
+        url = reverse(
+            'list_held_messages', args=('test-link.example.com',)
+        )
+        response = self.client.get(url)
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, 'aperson@example.com')
+        self.assertContains(response, '<a href=')
+
     def test_accept_held_message_moderate_member(self):
         # Test that we can moderate a member and accept a message at the same
         # time.
