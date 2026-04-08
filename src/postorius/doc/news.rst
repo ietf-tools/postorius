@@ -47,6 +47,8 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 * The help text for ``Reply goes to list`` is updated.  (Closes #630)
 * The date and time of held messages is displayed correctly when ``TIME_ZONE``
   is set to a value other than ``UTC``.  (Closes #637)
+* Add tooltips to the Accept, Reject, and Discard action buttons in the held
+  messages view to improve usability.
 * Make sender email clickable in held messages view to link to the member
   options page. (closes #337)
 
