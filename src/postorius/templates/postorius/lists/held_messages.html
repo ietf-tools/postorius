@@ -26,9 +26,15 @@
           <div class="row margin-bottom">
             <div class="col-md-8">{% trans 'Perform action on selected messages' %}</div>
             <div class="col-md-4 text-right">
-              <input type="submit" class="btn btn-sm btn-success" name="accept" value="{% trans 'Accept' %}" />
-              <input type="submit" class="btn btn-sm btn-warning" name="reject" value="{% trans 'Reject' %}" />
-              <input type="submit" class="btn btn-sm btn-danger" name="discard" value="{% trans 'Discard' %}" />
+              <input type="submit" class="btn btn-sm btn-success" name="accept" value="{% trans 'Accept' %}"
+                data-bs-toggle="tooltip" data-bs-placement="top"
+                title="{% trans 'Accept: Deliver the selected messages to the list.' %}" />
+              <input type="submit" class="btn btn-sm btn-warning" name="reject" value="{% trans 'Reject' %}"
+                data-bs-toggle="tooltip" data-bs-placement="top"
+                title="{% trans 'Reject: Discard the messages and send a rejection notice to each sender.' %}" />
+              <input type="submit" class="btn btn-sm btn-danger" name="discard" value="{% trans 'Discard' %}"
+                data-bs-toggle="tooltip" data-bs-placement="top"
+                title="{% trans 'Discard: Silently delete the messages without notifying the senders.' %}" />
             </div>
           </div>
           <div class="col-md-8">{% trans "Click the message's subject for more options." %}
@@ -117,9 +123,15 @@
                                     </div>
                                 </p>
                                 <p>
-                                    <input type="submit" class="btn btn-success" name="accept" value="{% trans 'Accept' %}" />
-                                    <input type="submit" class="btn btn-warning" name="reject" value="{% trans 'Reject' %}" />
-                                    <input type="submit" class="btn btn-danger" name="discard" value="{% trans 'Discard' %}" />
+                                    <input type="submit" class="btn btn-success" name="accept" value="{% trans 'Accept' %}"
+                                      data-bs-toggle="tooltip" data-bs-placement="top"
+                                      title="{% trans 'Accept: Deliver this message to the list.' %}" />
+                                    <input type="submit" class="btn btn-warning" name="reject" value="{% trans 'Reject' %}"
+                                      data-bs-toggle="tooltip" data-bs-placement="top"
+                                      title="{% trans 'Reject: Discard this message and send a rejection notice to the sender.' %}" />
+                                    <input type="submit" class="btn btn-danger" name="discard" value="{% trans 'Discard' %}"
+                                      data-bs-toggle="tooltip" data-bs-placement="top"
+                                      title="{% trans 'Discard: Silently delete this message without notifying the sender.' %}" />
                                 </p>
                             </form>
                         </div>
@@ -142,5 +154,32 @@
 <script src="{% static 'postorius/js/held_messages.js'%}"></script>
 <script>
 loadjs("{% url 'rest_held_message' list.list_id 0 %}", "{% trans 'Message could not be retrieved' %}")
+
+// Initialize Bootstrap tooltips for Accept/Reject/Discard buttons.
+// Re-initialize after the modal opens so modal-footer buttons are also covered.
+function initTooltips(scope) {
+    var elements = (scope || document).querySelectorAll('[data-bs-toggle="tooltip"]');
+    elements.forEach(function(el) {
+        var existing = bootstrap.Tooltip.getInstance(el);
+        if (!existing) {
+            new bootstrap.Tooltip(el, { trigger: 'hover focus' });
+        }
+    });
+}
+initTooltips();
+
+var heldMsgModal = document.getElementById('held-messages-modal');
+if (heldMsgModal) {
+    heldMsgModal.addEventListener('shown.bs.modal', function() {
+        initTooltips(heldMsgModal);
+    });
+    // Hide tooltips before modal closes to avoid orphaned tooltip popups.
+    heldMsgModal.addEventListener('hide.bs.modal', function() {
+        heldMsgModal.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function(el) {
+            var tip = bootstrap.Tooltip.getInstance(el);
+            if (tip) tip.hide();
+        });
+    });
+}
 </script>
 {% endblock %}
