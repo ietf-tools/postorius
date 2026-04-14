@@ -120,7 +120,7 @@ class DomainForm(forms.Form):
 class DomainEditForm(DomainForm):
     """
     Form to edit domains
-    separte from the DomainForm, so that the mail_host can't be changed.
+    separate from the DomainForm, so that the mail_host can't be changed.
     """
 
     mail_host = None

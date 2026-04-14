@@ -51,6 +51,7 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
   messages view to improve usability.
 * Make sender email clickable in held messages view to link to the member
   options page. (closes #337)
+* Fixed minor typos in ``APICountingMiddleware``.
 
 Security
 --------
@@ -99,7 +100,7 @@ Fixes
 -----
 
 * Replace ``gettext`` with ``gettext_lazy`` to translate the strings
-  in the current language context (Clsoes #550)
+  in the current language context (Closes #550)
 
 Features
 --------
@@ -173,7 +174,7 @@ A11y
 * Remove redundant table cell announcements from Mailman Settings page so the
   field name isn't read twice. (Fixes #503)
 * Add aria label for all options that are set as '----' to be unset. (Fixes #504)
-* Move the focus when the search box when the Member page page loads after
+* Move the focus to the search box when the Member page loads after
   a search. This saves some time navigating down to the list of
   search result members. (Fixes #506)
 
@@ -211,7 +212,7 @@ UI
 * Use ``date`` to format the dates in 'List Metrics' section in the
   List summary page. (Fixes #508)
 * Sort the list of languages in all Select elements alphabetically
-  so they are easier to naviate with screen readers. (Fixes #498)
+  so they are easier to navigate with screen readers. (Fixes #498)
 * Add support for Django 4.0
 * A couple of unit tests are now marked expectedFailure due to
   https://gitlab.com/mailman/mailman/-/merge_requests/997.  (See #548)
@@ -267,7 +268,7 @@ UI
 * Clarified the description of ``Maximum number of recipients``.  (Closes #515)
 * List summary view will now display a table for all subscriptions with
   ``delivery_mode`` and ``delivery_status``. (Closes #470)
-* Add a new user management interface for superusrs. (See #518)
+* Add a new user management interface for superusers. (See #518)
 * Allow searching for users in list user views. (See #518)
 * Show both display name and email in user management interface if available,
   (See #518)
@@ -299,9 +300,9 @@ Other
 * Bump bundled jQuery to 3.6.0.slim version. (See !637)
 * Use the full jQuery not the slim version. (Closes #523)
 * Do not show Ownerships and Moderator roles in the 'Subscriptions' page
-  under mange new user interface. (Closes #534)
+  under manage new user interface. (Closes #534)
 
-Ascessibility
+Accessibility
 -------------
 * Move the focus to the textarea in mass subscribe page if there are errors in
   the form. (Closes #493)
@@ -344,7 +345,7 @@ Security
 * Set a user's preferrred_address in Core if it isn't already set and the user
   has a Primary Address that is verified.
 * Use the new APIs in Core to get the count of held messages and pending
-  subscriptions to improve peroformance of settings page for list
+  subscriptions to improve performance of settings page for list
   owners. (Fixes #417)
 * Show held message is local time of the User. (Closes #434)
 * Fix a bug where non-member options page would show an owner's options if the
@@ -451,7 +452,7 @@ Security
 
 * Fix a string substitution bug which would cause un-substituted raw string to
   be exposed as notification to admin. (Closes #327)
-* Add support for ``FILTER_VHOST`` option to filter MalingLists based on
+* Add support for ``FILTER_VHOST`` option to filter MailingLists based on
   ``HOST`` header of incoming request. (Closes #330)
 * List Summary page now renders List info as markdown. (Closes #244)
 * Moderation action for held message's sender can now be set from held
@@ -462,7 +463,7 @@ Security
 * ``pytest`` will be used to run tests instead of default Django's test runner.
 * Remove ``vcrpy`` and use fixtures to start and stop Mailman's REST API to
   test against, without having to record tapes to be replayed.
-* Corrected display message in 'recieve_list_copy' option in global mailman
+* Corrected display message in 'receive_list_copy' option in global mailman
   preferences of mailman settings. (Closes #351)
 * Allow setting a MailingList's Preferred Language. (Closes #303)
 * Allow a empty templates as a workaround for missing settings to skip

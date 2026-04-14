@@ -65,7 +65,7 @@ class APICountingMiddleware:
     Output looks something like:
 
     DEBUG: =======================
-    DEBUG: Handle reqsponse for /postorius/lists/mylist.lists.araj.me/settings/
+    DEBUG: Handle response for /postorius/lists/mylist.lists.araj.me/settings/
     DEBUG: View function was postorius.views.list.list_settings
     DEBUG: 4 calls to API
     DEBUG: [GET] http://localhost:8001/3.1/lists/mylist.lists.araj.me with None
@@ -110,7 +110,7 @@ class APICountingMiddleware:
         self.api_call_counter.append(params)
         return params
 
-    def process_view(self, request, view_func, view_args, view_kwars):
+    def process_view(self, request, view_func, view_args, view_kwargs):
         """Get a pointer to view function object."""
         self.view_func = '{}.{}'.format(
             view_func.__module__, view_func.__name__
