@@ -883,7 +883,7 @@ class AlterMessagesForm(ListSettingsForm):
             'overriding the header in the original message depending on First '
             'Strip Reply-To. Explicit Reply inserts the value of Explicit '
             'reply-to_address, Reply goes to list inserts the list posting '
-            'address. Explicit Reply-to set; no Cc added is useful for'
+            'address. Explicit Reply-to set; no Cc added is useful for '
             'announce-only lists where you want to avoid someone replying '
             'to the list address. There are many reasons not to introduce or '
             'override the Reply-To: header. One is that some posters depend '
