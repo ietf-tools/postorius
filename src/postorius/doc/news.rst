@@ -54,6 +54,7 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 * Fixed minor typos in ``APICountingMiddleware``.
 * Marked the string ``Show Source`` for translation in held_messages.html
   template. (see !1119)
+* Guard account_signup navbar links when SOCIALACCOUNT_ONLY=True (See !1117)
 
 Security
 --------
