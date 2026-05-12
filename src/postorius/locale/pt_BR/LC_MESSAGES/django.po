@@ -2171,11 +2171,11 @@ msgstr "Logotipo do Mailman"
 #: templates/postorius/base.html:34 templates/postorius/base.html:117
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
-msgstr "Inscreva-se"
+msgstr "Fazer login"
 
 #: templates/postorius/base.html:38 templates/postorius/base.html:121
 msgid "Sign Up"
-msgstr "Inscrever-se"
+msgstr "Criar conta"
 
 #: templates/postorius/base.html:53 templates/postorius/base.html:130
 #: templates/postorius/base.html:158
