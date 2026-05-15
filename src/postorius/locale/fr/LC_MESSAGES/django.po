@@ -6,13 +6,14 @@
 # Sébastien Villemot <sebastien@debian.org>, 2021.
 # Frédéric Daniel Luc Lehobey <weblate@lehobey.net>, 2021, 2023.
 # ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>, 2023, 2025.
+# iMark <imark@posteo.net>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-24 21:49+0000\n"
-"PO-Revision-Date: 2025-05-22 04:04+0000\n"
-"Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-05-15 03:11+0000\n"
+"Last-Translator: iMark <imark@posteo.net>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/fr/>\n"
 "Language: fr\n"
@@ -20,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 2026.5.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -78,7 +79,7 @@ msgstr ""
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
-msgstr ""
+msgstr "URL de base"
 
 # Veuillez entrer un nom de domaine valide
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
@@ -89,7 +90,7 @@ msgstr "Veuillez indiquer un nom de domaine correct sinon rien."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "L'URL de base pour accéder à Postorius."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -138,7 +139,7 @@ msgstr "Désactivé par les rejets"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "Désactivé à partir de la version MM<2.1"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
@@ -795,6 +796,9 @@ msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
 msgstr ""
+"Nombre de jours après lesquels les messages en attente seront "
+"automatiquement supprimés. Règle cette valeur sur zéro pour désactiver la "
+"suppression automatique."
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -998,6 +1002,12 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
+"Des adresses e-mail et des expressions régulières correspondant à des "
+"adresses e-mail, une par ligne. Les expressions régulières commencent par « "
+"^ », comme dans « ^.*@example\\.com ». Les mesures d'atténuation DMARC "
+"s'appliqueront aux messages dont le champ « De : » correspond, sans "
+"distinction de casse, à l'une de ces adresses ou à l'un de ces modèles, "
+"quelle que soit la politique DMARC du domaine indiqué dans le champ « De : »."
 
 #: forms/list_forms.py:741
 msgid "DMARC rejection notice"
@@ -1164,7 +1174,7 @@ msgstr ""
 
 #: forms/list_forms.py:863
 msgid "First strip Reply-To"
-msgstr ""
+msgstr "Commence par supprimer le champ « Répondre à »"
 
 #: forms/list_forms.py:865
 #, fuzzy
@@ -1545,7 +1555,7 @@ msgstr ""
 
 #: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
-msgstr ""
+msgstr "Notification de l'administrateur avec pièce jointe"
 
 #: forms/list_forms.py:1116
 msgid ""
@@ -1553,6 +1563,12 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
+"Si le paramètre « Notifier immédiatement l'administrateur » ci-dessus est "
+"réglé sur « Oui », la notification concernant un message mis en attente doit-"
+"elle inclure le message en pièce jointe ? Tu peux choisir de régler ce "
+"paramètre sur « Non » si les notifications concernant les messages "
+"indésirables mis en attente sont bloquées par les filtres anti-spam de "
+"l'administrateur."
 
 #: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
@@ -2707,7 +2723,7 @@ msgstr "Raison"
 
 #: templates/postorius/lists/held_messages.html:44
 msgid "Size"
-msgstr ""
+msgstr "Taille"
 
 #: templates/postorius/lists/held_messages.html:45
 msgid "Hold Date"
@@ -2801,10 +2817,8 @@ msgid "Address"
 msgstr "Adresse"
 
 #: templates/postorius/lists/members.html:82
-#, fuzzy
-#| msgid "Delivery status"
 msgid "Delivery Status"
-msgstr "État de distribution"
+msgstr "État de la livraison"
 
 #: templates/postorius/lists/members.html:85
 #: templates/postorius/user/subscriptions.html:24
