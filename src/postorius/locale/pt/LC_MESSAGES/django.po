@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-24 21:49+0000\n"
+"POT-Creation-Date: 2026-05-19 11:54-0700\n"
 "PO-Revision-Date: 2023-03-12 14:40+0000\n"
 "Last-Translator: ssantos <ssantos@web.de>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -353,6 +353,7 @@ msgid "Your name (optional)"
 msgstr "O seu nome (opcional)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
+#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Endereço primário ({})"
 
@@ -415,8 +416,8 @@ msgstr ""
 "depois um moderador tem que autorizar."
 
 #: forms/list_forms.py:278 forms/list_forms.py:779
-#: templates/postorius/lists/held_messages.html:31
-#: templates/postorius/lists/held_messages.html:122
+#: templates/postorius/lists/held_messages.html:35
+#: templates/postorius/lists/held_messages.html:132
 #: templates/postorius/lists/pending_confirmations.html:37
 #: templates/postorius/lists/subscription_requests.html:43
 msgid "Discard"
@@ -434,7 +435,7 @@ msgstr "Administrador do Sítio"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:840 forms/list_forms.py:851 forms/list_forms.py:927
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
@@ -447,7 +448,7 @@ msgstr "Sim"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:840 forms/list_forms.py:851 forms/list_forms.py:927
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
@@ -867,10 +868,12 @@ msgstr ""
 "para Descartar."
 
 #: forms/list_forms.py:641
+#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Expressão regular de alias inválida: {}: {}"
 
 #: forms/list_forms.py:648
+#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "E-mail de alias inválido: {}"
 
@@ -1037,8 +1040,8 @@ msgstr ""
 "    Completa: Toda a personalização \"individual\" com a "
 "modificação          de cabeçalho do destinatário. "
 
-#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:30
-#: templates/postorius/lists/held_messages.html:121
+#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:32
+#: templates/postorius/lists/held_messages.html:129
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "Rejeitar"
@@ -1125,24 +1128,11 @@ msgstr ""
 "Isso pode ser definido como \"não\" para listas de anúncios que não desejam "
 "incluir o cabeçalho List-Post porque a postagem na lista é desencorajada."
 
-#: forms/list_forms.py:851
-msgid "Explicit reply-to address"
-msgstr "Endereço reply-to explícito"
-
 #: forms/list_forms.py:854
-msgid ""
-"This option allows admins to set an explicit Reply-to address. It is only "
-"used if the reply-to is set to use an explicitly set header"
-msgstr ""
-"Essa opção permite que os administradores definam um endereço explícito de "
-"\"resposta para\". Ele só é usado se a resposta for definida para usar um "
-"cabeçalho explicitamente definido"
-
-#: forms/list_forms.py:863
 msgid "First strip Reply-To"
 msgstr ""
 
-#: forms/list_forms.py:865
+#: forms/list_forms.py:856
 #, fuzzy
 #| msgid ""
 #| "Should any existing Reply-To: header found in the original message be "
@@ -1157,27 +1147,27 @@ msgstr ""
 "ser descartado? Se assim for, isso será feito independentemente de um "
 "cabeçalho \"Reply-To:\" explícito ser adicionado pelo Mailman ou não."
 
-#: forms/list_forms.py:871 forms/list_forms.py:877
+#: forms/list_forms.py:862 forms/list_forms.py:868
 msgid "Reply goes to list"
 msgstr "Resposta vai para a lista"
 
-#: forms/list_forms.py:874
+#: forms/list_forms.py:865
 msgid "Please choose a reply-to action."
 msgstr "Escolha uma ação de reply-to."
 
-#: forms/list_forms.py:876
+#: forms/list_forms.py:867
 msgid "No Munging"
 msgstr "Não mascare o endereço de e-mail"
 
-#: forms/list_forms.py:878
+#: forms/list_forms.py:869
 msgid "Explicit Reply-to header set"
 msgstr "Adicione explicitamente o cabeçalho Reply-to"
 
-#: forms/list_forms.py:879
+#: forms/list_forms.py:870
 msgid "Explicit Reply-to set; no Cc added"
 msgstr "Reply-to Explicitamente adicionado; nenhum CC adicionado"
 
-#: forms/list_forms.py:882
+#: forms/list_forms.py:873
 #, fuzzy
 #| msgid ""
 #| "Where are replies to list messages directed? No Munging is strongly "
@@ -1197,12 +1187,12 @@ msgstr "Reply-to Explicitamente adicionado; nenhum CC adicionado"
 #| "Reply-To: makes it much more difficult to send private replies. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
 #| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-#| "Some mailing lists have restricted posting privileges, with a parallel "
-#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
-#| "where software changes are posted by a revision control system, but "
-#| "discussion about the changes occurs on a developers mailing list. To "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
+#| "useful.html\">`Reply-To' Munging Considered Useful</a> for a dissenting "
+#| "opinion. Some mailing lists have restricted posting privileges, with a "
+#| "parallel list devoted to discussions. Examples are `patches' or `checkin' "
+#| "lists, where software changes are posted by a revision control system, "
+#| "but discussion about the changes occurs on a developers mailing list. To "
 #| "support these types of mailing lists, select Explicit Reply and set the "
 #| "Reply-To: address option to point to the parallel list."
 msgid ""
@@ -1217,21 +1207,21 @@ msgid ""
 "to or overriding the header in the original message depending on First Strip "
 "Reply-To. Explicit Reply inserts the value of Explicit reply-to_address, "
 "Reply goes to list inserts the list posting address. Explicit Reply-to set; "
-"no Cc added is useful forannounce-only lists where you want to avoid someone "
-"replying to the list address. There are many reasons not to introduce or "
-"override the Reply-To: header. One is that some posters depend on their own "
-"Reply-To: settings to convey their valid return address. Another is that "
-"modifying Reply-To: makes it much more difficult to send private replies. "
-"See <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
-"\">`Reply-To' Munging Considered Harmful</a> for a general discussion of "
-"this issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
-"html\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-"Some mailing lists have restricted posting privileges, with a parallel list "
-"devoted to discussions. Examples are `patches' or `checkin' lists, where "
-"software changes are posted by a revision control system, but discussion "
-"about the changes occurs on a developers mailing list. To support these "
-"types of mailing lists, select Explicit Reply and set the Reply-To: address "
-"option to point to the parallel list."
+"no Cc added is useful for announce-only lists where you want to avoid "
+"someone replying to the list address. There are many reasons not to "
+"introduce or override the Reply-To: header. One is that some posters depend "
+"on their own Reply-To: settings to convey their valid return address. "
+"Another is that modifying Reply-To: makes it much more difficult to send "
+"private replies. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
+"harmful.html\">`Reply-To' Munging Considered Harmful</a> for a general "
+"discussion of this issue. See <a href=\"http://marc.merlins.org/netrants/"
+"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> for a "
+"dissenting opinion. Some mailing lists have restricted posting privileges, "
+"with a parallel list devoted to discussions. Examples are `patches' or "
+"`checkin' lists, where software changes are posted by a revision control "
+"system, but discussion about the changes occurs on a developers mailing "
+"list. To support these types of mailing lists, select Explicit Reply and set "
+"the Reply-To: address option to point to the parallel list."
 msgstr ""
 "Para onde as respostas para a lista são direcionadas? Não usar o "
 "mascaramento é recomendado para maioria das listas.\n"
@@ -1251,16 +1241,29 @@ msgstr ""
 "endereço de resposta válido. Uma outra razão é que ao modificar o \"Reply-To:"
 "\", fica muito mais difícil enviar respostas privadas. Veja <a href=\"http://"
 "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
-"Considered Harmful</a> para uma discussão deste problema. Veja <a href="
-"\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' Munging "
-"Considered Useful</a> para uma opinião a favor deste recurso. Algumas lista "
-"de discussão possuem restrições das postagens, com uma lista em paralelo "
-"dedicada para discussões. Alguns exemplos são listas `patches' ou `checkin', "
-"onde as mudanças nos códigos são enviadas por um sistema de controle de "
-"versão mas a discussão sobre as mudanças ocorre numa lista de "
+"Considered Harmful</a> para uma discussão deste problema. Veja <a "
+"href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
+"Munging Considered Useful</a> para uma opinião a favor deste recurso. "
+"Algumas lista de discussão possuem restrições das postagens, com uma lista "
+"em paralelo dedicada para discussões. Alguns exemplos são listas `patches' "
+"ou `checkin', onde as mudanças nos códigos são enviadas por um sistema de "
+"controle de versão mas a discussão sobre as mudanças ocorre numa lista de "
 "desenvolvimento. Para permitir este tipo de lista, selecione \"Responder "
 "Explicitamente\" e ajuste o endereço do campo Reply-To: para a lista em "
 "paralelo."
+
+#: forms/list_forms.py:909
+msgid "Explicit reply-to address"
+msgstr "Endereço reply-to explícito"
+
+#: forms/list_forms.py:912
+msgid ""
+"This option allows admins to set an explicit Reply-to address. It is only "
+"used if the reply-to is set to use an explicitly set header"
+msgstr ""
+"Essa opção permite que os administradores definam um endereço explícito de "
+"\"resposta para\". Ele só é usado se a resposta for definida para usar um "
+"cabeçalho explicitamente definido"
 
 #: forms/list_forms.py:918
 msgid "Pipeline"
@@ -1441,8 +1444,8 @@ msgstr "Período de carência de resposta automática"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Quantidade de dias entre as respostas automáticas tanto para a lista de "
@@ -1883,6 +1886,7 @@ msgstr ""
 "suas notificações por e-mail e outros."
 
 #: forms/user_forms.py:170
+#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "Não é possível definir delivery_status para {}"
 
@@ -1915,14 +1919,14 @@ msgstr "Inválido: \"{0}\" deve ser e-mail ou UUID"
 #| "$request_email: The email address for -request address \n"
 #| "$owner_email: The email address for -owner address \n"
 #| "$site_email: The email address to reach the owners of the site \n"
-#| "$language: The two letter language code for list's preferred language e."
-#| "g. fr, en, de \n"
+#| "$language: The two letter language code for list's preferred language "
+#| "e.g. fr, en, de \n"
 msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1935,9 +1939,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Nota: Não adicione nenhum conteúdo secreto aos modelos, pois eles são "
 "acessíveis ao público.\n"
@@ -2169,6 +2173,14 @@ msgstr "Página não encontrada"
 #: templates/404.html:6
 msgid "This page either doesn't exist, or it moved somewhere else."
 msgstr "Esta página não existe, ou foi movida para outro lugar."
+
+#: templates/429.html:5
+msgid "Too Many Requests"
+msgstr ""
+
+#: templates/429.html:6
+msgid "You are making too many requests."
+msgstr ""
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2648,53 +2660,66 @@ msgid "Perform action on selected messages"
 msgstr "Aplicar ação nas mensagens selecionadas"
 
 #: templates/postorius/lists/held_messages.html:29
-#: templates/postorius/lists/held_messages.html:120
+#: templates/postorius/lists/held_messages.html:126
 #: templates/postorius/lists/subscription_requests.html:42
 msgid "Accept"
 msgstr "Aceitar"
 
+#: templates/postorius/lists/held_messages.html:31
+msgid "Accept: Deliver the selected messages to the list."
+msgstr ""
+
 #: templates/postorius/lists/held_messages.html:34
+msgid ""
+"Reject: Discard the messages and send a rejection notice to each sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:37
+msgid "Discard: Silently delete the messages without notifying the senders."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
 msgstr ""
 
-#: templates/postorius/lists/held_messages.html:41
+#: templates/postorius/lists/held_messages.html:47
 msgid "Subject"
 msgstr "Assunto"
 
-#: templates/postorius/lists/held_messages.html:42
+#: templates/postorius/lists/held_messages.html:48
 msgid "Sender"
 msgstr "Remetente"
 
-#: templates/postorius/lists/held_messages.html:43
+#: templates/postorius/lists/held_messages.html:49
 msgid "Reason"
 msgstr "Razão"
 
-#: templates/postorius/lists/held_messages.html:44
+#: templates/postorius/lists/held_messages.html:50
 msgid "Size"
 msgstr ""
 
-#: templates/postorius/lists/held_messages.html:45
+#: templates/postorius/lists/held_messages.html:51
 msgid "Hold Date"
 msgstr "Data de Retenção"
 
-#: templates/postorius/lists/held_messages.html:57
-#: templates/postorius/lists/held_messages.html:65
+#: templates/postorius/lists/held_messages.html:63
+#: templates/postorius/lists/held_messages.html:71
 msgid "No Subject"
 msgstr "Nenhum Assunto"
 
-#: templates/postorius/lists/held_messages.html:95
+#: templates/postorius/lists/held_messages.html:101
 msgid "Attachments"
 msgstr "Anexos"
 
-#: templates/postorius/lists/held_messages.html:106
+#: templates/postorius/lists/held_messages.html:112
 msgid "Set member moderation"
 msgstr "Definir a moderação dos membros"
 
-#: templates/postorius/lists/held_messages.html:112
+#: templates/postorius/lists/held_messages.html:118
 msgid "Rejection reason:"
 msgstr "Motivo de rejeição:"
 
-#: templates/postorius/lists/held_messages.html:115
+#: templates/postorius/lists/held_messages.html:121
 msgid ""
 "Reason sent to the sender for message rejection. For other actions, this is "
 "ignored."
@@ -2702,15 +2727,31 @@ msgstr ""
 "Motivo enviado ao remetente para rejeição da mensagem. Para outras ações, "
 "isso é ignorado."
 
-#: templates/postorius/lists/held_messages.html:129
+#: templates/postorius/lists/held_messages.html:128
+msgid "Accept: Deliver this message to the list."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:131
+msgid "Reject: Discard this message and send a rejection notice to the sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:134
+msgid "Discard: Silently delete this message without notifying the sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:139
+msgid "Show Source"
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
 msgstr "Mostrar Cabeçalhos"
 
-#: templates/postorius/lists/held_messages.html:137
+#: templates/postorius/lists/held_messages.html:149
 msgid "There are currently no held messages."
 msgstr "No momento, não há mensagens retidas."
 
-#: templates/postorius/lists/held_messages.html:144
+#: templates/postorius/lists/held_messages.html:156
 msgid "Message could not be retrieved"
 msgstr "A mensagem não pôde ser recuperada"
 
@@ -2851,13 +2892,13 @@ msgstr "Tem que fazer o login para visitar os arquivos desta lista."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Arquivos</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Arquivos</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2899,16 +2940,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Para se inscrever pode enviar um e-mail com o assunto "
 "'subscribe' para\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                ou use o formulário abaixo:\n"
 "            "
 
@@ -3321,18 +3362,22 @@ msgid "The domain could not be deleted: %s"
 msgstr "O domínio não pôde ser removido: %s"
 
 #: views/domain.py:185
+#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "Adicionado {} como proprietário para {}"
 
 #: views/domain.py:220
+#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} não é um proprietário de {}"
 
 #: views/domain.py:230
+#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "Removido {} como proprietário de {}"
 
 #: views/generic.py:116
+#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "O e-mail {} foi banido."
 
@@ -3347,22 +3392,27 @@ msgid "Invalid data: %s"
 msgstr "Dados inválidos: %s"
 
 #: views/generic.py:132
+#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "O e-mail {} não está mais banido"
 
 #: views/list.py:151
+#, python-brace-format
 msgid "List {}s"
 msgstr "Lista {}s"
 
 #: views/list.py:168
+#, python-brace-format
 msgid "Add {}"
 msgstr "Adicionar {}"
 
 #: views/list.py:171
+#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Nenhum {}s foi encontrado com este critério de busca."
 
 #: views/list.py:174
+#, python-brace-format
 msgid "List has no {}s"
 msgstr "Lista não tem {}s"
 
@@ -3392,6 +3442,7 @@ msgid "The member's moderation settings have been updated."
 msgstr "Os ajustes de moderação do membro foram atualizados."
 
 #: views/list.py:522
+#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "Não está inscrito em {}."
 
@@ -3400,10 +3451,12 @@ msgid "You are already subscribed"
 msgstr "Já está subscrito"
 
 #: views/list.py:549
+#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "Inscrição alterada para {}"
 
 #: views/list.py:554
+#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Algo deu errado. Por favor, tente novamente. {} {}"
 
@@ -3517,10 +3570,12 @@ msgid "Held message was not found."
 msgstr "A Mensagem Retida não foi encontrada."
 
 #: views/list.py:926
+#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "Ação de moderação para {} establecida : {}"
 
 #: views/list.py:934
+#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "Falhou a ação de moderação para {}"
 
@@ -3704,10 +3759,12 @@ msgid "Subscription does not exist"
 msgstr "A Inscrição não existe"
 
 #: views/user.py:457
+#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "Atualizou com sucesso os endereços {}"
 
 #: views/user.py:471
+#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "Atualizou com sucesso as inscrições para {}"
 

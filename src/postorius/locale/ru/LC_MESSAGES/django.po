@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-24 21:49+0000\n"
+"POT-Creation-Date: 2026-05-19 11:54-0700\n"
 "PO-Revision-Date: 2025-04-27 19:55+0000\n"
 "Last-Translator: Sergey Ponomarev <stokito@gmail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -24,9 +24,9 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n"
-"%100>=11 && n%100<=14)? 2 : 3);\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 5.12-dev\n"
 
 #: forms/domain_forms.py:34
@@ -37,8 +37,8 @@ msgid ""
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
 "Домен web-интерфеса. Может совпадать или отличаться от имени почтового "
-"домена выше. Вы можете изменить список доступных доменов <a href=\"%s"
-"\">здесь</a>."
+"домена выше. Вы можете изменить список доступных доменов <a "
+"href=\"%s\">здесь</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -58,8 +58,8 @@ msgid ""
 "The domain for your mailing lists. For example when you want lists like "
 "testing@example.com, enter example.com here."
 msgstr ""
-"Почтовый домен. Например, если вы хотите создать рассылку testing@example."
-"com, укажите example.com."
+"Почтовый домен. Например, если вы хотите создать рассылку "
+"testing@example.com, укажите example.com."
 
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
 #: templates/postorius/index.html:89
@@ -362,6 +362,7 @@ msgid "Your name (optional)"
 msgstr "Ваше имя (необязательно)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
+#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Основной адрес ({})"
 
@@ -423,8 +424,8 @@ msgstr ""
 "отписку, далее ее должен одобрить модератор."
 
 #: forms/list_forms.py:278 forms/list_forms.py:779
-#: templates/postorius/lists/held_messages.html:31
-#: templates/postorius/lists/held_messages.html:122
+#: templates/postorius/lists/held_messages.html:35
+#: templates/postorius/lists/held_messages.html:132
 #: templates/postorius/lists/pending_confirmations.html:37
 #: templates/postorius/lists/subscription_requests.html:43
 msgid "Discard"
@@ -442,7 +443,7 @@ msgstr "Администратор сервиса"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:840 forms/list_forms.py:851 forms/list_forms.py:927
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
@@ -455,7 +456,7 @@ msgstr "Да"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:840 forms/list_forms.py:851 forms/list_forms.py:927
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
@@ -872,10 +873,12 @@ msgstr ""
 "подписчиками, и включить режим модерирования \"удалить\"."
 
 #: forms/list_forms.py:641
+#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Некорректное регулярное выражение: {}: {}"
 
 #: forms/list_forms.py:648
+#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Некорректный адрес E-Mail: {}"
 
@@ -979,10 +982,10 @@ msgid ""
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
 "Адреса электронной почты и считывают соответствующие адреса электронной "
-"почты, по одному на строку. Regexps начинается с '^', как в '^.*@example\\."
-"com'. Действия DMARC по предотвращению изменения климата будут применяться к "
-"постам От: сопоставление адресов, случай insensitevely, один из этих адресов "
-"или шаблонов независимо от политики DMARC от домена."
+"почты, по одному на строку. Regexps начинается с '^', как в "
+"'^.*@example\\.com'. Действия DMARC по предотвращению изменения климата "
+"будут применяться к постам От: сопоставление адресов, случай insensitevely, "
+"один из этих адресов или шаблонов независимо от политики DMARC от домена."
 
 #: forms/list_forms.py:741
 msgid "DMARC rejection notice"
@@ -1042,8 +1045,8 @@ msgstr ""
 "\n"
 "    Полная: Как в индивидуальной, но с изменением заголовка получателя. "
 
-#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:30
-#: templates/postorius/lists/held_messages.html:121
+#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:32
+#: templates/postorius/lists/held_messages.html:129
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "Отклонить"
@@ -1126,23 +1129,11 @@ msgstr ""
 "рассылки. Можно выключить для рассылок типа анонса, куда отправка "
 "подписчиками сообщений ограничена."
 
-#: forms/list_forms.py:851
-msgid "Explicit reply-to address"
-msgstr "Адрес для ответа"
-
 #: forms/list_forms.py:854
-msgid ""
-"This option allows admins to set an explicit Reply-to address. It is only "
-"used if the reply-to is set to use an explicitly set header"
-msgstr ""
-"Параметр позволяет указать адрес ответа посредством заголовка Reply-To. "
-"Используется, только если ниже выбрана опция использовать явный адрес ответа"
-
-#: forms/list_forms.py:863
 msgid "First strip Reply-To"
 msgstr "Первая полоса Ответить-То"
 
-#: forms/list_forms.py:865
+#: forms/list_forms.py:856
 #, fuzzy
 #| msgid ""
 #| "Should any existing Reply-To: header found in the original message be "
@@ -1156,27 +1147,27 @@ msgstr ""
 "Задает, должен ли из исходного сообщения удаляться заголовок Reply-To: "
 "(адреса для ответа)."
 
-#: forms/list_forms.py:871 forms/list_forms.py:877
+#: forms/list_forms.py:862 forms/list_forms.py:868
 msgid "Reply goes to list"
 msgstr "Направлять ответы в рассылку"
 
-#: forms/list_forms.py:874
+#: forms/list_forms.py:865
 msgid "Please choose a reply-to action."
 msgstr "Пожалуйста, выберите действие для установки адреса ответа."
 
-#: forms/list_forms.py:876
+#: forms/list_forms.py:867
 msgid "No Munging"
 msgstr "Не изменять адрес ответа"
 
-#: forms/list_forms.py:878
+#: forms/list_forms.py:869
 msgid "Explicit Reply-to header set"
 msgstr "Явно указать адрес для ответа"
 
-#: forms/list_forms.py:879
+#: forms/list_forms.py:870
 msgid "Explicit Reply-to set; no Cc added"
 msgstr "Явно указать адрес для ответа; не добавлять адреса в копию"
 
-#: forms/list_forms.py:882
+#: forms/list_forms.py:873
 #, fuzzy
 #| msgid ""
 #| "Where are replies to list messages directed? No Munging is strongly "
@@ -1196,12 +1187,12 @@ msgstr "Явно указать адрес для ответа; не добав�
 #| "Reply-To: makes it much more difficult to send private replies. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
 #| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-#| "Some mailing lists have restricted posting privileges, with a parallel "
-#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
-#| "where software changes are posted by a revision control system, but "
-#| "discussion about the changes occurs on a developers mailing list. To "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
+#| "useful.html\">`Reply-To' Munging Considered Useful</a> for a dissenting "
+#| "opinion. Some mailing lists have restricted posting privileges, with a "
+#| "parallel list devoted to discussions. Examples are `patches' or `checkin' "
+#| "lists, where software changes are posted by a revision control system, "
+#| "but discussion about the changes occurs on a developers mailing list. To "
 #| "support these types of mailing lists, select Explicit Reply and set the "
 #| "Reply-To: address option to point to the parallel list."
 msgid ""
@@ -1216,21 +1207,21 @@ msgid ""
 "to or overriding the header in the original message depending on First Strip "
 "Reply-To. Explicit Reply inserts the value of Explicit reply-to_address, "
 "Reply goes to list inserts the list posting address. Explicit Reply-to set; "
-"no Cc added is useful forannounce-only lists where you want to avoid someone "
-"replying to the list address. There are many reasons not to introduce or "
-"override the Reply-To: header. One is that some posters depend on their own "
-"Reply-To: settings to convey their valid return address. Another is that "
-"modifying Reply-To: makes it much more difficult to send private replies. "
-"See <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
-"\">`Reply-To' Munging Considered Harmful</a> for a general discussion of "
-"this issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
-"html\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-"Some mailing lists have restricted posting privileges, with a parallel list "
-"devoted to discussions. Examples are `patches' or `checkin' lists, where "
-"software changes are posted by a revision control system, but discussion "
-"about the changes occurs on a developers mailing list. To support these "
-"types of mailing lists, select Explicit Reply and set the Reply-To: address "
-"option to point to the parallel list."
+"no Cc added is useful for announce-only lists where you want to avoid "
+"someone replying to the list address. There are many reasons not to "
+"introduce or override the Reply-To: header. One is that some posters depend "
+"on their own Reply-To: settings to convey their valid return address. "
+"Another is that modifying Reply-To: makes it much more difficult to send "
+"private replies. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
+"harmful.html\">`Reply-To' Munging Considered Harmful</a> for a general "
+"discussion of this issue. See <a href=\"http://marc.merlins.org/netrants/"
+"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> for a "
+"dissenting opinion. Some mailing lists have restricted posting privileges, "
+"with a parallel list devoted to discussions. Examples are `patches' or "
+"`checkin' lists, where software changes are posted by a revision control "
+"system, but discussion about the changes occurs on a developers mailing "
+"list. To support these types of mailing lists, select Explicit Reply and set "
+"the Reply-To: address option to point to the parallel list."
 msgstr ""
 "Куда должны быть направлены ответы на сообщения? Для большинства списков "
 "рассылки настоятельно рекомендуется использовать \"Не очищать\". \n"
@@ -1252,6 +1243,18 @@ msgstr ""
 "сообщения отправляются автоматически по мере выхода новых версий какого-"
 "нибудь ПО, а в второй идет их обсуждение. Тогда в сообщениях из первой "
 "рассылки полезно указать, что отвечать нужно во вторую рассылку."
+
+#: forms/list_forms.py:909
+msgid "Explicit reply-to address"
+msgstr "Адрес для ответа"
+
+#: forms/list_forms.py:912
+msgid ""
+"This option allows admins to set an explicit Reply-to address. It is only "
+"used if the reply-to is set to use an explicitly set header"
+msgstr ""
+"Параметр позволяет указать адрес ответа посредством заголовка Reply-To. "
+"Используется, только если ниже выбрана опция использовать явный адрес ответа"
 
 #: forms/list_forms.py:918
 msgid "Pipeline"
@@ -1413,8 +1416,8 @@ msgid ""
 "If you choose yes, decide whether you want Mailman to discard the original "
 "email, or forward it on to the system as a normal mail command."
 msgstr ""
-"Должен ли Mailman отправлять автоматические ответы на запросы (на адрес -"
-"request)? Если автоответ нужен, выберите, следует ли удалить исходный "
+"Должен ли Mailman отправлять автоматические ответы на запросы (на адрес "
+"-request)? Если автоответ нужен, выберите, следует ли удалить исходный "
 "запрос, или же обработать его, как обычно."
 
 #: forms/list_forms.py:1046
@@ -1433,8 +1436,8 @@ msgstr "Период автоответов"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Количество дней между повторяющимися автоматическими ответами для каждого "
@@ -1877,6 +1880,7 @@ msgstr ""
 "почте и т. д."
 
 #: forms/user_forms.py:170
+#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "Невозможно установить статус доставки к {}"
 
@@ -1899,8 +1903,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1913,9 +1917,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Примечание: Не добавляйте какой-либо секретный контент в шаблоны, поскольку "
 "они общедоступны.\n"
@@ -1935,8 +1939,8 @@ msgstr ""
 "Язык: Код двух букв для предпочтительного языка списка, например, fr, en, "
 "de\n"
 "Некоторые шаблоны принимают дополнительные переменные. См. <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\"> этот док </a> \n"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\"> этот док </a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2146,6 +2150,14 @@ msgstr "Страница не найдена"
 #: templates/404.html:6
 msgid "This page either doesn't exist, or it moved somewhere else."
 msgstr "Данная страница перемещена или удалена."
+
+#: templates/429.html:5
+msgid "Too Many Requests"
+msgstr ""
+
+#: templates/429.html:6
+msgid "You are making too many requests."
+msgstr ""
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2625,53 +2637,66 @@ msgid "Perform action on selected messages"
 msgstr "Выполнить действия над выбранными сообщениями"
 
 #: templates/postorius/lists/held_messages.html:29
-#: templates/postorius/lists/held_messages.html:120
+#: templates/postorius/lists/held_messages.html:126
 #: templates/postorius/lists/subscription_requests.html:42
 msgid "Accept"
 msgstr "Принять"
 
+#: templates/postorius/lists/held_messages.html:31
+msgid "Accept: Deliver the selected messages to the list."
+msgstr ""
+
 #: templates/postorius/lists/held_messages.html:34
+msgid ""
+"Reject: Discard the messages and send a rejection notice to each sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:37
+msgid "Discard: Silently delete the messages without notifying the senders."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
 msgstr "Нажмите на тему сообщения для дополнительных опций."
 
-#: templates/postorius/lists/held_messages.html:41
+#: templates/postorius/lists/held_messages.html:47
 msgid "Subject"
 msgstr "Тема"
 
-#: templates/postorius/lists/held_messages.html:42
+#: templates/postorius/lists/held_messages.html:48
 msgid "Sender"
 msgstr "Отправитель"
 
-#: templates/postorius/lists/held_messages.html:43
+#: templates/postorius/lists/held_messages.html:49
 msgid "Reason"
 msgstr "Причина"
 
-#: templates/postorius/lists/held_messages.html:44
+#: templates/postorius/lists/held_messages.html:50
 msgid "Size"
 msgstr "Размер"
 
-#: templates/postorius/lists/held_messages.html:45
+#: templates/postorius/lists/held_messages.html:51
 msgid "Hold Date"
 msgstr "Дата удержания"
 
-#: templates/postorius/lists/held_messages.html:57
-#: templates/postorius/lists/held_messages.html:65
+#: templates/postorius/lists/held_messages.html:63
+#: templates/postorius/lists/held_messages.html:71
 msgid "No Subject"
 msgstr "Без Темы"
 
-#: templates/postorius/lists/held_messages.html:95
+#: templates/postorius/lists/held_messages.html:101
 msgid "Attachments"
 msgstr "Вложения"
 
-#: templates/postorius/lists/held_messages.html:106
+#: templates/postorius/lists/held_messages.html:112
 msgid "Set member moderation"
 msgstr "Установить модерацию подписчиков"
 
-#: templates/postorius/lists/held_messages.html:112
+#: templates/postorius/lists/held_messages.html:118
 msgid "Rejection reason:"
 msgstr "Причина отклонения:"
 
-#: templates/postorius/lists/held_messages.html:115
+#: templates/postorius/lists/held_messages.html:121
 msgid ""
 "Reason sent to the sender for message rejection. For other actions, this is "
 "ignored."
@@ -2679,15 +2704,31 @@ msgstr ""
 "Причина отклонения сообщения отправлена отправителю. Для других действий это "
 "игнорируется."
 
-#: templates/postorius/lists/held_messages.html:129
+#: templates/postorius/lists/held_messages.html:128
+msgid "Accept: Deliver this message to the list."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:131
+msgid "Reject: Discard this message and send a rejection notice to the sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:134
+msgid "Discard: Silently delete this message without notifying the sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:139
+msgid "Show Source"
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
 msgstr "Показать заголовки"
 
-#: templates/postorius/lists/held_messages.html:137
+#: templates/postorius/lists/held_messages.html:149
 msgid "There are currently no held messages."
 msgstr "На данный момент нет отложенных сообщений."
 
-#: templates/postorius/lists/held_messages.html:144
+#: templates/postorius/lists/held_messages.html:156
 msgid "Message could not be retrieved"
 msgstr "Сообщение не может быть получено"
 
@@ -2820,13 +2861,13 @@ msgstr "Для просмотра архива списка рассылки т�
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Архивы</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Архивы</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2868,16 +2909,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Для подписки отправьте сообщение со словом 'subscribe' в "
 "теме на адрес\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                или воспользуйтесь формой ниже:\n"
 "            "
 
@@ -3273,18 +3314,22 @@ msgid "The domain could not be deleted: %s"
 msgstr "Не удалось удалить домен: %s"
 
 #: views/domain.py:185
+#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "{} добавлен в качестве владельца {}"
 
 #: views/domain.py:220
+#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} не является владельцем {}"
 
 #: views/domain.py:230
+#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "{} удалён в качестве владельца {}"
 
 #: views/generic.py:116
+#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "Адрес {} заблокирован."
 
@@ -3299,22 +3344,27 @@ msgid "Invalid data: %s"
 msgstr "Некорректные данные: %s"
 
 #: views/generic.py:132
+#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "Адрес {} разблокирован"
 
 #: views/list.py:151
+#, python-brace-format
 msgid "List {}s"
 msgstr "Участники с ролью «{}»"
 
 #: views/list.py:168
+#, python-brace-format
 msgid "Add {}"
 msgstr "Добавить {}"
 
 #: views/list.py:171
+#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "{}s не найдено по запросу."
 
 #: views/list.py:174
+#, python-brace-format
 msgid "List has no {}s"
 msgstr "Список не содержит {}s"
 
@@ -3344,6 +3394,7 @@ msgid "The member's moderation settings have been updated."
 msgstr "Настройки модерации подписчика успешно обновлены."
 
 #: views/list.py:522
+#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "Вы не подписаны на {}."
 
@@ -3352,10 +3403,12 @@ msgid "You are already subscribed"
 msgstr "Вы уже подписаны"
 
 #: views/list.py:549
+#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "Подписка изменена на {}"
 
 #: views/list.py:554
+#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Что-то пошло не так. Пожалуйста, повторите Ваш запрос. {} {}"
 
@@ -3466,10 +3519,12 @@ msgid "Held message was not found."
 msgstr "Задержанное сообщение не найдено."
 
 #: views/list.py:926
+#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "Действие модерации для установлено {} как {}"
 
 #: views/list.py:934
+#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "Не удалось установить действие модерации для {}"
 
@@ -3651,10 +3706,12 @@ msgid "Subscription does not exist"
 msgstr "Подписка не существует"
 
 #: views/user.py:457
+#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "Успешно обновлён адрес {}"
 
 #: views/user.py:471
+#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "Успешно обновлены членства для {}"
 

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-24 21:49+0000\n"
+"POT-Creation-Date: 2026-05-19 11:54-0700\n"
 "PO-Revision-Date: 2026-03-16 03:09+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -28,8 +28,8 @@ msgid ""
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
 "வலை இடைமுகம் இலிருந்து வழங்கப்பட வேண்டும் என்று நீங்கள் விரும்பும் டொமைன். இது அஞ்சல் "
-"ஓச்டிலிருந்து ஒரே மாதிரியாக அல்லது வேறுபட்டதாக இருக்கலாம். கிடைக்கக்கூடிய வலை ஓச்ட்களின் "
-"பட்டியலை நீங்கள் திருத்தலாம் <a href=\"%s\">இங்கே</a>."
+"ஓச்டிலிருந்து ஒரே மாதிரியாக அல்லது வேறுபட்டதாக இருக்கலாம். கிடைக்கக்கூடிய வலை "
+"ஓச்ட்களின் பட்டியலை நீங்கள் திருத்தலாம் <a href=\"%s\">இங்கே</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -77,8 +77,7 @@ msgstr "அடிப்படை முகவரி"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
 msgid "Please enter a valid URL for accessing Postorius or nothing."
-msgstr ""
-"போச்டோரியசை அணுக அல்லது ஒன்றும் செய்ய செல்லுபடியாகும் முகவரி ஐ உள்ளிடவும்."
+msgstr "போச்டோரியசை அணுக அல்லது ஒன்றும் செய்ய செல்லுபடியாகும் முகவரி ஐ உள்ளிடவும்."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
@@ -352,6 +351,7 @@ msgid "Your name (optional)"
 msgstr "உங்கள் பெயர் (விரும்பினால்)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
+#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "முதன்மை முகவரி ({})"
 
@@ -412,8 +412,8 @@ msgstr ""
 "மதிப்பீட்டாளர் அங்கீகரிக்க வேண்டும்."
 
 #: forms/list_forms.py:278 forms/list_forms.py:779
-#: templates/postorius/lists/held_messages.html:31
-#: templates/postorius/lists/held_messages.html:122
+#: templates/postorius/lists/held_messages.html:35
+#: templates/postorius/lists/held_messages.html:132
 #: templates/postorius/lists/pending_confirmations.html:37
 #: templates/postorius/lists/subscription_requests.html:43
 msgid "Discard"
@@ -431,7 +431,7 @@ msgstr "தள நிர்வாகி"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:840 forms/list_forms.py:851 forms/list_forms.py:927
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
@@ -444,7 +444,7 @@ msgstr "ஆம்"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:840 forms/list_forms.py:851 forms/list_forms.py:927
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
@@ -633,9 +633,9 @@ msgstr ""
 "இது ஏற்றுக்கொள்ளக்கூடிய ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, முகவரிகள் மற்றும் வழக்கவெளி "
 "பொருந்தும் முகவரிகள் இதற்கு ஏற்றுக்கொள்ளத்தக்கவை: அல்லது சி.சி: "
 "`தேவையான_எக்ச்ஃப்ளிபிட்_ச்டெச்டினேசன்` இயக்கப்பட்டிருக்கும்போது பட்டியல் இடுகையிடும் "
-"முகவரிக்குப் பதிலாக. உள்ளீடுகள் மின்னஞ்சல் முகவரிகள் அல்லது வழக்கவெளிகள் பொருந்தும் மின்னஞ்சல் "
-"முகவரிகள். வழக்கவெளிகள் என்பது `^' உடன் தொடங்கி உள்ளீடுகள் மற்றும் செய்தியில் உள்ள ஒவ்வொரு "
-"பெறுநரின் முகவரியுக்கும் பொருந்தும். பொருந்தக்கூடியது பைதானின் மறுமலர்ச்சி () "
+"முகவரிக்குப் பதிலாக. உள்ளீடுகள் மின்னஞ்சல் முகவரிகள் அல்லது வழக்கவெளிகள் பொருந்தும் "
+"மின்னஞ்சல் முகவரிகள். வழக்கவெளிகள் என்பது `^' உடன் தொடங்கி உள்ளீடுகள் மற்றும் செய்தியில் உள்ள "
+"ஒவ்வொரு பெறுநரின் முகவரியுக்கும் பொருந்தும். பொருந்தக்கூடியது பைதானின் மறுமலர்ச்சி () "
 "செயல்பாட்டுடன் செய்யப்படுகிறது, அதாவது அவை சரத்தின் தொடக்கத்திற்கு தொகுக்கப்பட்டுள்ளன."
 
 #: forms/list_forms.py:469
@@ -761,8 +761,8 @@ msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
 msgstr ""
-"வைத்திருக்கும் செய்திகள் தானாகவே நிராகரிக்கப்படும். தானியங்கி நிராகரிக்கப்படாமல் பூச்சியமா"
-"க அமைக்கவும்."
+"வைத்திருக்கும் செய்திகள் தானாகவே நிராகரிக்கப்படும். தானியங்கி நிராகரிக்கப்படாமல் "
+"பூச்சியமாக அமைக்கவும்."
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -800,11 +800,11 @@ msgid ""
 "regexp addresses can be entered here, it is preferred to add the address as "
 "a nonmember and set the nonmember's Moderation to Hold."
 msgstr ""
-"இது ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, ரீசெக்ச்ப்ச் பொருந்தக்கூடிய அல்லாத முகவரிகள், இடுகைகள் "
-"தானாகவே வைக்கப்படுகின்றன. உள்ளீடுகள் `^` உடன் தொடங்கி வழக்கவெளிகள் மற்றும் செய்தியில் "
-"அனுப்புநர் முகவரிகளுக்கு எதிராகப் பொருந்துகின்றன. வழக்கவெளி அல்லாத முகவரிகளை இங்கே "
-"உள்ளிட முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் சேர்ப்பது மற்றும் உறுப்பினரின் மிதமான "
-"தன்மையை வைத்திருக்க விரும்பப்படுகிறது."
+"இது ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, ரீசெக்ச்ப்ச் பொருந்தக்கூடிய அல்லாத முகவரிகள், "
+"இடுகைகள் தானாகவே வைக்கப்படுகின்றன. உள்ளீடுகள் `^` உடன் தொடங்கி வழக்கவெளிகள் மற்றும் "
+"செய்தியில் அனுப்புநர் முகவரிகளுக்கு எதிராகப் பொருந்துகின்றன. வழக்கவெளி அல்லாத "
+"முகவரிகளை இங்கே உள்ளிட முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் சேர்ப்பது "
+"மற்றும் உறுப்பினரின் மிதமான தன்மையை வைத்திருக்க விரும்பப்படுகிறது."
 
 #: forms/list_forms.py:599
 msgid "Reject these non-members"
@@ -821,8 +821,8 @@ msgstr ""
 "இது ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, வழக்கவெளி பொருந்தக்கூடிய அல்லாத முகவரிகள், "
 "அனுப்புநருக்கு அறிவிப்புடன் நிராகரிக்கப்பட்ட இடுகைகள். உள்ளீடுகள் `^` உடன் தொடங்கி "
 "வழக்கவெளிகள் மற்றும் செய்தியில் அனுப்புநர் முகவரிகளுக்கு எதிராகப் பொருந்துகின்றன. "
-"வழக்கவெளி அல்லாத முகவரிகளை இங்கே உள்ளிட முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் "
-"சேர்ப்பது மற்றும் நிராகரிக்கப்படாத மிதமான தன்மையை அமைக்க விரும்பப்படுகிறது."
+"வழக்கவெளி அல்லாத முகவரிகளை இங்கே உள்ளிட முடியும் என்றாலும், முகவரியை ஒரு அல்லாத "
+"நபராகச் சேர்ப்பது மற்றும் நிராகரிக்கப்படாத மிதமான தன்மையை அமைக்க விரும்பப்படுகிறது."
 
 #: forms/list_forms.py:614
 msgid "Discard these non-members"
@@ -836,17 +836,19 @@ msgid ""
 "regexp addresses can be entered here, it is preferred to add the address as "
 "a nonmember and set the nonmember's Moderation to Discard."
 msgstr ""
-"இது ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, ரீசெக்ச்ப்ச் பொருந்தக்கூடிய அல்லாத முகவரிகள், இடுகைகள் "
-"தானாக நிராகரிக்கப்படுகின்றன. உள்ளீடுகள் `^' உடன் தொடங்கி வழக்கவெளிகள் மற்றும் செய்தியில் "
-"அனுப்புநர் முகவரிகளுக்கு எதிராகப் பொருந்துகின்றன. வழக்கவெளி அல்லாத முகவரிகளை இங்கே "
-"உள்ளிட முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் சேர்ப்பது மற்றும் நிராகரிக்கப்படாத "
-"மிதமான தன்மையை நிர்ணயிக்க விரும்பப்படுகிறது."
+"இது ஒரு பட்டியல், ஒரு வரிக்கு ஒன்று, ரீசெக்ச்ப்ச் பொருந்தக்கூடிய அல்லாத முகவரிகள், "
+"இடுகைகள் தானாக நிராகரிக்கப்படுகின்றன. உள்ளீடுகள் `^' உடன் தொடங்கி வழக்கவெளிகள் மற்றும் "
+"செய்தியில் அனுப்புநர் முகவரிகளுக்கு எதிராகப் பொருந்துகின்றன. வழக்கவெளி அல்லாத "
+"முகவரிகளை இங்கே உள்ளிட முடியும் என்றாலும், முகவரியை ஒரு அல்லாத நபராகச் சேர்ப்பது "
+"மற்றும் நிராகரிக்கப்படாத மிதமான தன்மையை நிர்ணயிக்க விரும்பப்படுகிறது."
 
 #: forms/list_forms.py:641
+#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "தவறான அல்லது regexp: {}: {}"
 
 #: forms/list_forms.py:648
+#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "தவறான மாற்றுப்பெயர் மின்னஞ்சல்: {}"
 
@@ -1011,8 +1013,8 @@ msgstr ""
 "\n"
 " முழு: 'தனிப்பட்ட' தனிப்பயனாக்கம் மற்றும் பெறுநரின் தலைப்பு மாற்றங்கள் அனைத்தும். "
 
-#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:30
-#: templates/postorius/lists/held_messages.html:121
+#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:32
+#: templates/postorius/lists/held_messages.html:129
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "நிராகரிக்கவும்"
@@ -1097,24 +1099,11 @@ msgstr ""
 "பட்டியல்-போச்ட் தலைப்பை சேர்க்க விரும்பாத அறிவிப்பு பட்டியல்களுக்கு இதை அமைக்கலாம், ஏனெனில் "
 "பட்டியலில் இடுகையிடுவது ஊக்கமளிக்கிறது."
 
-#: forms/list_forms.py:851
-msgid "Explicit reply-to address"
-msgstr "வெளிப்படையான பதில்-முகவரி"
-
 #: forms/list_forms.py:854
-msgid ""
-"This option allows admins to set an explicit Reply-to address. It is only "
-"used if the reply-to is set to use an explicitly set header"
-msgstr ""
-"இந்த விருப்பம் நிர்வாகிகளை வெளிப்படையான பதிலை அமைக்க அனுமதிக்கிறது. பதில்-க்கு "
-"வெளிப்படையாக அமைக்கப்பட்ட தலைப்பைப் பயன்படுத்த அமைக்கப்பட்டால் மட்டுமே இது "
-"பயன்படுத்தப்படுகிறது"
-
-#: forms/list_forms.py:863
 msgid "First strip Reply-To"
 msgstr "முதல் துண்டு பதில்"
 
-#: forms/list_forms.py:865
+#: forms/list_forms.py:856
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
@@ -1124,27 +1113,56 @@ msgstr ""
 "வேண்டுமா? அப்படியானால், வெளிப்படையான பதில்-க்கு இருந்தாலும் இது செய்யப்படும்: தலைப்பு "
 "மெயில்மேனால் சேர்க்கப்பட்டதா இல்லையா."
 
-#: forms/list_forms.py:871 forms/list_forms.py:877
+#: forms/list_forms.py:862 forms/list_forms.py:868
 msgid "Reply goes to list"
 msgstr "பதில் பட்டியலுக்கு செல்கிறது"
 
-#: forms/list_forms.py:874
+#: forms/list_forms.py:865
 msgid "Please choose a reply-to action."
 msgstr "தயவுசெய்து ஒரு பதிலைத் தேர்வுசெய்க."
 
-#: forms/list_forms.py:876
+#: forms/list_forms.py:867
 msgid "No Munging"
 msgstr "முங்கிங் இல்லை"
 
-#: forms/list_forms.py:878
+#: forms/list_forms.py:869
 msgid "Explicit Reply-to header set"
 msgstr "வெளிப்படையான பதில்-தலைப்பு தொகுப்பு"
 
-#: forms/list_forms.py:879
+#: forms/list_forms.py:870
 msgid "Explicit Reply-to set; no Cc added"
 msgstr "வெளிப்படையான பதில்-அமைக்க; சிசி எதுவும் சேர்க்கப்படவில்லை"
 
-#: forms/list_forms.py:882
+#: forms/list_forms.py:873
+#, fuzzy
+#| msgid ""
+#| "Where are replies to list messages directed? No Munging is strongly "
+#| "recommended for most mailing lists. \n"
+#| "This option controls what Mailman does to the Reply-To: header in "
+#| "messages flowing through this mailing list. When set to No Munging, no "
+#| "Reply-To: header is added by Mailman, although if one is present in the "
+#| "original message, it may be stripped depending on First strip Reply-To. "
+#| "Setting this value to Reply to List or either of the Explicit Reply "
+#| "settings causes Mailman to insert a specific Reply-To: header in all "
+#| "messages, either adding to or overriding the header in the original "
+#| "message depending on First Strip Reply-To. Explicit Reply inserts the "
+#| "value of Explicit reply-to_address, Reply goes to list inserts the list "
+#| "posting address. Explicit Reply-to set; no Cc added is useful forannounce-"
+#| "only lists where you want to avoid someone replying to the list address. "
+#| "There are many reasons not to introduce or override the Reply-To: header. "
+#| "One is that some posters depend on their own Reply-To: settings to convey "
+#| "their valid return address. Another is that modifying Reply-To: makes it "
+#| "much more difficult to send private replies. See <a href=\"http://"
+#| "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
+#| "Considered Harmful</a> for a general discussion of this issue. See <a "
+#| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
+#| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
+#| "lists have restricted posting privileges, with a parallel list devoted to "
+#| "discussions. Examples are `patches' or `checkin' lists, where software "
+#| "changes are posted by a revision control system, but discussion about the "
+#| "changes occurs on a developers mailing list. To support these types of "
+#| "mailing lists, select Explicit Reply and set the Reply-To: address option "
+#| "to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1157,21 +1175,21 @@ msgid ""
 "to or overriding the header in the original message depending on First Strip "
 "Reply-To. Explicit Reply inserts the value of Explicit reply-to_address, "
 "Reply goes to list inserts the list posting address. Explicit Reply-to set; "
-"no Cc added is useful forannounce-only lists where you want to avoid someone "
-"replying to the list address. There are many reasons not to introduce or "
-"override the Reply-To: header. One is that some posters depend on their own "
-"Reply-To: settings to convey their valid return address. Another is that "
-"modifying Reply-To: makes it much more difficult to send private replies. "
-"See <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
-"\">`Reply-To' Munging Considered Harmful</a> for a general discussion of "
-"this issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
-"html\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-"Some mailing lists have restricted posting privileges, with a parallel list "
-"devoted to discussions. Examples are `patches' or `checkin' lists, where "
-"software changes are posted by a revision control system, but discussion "
-"about the changes occurs on a developers mailing list. To support these "
-"types of mailing lists, select Explicit Reply and set the Reply-To: address "
-"option to point to the parallel list."
+"no Cc added is useful for announce-only lists where you want to avoid "
+"someone replying to the list address. There are many reasons not to "
+"introduce or override the Reply-To: header. One is that some posters depend "
+"on their own Reply-To: settings to convey their valid return address. "
+"Another is that modifying Reply-To: makes it much more difficult to send "
+"private replies. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
+"harmful.html\">`Reply-To' Munging Considered Harmful</a> for a general "
+"discussion of this issue. See <a href=\"http://marc.merlins.org/netrants/"
+"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> for a "
+"dissenting opinion. Some mailing lists have restricted posting privileges, "
+"with a parallel list devoted to discussions. Examples are `patches' or "
+"`checkin' lists, where software changes are posted by a revision control "
+"system, but discussion about the changes occurs on a developers mailing "
+"list. To support these types of mailing lists, select Explicit Reply and set "
+"the Reply-To: address option to point to the parallel list."
 msgstr ""
 "பட்டியல் செய்திகளுக்கான பதில்கள் எங்கே? பெரும்பாலான அஞ்சல் பட்டியல்களுக்கு எந்த "
 "முணுமுணுப்பும் கடுமையாகப் பரிந்துரைக்கப்படவில்லை. \n"
@@ -1188,17 +1206,29 @@ msgstr ""
 "அறிமுகப்படுத்தவோ அல்லது மேலெழுதவோ கூடாது என்பதற்கு பல காரணங்கள் உள்ளன: தலைப்பு. ஒன்று, "
 "சில சுவரொட்டிகள் தங்கள் சொந்த பதிலைப் பொறுத்தது: அவர்களின் சரியான வருவாய் முகவரியைத் "
 "தெரிவிக்க அமைப்புகள். மற்றொன்று பதிலை மாற்றியமைப்பது: தனிப்பட்ட பதில்களை அனுப்புவது "
-"மிகவும் கடினம். <a href="
-"\"http://marc.merlins.org/netrants/reply-to-harmful.html\"> `பதில்-to 'மங்கிங் "
-"தீங்கு விளைவிப்பதாகக் கருதப்படுகிறது </a> இந்தப் பிரச்சினையின் பொதுவான கலந்துரையாடலுக்கு"
-". <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html\"> "
-"`பதில்-க்கு 'சுறுசுறுப்பாகக் கருதப்படுகிறது </a> ஒரு கருத்து வேறுபாடுக்கு. சில அஞ்சல் "
-"பட்டியல்கள் விவாதங்களுக்கு அர்ப்பணிக்கப்பட்ட ஒரு இணையான பட்டியலுடன், இடுகையிடும் சலுகைகளைத்"
-" தடை செய்துள்ளன. எடுத்துக்காட்டுகள் `திட்டுகள் 'அல்லது` செக்கின்' பட்டியல்கள், அங்கு "
-"மென்பொருள் மாற்றங்கள் திருத்தக் கட்டுப்பாட்டு அமைப்புமூலம் வெளியிடப்படுகின்றன, ஆனால் "
-"உருவாக்குபவர்கள் அஞ்சல் பட்டியலில் மாற்றங்கள்குறித்த விவாதம் நிகழ்கிறது. இந்த வகை அஞ்சல் "
-"பட்டியல்களை ஆதரிக்க, வெளிப்படையான பதிலைத் தேர்ந்தெடுத்து, பதிலை அமைக்கவும்: இணையான "
-"பட்டியலைச் சுட்டிக்காட்ட முகவரி விருப்பத்தை."
+"மிகவும் கடினம். <a href=\"http://marc.merlins.org/netrants/reply-to-"
+"harmful.html\"> `பதில்-to 'மங்கிங் தீங்கு விளைவிப்பதாகக் கருதப்படுகிறது </a> இந்தப் "
+"பிரச்சினையின் பொதுவான கலந்துரையாடலுக்கு. <a href=\"http://marc.merlins.org/"
+"netrants/reply-to-useful.html\"> `பதில்-க்கு 'சுறுசுறுப்பாகக் கருதப்படுகிறது </a> "
+"ஒரு கருத்து வேறுபாடுக்கு. சில அஞ்சல் பட்டியல்கள் விவாதங்களுக்கு அர்ப்பணிக்கப்பட்ட ஒரு "
+"இணையான பட்டியலுடன், இடுகையிடும் சலுகைகளைத் தடை செய்துள்ளன. எடுத்துக்காட்டுகள் `திட்டுகள் "
+"'அல்லது` செக்கின்' பட்டியல்கள், அங்கு மென்பொருள் மாற்றங்கள் திருத்தக் கட்டுப்பாட்டு "
+"அமைப்புமூலம் வெளியிடப்படுகின்றன, ஆனால் உருவாக்குபவர்கள் அஞ்சல் பட்டியலில் மாற்றங்கள்குறித்த "
+"விவாதம் நிகழ்கிறது. இந்த வகை அஞ்சல் பட்டியல்களை ஆதரிக்க, வெளிப்படையான பதிலைத் "
+"தேர்ந்தெடுத்து, பதிலை அமைக்கவும்: இணையான பட்டியலைச் சுட்டிக்காட்ட முகவரி விருப்பத்தை."
+
+#: forms/list_forms.py:909
+msgid "Explicit reply-to address"
+msgstr "வெளிப்படையான பதில்-முகவரி"
+
+#: forms/list_forms.py:912
+msgid ""
+"This option allows admins to set an explicit Reply-to address. It is only "
+"used if the reply-to is set to use an explicitly set header"
+msgstr ""
+"இந்த விருப்பம் நிர்வாகிகளை வெளிப்படையான பதிலை அமைக்க அனுமதிக்கிறது. பதில்-க்கு "
+"வெளிப்படையாக அமைக்கப்பட்ட தலைப்பைப் பயன்படுத்த அமைக்கப்பட்டால் மட்டுமே இது "
+"பயன்படுத்தப்படுகிறது"
 
 #: forms/list_forms.py:918
 msgid "Pipeline"
@@ -1367,8 +1397,8 @@ msgstr "ஆட்டார்ச்போன்ச் கிரேச் கா�
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "அதே சுவரொட்டியிலிருந்து அஞ்சல் பட்டியல் அல்லது -ரொக்வெச்ட்/-விலர் முகவரிக்கு தானாக "
@@ -1804,6 +1834,8 @@ msgstr ""
 "மொழி பயன்படுத்தப்படுகிறது என்பதை பாதிக்கிறது."
 
 #: forms/user_forms.py:170
+#, fuzzy, python-brace-format
+#| msgid "Cannot set delivery_status to {}"
 msgid "Cannot set delivery_status to {}"
 msgstr "டெலிவரி_ச்டேட்டசை {to ஆக அமைக்க முடியாது"
 
@@ -1825,8 +1857,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1839,15 +1871,16 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
-"குறிப்பு: எந்தவொரு ரகசிய உள்ளடக்கத்தையும் வார்ப்புருக்கள் பகிரங்கமாக அணுகக்கூடியதால் அவற்றைச் "
-"சேர்க்க வேண்டாம்.\n"
+"குறிப்பு: எந்தவொரு ரகசிய உள்ளடக்கத்தையும் வார்ப்புருக்கள் பகிரங்கமாக அணுகக்கூடியதால் "
+"அவற்றைச் சேர்க்க வேண்டாம்.\n"
 "இந்த மாறிகள் வார்ப்புருக்களில் பயன்படுத்தலாம்.\n"
 "$ ஐபர்கிட்டி_ஆர்ல்: ஐபர்கிட்டியில் காப்பகப்படுத்தப்பட்ட செய்திக்குப் பெர்மாலின்க் - பட்டியலில் "
-"மட்டும்: உறுப்பினர்: வழக்கமான: அடிக்குறிப்பு மற்றும் பட்டியல்: உறுப்பினர்: வழக்கமான: தலைப்பு\n"
+"மட்டும்: உறுப்பினர்: வழக்கமான: அடிக்குறிப்பு மற்றும் பட்டியல்: உறுப்பினர்: வழக்கமான: "
+"தலைப்பு\n"
 "$ பட்டியல் பெயர்: அஞ்சல் பட்டியலின் பெயர் எ.கா. ant@example.com\n"
 "$ list_id: பட்டியல்-ஐடி தலைப்பு எ.கா. ant.example.com\n"
 "$ display_name: அஞ்சல் பட்டியலின் காட்சி பெயர் எ.கா. எறும்பு\n"
@@ -1858,7 +1891,8 @@ msgstr ""
 "$ request_email: -request முகவரிக்கான மின்னஞ்சல் முகவரி\n"
 "$ உரிமையாளர்_மெயில்: -owner முகவரியுக்கான மின்னஞ்சல் முகவரி\n"
 "$ site_email: தளத்தின் உரிமையாளர்களை அடைய மின்னஞ்சல் முகவரி\n"
-"$ மொழி: பட்டியலின் விருப்பமான மொழிக்கான இரண்டு கடித மொழி குறியீடு எ.கா. fr, en, de\n"
+"$ மொழி: பட்டியலின் விருப்பமான மொழிக்கான இரண்டு கடித மொழி குறியீடு எ.கா. fr, en, "
+"de\n"
 "சில வார்ப்புருக்கள் கூடுதல் மாறிகளை ஏற்றுக்கொள்கின்றன. <a href=\"https://"
 "docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
 "templates.html#templated-texts\">இந்த ஆவணம்</a> \n"
@@ -2065,6 +2099,14 @@ msgstr "பக்கம் கிடைக்கவில்லை"
 #: templates/404.html:6
 msgid "This page either doesn't exist, or it moved somewhere else."
 msgstr "இந்த பக்கம் இல்லை, அல்லது அது வேறு எங்காவது நகர்ந்தது."
+
+#: templates/429.html:5
+msgid "Too Many Requests"
+msgstr ""
+
+#: templates/429.html:6
+msgid "You are making too many requests."
+msgstr ""
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2544,53 +2586,66 @@ msgid "Perform action on selected messages"
 msgstr "தேர்ந்தெடுக்கப்பட்ட செய்திகளில் செயலைச் செய்யுங்கள்"
 
 #: templates/postorius/lists/held_messages.html:29
-#: templates/postorius/lists/held_messages.html:120
+#: templates/postorius/lists/held_messages.html:126
 #: templates/postorius/lists/subscription_requests.html:42
 msgid "Accept"
 msgstr "ஏற்றுக்கொள்"
 
+#: templates/postorius/lists/held_messages.html:31
+msgid "Accept: Deliver the selected messages to the list."
+msgstr ""
+
 #: templates/postorius/lists/held_messages.html:34
+msgid ""
+"Reject: Discard the messages and send a rejection notice to each sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:37
+msgid "Discard: Silently delete the messages without notifying the senders."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
 msgstr "மேலும் விருப்பங்களுக்கு செய்தியின் விசயத்தைக் சொடுக்கு செய்க."
 
-#: templates/postorius/lists/held_messages.html:41
+#: templates/postorius/lists/held_messages.html:47
 msgid "Subject"
 msgstr "பொருள்"
 
-#: templates/postorius/lists/held_messages.html:42
+#: templates/postorius/lists/held_messages.html:48
 msgid "Sender"
 msgstr "அனுப்புநர்"
 
-#: templates/postorius/lists/held_messages.html:43
+#: templates/postorius/lists/held_messages.html:49
 msgid "Reason"
 msgstr "காரணம்"
 
-#: templates/postorius/lists/held_messages.html:44
+#: templates/postorius/lists/held_messages.html:50
 msgid "Size"
 msgstr "அளவு"
 
-#: templates/postorius/lists/held_messages.html:45
+#: templates/postorius/lists/held_messages.html:51
 msgid "Hold Date"
 msgstr "தேதி வைத்திருங்கள்"
 
-#: templates/postorius/lists/held_messages.html:57
-#: templates/postorius/lists/held_messages.html:65
+#: templates/postorius/lists/held_messages.html:63
+#: templates/postorius/lists/held_messages.html:71
 msgid "No Subject"
 msgstr "பொருள் இல்லை"
 
-#: templates/postorius/lists/held_messages.html:95
+#: templates/postorius/lists/held_messages.html:101
 msgid "Attachments"
 msgstr "இணைப்புகள்"
 
-#: templates/postorius/lists/held_messages.html:106
+#: templates/postorius/lists/held_messages.html:112
 msgid "Set member moderation"
 msgstr "உறுப்பினர் மிதமான தன்மையை அமைக்கவும்"
 
-#: templates/postorius/lists/held_messages.html:112
+#: templates/postorius/lists/held_messages.html:118
 msgid "Rejection reason:"
 msgstr "நிராகரிப்பு காரணம்:"
 
-#: templates/postorius/lists/held_messages.html:115
+#: templates/postorius/lists/held_messages.html:121
 msgid ""
 "Reason sent to the sender for message rejection. For other actions, this is "
 "ignored."
@@ -2598,15 +2653,31 @@ msgstr ""
 "செய்தி நிராகரிப்புக்காக அனுப்புநருக்கு அனுப்பப்பட்ட காரணம். மற்ற செயல்களுக்கு, இது "
 "புறக்கணிக்கப்படுகிறது."
 
-#: templates/postorius/lists/held_messages.html:129
+#: templates/postorius/lists/held_messages.html:128
+msgid "Accept: Deliver this message to the list."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:131
+msgid "Reject: Discard this message and send a rejection notice to the sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:134
+msgid "Discard: Silently delete this message without notifying the sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:139
+msgid "Show Source"
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
 msgstr "தலைப்புகளைக் காட்டு"
 
-#: templates/postorius/lists/held_messages.html:137
+#: templates/postorius/lists/held_messages.html:149
 msgid "There are currently no held messages."
 msgstr "தற்போது வைத்திருக்கும் செய்திகள் எதுவும் இல்லை."
 
-#: templates/postorius/lists/held_messages.html:144
+#: templates/postorius/lists/held_messages.html:156
 msgid "Message could not be retrieved"
 msgstr "செய்தியை மீட்டெடுக்க முடியவில்லை"
 
@@ -2740,13 +2811,13 @@ msgstr "இந்த பட்டியலின் காப்பகங்க�
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s\">"
-"காப்பகங்கள்</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">காப்பகங்கள்</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2788,15 +2859,15 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                குழுசேர நீங்கள் பொருள் 'குழுசேர்' உடன் மின்னஞ்சலை அனுப்பலாம்\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">%(address)"
-"s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                அல்லது கீழே உள்ள படிவத்தைப் பயன்படுத்தவும்:\n"
 "            "
 
@@ -3184,18 +3255,25 @@ msgid "The domain could not be deleted: %s"
 msgstr "டொமைனை நீக்க முடியவில்லை: %s"
 
 #: views/domain.py:185
+#, fuzzy, python-brace-format
+#| msgid "Added {} as an owner for {}"
 msgid "Added {} as an owner for {}"
 msgstr "{To க்கு உரிமையாளராக {} சேர்க்கப்பட்டது"
 
 #: views/domain.py:220
+#, fuzzy, python-brace-format
+#| msgid "{} is not an owner for {}"
 msgid "{} is not an owner for {}"
 msgstr "{} {for க்கு உரிமையாளர் அல்ல"
 
 #: views/domain.py:230
+#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "{} அகற்றப்பட்டது {} க்கு உரிமையாளராக"
 
 #: views/generic.py:116
+#, fuzzy, python-brace-format
+#| msgid "The email {} has been banned."
 msgid "The email {} has been banned."
 msgstr "மின்னஞ்சல்}} தடைசெய்யப்பட்டுள்ளது."
 
@@ -3210,22 +3288,30 @@ msgid "Invalid data: %s"
 msgstr "தவறான தரவு: %s"
 
 #: views/generic.py:132
+#, fuzzy, python-brace-format
+#| msgid "The email {} has been un-banned"
 msgid "The email {} has been un-banned"
 msgstr "மின்னஞ்சல்} ban தடை செய்யப்படவில்லை"
 
 #: views/list.py:151
+#, fuzzy, python-brace-format
+#| msgid "List {}s"
 msgid "List {}s"
 msgstr "பட்டியல்}} கள்"
 
 #: views/list.py:168
+#, python-brace-format
 msgid "Add {}"
 msgstr "{} சேர்க்கவும்"
 
 #: views/list.py:171
+#, fuzzy, python-brace-format
+#| msgid "No {}s were found matching the search."
 msgid "No {}s were found matching the search."
 msgstr "தேடலுடன் பொருந்தவில்லை."
 
 #: views/list.py:174
+#, python-brace-format
 msgid "List has no {}s"
 msgstr "பட்டியலில் {} கள் இல்லை"
 
@@ -3255,6 +3341,8 @@ msgid "The member's moderation settings have been updated."
 msgstr "உறுப்பினரின் மிதமான அமைப்புகள் புதுப்பிக்கப்பட்டுள்ளன."
 
 #: views/list.py:522
+#, fuzzy, python-brace-format
+#| msgid "You are not subscribed to {}."
 msgid "You are not subscribed to {}."
 msgstr "நீங்கள் {for க்கு குழுசேரவில்லை."
 
@@ -3263,10 +3351,13 @@ msgid "You are already subscribed"
 msgstr "நீங்கள் ஏற்கனவே சந்தா செலுத்தியுள்ளீர்கள்"
 
 #: views/list.py:549
+#, fuzzy, python-brace-format
+#| msgid "Subscription changed to {}"
 msgid "Subscription changed to {}"
 msgstr "சந்தா {to ஆக மாற்றப்பட்டது"
 
 #: views/list.py:554
+#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "ஏதோ தவறு நடந்தது. மீண்டும் முயற்சிக்கவும். {} {}"
 
@@ -3377,10 +3468,13 @@ msgid "Held message was not found."
 msgstr "வைத்திருந்த செய்தி கிடைக்கவில்லை."
 
 #: views/list.py:926
+#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "{} க்கான மிதமான செயல் {}"
 
 #: views/list.py:934
+#, fuzzy, python-brace-format
+#| msgid "Failed to set moderation action for {}"
 msgid "Failed to set moderation action for {}"
 msgstr "{For க்கு மிதமான செயலை அமைப்பதில் தோல்வி"
 
@@ -3562,10 +3656,13 @@ msgid "Subscription does not exist"
 msgstr "சந்தா இல்லை"
 
 #: views/user.py:457
+#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "வெற்றிகரமாக புதுப்பிக்கப்பட்ட முகவரிகள் {}"
 
 #: views/user.py:471
+#, fuzzy, python-brace-format
+#| msgid "Successfully updated memberships for {}"
 msgid "Successfully updated memberships for {}"
 msgstr "{For க்கான உறுப்பினர்களை வெற்றிகரமாக புதுப்பிக்கப்பட்டது"
 

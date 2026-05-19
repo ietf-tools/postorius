@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-24 21:49+0000\n"
+"POT-Creation-Date: 2026-05-19 11:54-0700\n"
 "PO-Revision-Date: 2026-04-18 02:09+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -64,8 +64,7 @@ msgstr "ກະລຸນາໃສ່ຊື່ໂດເມນທີ່ຖືກຕ
 
 #: forms/domain_forms.py:64
 msgid "Normally empty.  Used only for unusual Postfix configs."
-msgstr ""
-"ໂດຍປົກກະຕິແລ້ວແມ່ນປະຫວ່າງໄວ້. ໃຊ້ສຳລັບການຕັ້ງຄ່າ Postfix ທີ່ບໍ່ປົກກະຕິເທົ່ານັ້ນ."
+msgstr "ໂດຍປົກກະຕິແລ້ວແມ່ນປະຫວ່າງໄວ້. ໃຊ້ສຳລັບການຕັ້ງຄ່າ Postfix ທີ່ບໍ່ປົກກະຕິເທົ່ານັ້ນ."
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
@@ -163,10 +162,10 @@ msgid ""
 "digests are preferred, but if you have a problem reading them, select plain "
 "text digests. Summary Digests are currently equivalent to MIME Digests."
 msgstr ""
-"ຖ້າທ່ານເລືອກບົດສະຫຼຸບ, ທ່ານຈະໄດ້ຮັບໂພສທີ່ຮວບຮວມເຂົ້າກັນ "
-"(ປົກກະຕິແມ່ນມື້ລະເທື່ອ ແຕ່ອາດຈະຫຼາຍກວ່ານັ້ນຫາກມີການເຄື່ອນໄຫວຫຼາຍ), ແທນທີ່ຈະໄດ້ຮັບເທື່ອລະອັນເມື່ອມີການສົ່"
-"ງ. ໂປຣແກຣມອ່ານອີເມວຂອງທ່ານອາດຈະຮອງຮັບ ຫຼື ບໍ່ຮອງຮັບບົດສະຫຼຸບແບບ MIME. ໂດຍທົ່ວໄປແລ້ວ ບົດສະຫຼຸ"
-"ບແບບ MIME ແມ່ນແນະນຳໃຫ້ໃຊ້, ແຕ່ຖ້າທ່ານມີບັນຫາໃນການອ່ານ, ໃຫ້ເລືອກບົດສະຫຼຸບແບບຂໍ້ຄວາມທຳມະດາ. "
+"ຖ້າທ່ານເລືອກບົດສະຫຼຸບ, ທ່ານຈະໄດ້ຮັບໂພສທີ່ຮວບຮວມເຂົ້າກັນ (ປົກກະຕິແມ່ນມື້ລະເທື່ອ "
+"ແຕ່ອາດຈະຫຼາຍກວ່ານັ້ນຫາກມີການເຄື່ອນໄຫວຫຼາຍ), ແທນທີ່ຈະໄດ້ຮັບເທື່ອລະອັນເມື່ອມີການສົ່ງ. "
+"ໂປຣແກຣມອ່ານອີເມວຂອງທ່ານອາດຈະຮອງຮັບ ຫຼື ບໍ່ຮອງຮັບບົດສະຫຼຸບແບບ MIME. ໂດຍທົ່ວໄປແລ້ວ ບົດສະຫຼຸບແບບ "
+"MIME ແມ່ນແນະນຳໃຫ້ໃຊ້, ແຕ່ຖ້າທ່ານມີບັນຫາໃນການອ່ານ, ໃຫ້ເລືອກບົດສະຫຼຸບແບບຂໍ້ຄວາມທຳມະດາ. "
 "ບົດສະຫຼຸບຫຍໍ້ ໃນປັດຈຸບັນແມ່ນທຽບເທົ່າກັບ ບົດສະຫຼຸບແບບ MIME."
 
 #: forms/fields.py:174 templates/postorius/lists/summary.html:53
@@ -324,8 +323,7 @@ msgstr "ທີ່ຢູ່ອີເມວຂອງທ່ານ"
 msgid ""
 "Subscribing via \"Primary Address\" will change subscription address when "
 "you change your primary address."
-msgstr ""
-"ການຕິດຕາມຜ່ານ \"ທີ່ຢູ່ຫຼັກ\" ຈະປ່ຽນທີ່ຢູ່ການຕິດຕາມ ເມື່ອທ່ານປ່ຽນທີ່ຢູ່ຫຼັກຂອງທ່ານ."
+msgstr "ການຕິດຕາມຜ່ານ \"ທີ່ຢູ່ຫຼັກ\" ຈະປ່ຽນທີ່ຢູ່ການຕິດຕາມ ເມື່ອທ່ານປ່ຽນທີ່ຢູ່ຫຼັກຂອງທ່ານ."
 
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
 #: forms/system.py:38
@@ -342,6 +340,7 @@ msgid "Your name (optional)"
 msgstr "ຊື່ຂອງທ່ານ (ທາງເລືອກ)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
+#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "ທີ່ຢູ່ຫຼັກ ({})"
 
@@ -399,8 +398,8 @@ msgstr ""
 "Confirm then Moderate: ທຳອິດຜູ້ຕິດຕາມຕ້ອງຢືນຢັນ, ຈາກນັ້ນຜູ້ກວດສອບຈຶ່ງອະນຸມັດ."
 
 #: forms/list_forms.py:278 forms/list_forms.py:779
-#: templates/postorius/lists/held_messages.html:31
-#: templates/postorius/lists/held_messages.html:122
+#: templates/postorius/lists/held_messages.html:35
+#: templates/postorius/lists/held_messages.html:132
 #: templates/postorius/lists/pending_confirmations.html:37
 #: templates/postorius/lists/subscription_requests.html:43
 msgid "Discard"
@@ -418,7 +417,7 @@ msgstr "ຜູ້ບໍລິຫານເວັບໄຊ"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:840 forms/list_forms.py:851 forms/list_forms.py:927
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
@@ -431,7 +430,7 @@ msgstr "ແມ່ນ"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:840 forms/list_forms.py:851 forms/list_forms.py:927
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
@@ -640,9 +639,9 @@ msgid ""
 "it to the administrative requests queue, notifying the administrator of the "
 "new request, in the process."
 msgstr ""
-"ການທົດສອບ Administrivia ຈະກວດສອບໂພສ ເພື່ອເບິ່ງວ່າມັນແມ່ນຄຳຮ້ອງຂໍທາງການບໍລິຫານແທ້ຫຼືບໍ່ "
-"(ເຊັ່ນ: ການຕິດຕາມ, ການຍົກເລີກການຕິດຕາມ, ແລະອື່ນໆ), ແລະ ຈະເພີ່ມມັນເຂົ້າໃນຄິວຄຳຮ້ອງຂໍທາງການບໍລິ"
-"ຫານ, ພ້ອມແຈ້ງເຕືອນຜູ້ບໍລິຫານກ່ຽວກັບຄຳຮ້ອງຂໍໃໝ່."
+"ການທົດສອບ Administrivia ຈະກວດສອບໂພສ ເພື່ອເບິ່ງວ່າມັນແມ່ນຄຳຮ້ອງຂໍທາງການບໍລິຫານແທ້ຫຼືບໍ່ (ເຊັ່ນ: "
+"ການຕິດຕາມ, ການຍົກເລີກການຕິດຕາມ, ແລະອື່ນໆ), ແລະ ຈະເພີ່ມມັນເຂົ້າໃນຄິວຄຳຮ້ອງຂໍທາງການບໍລິຫານ, "
+"ພ້ອມແຈ້ງເຕືອນຜູ້ບໍລິຫານກ່ຽວກັບຄຳຮ້ອງຂໍໃໝ່."
 
 #: forms/list_forms.py:490
 msgid "Default action to take when a member posts to the list"
@@ -685,8 +684,8 @@ msgid ""
 "against the list of explicitly accepted, held, rejected (bounced), and "
 "discarded addresses. If no match is found, then this action is taken."
 msgstr ""
-"ເມື່ອໄດ້ຮັບໂພສຈາກຜູ້ທີ່ບໍ່ແມ່ນສະມາຊິກ, ຜູ້ສົ່ງຂໍ້ຄວາມຈະຖືກກວດສອບທຽບກັບລາຍຊື່ຂອງທີ່ຢູ່ທີ່ ຍອມຮັບ, ພັກ, ປະຕິ"
-"ເສດ (ຕີກັບ), ແລະ ຖິ້ມ ທີ່ກຳນົດໄວ້ຢ່າງຊັດເຈນ. ຖ້າບໍ່ພົບຂໍ້ມູນທີ່ກົງກັນ, ການກະທຳນີ້ຈະຖືກນຳໃຊ້."
+"ເມື່ອໄດ້ຮັບໂພສຈາກຜູ້ທີ່ບໍ່ແມ່ນສະມາຊິກ, ຜູ້ສົ່ງຂໍ້ຄວາມຈະຖືກກວດສອບທຽບກັບລາຍຊື່ຂອງທີ່ຢູ່ທີ່ ຍອມຮັບ, ພັກ, "
+"ປະຕິເສດ (ຕີກັບ), ແລະ ຖິ້ມ ທີ່ກຳນົດໄວ້ຢ່າງຊັດເຈນ. ຖ້າບໍ່ພົບຂໍ້ມູນທີ່ກົງກັນ, ການກະທຳນີ້ຈະຖືກນຳໃຊ້."
 
 #: forms/list_forms.py:528
 msgid "Emergency Moderation"
@@ -698,9 +697,9 @@ msgid ""
 "held for moderation. Turn this option on when your list is experiencing a "
 "flamewar and you want a cooling off period. "
 msgstr ""
-"ເມື່ອຕົວເລືອກນີ້ຖືກເປີດໃຊ້ງານ, ການສົ່ງຂໍ້ຄວາມທັງໝົດໃນລາຍຊື່ຈະຖືກກວດສອບແບບສຸກເສີນ, ນັ້ນຄື ຖືກພັກໄວ້ເພື່"
-"ອການກວດສອບ. ເປີດຕົວເລືອກນີ້ເມື່ອລາຍຊື່ຂອງທ່ານກຳລັງປະສົບກັບບັນຫາການຖົກຖຽງທີ່ຮຸນແຮງ (flamewar) "
-"ແລະ ທ່ານຕ້ອງການໄລຍະເວລາເພື່ອໃຫ້ສະຖານະການເຢັນລົງ. "
+"ເມື່ອຕົວເລືອກນີ້ຖືກເປີດໃຊ້ງານ, ການສົ່ງຂໍ້ຄວາມທັງໝົດໃນລາຍຊື່ຈະຖືກກວດສອບແບບສຸກເສີນ, ນັ້ນຄື "
+"ຖືກພັກໄວ້ເພື່ອການກວດສອບ. ເປີດຕົວເລືອກນີ້ເມື່ອລາຍຊື່ຂອງທ່ານກຳລັງປະສົບກັບບັນຫາການຖົກຖຽງທີ່ຮຸນແຮງ "
+"(flamewar) ແລະ ທ່ານຕ້ອງການໄລຍະເວລາເພື່ອໃຫ້ສະຖານະການເຢັນລົງ. "
 
 #: forms/list_forms.py:538
 msgid "Maximum message size"
@@ -724,8 +723,9 @@ msgid ""
 "will be held for moderation. This can be used to prevent mass mailings from "
 "being accepted. A value of 0 disables the check."
 msgstr ""
-"ຖ້າໂພສມີຜູ້ຮັບທີ່ລະບຸຊັດເຈນ (To: ແລະ Cc:) ເທົ່າກັບ ຫຼື ຫຼາຍກວ່າຈຳນວນນີ້, ໂພສຈະຖືກພັກໄວ້ເພື່"
-"ອການກວດສອບ. ສິ່ງນີ້ສາມາດໃຊ້ເພື່ອປ້ອງກັນການສົ່ງອີເມວຈຳນວນຫຼາຍ. ຄ່າ 0 ແມ່ນປິດການກວດສອບ."
+"ຖ້າໂພສມີຜູ້ຮັບທີ່ລະບຸຊັດເຈນ (To: ແລະ Cc:) ເທົ່າກັບ ຫຼື ຫຼາຍກວ່າຈຳນວນນີ້, "
+"ໂພສຈະຖືກພັກໄວ້ເພື່ອການກວດສອບ. ສິ່ງນີ້ສາມາດໃຊ້ເພື່ອປ້ອງກັນການສົ່ງອີເມວຈຳນວນຫຼາຍ. ຄ່າ 0 "
+"ແມ່ນປິດການກວດສອບ."
 
 #: forms/list_forms.py:560
 msgid "Discard held posts after"
@@ -735,8 +735,7 @@ msgstr "ຖິ້ມໂພສທີ່ພັກໄວ້ຫຼັງຈາກ"
 msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
-msgstr ""
-"ຈຳນວນມື້ທີ່ຂໍ້ຄວາມທີ່ພັກໄວ້ຈະຖືກຖິ້ມໂດຍອັດຕະໂນມັດ. ຕັ້ງເປັນສູນເພື່ອບໍ່ໃຫ້ມີການຖິ້ມອັດຕະໂນມັດ."
+msgstr "ຈຳນວນມື້ທີ່ຂໍ້ຄວາມທີ່ພັກໄວ້ຈະຖືກຖິ້ມໂດຍອັດຕະໂນມັດ. ຕັ້ງເປັນສູນເພື່ອບໍ່ໃຫ້ມີການຖິ້ມອັດຕະໂນມັດ."
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -754,10 +753,10 @@ msgid ""
 "Processing."
 msgstr ""
 "ນີ້ແມ່ນລາຍການ, ໜຶ່ງອັນຕໍ່ແຖວ, ຂອງ regexps ທີ່ກົງກັບທີ່ຢູ່ ຫຼື ລາຍຊື່ອື່ນໆໃນເຊີບເວີນີ້ "
-"ທີ່ສະມາຊິກໄດ້ຮັບອະນຸຍາດໃຫ້ໂພສລົງໃນ mailing list ນີ້ໂດຍບໍ່ຕ້ອງຕິດຕາມລາຍຊື່. ລາຍການທີ່ຂຶ້ນຕົ້ນດ້ວຍ `^"
-"' ແມ່ນ regexps ແລະ ຈະຖືກຈັບຄູ່ກັບທີ່ຢູ່ຜູ້ສົ່ງໃນຂໍ້ຄວາມ. ລາຍການທີ່ຂຶ້ນຕົ້ນດ້ວຍ `@' ແມ່ນລາຍຊື່ mailman "
-"ອື່ນໆໃນເຊີບເວີນີ້ ເຊິ່ງສະມາຊິກຈະຖືກຈັບຄູ່. ເຖິງແມ່ນວ່າສາມາດປ້ອນທີ່ຢູ່ທີ່ບໍ່ແມ່ນ regexp ຢູ່ບ່ອນນີ້ໄດ້, "
-"ແຕ່ຄວນເພີ່ມທີ່ຢູ່ເປັນ nonmember ແລະ ຕັ້ງຄ່າການກວດສອບຂອງ nonmember ເປັນ Default "
+"ທີ່ສະມາຊິກໄດ້ຮັບອະນຸຍາດໃຫ້ໂພສລົງໃນ mailing list ນີ້ໂດຍບໍ່ຕ້ອງຕິດຕາມລາຍຊື່. ລາຍການທີ່ຂຶ້ນຕົ້ນດ້ວຍ "
+"`^' ແມ່ນ regexps ແລະ ຈະຖືກຈັບຄູ່ກັບທີ່ຢູ່ຜູ້ສົ່ງໃນຂໍ້ຄວາມ. ລາຍການທີ່ຂຶ້ນຕົ້ນດ້ວຍ `@' ແມ່ນລາຍຊື່ "
+"mailman ອື່ນໆໃນເຊີບເວີນີ້ ເຊິ່ງສະມາຊິກຈະຖືກຈັບຄູ່. ເຖິງແມ່ນວ່າສາມາດປ້ອນທີ່ຢູ່ທີ່ບໍ່ແມ່ນ regexp "
+"ຢູ່ບ່ອນນີ້ໄດ້, ແຕ່ຄວນເພີ່ມທີ່ຢູ່ເປັນ nonmember ແລະ ຕັ້ງຄ່າການກວດສອບຂອງ nonmember ເປັນ Default "
 "Processing ຈະດີກວ່າ."
 
 #: forms/list_forms.py:585
@@ -812,10 +811,12 @@ msgstr ""
 "nonmember ແລະ ຕັ້ງຄ່າການກວດສອບຂອງ nonmember ເປັນ Discard ຈະດີກວ່າ."
 
 #: forms/list_forms.py:641
+#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Regexp ຂອງຊື່ແຝງບໍ່ຖືກຕ້ອງ: {}: {}"
 
 #: forms/list_forms.py:648
+#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "ອີເມວຊື່ແຝງບໍ່ຖືກຕ້ອງ: {}"
 
@@ -843,8 +844,7 @@ msgstr "ຄວາມຖີ່ຂອງບໍລິມາດບົດສະຫຼ
 msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
-msgstr ""
-"ຄວາມຖີ່ລະດັບໃດທີ່ Mailman ຄວນເພີ່ມໝາຍເລກບໍລິມາດຂອງບົດສະຫຼຸບ ແລະ ຣີເຊັດໝາຍເລກສະບັບ?"
+msgstr "ຄວາມຖີ່ລະດັບໃດທີ່ Mailman ຄວນເພີ່ມໝາຍເລກບໍລິມາດຂອງບົດສະຫຼຸບ ແລະ ຣີເຊັດໝາຍເລກສະບັບ?"
 
 #: forms/list_forms.py:683
 msgid "Digest size threshold"
@@ -914,8 +914,8 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
-"ທີ່ຢູ່ອີເມວ ແລະ regexps ທີ່ກົງກັບທີ່ຢູ່ອີເມວ, ໜຶ່ງອັນຕໍ່ແຖວ. Regexps ຂຶ້ນຕົ້ນດ້ວຍ '^' ເຊັ່ນ '^.*@"
-"example\\.com'. ການກະທຳການຫຼຸດຜ່ອນຜົນກະທົບ DMARC ຈະນຳໃຊ້ກັບໂພສທີ່ From: ທີ່ຢູ່ທີ່ກົງກັນ "
+"ທີ່ຢູ່ອີເມວ ແລະ regexps ທີ່ກົງກັບທີ່ຢູ່ອີເມວ, ໜຶ່ງອັນຕໍ່ແຖວ. Regexps ຂຶ້ນຕົ້ນດ້ວຍ '^' ເຊັ່ນ "
+"'^.*@example\\.com'. ການກະທຳການຫຼຸດຜ່ອນຜົນກະທົບ DMARC ຈະນຳໃຊ້ກັບໂພສທີ່ From: ທີ່ຢູ່ທີ່ກົງກັນ "
 "(ບໍ່ສົນຕົວພິມນ້ອຍ/ໃຫຍ່) ກັບໜຶ່ງໃນທີ່ຢູ່ ຫຼື ຮູບແບບເຫຼົ່ານີ້ ໂດຍບໍ່ສົນໃຈນະໂຍບາຍ DMARC ຂອງໂດເມນ From:."
 
 #: forms/list_forms.py:741
@@ -976,8 +976,8 @@ msgstr ""
 "\n"
 "    Full: ທຸກຢ່າງຂອງການປັບແຕ່ງແບບ 'Individual' ບວກກັບການແກ້ໄຂສ່ວນຫົວຜູ້ຮັບ. "
 
-#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:30
-#: templates/postorius/lists/held_messages.html:121
+#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:32
+#: templates/postorius/lists/held_messages.html:129
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "ປະຕິເສດ"
@@ -1018,8 +1018,7 @@ msgstr "ລາຍຊື່ແບບບໍ່ລະບຸຕົວຕົນ"
 msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
-msgstr ""
-"ເຊື່ອງຜູ້ສົ່ງຂໍ້ຄວາມ, ແທນທີ່ດ້ວຍທີ່ຢູ່ຂອງລາຍຊື່ (ລົບຊ່ອງ From, Sender ແລະ Reply-To ອອກ)"
+msgstr "ເຊື່ອງຜູ້ສົ່ງຂໍ້ຄວາມ, ແທນທີ່ດ້ວຍທີ່ຢູ່ຂອງລາຍຊື່ (ລົບຊ່ອງ From, Sender ແລະ Reply-To ອອກ)"
 
 #: forms/list_forms.py:823
 msgid "Include RFC2369 headers"
@@ -1041,12 +1040,13 @@ msgstr ""
 "ແນະນຳຢ່າງຍິ່ງໃຫ້ເລືອກ ແມ່ນ. RFC 2369 ກຳນົດຊຸດຂອງສ່ວນຫົວ List-* "
 "ທີ່ປົກກະຕິແລ້ວຈະຖືກເພີ່ມໃສ່ທຸກຂໍ້ຄວາມທີ່ສົ່ງໄປຫາສະມາຊິກລາຍຊື່. "
 "ສິ່ງເຫຼົ່ານີ້ຊ່ວຍຜູ້ໃຊ້ສຸດທ້າຍທີ່ໃຊ້ໂປຣແກຣມອ່ານອີເມວທີ່ສອດຄ່ອງກັບມາດຕະຖານໄດ້ຫຼາຍ. "
-"ປົກກະຕິແລ້ວຄວນເປີດໃຊ້ງານສະເໝີ. ແນວໃດກໍ່ຕາມ, ຍັງບໍ່ແມ່ນທຸກໂປຣແກຣມອ່ານອີເມວທີ່ຈະສອດຄ່ອງກັ"
-"ບມາດຕະຖານ, ແລະ ຖ້າທ່ານມີສະມາຊິກຈຳນວນຫຼາຍທີ່ໃຊ້ໂປຣແກຣມອ່ານທີ່ບໍ່ສອດຄ່ອງກັບມາດຕະຖານ, "
+"ປົກກະຕິແລ້ວຄວນເປີດໃຊ້ງານສະເໝີ. ແນວໃດກໍ່ຕາມ, "
+"ຍັງບໍ່ແມ່ນທຸກໂປຣແກຣມອ່ານອີເມວທີ່ຈະສອດຄ່ອງກັບມາດຕະຖານ, ແລະ "
+"ຖ້າທ່ານມີສະມາຊິກຈຳນວນຫຼາຍທີ່ໃຊ້ໂປຣແກຣມອ່ານທີ່ບໍ່ສອດຄ່ອງກັບມາດຕະຖານ, "
 "ພວກເຂົາອາດຈະລຳຄານກັບສ່ວນຫົວເຫຼົ່ານີ້. "
 "ທ່ານຄວນພະຍາຍາມໃຫ້ຄວາມຮູ້ແກ່ສະມາຊິກຂອງທ່ານກ່ອນວ່າເປັນຫຍັງສ່ວນຫົວເຫຼົ່ານີ້ຈຶ່ງມີຢູ່, ແລະ "
-"ວິທີເຊື່ອງພວກມັນໃນໂປຣແກຣມອີເມວຂອງພວກເຂົາ. ເປັນທາງເລືອກສຸດທ້າຍ ທ່ານສາມາດປິດສ່ວນຫົວເຫຼົ່ານີ້ໄດ້, ແຕ່ບໍ່"
-"ແນະນຳ (ແລະ ໃນຄວາມເປັນຈິງ, ຄວາມສາມາດຂອງທ່ານໃນການປິດສ່ວນຫົວເຫຼົ່ານີ້ອາດຈະຖືກຍົກເລີກໃນທີ່ສຸດ)."
+"ວິທີເຊື່ອງພວກມັນໃນໂປຣແກຣມອີເມວຂອງພວກເຂົາ. ເປັນທາງເລືອກສຸດທ້າຍ ທ່ານສາມາດປິດສ່ວນຫົວເຫຼົ່ານີ້ໄດ້, "
+"ແຕ່ບໍ່ແນະນຳ (ແລະ ໃນຄວາມເປັນຈິງ, ຄວາມສາມາດຂອງທ່ານໃນການປິດສ່ວນຫົວເຫຼົ່ານີ້ອາດຈະຖືກຍົກເລີກໃນທີ່ສຸດ)."
 
 #: forms/list_forms.py:843
 msgid "Include the list post header"
@@ -1060,23 +1060,11 @@ msgstr ""
 "ສິ່ງນີ້ສາມາດຕັ້ງເປັນ ບໍ່ ສຳລັບລາຍຊື່ປະກາດ ທີ່ບໍ່ຕ້ອງການລວມເອົາສ່ວນຫົວ List-Post "
 "ເນື່ອງຈາກບໍ່ສະໜັບສະໜູນການໂພສລົງໃນລາຍຊື່."
 
-#: forms/list_forms.py:851
-msgid "Explicit reply-to address"
-msgstr "ທີ່ຢູ່ reply-to ທີ່ລະບຸຊັດເຈນ"
-
 #: forms/list_forms.py:854
-msgid ""
-"This option allows admins to set an explicit Reply-to address. It is only "
-"used if the reply-to is set to use an explicitly set header"
-msgstr ""
-"ຕົວເລືອກນີ້ອະນຸຍາດໃຫ້ຜູ້ບໍລິຫານກຳນົດທີ່ຢູ່ Reply-to ທີ່ຊັດເຈນ. ມັນຖືກໃຊ້ພຽງແຕ່ຖ້າ reply-to "
-"ຖືກຕັ້ງໃຫ້ໃຊ້ສ່ວນຫົວທີ່ກຳນົດໄວ້ຢ່າງຊັດເຈນ"
-
-#: forms/list_forms.py:863
 msgid "First strip Reply-To"
 msgstr "ລົບ Reply-To ອອກກ່ອນ"
 
-#: forms/list_forms.py:865
+#: forms/list_forms.py:856
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
@@ -1085,27 +1073,56 @@ msgstr ""
 "ຄວນລົບສ່ວນຫົວ Reply-To: ທີ່ມີຢູ່ໃນຂໍ້ຄວາມຕົ້ນສະບັບອອກຫຼືບໍ່? ຖ້າແມ່ນ, ສິ່ງນີ້ຈະຖືກປະຕິບັດໂດຍບໍ່ສົນໃຈວ່າ "
 "Mailman ຈະເພີ່ມສ່ວນຫົວ Reply-To: ທີ່ຊັດເຈນຫຼືບໍ່."
 
-#: forms/list_forms.py:871 forms/list_forms.py:877
+#: forms/list_forms.py:862 forms/list_forms.py:868
 msgid "Reply goes to list"
 msgstr "ການຕອບກັບໄປທີ່ລາຍຊື່"
 
-#: forms/list_forms.py:874
+#: forms/list_forms.py:865
 msgid "Please choose a reply-to action."
 msgstr "ກະລຸນາເລືອກການກະທຳ reply-to."
 
-#: forms/list_forms.py:876
+#: forms/list_forms.py:867
 msgid "No Munging"
 msgstr "ບໍ່ມີການດັດແປງ (No Munging)"
 
-#: forms/list_forms.py:878
+#: forms/list_forms.py:869
 msgid "Explicit Reply-to header set"
 msgstr "ກຳນົດສ່ວນຫົວ Reply-to ຢ່າງຊັດເຈນ"
 
-#: forms/list_forms.py:879
+#: forms/list_forms.py:870
 msgid "Explicit Reply-to set; no Cc added"
 msgstr "ກຳນົດ Reply-to ຢ່າງຊັດເຈນ; ບໍ່ມີການເພີ່ມ Cc"
 
-#: forms/list_forms.py:882
+#: forms/list_forms.py:873
+#, fuzzy
+#| msgid ""
+#| "Where are replies to list messages directed? No Munging is strongly "
+#| "recommended for most mailing lists. \n"
+#| "This option controls what Mailman does to the Reply-To: header in "
+#| "messages flowing through this mailing list. When set to No Munging, no "
+#| "Reply-To: header is added by Mailman, although if one is present in the "
+#| "original message, it may be stripped depending on First strip Reply-To. "
+#| "Setting this value to Reply to List or either of the Explicit Reply "
+#| "settings causes Mailman to insert a specific Reply-To: header in all "
+#| "messages, either adding to or overriding the header in the original "
+#| "message depending on First Strip Reply-To. Explicit Reply inserts the "
+#| "value of Explicit reply-to_address, Reply goes to list inserts the list "
+#| "posting address. Explicit Reply-to set; no Cc added is useful forannounce-"
+#| "only lists where you want to avoid someone replying to the list address. "
+#| "There are many reasons not to introduce or override the Reply-To: header. "
+#| "One is that some posters depend on their own Reply-To: settings to convey "
+#| "their valid return address. Another is that modifying Reply-To: makes it "
+#| "much more difficult to send private replies. See <a href=\"http://"
+#| "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
+#| "Considered Harmful</a> for a general discussion of this issue. See <a "
+#| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
+#| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
+#| "lists have restricted posting privileges, with a parallel list devoted to "
+#| "discussions. Examples are `patches' or `checkin' lists, where software "
+#| "changes are posted by a revision control system, but discussion about the "
+#| "changes occurs on a developers mailing list. To support these types of "
+#| "mailing lists, select Explicit Reply and set the Reply-To: address option "
+#| "to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1118,21 +1135,21 @@ msgid ""
 "to or overriding the header in the original message depending on First Strip "
 "Reply-To. Explicit Reply inserts the value of Explicit reply-to_address, "
 "Reply goes to list inserts the list posting address. Explicit Reply-to set; "
-"no Cc added is useful forannounce-only lists where you want to avoid someone "
-"replying to the list address. There are many reasons not to introduce or "
-"override the Reply-To: header. One is that some posters depend on their own "
-"Reply-To: settings to convey their valid return address. Another is that "
-"modifying Reply-To: makes it much more difficult to send private replies. "
-"See <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
-"\">`Reply-To' Munging Considered Harmful</a> for a general discussion of "
-"this issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
-"html\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-"Some mailing lists have restricted posting privileges, with a parallel list "
-"devoted to discussions. Examples are `patches' or `checkin' lists, where "
-"software changes are posted by a revision control system, but discussion "
-"about the changes occurs on a developers mailing list. To support these "
-"types of mailing lists, select Explicit Reply and set the Reply-To: address "
-"option to point to the parallel list."
+"no Cc added is useful for announce-only lists where you want to avoid "
+"someone replying to the list address. There are many reasons not to "
+"introduce or override the Reply-To: header. One is that some posters depend "
+"on their own Reply-To: settings to convey their valid return address. "
+"Another is that modifying Reply-To: makes it much more difficult to send "
+"private replies. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
+"harmful.html\">`Reply-To' Munging Considered Harmful</a> for a general "
+"discussion of this issue. See <a href=\"http://marc.merlins.org/netrants/"
+"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> for a "
+"dissenting opinion. Some mailing lists have restricted posting privileges, "
+"with a parallel list devoted to discussions. Examples are `patches' or "
+"`checkin' lists, where software changes are posted by a revision control "
+"system, but discussion about the changes occurs on a developers mailing "
+"list. To support these types of mailing lists, select Explicit Reply and set "
+"the Reply-To: address option to point to the parallel list."
 msgstr ""
 "ການຕອບກັບຂໍ້ຄວາມໃນລາຍຊື່ຖືກສົ່ງໄປໃສ? No Munging (ບໍ່ມີການດັດແປງ) ແມ່ນແນະນຳຢ່າງຍິ່ງສຳລັບ "
 "mailing lists ສ່ວນໃຫຍ່. \n"
@@ -1140,21 +1157,34 @@ msgstr ""
 "ເມື່ອຕັ້ງເປັນ No Munging, ຈະບໍ່ມີການເພີ່ມສ່ວນຫົວ Reply-To: ໂດຍ Mailman, "
 "ເຖິງແມ່ນວ່າຖ້າມີຢູ່ໃນຂໍ້ຄວາມຕົ້ນສະບັບ, ມັນອາດຈະຖືກລົບອອກໂດຍຂຶ້ນກັບການຕັ້ງຄ່າ First strip Reply-"
 "To. ການຕັ້ງຄ່ານີ້ເປັນ Reply to List ຫຼື ການຕັ້ງຄ່າ Explicit Reply ໃດໜຶ່ງ ຈະເຮັດໃຫ້ Mailman "
-"ແຊກສ່ວນຫົວ Reply-To: ທີ່ລະບຸໄວ້ລົງໃນທຸກຂໍ້ຄວາມ, ບໍ່ວ່າຈະເປັນການເພີ່ມ ຫຼື ຂຽນທັບສ່ວນຫົວໃນຂໍ້ຄວາມຕົ້ນສະບັ"
-"ບ ໂດຍຂຶ້ນກັບ First Strip Reply-To. Explicit Reply ແຊກຄ່າຂອງ Explicit reply-"
-"to_address, Reply goes to list ແຊກທີ່ຢູ່ໂພສຂອງລາຍຊື່. Explicit Reply-to set; no Cc "
-"added ແມ່ນເປັນປະໂຫຍດສຳລັບລາຍຊື່ປະກາດເທົ່ານັ້ນ ທີ່ທ່ານຕ້ອງການຫຼີກລ້ຽງບໍ່ໃຫ້ມີຄົນຕອບກັບໄປທີ່ທີ່ຢູ່ລາຍຊື່. "
-"ມີຫຼາຍເຫດຜົນທີ່ຈະບໍ່ແນະນຳ ຫຼື ຂຽນທັບສ່ວນຫົວ Reply-To:. ໜຶ່ງໃນນັ້ນແມ່ນຜູ້ໂພສບາງຄົນຂຶ້ນກັບການຕັ້ງຄ່າ "
-"Reply-To: ຂອງຕົນເອງ ເພື່ອສື່ສານທີ່ຢູ່ຕອບກັບທີ່ຖືກຕ້ອງຂອງພວກເຂົາ. ອີກຢ່າງໜຶ່ງແມ່ນການດັດແປງ Reply-"
-"To: ເຮັດໃຫ້ການຕອບກັບສ່ວນຕົວມີຄວາມຫຍຸ້ງຍາກຫຼາຍຂຶ້ນ. ເບິ່ງ <a href="
-"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
-"Munging Considered Harmful</a> ສຳລັບການສົນທະນາທົ່ວໄປກ່ຽວກັບບັນຫານີ້. ເບິ່ງ <a href="
-"\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' Munging "
-"Considered Useful</a> ສຳລັບຄວາມຄິດເຫັນທີ່ແຕກຕ່າງ. mailing lists ບາງອັນມີສິດທິການໂພສທີ່ຈຳກັ"
-"ດ, ໂດຍມີລາຍຊື່ຄູ່ຂະໜານທີ່ອຸທິດໃຫ້ການສົນທະນາ. ຕົວຢ່າງແມ່ນລາຍຊື່ `patches' ຫຼື `checkin', "
+"ແຊກສ່ວນຫົວ Reply-To: ທີ່ລະບຸໄວ້ລົງໃນທຸກຂໍ້ຄວາມ, ບໍ່ວ່າຈະເປັນການເພີ່ມ ຫຼື "
+"ຂຽນທັບສ່ວນຫົວໃນຂໍ້ຄວາມຕົ້ນສະບັບ ໂດຍຂຶ້ນກັບ First Strip Reply-To. Explicit Reply "
+"ແຊກຄ່າຂອງ Explicit reply-to_address, Reply goes to list ແຊກທີ່ຢູ່ໂພສຂອງລາຍຊື່. "
+"Explicit Reply-to set; no Cc added ແມ່ນເປັນປະໂຫຍດສຳລັບລາຍຊື່ປະກາດເທົ່ານັ້ນ "
+"ທີ່ທ່ານຕ້ອງການຫຼີກລ້ຽງບໍ່ໃຫ້ມີຄົນຕອບກັບໄປທີ່ທີ່ຢູ່ລາຍຊື່. ມີຫຼາຍເຫດຜົນທີ່ຈະບໍ່ແນະນຳ ຫຼື ຂຽນທັບສ່ວນຫົວ Reply-"
+"To:. ໜຶ່ງໃນນັ້ນແມ່ນຜູ້ໂພສບາງຄົນຂຶ້ນກັບການຕັ້ງຄ່າ Reply-To: ຂອງຕົນເອງ "
+"ເພື່ອສື່ສານທີ່ຢູ່ຕອບກັບທີ່ຖືກຕ້ອງຂອງພວກເຂົາ. ອີກຢ່າງໜຶ່ງແມ່ນການດັດແປງ Reply-To: "
+"ເຮັດໃຫ້ການຕອບກັບສ່ວນຕົວມີຄວາມຫຍຸ້ງຍາກຫຼາຍຂຶ້ນ. ເບິ່ງ <a href=\"http://marc.merlins.org/"
+"netrants/reply-to-harmful.html\">`Reply-To' Munging Considered Harmful</a> "
+"ສຳລັບການສົນທະນາທົ່ວໄປກ່ຽວກັບບັນຫານີ້. ເບິ່ງ <a href=\"http://marc.merlins.org/netrants/"
+"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> "
+"ສຳລັບຄວາມຄິດເຫັນທີ່ແຕກຕ່າງ. mailing lists ບາງອັນມີສິດທິການໂພສທີ່ຈຳກັດ, "
+"ໂດຍມີລາຍຊື່ຄູ່ຂະໜານທີ່ອຸທິດໃຫ້ການສົນທະນາ. ຕົວຢ່າງແມ່ນລາຍຊື່ `patches' ຫຼື `checkin', "
 "ບ່ອນທີ່ມີການໂພສການປ່ຽນແປງຊອບແວໂດຍລະບົບຄວບຄຸມເວີຊັນ, ແຕ່ການສົນທະນາກ່ຽວກັບການປ່ຽນແປງເກີດຂຶ້ນໃນ "
 "mailing list ຂອງນັກພັດທະນາ. ເພື່ອສະໜັບສະໜູນ mailing lists ປະເພດເຫຼົ່ານີ້, ໃຫ້ເລືອກ "
 "Explicit Reply ແລະ ຕັ້ງຄ່າຕົວເລືອກທີ່ຢູ່ Reply-To: ໃຫ້ຊີ້ໄປຫາລາຍຊື່ຄູ່ຂະໜານນັ້ນ."
+
+#: forms/list_forms.py:909
+msgid "Explicit reply-to address"
+msgstr "ທີ່ຢູ່ reply-to ທີ່ລະບຸຊັດເຈນ"
+
+#: forms/list_forms.py:912
+msgid ""
+"This option allows admins to set an explicit Reply-to address. It is only "
+"used if the reply-to is set to use an explicitly set header"
+msgstr ""
+"ຕົວເລືອກນີ້ອະນຸຍາດໃຫ້ຜູ້ບໍລິຫານກຳນົດທີ່ຢູ່ Reply-to ທີ່ຊັດເຈນ. ມັນຖືກໃຊ້ພຽງແຕ່ຖ້າ reply-to "
+"ຖືກຕັ້ງໃຫ້ໃຊ້ສ່ວນຫົວທີ່ກຳນົດໄວ້ຢ່າງຊັດເຈນ"
 
 #: forms/list_forms.py:918
 msgid "Pipeline"
@@ -1187,8 +1217,8 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"ປະເພດ MIME ທີ່ຈະກັ່ນຕອງອອກຈາກໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a href="
-"\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
+"ປະເພດ MIME ທີ່ຈະກັ່ນຕອງອອກຈາກໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a "
+"href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
 "MIME_types/Common_types\">ທີ່ນີ້ </a>"
 
 #: forms/list_forms.py:947
@@ -1209,9 +1239,9 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"ປະເພດ MIME ທີ່ຈະອະນຸຍາດໃນໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a href=\"https"
-"://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/"
-"Common_types\">ທີ່ນີ້ </a>"
+"ປະເພດ MIME ທີ່ຈະອະນຸຍາດໃນໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a "
+"href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
+"MIME_types/Common_types\">ທີ່ນີ້ </a>"
 
 #: forms/list_forms.py:961
 msgid "Pass extensions"
@@ -1228,8 +1258,7 @@ msgstr "ຫຍໍ້ທາງເລືອກ"
 #: forms/list_forms.py:971
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
-msgstr ""
-"Mailman ຄວນຫຍໍ້ multipart/alternative ໃຫ້ເຫຼືອພຽງເນື້ອຫາສ່ວນທຳອິດຫຼືບໍ່?"
+msgstr "Mailman ຄວນຫຍໍ້ multipart/alternative ໃຫ້ເຫຼືອພຽງເນື້ອຫາສ່ວນທຳອິດຫຼືບໍ່?"
 
 #: forms/list_forms.py:979
 msgid "Filter Action"
@@ -1266,8 +1295,7 @@ msgstr "ຕອບກັບອັດຕະໂນມັດຫາເຈົ້າຂ
 #: forms/list_forms.py:1010
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
-msgstr ""
-"Mailman ຄວນສົ່ງການຕອບກັບອັດຕະໂນມັດຫາອີເມວທີ່ສົ່ງໄປທີ່ທີ່ຢູ່ -owner ຫຼືບໍ່?"
+msgstr "Mailman ຄວນສົ່ງການຕອບກັບອັດຕະໂນມັດຫາອີເມວທີ່ສົ່ງໄປທີ່ທີ່ຢູ່ -owner ຫຼືບໍ່?"
 
 #: forms/list_forms.py:1015
 msgid "Autoresponse owner text"
@@ -1320,8 +1348,8 @@ msgstr "ໄລຍະຜ່ອນຜັນການຕອບກັບອັດຕ
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "ຈຳນວນມື້ລະຫວ່າງການຕອບກັບອັດຕະໂນມັດ ຕໍ່ mailing list ຫຼື ທີ່ຢູ່ -request/-owner "
@@ -1412,8 +1440,7 @@ msgstr "ແຈ້ງເຕືອນຜູ້ບໍລິຫານກ່ຽວກ
 
 #: forms/list_forms.py:1127
 msgid "Should administrator get notices of subscribes and unsubscribes?"
-msgstr ""
-"ຜູ້ບໍລິຫານຄວນໄດ້ຮັບແຈ້ງເຕືອນກ່ຽວກັບການຕິດຕາມ ແລະ ການຍົກເລີກການຕິດຕາມຫຼືບໍ່?"
+msgstr "ຜູ້ບໍລິຫານຄວນໄດ້ຮັບແຈ້ງເຕືອນກ່ຽວກັບການຕິດຕາມ ແລະ ການຍົກເລີກການຕິດຕາມຫຼືບໍ່?"
 
 #: forms/list_forms.py:1134
 msgid "Not Moderated"
@@ -1484,8 +1511,7 @@ msgstr "ເກດເວໄປຫາອີເມວ"
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
-msgstr ""
-"ຕົວບົ່ງຊີ້ວ່າໂພສທີ່ໄປຫາ newsgroup ທີ່ເຊື່ອມໂຍງ ຄວນຈະຖືກສົ່ງຕໍ່ມາຫາລາຍຊື່"
+msgstr "ຕົວບົ່ງຊີ້ວ່າໂພສທີ່ໄປຫາ newsgroup ທີ່ເຊື່ອມໂຍງ ຄວນຈະຖືກສົ່ງຕໍ່ມາຫາລາຍຊື່"
 
 #: forms/list_forms.py:1219
 msgid "Gateway to news"
@@ -1495,8 +1521,7 @@ msgstr "ເກດເວໄປຫາ news"
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
-msgstr ""
-"ຕົວບົ່ງຊີ້ວ່າໂພສທີ່ມາຫາລາຍຊື່ ຄວນຈະຖືກສົ່ງຕໍ່ໄປຫາ newsgroup ທີ່ເຊື່ອມໂຍງ."
+msgstr "ຕົວບົ່ງຊີ້ວ່າໂພສທີ່ມາຫາລາຍຊື່ ຄວນຈະຖືກສົ່ງຕໍ່ໄປຫາ newsgroup ທີ່ເຊື່ອມໂຍງ."
 
 #: forms/list_forms.py:1226
 msgid "Linked Newsgroup"
@@ -1522,8 +1547,7 @@ msgstr "NNTP ລວມເອົາຄຳນຳໜ້າຫົວຂໍ້ "
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
-msgstr ""
-"ຕົວບົ່ງຊີ້ວ່າ \"ຄຳນຳໜ້າຫົວຂໍ້\" ຂອງລາຍຊື່ ຄວນຈະຖືກລວມເຂົ້າໃນໂພສທີ່ສົ່ງໄປຫາ usenet ຫຼືບໍ່."
+msgstr "ຕົວບົ່ງຊີ້ວ່າ \"ຄຳນຳໜ້າຫົວຂໍ້\" ຂອງລາຍຊື່ ຄວນຈະຖືກລວມເຂົ້າໃນໂພສທີ່ສົ່ງໄປຫາ usenet ຫຼືບໍ່."
 
 #: forms/list_forms.py:1255
 msgid "Emails to mass subscribe"
@@ -1678,8 +1702,7 @@ msgstr "ເພີ່ມການແບນ"
 msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
-msgstr ""
-"ທ່ານສາມາດແບນທີ່ຢູ່ອີເມວດຽວ ຫຼື ໃຊ້ regular expression ເພື່ອຈັບຄູ່ທີ່ຢູ່ອີເມວທີ່ຄ້າຍຄືກັນ."
+msgstr "ທ່ານສາມາດແບນທີ່ຢູ່ອີເມວດຽວ ຫຼື ໃຊ້ regular expression ເພື່ອຈັບຄູ່ທີ່ຢູ່ອີເມວທີ່ຄ້າຍຄືກັນ."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
@@ -1742,6 +1765,7 @@ msgstr ""
 "MailingList. ສິ່ງນີ້ມີຜົນຕໍ່ພາສາທີ່ໃຊ້ສຳລັບການແຈ້ງເຕືອນທາງອີເມວຂອງທ່ານ ແລະ ອື່ນໆ."
 
 #: forms/user_forms.py:170
+#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "ບໍ່ສາມາດຕັ້ງ delivery_status ເປັນ {} ໄດ້"
 
@@ -1763,8 +1787,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1777,9 +1801,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "ໝາຍເຫດ: ຫ້າມເພີ່ມເນື້ອໃນທີ່ເປັນຄວາມລັບລົງໃນແມ່ແບບ ເພາະວ່າພວກມັນຖືກເປີດເຜີຍເປັນສາທາລະນະ.\n"
 "ທ່ານສາມາດນຳໃຊ້ຕົວປ່ຽນເຫຼົ່ານີ້ໃນແມ່ແບບ.\n"
@@ -1797,8 +1821,8 @@ msgstr ""
 "$site_email: ທີ່ຢູ່ອີເມລເພື່ອຕິດຕໍ່ເຈົ້າຂອງເວັບໄຊ\n"
 "$language: ລະຫັດພາສາສອງຕົວອັກສອນສຳລັບພາສາທີ່ລາຍຊື່ຕ້ອງການ ຕົວຢ່າງ: fr, en, de\n"
 "ບາງແມ່ແບບຮອງຮັບຕົວປ່ຽນເພີ່ມເຕີມ. ເບິ່ງ <a href=\"https://docs.mailman3.org/projects/"
-"mailman/en/latest/src/mailman/rest/docs/templates.html#templated-texts\">ເອກະ"
-"ສານນີ້</a> \n"
+"mailman/en/latest/src/mailman/rest/docs/templates.html#templated-"
+"texts\">ເອກະສານນີ້</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -1835,15 +1859,13 @@ msgstr "ສົ່ງໄປຫາຜູ້ບໍລິຫານລາຍຊື່
 msgid ""
 "Sent to the list administrators when moderator approval for a subscription "
 "request is required."
-msgstr ""
-"ສົ່ງໄປຫາຜູ້ບໍລິຫານລາຍຊື່ ເມື່ອຕ້ອງການການອະນຸມັດຈາກຜູ້ກວດສອບສຳລັບຄຳຮ້ອງຂໍການຕິດຕາມ."
+msgstr "ສົ່ງໄປຫາຜູ້ບໍລິຫານລາຍຊື່ ເມື່ອຕ້ອງການການອະນຸມັດຈາກຜູ້ກວດສອບສຳລັບຄຳຮ້ອງຂໍການຕິດຕາມ."
 
 #: template_list.py:40
 msgid ""
 "Sent to the list administrators when moderator approval for an "
 "unsubscription request is required."
-msgstr ""
-"ສົ່ງເຖິງຜູ້ຄຸ້ມຄອງລາຍຊື່ ເມື່ອຕ້ອງການການອະນຸມັດຈາກຜູ້ຄວບຄຸມສຳລັບຄຳຮ້ອງຂໍຍົກເລີກການບອກຮັບ."
+msgstr "ສົ່ງເຖິງຜູ້ຄຸ້ມຄອງລາຍຊື່ ເມື່ອຕ້ອງການການອະນຸມັດຈາກຜູ້ຄວບຄຸມສຳລັບຄຳຮ້ອງຂໍຍົກເລີກການບອກຮັບ."
 
 #: template_list.py:46
 msgid ""
@@ -1865,8 +1887,7 @@ msgstr "ສົ່ງເຖິງຜູ້ຄຸ້ມຄອງລາຍຊື່
 msgid ""
 "Sent to the list administrators to notify them when a member's bounce score "
 "is incremented."
-msgstr ""
-"ສົ່ງເຖິງຜູ້ຄຸ້ມຄອງລາຍຊື່ ເພື່ອແຈ້ງໃຫ້ຊາບເມື່ອຄະແນນການຕີກັບຂອງສະມາຊິກເພີ່ມຂຶ້ນ."
+msgstr "ສົ່ງເຖິງຜູ້ຄຸ້ມຄອງລາຍຊື່ ເພື່ອແຈ້ງໃຫ້ຊາບເມື່ອຄະແນນການຕີກັບຂອງສະມາຊິກເພີ່ມຂຶ້ນ."
 
 #: template_list.py:70
 msgid ""
@@ -1879,8 +1900,7 @@ msgstr ""
 msgid ""
 "Sent to the list administrators to notify them when a member has been "
 "unsubscribed."
-msgstr ""
-"ສົ່ງເຖິງຜູ້ຄຸ້ມຄອງລາຍຊື່ ເພື່ອແຈ້ງໃຫ້ຊາບເມື່ອສະມາຊິກໄດ້ຍົກເລີກການບອກຮັບ."
+msgstr "ສົ່ງເຖິງຜູ້ຄຸ້ມຄອງລາຍຊື່ ເພື່ອແຈ້ງໃຫ້ຊາບເມື່ອສະມາຊິກໄດ້ຍົກເລີກການບອກຮັບ."
 
 #: template_list.py:79
 msgid "The footer for a digest message."
@@ -1926,8 +1946,7 @@ msgstr "ແຈ້ງການທີ່ສົ່ງເຖິງສະມາຊິ
 msgid ""
 "The notice sent to a poster when their message is being held for moderator "
 "approval."
-msgstr ""
-"ແຈ້ງການທີ່ສົ່ງເຖິງຜູ້ໂພສ ເມື່ອຂໍ້ຄວາມຂອງພວກເຂົາຖືກພັກໄວ້ເພື່ອລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
+msgstr "ແຈ້ງການທີ່ສົ່ງເຖິງຜູ້ໂພສ ເມື່ອຂໍ້ຄວາມຂອງພວກເຂົາຖືກພັກໄວ້ເພື່ອລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
 
 #: template_list.py:128
 msgid ""
@@ -1945,15 +1964,13 @@ msgstr "ແຈ້ງການທີ່ສົ່ງເຖິງຜູ້ໂພສ
 msgid ""
 "A bounce probe sent to a member when their subscription has been disabled "
 "due to bounces."
-msgstr ""
-"ການກວດສອບການຕີກັບທີ່ສົ່ງເຖິງສະມາຊິກ ເມື່ອການບອກຮັບຂອງພວກເຂົາຖືກປິດເນື່ອງຈາກການຕີກັບ."
+msgstr "ການກວດສອບການຕີກັບທີ່ສົ່ງເຖິງສະມາຊິກ ເມື່ອການບອກຮັບຂອງພວກເຂົາຖືກປິດເນື່ອງຈາກການຕີກັບ."
 
 #: template_list.py:146
 msgid ""
 "Notice sent to a poster when their message has been rejected by the list’s "
 "moderator."
-msgstr ""
-"ແຈ້ງການທີ່ສົ່ງເຖິງຜູ້ໂພສ ເມື່ອຂໍ້ຄວາມຂອງພວກເຂົາຖືກປະຕິເສດໂດຍຜູ້ຄວບຄຸມລາຍຊື່."
+msgstr "ແຈ້ງການທີ່ສົ່ງເຖິງຜູ້ໂພສ ເມື່ອຂໍ້ຄວາມຂອງພວກເຂົາຖືກປະຕິເສດໂດຍຜູ້ຄວບຄຸມລາຍຊື່."
 
 #: template_list.py:152
 msgid ""
@@ -1969,8 +1986,7 @@ msgstr "ແຈ້ງການທີ່ສົ່ງເຖິງສະມາຊິ
 msgid ""
 "The notice sent to a member when their membership has been disabled due to "
 "excessive bounces."
-msgstr ""
-"ແຈ້ງການທີ່ສົ່ງເຖິງສະມາຊິກ ເມື່ອສະຖານະສະມາຊິກຂອງພວກເຂົາຖືກປິດເນື່ອງຈາກການຕີກັບຫຼາຍເກີນໄປ."
+msgstr "ແຈ້ງການທີ່ສົ່ງເຖິງສະມາຊິກ ເມື່ອສະຖານະສະມາຊິກຂອງພວກເຂົາຖືກປິດເນື່ອງຈາກການຕີກັບຫຼາຍເກີນໄປ."
 
 #: templates/403.html:5
 msgid "Forbidden"
@@ -1983,6 +1999,14 @@ msgstr "ບໍ່ພົບໜ້າ"
 #: templates/404.html:6
 msgid "This page either doesn't exist, or it moved somewhere else."
 msgstr "ໜ້ານີ້ອາດຈະບໍ່ມີຢູ່ ຫຼື ມັນຖືກຍ້າຍໄປບ່ອນອື່ນ."
+
+#: templates/429.html:5
+msgid "Too Many Requests"
+msgstr ""
+
+#: templates/429.html:6
+msgid "You are making too many requests."
+msgstr ""
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2459,68 +2483,96 @@ msgid "Perform action on selected messages"
 msgstr "ດຳເນີນການກັບຂໍ້ຄວາມທີ່ເລືອກ"
 
 #: templates/postorius/lists/held_messages.html:29
-#: templates/postorius/lists/held_messages.html:120
+#: templates/postorius/lists/held_messages.html:126
 #: templates/postorius/lists/subscription_requests.html:42
 msgid "Accept"
 msgstr "ຍອມຮັບ"
 
+#: templates/postorius/lists/held_messages.html:31
+msgid "Accept: Deliver the selected messages to the list."
+msgstr ""
+
 #: templates/postorius/lists/held_messages.html:34
+msgid ""
+"Reject: Discard the messages and send a rejection notice to each sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:37
+msgid "Discard: Silently delete the messages without notifying the senders."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
 msgstr "ຄລິກທີ່ຫົວຂໍ້ຂອງຂໍ້ຄວາມເພື່ອເບິ່ງຕົວເລືອກເພີ່ມເຕີມ."
 
-#: templates/postorius/lists/held_messages.html:41
+#: templates/postorius/lists/held_messages.html:47
 msgid "Subject"
 msgstr "ຫົວຂໍ້"
 
-#: templates/postorius/lists/held_messages.html:42
+#: templates/postorius/lists/held_messages.html:48
 msgid "Sender"
 msgstr "ຜູ້ສົ່ງ"
 
-#: templates/postorius/lists/held_messages.html:43
+#: templates/postorius/lists/held_messages.html:49
 msgid "Reason"
 msgstr "ເຫດຜົນ"
 
-#: templates/postorius/lists/held_messages.html:44
+#: templates/postorius/lists/held_messages.html:50
 msgid "Size"
 msgstr "ຂະໜາດ"
 
-#: templates/postorius/lists/held_messages.html:45
+#: templates/postorius/lists/held_messages.html:51
 msgid "Hold Date"
 msgstr "ວັນທີພັກໄວ້"
 
-#: templates/postorius/lists/held_messages.html:57
-#: templates/postorius/lists/held_messages.html:65
+#: templates/postorius/lists/held_messages.html:63
+#: templates/postorius/lists/held_messages.html:71
 msgid "No Subject"
 msgstr "ບໍ່ມີຫົວຂໍ້"
 
-#: templates/postorius/lists/held_messages.html:95
+#: templates/postorius/lists/held_messages.html:101
 msgid "Attachments"
 msgstr "ໄຟລ໌ແນບ"
 
-#: templates/postorius/lists/held_messages.html:106
+#: templates/postorius/lists/held_messages.html:112
 msgid "Set member moderation"
 msgstr "ຕັ້ງຄ່າການຄວບຄຸມສະມາຊິກ"
 
-#: templates/postorius/lists/held_messages.html:112
+#: templates/postorius/lists/held_messages.html:118
 msgid "Rejection reason:"
 msgstr "ເຫດຜົນການປະຕິເສດ:"
 
-#: templates/postorius/lists/held_messages.html:115
+#: templates/postorius/lists/held_messages.html:121
 msgid ""
 "Reason sent to the sender for message rejection. For other actions, this is "
 "ignored."
-msgstr ""
-"ເຫດຜົນທີ່ສົ່ງໃຫ້ຜູ້ສົ່ງສຳລັບການປະຕິເສດຂໍ້ຄວາມ. ສຳລັບການກະທຳອື່ນໆ, ສິ່ງນີ້ຈະຖືກຂ້າມໄປ."
+msgstr "ເຫດຜົນທີ່ສົ່ງໃຫ້ຜູ້ສົ່ງສຳລັບການປະຕິເສດຂໍ້ຄວາມ. ສຳລັບການກະທຳອື່ນໆ, ສິ່ງນີ້ຈະຖືກຂ້າມໄປ."
 
-#: templates/postorius/lists/held_messages.html:129
+#: templates/postorius/lists/held_messages.html:128
+msgid "Accept: Deliver this message to the list."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:131
+msgid "Reject: Discard this message and send a rejection notice to the sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:134
+msgid "Discard: Silently delete this message without notifying the sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:139
+msgid "Show Source"
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
 msgstr "ສະແດງສ່ວນຫົວ"
 
-#: templates/postorius/lists/held_messages.html:137
+#: templates/postorius/lists/held_messages.html:149
 msgid "There are currently no held messages."
 msgstr "ປັດຈຸບັນບໍ່ມີຂໍ້ຄວາມທີ່ຖືກພັກໄວ້."
 
-#: templates/postorius/lists/held_messages.html:144
+#: templates/postorius/lists/held_messages.html:156
 msgid "Message could not be retrieved"
 msgstr "ບໍ່ສາມາດດຶງຂໍ້ຄວາມໄດ້"
 
@@ -2653,13 +2705,13 @@ msgstr "ເຈົ້າຕ້ອງເຂົ້າສູ່ລະບົບເພ
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s\""
-">ຄັງເກັບ</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">ຄັງເກັບ</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2701,15 +2753,15 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                ເພື່ອບອກຮັບ ເຈົ້າສາມາດສົ່ງອີເມວທີ່ມີຄຳວ່າ 'subscribe' ໃນຫົວຂໍ້ໄປທີ່\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">%(address)"
-"s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                ຫຼື ໃຊ້ແບບຟອມລຸ່ມນີ້:\n"
 "            "
 
@@ -2883,8 +2935,7 @@ msgstr "ແຕ່ລະທີ່ຢູ່ອີເມວສາມາດມີຄ
 msgid ""
 "Any options showing as not set here inherit at runtime from your global "
 "preferences (viewable on other tab)"
-msgstr ""
-"ຕົວເລືອກໃດໆທີ່ສະແດງວ່າບໍ່ໄດ້ຕັ້ງຄ່າຢູ່ນີ້ ຈະສືບທອດຈາກຄວາມມັກທົ່ວລະບົບຂອງເຈົ້າ (ເບິ່ງໄດ້ໃນແຖບອື່ນ)"
+msgstr "ຕົວເລືອກໃດໆທີ່ສະແດງວ່າບໍ່ໄດ້ຕັ້ງຄ່າຢູ່ນີ້ ຈະສືບທອດຈາກຄວາມມັກທົ່ວລະບົບຂອງເຈົ້າ (ເບິ່ງໄດ້ໃນແຖບອື່ນ)"
 
 #: templates/postorius/user/all.html:20
 msgid "Search"
@@ -2909,8 +2960,7 @@ msgstr "ລຶບບັນຊີ"
 msgid ""
 "Are you sure you want to delete this account? This will remove the account "
 "along with all its subscriptions."
-msgstr ""
-"ເຈົ້າແນ່ໃຈບໍ່ວ່າຕ້ອງການລຶບບັນຊີນີ້? ນີ້ຈະເປັນການເອົາບັນຊີອອກພ້ອມກັບການບອກຮັບທັງໝົດຂອງມັນ."
+msgstr "ເຈົ້າແນ່ໃຈບໍ່ວ່າຕ້ອງການລຶບບັນຊີນີ້? ນີ້ຈະເປັນການເອົາບັນຊີອອກພ້ອມກັບການບອກຮັບທັງໝົດຂອງມັນ."
 
 #: templates/postorius/user/list_options.html:14
 msgid "Subscription options for"
@@ -3093,18 +3143,22 @@ msgid "The domain could not be deleted: %s"
 msgstr "ບໍ່ສາມາດລຶບໂດເມນໄດ້: %s"
 
 #: views/domain.py:185
+#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "ເພີ່ມ {} ເປັນເຈົ້າຂອງສຳລັບ {} ແລ້ວ"
 
 #: views/domain.py:220
+#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} ບໍ່ແມ່ນເຈົ້າຂອງສຳລັບ {}"
 
 #: views/domain.py:230
+#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "ເອົາ {} ອອກຈາກການເປັນເຈົ້າຂອງສຳລັບ {} ແລ້ວ"
 
 #: views/generic.py:116
+#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "ອີເມວ {} ຖືກແບນແລ້ວ."
 
@@ -3119,22 +3173,27 @@ msgid "Invalid data: %s"
 msgstr "ຂໍ້ມູນບໍ່ຖືກຕ້ອງ: %s"
 
 #: views/generic.py:132
+#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "ອີເມວ {} ຖືກຍົກເລີກການແບນແລ້ວ"
 
 #: views/list.py:151
+#, python-brace-format
 msgid "List {}s"
 msgstr "ລາຍການ {}"
 
 #: views/list.py:168
+#, python-brace-format
 msgid "Add {}"
 msgstr "ເພີ່ມ {}"
 
 #: views/list.py:171
+#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "ບໍ່ພົບ {} ທີ່ກົງກັບການຄົ້ນຫາ."
 
 #: views/list.py:174
+#, python-brace-format
 msgid "List has no {}s"
 msgstr "ລາຍຊື່ບໍ່ມີ {}"
 
@@ -3164,6 +3223,7 @@ msgid "The member's moderation settings have been updated."
 msgstr "ການຕັ້ງຄ່າການຄວບຄຸມສະມາຊິກຖືກອັບເດດແລ້ວ."
 
 #: views/list.py:522
+#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "ເຈົ້າບໍ່ໄດ້ບອກຮັບ {}."
 
@@ -3172,10 +3232,12 @@ msgid "You are already subscribed"
 msgstr "ເຈົ້າໄດ້ບອກຮັບແລ້ວ"
 
 #: views/list.py:549
+#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "ການບອກຮັບປ່ຽນເປັນ {}"
 
 #: views/list.py:554
+#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "ມີບາງຢ່າງຜິດພາດ. ກະລຸນາລອງໃໝ່ອີກຄັ້ງ. {} {}"
 
@@ -3183,8 +3245,7 @@ msgstr "ມີບາງຢ່າງຜິດພາດ. ກະລຸນາລອ�
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
-msgstr ""
-"ຄຳຮ້ອງຂໍການບອກຮັບຂອງເຈົ້າຖືກສົ່ງແລ້ວ ແລະ ກຳລັງລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
+msgstr "ຄຳຮ້ອງຂໍການບອກຮັບຂອງເຈົ້າຖືກສົ່ງແລ້ວ ແລະ ກຳລັງລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
 
 #: views/list.py:616
 #, python-format
@@ -3206,15 +3267,13 @@ msgstr "ເຈົ້າສາມາດຍົກເລີກການບອກຮ
 #: views/list.py:683
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
-msgstr ""
-"ເຈົ້າມີຄຳຮ້ອງຂໍຍົກເລີກການບອກຮັບທີ່ຄ້າງຢູ່ ເຊິ່ງກຳລັງລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
+msgstr "ເຈົ້າມີຄຳຮ້ອງຂໍຍົກເລີກການບອກຮັບທີ່ຄ້າງຢູ່ ເຊິ່ງກຳລັງລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
 
 #: views/list.py:694
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
-msgstr ""
-"ຄຳຮ້ອງຂໍຍົກເລີກການບອກຮັບຂອງເຈົ້າຖືກສົ່ງແລ້ວ ແລະ ກຳລັງລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
+msgstr "ຄຳຮ້ອງຂໍຍົກເລີກການບອກຮັບຂອງເຈົ້າຖືກສົ່ງແລ້ວ ແລະ ກຳລັງລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
 
 #: views/list.py:702
 #, python-format
@@ -3235,8 +3294,7 @@ msgstr "ທີ່ຢູ່ %(address)s ໄດ້ບອກຮັບ %(list)s ແ�
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
-msgstr ""
-" ການບອກຮັບອາດຈະລໍຖ້າການກວດສອບທີ່ຢູ່, ການຢືນຢັນ ຫຼື ການອະນຸມັດ ຕາມຄວາມເໝາະສົມ."
+msgstr " ການບອກຮັບອາດຈະລໍຖ້າການກວດສອບທີ່ຢູ່, ການຢືນຢັນ ຫຼື ການອະນຸມັດ ຕາມຄວາມເໝາະສົມ."
 
 #: views/list.py:767 views/list.py:837
 #, python-format
@@ -3285,10 +3343,12 @@ msgid "Held message was not found."
 msgstr "ບໍ່ພົບຂໍ້ຄວາມທີ່ຖືກພັກໄວ້."
 
 #: views/list.py:926
+#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "ການກະທຳຄວບຄຸມສຳລັບ {} ຖືກຕັ້ງເປັນ {}"
 
 #: views/list.py:934
+#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "ບໍ່ສາມາດຕັ້ງຄ່າການກະທຳຄວບຄຸມສຳລັບ {}"
 
@@ -3470,10 +3530,12 @@ msgid "Subscription does not exist"
 msgstr "ບໍ່ມີການບອກຮັບ"
 
 #: views/user.py:457
+#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "ອັບເດດທີ່ຢູ່ {} ສຳເລັດແລ້ວ"
 
 #: views/user.py:471
+#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "ອັບເດດການເປັນສະມາຊິກສຳລັບ {} ສຳເລັດແລ້ວ"
 

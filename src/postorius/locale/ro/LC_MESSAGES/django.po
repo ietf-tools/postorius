@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-24 21:49+0000\n"
+"POT-Creation-Date: 2026-05-19 11:54-0700\n"
 "PO-Revision-Date: 2025-11-22 23:51+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -15,8 +15,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : "
-"(n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
 "X-Generator: Weblate 5.15-dev\n"
 
 #: forms/domain_forms.py:34
@@ -167,13 +167,13 @@ msgid ""
 "digests are preferred, but if you have a problem reading them, select plain "
 "text digests. Summary Digests are currently equivalent to MIME Digests."
 msgstr ""
-"Dacă selectați rezumate, veți primi mesajele grupate "
-"(de obicei unul pe zi, dar posibil mai multe pe listele aglomerate), în loc "
-"să le primiți separat, pe măsură ce sunt trimise. Este posibil ca programul "
-"dvs. de poștă electronică să nu accepte rezumatele MIME. În general, "
-"rezumatele MIME sunt preferate, dar dacă aveți probleme cu citirea lor, "
-"selectați rezumatele în format text simplu. Sinteza rezumatelor este în "
-"prezent echivalentă cu rezumatele MIME."
+"Dacă selectați rezumate, veți primi mesajele grupate (de obicei unul pe zi, "
+"dar posibil mai multe pe listele aglomerate), în loc să le primiți separat, "
+"pe măsură ce sunt trimise. Este posibil ca programul dvs. de poștă "
+"electronică să nu accepte rezumatele MIME. În general, rezumatele MIME sunt "
+"preferate, dar dacă aveți probleme cu citirea lor, selectați rezumatele în "
+"format text simplu. Sinteza rezumatelor este în prezent echivalentă cu "
+"rezumatele MIME."
 
 #: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
@@ -189,9 +189,9 @@ msgid ""
 msgstr ""
 "Configurați această opțiune ca Activată pentru a primi mesajele publicate pe "
 "această listă de discuții. Configurați-o ca Dezactivată dacă doriți să "
-"rămâneți abonat, dar nu doriți să primiți mesaje pentru o perioadă "
-"(de exemplu, dacă plecați în vacanță). Dacă dezactivați livrarea mesajelor, "
-"nu uitați să o reactivați la întoarcere; aceasta nu se va reactiva automat."
+"rămâneți abonat, dar nu doriți să primiți mesaje pentru o perioadă (de "
+"exemplu, dacă plecați în vacanță). Dacă dezactivați livrarea mesajelor, nu "
+"uitați să o reactivați la întoarcere; aceasta nu se va reactiva automat."
 
 #: forms/fields.py:189
 msgid "Moderation"
@@ -356,6 +356,7 @@ msgid "Your name (optional)"
 msgstr "Numele dvs. (opțional)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
+#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Adresa principală ({})"
 
@@ -417,8 +418,8 @@ msgstr ""
 "moderator trebuie să autorizeze."
 
 #: forms/list_forms.py:278 forms/list_forms.py:779
-#: templates/postorius/lists/held_messages.html:31
-#: templates/postorius/lists/held_messages.html:122
+#: templates/postorius/lists/held_messages.html:35
+#: templates/postorius/lists/held_messages.html:132
 #: templates/postorius/lists/pending_confirmations.html:37
 #: templates/postorius/lists/subscription_requests.html:43
 msgid "Discard"
@@ -436,7 +437,7 @@ msgstr "Administratorul sitului"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:840 forms/list_forms.py:851 forms/list_forms.py:927
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
@@ -449,7 +450,7 @@ msgstr "Da"
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
 #: forms/list_forms.py:526 forms/list_forms.py:659 forms/list_forms.py:666
 #: forms/list_forms.py:719 forms/list_forms.py:809 forms/list_forms.py:820
-#: forms/list_forms.py:840 forms/list_forms.py:860 forms/list_forms.py:927
+#: forms/list_forms.py:840 forms/list_forms.py:851 forms/list_forms.py:927
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
@@ -768,10 +769,10 @@ msgid ""
 "will be held for moderation. This can be used to prevent mass mailings from "
 "being accepted. A value of 0 disables the check."
 msgstr ""
-"Dacă un mesaj are acest număr sau mai mulți destinatari expliciți "
-"(„Către:” și „Cc:”), mesajul va fi reținut pentru moderare. Această opțiune "
-"poate fi utilizată pentru a împiedica acceptarea mesajelor în masă. Valoarea "
-"0 dezactivează verificarea."
+"Dacă un mesaj are acest număr sau mai mulți destinatari expliciți („Către:” "
+"și „Cc:”), mesajul va fi reținut pentru moderare. Această opțiune poate fi "
+"utilizată pentru a împiedica acceptarea mesajelor în masă. Valoarea 0 "
+"dezactivează verificarea."
 
 #: forms/list_forms.py:560
 msgid "Discard held posts after"
@@ -868,10 +869,12 @@ msgstr ""
 "stabiliți moderarea non-membrilor la „Ignorare”."
 
 #: forms/list_forms.py:641
+#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Expresie regulată de alias nevalidă: {}: {}"
 
 #: forms/list_forms.py:648
+#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Adresă de poștă electronică alias nevalidă: {}"
 
@@ -960,8 +963,8 @@ msgid ""
 "all messages regardless of the DMARC policy of the From: domain."
 msgstr ""
 "Dacă acțiunea de atenuare DMARC este munge_from sau wrap_message, ar trebui "
-"să se aplice tuturor mesajelor, indiferent de politica DMARC a domeniului „"
-"De la:”."
+"să se aplice tuturor mesajelor, indiferent de politica DMARC a domeniului "
+"„De la:”."
 
 #: forms/list_forms.py:730
 msgid "DMARC Addresses"
@@ -1042,8 +1045,8 @@ msgstr ""
 "    Complet: Toate personalizările „individuale” plus modificarea antetului "
 "destinatarului. "
 
-#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:30
-#: templates/postorius/lists/held_messages.html:121
+#: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:32
+#: templates/postorius/lists/held_messages.html:129
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
 msgstr "Respingere"
@@ -1086,8 +1089,8 @@ msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
 msgstr ""
-"Ascunde expeditorul unui mesaj, înlocuindu-l cu adresa listei "
-"(elimină câmpurile „De la”, „Expeditor” și „Răspunde la”)"
+"Ascunde expeditorul unui mesaj, înlocuindu-l cu adresa listei (elimină "
+"câmpurile „De la”, „Expeditor” și „Răspunde la”)"
 
 #: forms/list_forms.py:823
 msgid "Include RFC2369 headers"
@@ -1133,24 +1136,11 @@ msgstr ""
 "să includă antetul «List-Post», deoarece publicarea pe listă este "
 "descurajată."
 
-#: forms/list_forms.py:851
-msgid "Explicit reply-to address"
-msgstr "Adresă explicită pentru „Răspunde la”"
-
 #: forms/list_forms.py:854
-msgid ""
-"This option allows admins to set an explicit Reply-to address. It is only "
-"used if the reply-to is set to use an explicitly set header"
-msgstr ""
-"Această opțiune permite administratorilor să stabilească o adresă explicită "
-"pentru răspunsuri. Aceasta este utilizată numai dacă „Răspunde la” este "
-"configurată să utilizeze un antet stabilit în mod explicit."
-
-#: forms/list_forms.py:863
 msgid "First strip Reply-To"
 msgstr "Mai întâi înlătură „Răspunde la”"
 
-#: forms/list_forms.py:865
+#: forms/list_forms.py:856
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
@@ -1160,27 +1150,56 @@ msgstr ""
 "Dacă da, acest lucru se va face indiferent dacă Mailman adaugă sau nu un "
 "antet Reply-To: explicit."
 
-#: forms/list_forms.py:871 forms/list_forms.py:877
+#: forms/list_forms.py:862 forms/list_forms.py:868
 msgid "Reply goes to list"
 msgstr "Răspunsul se trimite către listă"
 
-#: forms/list_forms.py:874
+#: forms/list_forms.py:865
 msgid "Please choose a reply-to action."
 msgstr "Alegeți o acțiune pentru „Răspunde la”."
 
-#: forms/list_forms.py:876
+#: forms/list_forms.py:867
 msgid "No Munging"
 msgstr "Fără modificare"
 
-#: forms/list_forms.py:878
+#: forms/list_forms.py:869
 msgid "Explicit Reply-to header set"
 msgstr "Antet explicit „Răspunde la” definit"
 
-#: forms/list_forms.py:879
+#: forms/list_forms.py:870
 msgid "Explicit Reply-to set; no Cc added"
 msgstr "Antet explicit „Răspunde la” definit;fără „Cc” adăugat"
 
-#: forms/list_forms.py:882
+#: forms/list_forms.py:873
+#, fuzzy
+#| msgid ""
+#| "Where are replies to list messages directed? No Munging is strongly "
+#| "recommended for most mailing lists. \n"
+#| "This option controls what Mailman does to the Reply-To: header in "
+#| "messages flowing through this mailing list. When set to No Munging, no "
+#| "Reply-To: header is added by Mailman, although if one is present in the "
+#| "original message, it may be stripped depending on First strip Reply-To. "
+#| "Setting this value to Reply to List or either of the Explicit Reply "
+#| "settings causes Mailman to insert a specific Reply-To: header in all "
+#| "messages, either adding to or overriding the header in the original "
+#| "message depending on First Strip Reply-To. Explicit Reply inserts the "
+#| "value of Explicit reply-to_address, Reply goes to list inserts the list "
+#| "posting address. Explicit Reply-to set; no Cc added is useful forannounce-"
+#| "only lists where you want to avoid someone replying to the list address. "
+#| "There are many reasons not to introduce or override the Reply-To: header. "
+#| "One is that some posters depend on their own Reply-To: settings to convey "
+#| "their valid return address. Another is that modifying Reply-To: makes it "
+#| "much more difficult to send private replies. See <a href=\"http://"
+#| "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
+#| "Considered Harmful</a> for a general discussion of this issue. See <a "
+#| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
+#| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
+#| "lists have restricted posting privileges, with a parallel list devoted to "
+#| "discussions. Examples are `patches' or `checkin' lists, where software "
+#| "changes are posted by a revision control system, but discussion about the "
+#| "changes occurs on a developers mailing list. To support these types of "
+#| "mailing lists, select Explicit Reply and set the Reply-To: address option "
+#| "to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1193,21 +1212,21 @@ msgid ""
 "to or overriding the header in the original message depending on First Strip "
 "Reply-To. Explicit Reply inserts the value of Explicit reply-to_address, "
 "Reply goes to list inserts the list posting address. Explicit Reply-to set; "
-"no Cc added is useful forannounce-only lists where you want to avoid someone "
-"replying to the list address. There are many reasons not to introduce or "
-"override the Reply-To: header. One is that some posters depend on their own "
-"Reply-To: settings to convey their valid return address. Another is that "
-"modifying Reply-To: makes it much more difficult to send private replies. "
-"See <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
-"\">`Reply-To' Munging Considered Harmful</a> for a general discussion of "
-"this issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
-"html\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-"Some mailing lists have restricted posting privileges, with a parallel list "
-"devoted to discussions. Examples are `patches' or `checkin' lists, where "
-"software changes are posted by a revision control system, but discussion "
-"about the changes occurs on a developers mailing list. To support these "
-"types of mailing lists, select Explicit Reply and set the Reply-To: address "
-"option to point to the parallel list."
+"no Cc added is useful for announce-only lists where you want to avoid "
+"someone replying to the list address. There are many reasons not to "
+"introduce or override the Reply-To: header. One is that some posters depend "
+"on their own Reply-To: settings to convey their valid return address. "
+"Another is that modifying Reply-To: makes it much more difficult to send "
+"private replies. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
+"harmful.html\">`Reply-To' Munging Considered Harmful</a> for a general "
+"discussion of this issue. See <a href=\"http://marc.merlins.org/netrants/"
+"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> for a "
+"dissenting opinion. Some mailing lists have restricted posting privileges, "
+"with a parallel list devoted to discussions. Examples are `patches' or "
+"`checkin' lists, where software changes are posted by a revision control "
+"system, but discussion about the changes occurs on a developers mailing "
+"list. To support these types of mailing lists, select Explicit Reply and set "
+"the Reply-To: address option to point to the parallel list."
 msgstr ""
 "Unde sunt direcționate răspunsurile la mesajele din listă? Opțiunea «Fără "
 "modificare» este recomandată pentru majoritatea listelor de discuții.\n"
@@ -1219,29 +1238,41 @@ msgstr ""
 "Stabilirea acestei valori la «Răspunsul se trimite către listă» sau la "
 "oricare dintre valorile «Antet explicit „Răspunde la”» determină Mailman să "
 "insereze un antet „Răspunde-La:” specific în toate mesajele, fie adăugându-l "
-"la antetul din mesajul original, fie înlocuindu-l, în funcție de opțiunea «"
-"Mai întâi înlătură „Răspunde la”». «Antet explicit „Răspunde la”» inserează "
-"valoarea opțiunii «Adresă explicită pentru „Răspunde la”», opțiunea «"
-"Răspunsul se trimite către listă» inserează adresa de publicare a listei. "
+"la antetul din mesajul original, fie înlocuindu-l, în funcție de opțiunea "
+"«Mai întâi înlătură „Răspunde la”». «Antet explicit „Răspunde la”» inserează "
+"valoarea opțiunii «Adresă explicită pentru „Răspunde la”», opțiunea "
+"«Răspunsul se trimite către listă» inserează adresa de publicare a listei. "
 "Opțiunea «Antet explicit „Răspunde la” definit; fără „Cc” adăugat» este "
 "utila pentru listele numai pentru anunțuri, unde doriți să evitați ca cineva "
 "să răspundă la adresa listei. Există multe motive pentru a nu introduce sau "
 "suprascrie antetul Răspunde-La:. Unul dintre ele este că unii autori de "
 "publicări depind de propriile configurări Răspunde-La: pentru a transmite "
 "adresa lor de returnare validă. Un altul este că modificarea Răspunde-La: "
-"face mult mai dificilă trimiterea de răspunsuri private. Consultați <a href="
-"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
+"face mult mai dificilă trimiterea de răspunsuri private. Consultați <a "
+"href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
 "Munging Considered Harmful</a> pentru o discuție generală despre această "
-"problemă. Consultați <a href="
-"\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' Munging "
-"Considered Useful</a> pentru o opinie divergentă. Unele liste de "
-"corespondență au privilegii de publicare restricționate, cu o listă paralelă "
-"dedicată discuțiilor. Exemple sunt listele „patches” sau „checkin”, unde "
-"modificările software sunt publicate de un sistem de control al reviziilor, "
-"dar discuțiile despre modificări au loc pe o listă de corespondență a "
-"dezvoltatorilor. Pentru a accepta aceste tipuri de liste de corespondență, "
-"selectați «Antet explicit „Răspunde la”» și configurați opțiunea „Răspunde-"
-"La: adresa” pentru a indica lista paralelă."
+"problemă. Consultați <a href=\"http://marc.merlins.org/netrants/reply-to-"
+"useful.html\">`Reply-To' Munging Considered Useful</a> pentru o opinie "
+"divergentă. Unele liste de corespondență au privilegii de publicare "
+"restricționate, cu o listă paralelă dedicată discuțiilor. Exemple sunt "
+"listele „patches” sau „checkin”, unde modificările software sunt publicate "
+"de un sistem de control al reviziilor, dar discuțiile despre modificări au "
+"loc pe o listă de corespondență a dezvoltatorilor. Pentru a accepta aceste "
+"tipuri de liste de corespondență, selectați «Antet explicit „Răspunde la”» "
+"și configurați opțiunea „Răspunde-La: adresa” pentru a indica lista paralelă."
+
+#: forms/list_forms.py:909
+msgid "Explicit reply-to address"
+msgstr "Adresă explicită pentru „Răspunde la”"
+
+#: forms/list_forms.py:912
+msgid ""
+"This option allows admins to set an explicit Reply-to address. It is only "
+"used if the reply-to is set to use an explicitly set header"
+msgstr ""
+"Această opțiune permite administratorilor să stabilească o adresă explicită "
+"pentru răspunsuri. Aceasta este utilizată numai dacă „Răspunde la” este "
+"configurată să utilizeze un antet stabilit în mod explicit."
 
 #: forms/list_forms.py:918
 msgid "Pipeline"
@@ -1423,14 +1454,14 @@ msgstr "Perioada de grație pentru răspunsul automat"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Numărul de zile între răspunsurile automate către lista de discuții sau "
-"adresa -request/-owner de la același autor. Stabiliți valoarea la zero "
-"(sau negativă) pentru a elimina perioada de grație "
-"(adică răspuns automat la fiecare mesaj)."
+"adresa -request/-owner de la același autor. Stabiliți valoarea la zero (sau "
+"negativă) pentru a elimina perioada de grație (adică răspuns automat la "
+"fiecare mesaj)."
 
 #: forms/list_forms.py:1064
 msgid "Notify users of held messages"
@@ -1514,9 +1545,9 @@ msgid ""
 msgstr ""
 "Dacă opțiunea «Notificare imediată către administrator» de mai sus este "
 "stabilită la „Da”, notificarea privind un mesaj reținut trebuie să conțină "
-"mesajul atașat. Este posibil să doriți să stabiliți această opțiune la „Nu ”"
-"dacă notificările privind mesajele spam reținute sunt captate de filtrele de "
-"spam ale administratorului."
+"mesajul atașat. Este posibil să doriți să stabiliți această opțiune la „Nu "
+"”dacă notificările privind mesajele spam reținute sunt captate de filtrele "
+"de spam ale administratorului."
 
 #: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
@@ -1741,8 +1772,8 @@ msgstr "Antet"
 #: forms/list_forms.py:1381
 msgid "Email header to filter on (case-insensitive)."
 msgstr ""
-"Antetul mesajului pe care se aplică filtrul "
-"(nu se ține cont de majuscule/minuscule)."
+"Antetul mesajului pe care se aplică filtrul (nu se ține cont de majuscule/"
+"minuscule)."
 
 #: forms/list_forms.py:1383
 msgid "Please enter a header."
@@ -1759,8 +1790,8 @@ msgstr "Model"
 #: forms/list_forms.py:1390
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
-"Expresie regulată care se potrivește cu valoarea antetului "
-"(nu ține cont de majuscule/minuscule)."
+"Expresie regulată care se potrivește cu valoarea antetului (nu ține cont de "
+"majuscule/minuscule)."
 
 #: forms/list_forms.py:1394
 msgid "Please enter a pattern."
@@ -1882,6 +1913,7 @@ msgstr ""
 "electronică și altele asemenea."
 
 #: forms/user_forms.py:170
+#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "Nu se poate configura delivery_status la {}"
 
@@ -1905,8 +1937,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1919,9 +1951,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Notă: Nu adăugați conținut secret în șabloane, deoarece acestea sunt "
 "accesibile publicului.\n"
@@ -1967,7 +1999,8 @@ msgstr "Alegeți șablonul pe care doriți să îl personalizați."
 #: models.py:271
 msgid ""
 "Language for the template, this should be the list's preferred language."
-msgstr "Limba pentru șablon, aceasta ar trebui să fie limba preferată a listei."
+msgstr ""
+"Limba pentru șablon, aceasta ar trebui să fie limba preferată a listei."
 
 #: template_list.py:28
 msgid ""
@@ -2158,6 +2191,14 @@ msgstr "Pagina nu a fost găsită"
 #: templates/404.html:6
 msgid "This page either doesn't exist, or it moved somewhere else."
 msgstr "Această pagină fie nu există, fie a fost mutată în altă parte."
+
+#: templates/429.html:5
+msgid "Too Many Requests"
+msgstr ""
+
+#: templates/429.html:6
+msgid "You are making too many requests."
+msgstr ""
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2634,53 +2675,66 @@ msgid "Perform action on selected messages"
 msgstr "Efectuați acțiuni asupra mesajelor selectate"
 
 #: templates/postorius/lists/held_messages.html:29
-#: templates/postorius/lists/held_messages.html:120
+#: templates/postorius/lists/held_messages.html:126
 #: templates/postorius/lists/subscription_requests.html:42
 msgid "Accept"
 msgstr "Acceptă"
 
+#: templates/postorius/lists/held_messages.html:31
+msgid "Accept: Deliver the selected messages to the list."
+msgstr ""
+
 #: templates/postorius/lists/held_messages.html:34
+msgid ""
+"Reject: Discard the messages and send a rejection notice to each sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:37
+msgid "Discard: Silently delete the messages without notifying the senders."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
 msgstr "Faceți clic pe subiectul mesajului pentru mai multe opțiuni."
 
-#: templates/postorius/lists/held_messages.html:41
+#: templates/postorius/lists/held_messages.html:47
 msgid "Subject"
 msgstr "Subiect"
 
-#: templates/postorius/lists/held_messages.html:42
+#: templates/postorius/lists/held_messages.html:48
 msgid "Sender"
 msgstr "Expeditor"
 
-#: templates/postorius/lists/held_messages.html:43
+#: templates/postorius/lists/held_messages.html:49
 msgid "Reason"
 msgstr "Motivul"
 
-#: templates/postorius/lists/held_messages.html:44
+#: templates/postorius/lists/held_messages.html:50
 msgid "Size"
 msgstr "Dimensiune"
 
-#: templates/postorius/lists/held_messages.html:45
+#: templates/postorius/lists/held_messages.html:51
 msgid "Hold Date"
 msgstr "Data reținerii"
 
-#: templates/postorius/lists/held_messages.html:57
-#: templates/postorius/lists/held_messages.html:65
+#: templates/postorius/lists/held_messages.html:63
+#: templates/postorius/lists/held_messages.html:71
 msgid "No Subject"
 msgstr "Fără subiect"
 
-#: templates/postorius/lists/held_messages.html:95
+#: templates/postorius/lists/held_messages.html:101
 msgid "Attachments"
 msgstr "Atașamente"
 
-#: templates/postorius/lists/held_messages.html:106
+#: templates/postorius/lists/held_messages.html:112
 msgid "Set member moderation"
 msgstr "Configurarea moderării membrilor"
 
-#: templates/postorius/lists/held_messages.html:112
+#: templates/postorius/lists/held_messages.html:118
 msgid "Rejection reason:"
 msgstr "Motivul respingerii:"
 
-#: templates/postorius/lists/held_messages.html:115
+#: templates/postorius/lists/held_messages.html:121
 msgid ""
 "Reason sent to the sender for message rejection. For other actions, this is "
 "ignored."
@@ -2688,15 +2742,31 @@ msgstr ""
 "Motivul trimis expeditorului pentru respingerea mesajului. Pentru alte "
 "acțiuni, acest motiv este ignorat."
 
-#: templates/postorius/lists/held_messages.html:129
+#: templates/postorius/lists/held_messages.html:128
+msgid "Accept: Deliver this message to the list."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:131
+msgid "Reject: Discard this message and send a rejection notice to the sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:134
+msgid "Discard: Silently delete this message without notifying the sender."
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:139
+msgid "Show Source"
+msgstr ""
+
+#: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
 msgstr "Afișează antetele"
 
-#: templates/postorius/lists/held_messages.html:137
+#: templates/postorius/lists/held_messages.html:149
 msgid "There are currently no held messages."
 msgstr "În prezent nu există mesaje reținute."
 
-#: templates/postorius/lists/held_messages.html:144
+#: templates/postorius/lists/held_messages.html:156
 msgid "Message could not be retrieved"
 msgstr "Mesajul nu a putut fi recuperat"
 
@@ -2831,13 +2901,13 @@ msgstr "Trebuie să vă autentificați pentru a vizita arhivele acestei liste."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s\""
-">Arhive</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Arhive</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2879,16 +2949,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Pentru a vă abona, puteți trimite un mesaj cu „subscribe” în "
 "subiect la\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">%(address)"
-"s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                sau utilizați formularul de mai jos:\n"
 "            "
 
@@ -2930,8 +3000,8 @@ msgid ""
 msgstr ""
 "\n"
 "          Vă puteți abona și fără a crea un cont.\n"
-"          Dacă doriți să faceți acest lucru, utilizați formularul de mai jos."
-"\n"
+"          Dacă doriți să faceți acest lucru, utilizați formularul de mai "
+"jos.\n"
 "          "
 
 #: templates/postorius/lists/summary.html:134
@@ -3281,18 +3351,22 @@ msgid "The domain could not be deleted: %s"
 msgstr "Domeniul nu a putut fi șters: %s"
 
 #: views/domain.py:185
+#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "S-a adăugat {} ca proprietar pentru {}"
 
 #: views/domain.py:220
+#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} nu este proprietarul pentru {}"
 
 #: views/domain.py:230
+#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "S-a eliminat {} ca proprietar pentru {}"
 
 #: views/generic.py:116
+#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "Adresa {} a fost interzisă."
 
@@ -3307,22 +3381,27 @@ msgid "Invalid data: %s"
 msgstr "Date nevalide: %s"
 
 #: views/generic.py:132
+#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "Adresei {} i-a fost anulată interdicția"
 
 #: views/list.py:151
+#, python-brace-format
 msgid "List {}s"
 msgstr "Lista {}s"
 
 #: views/list.py:168
+#, python-brace-format
 msgid "Add {}"
 msgstr "Adaugă {}"
 
 #: views/list.py:171
+#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Nu s-au găsit {} care să corespundă căutării."
 
 #: views/list.py:174
+#, python-brace-format
 msgid "List has no {}s"
 msgstr "Lista nu conține {}s"
 
@@ -3352,6 +3431,7 @@ msgid "The member's moderation settings have been updated."
 msgstr "Configurările de moderare ale membrului au fost actualizate."
 
 #: views/list.py:522
+#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "Nu sunteți abonat la {}."
 
@@ -3360,10 +3440,12 @@ msgid "You are already subscribed"
 msgstr "Sunteți deja abonat"
 
 #: views/list.py:549
+#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "Abonamentul a fost modificat în {}"
 
 #: views/list.py:554
+#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Ceva a mers prost. Vă rugăm să încercați din nou. {} {}"
 
@@ -3385,7 +3467,8 @@ msgstr "Ceva a mers prost. Vă rugăm să încercați din nou."
 
 #: views/list.py:653
 msgid "Please check your inbox for further instructions"
-msgstr "Verificați căsuța de poștă electronică pentru instrucțiuni suplimentare"
+msgstr ""
+"Verificați căsuța de poștă electronică pentru instrucțiuni suplimentare"
 
 #: views/list.py:677
 msgid "You can only unsubscribe yourself."
@@ -3476,10 +3559,12 @@ msgid "Held message was not found."
 msgstr "Mesajul reținut nu a fost găsit."
 
 #: views/list.py:926
+#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "Acțiune de moderare pentru {} stabilită la {}"
 
 #: views/list.py:934
+#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "Nu s-a putut defini acțiunea de moderare pentru {}"
 
@@ -3661,10 +3746,12 @@ msgid "Subscription does not exist"
 msgstr "Abonamentul nu există"
 
 #: views/user.py:457
+#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "Adrese actualizate cu succes {}"
 
 #: views/user.py:471
+#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "Membrii actualizați cu succes pentru {}"
 
