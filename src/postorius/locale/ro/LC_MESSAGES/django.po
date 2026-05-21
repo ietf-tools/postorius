@@ -1,13 +1,13 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2025.
+# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-19 11:54-0700\n"
-"PO-Revision-Date: 2025-11-22 23:51+0000\n"
+"PO-Revision-Date: 2026-05-21 08:53+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ro/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 2026.6.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1171,35 +1171,6 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "Antet explicit „Răspunde la” definit;fără „Cc” adăugat"
 
 #: forms/list_forms.py:873
-#, fuzzy
-#| msgid ""
-#| "Where are replies to list messages directed? No Munging is strongly "
-#| "recommended for most mailing lists. \n"
-#| "This option controls what Mailman does to the Reply-To: header in "
-#| "messages flowing through this mailing list. When set to No Munging, no "
-#| "Reply-To: header is added by Mailman, although if one is present in the "
-#| "original message, it may be stripped depending on First strip Reply-To. "
-#| "Setting this value to Reply to List or either of the Explicit Reply "
-#| "settings causes Mailman to insert a specific Reply-To: header in all "
-#| "messages, either adding to or overriding the header in the original "
-#| "message depending on First Strip Reply-To. Explicit Reply inserts the "
-#| "value of Explicit reply-to_address, Reply goes to list inserts the list "
-#| "posting address. Explicit Reply-to set; no Cc added is useful forannounce-"
-#| "only lists where you want to avoid someone replying to the list address. "
-#| "There are many reasons not to introduce or override the Reply-To: header. "
-#| "One is that some posters depend on their own Reply-To: settings to convey "
-#| "their valid return address. Another is that modifying Reply-To: makes it "
-#| "much more difficult to send private replies. See <a href=\"http://"
-#| "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
-#| "Considered Harmful</a> for a general discussion of this issue. See <a "
-#| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
-#| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
-#| "lists have restricted posting privileges, with a parallel list devoted to "
-#| "discussions. Examples are `patches' or `checkin' lists, where software "
-#| "changes are posted by a revision control system, but discussion about the "
-#| "changes occurs on a developers mailing list. To support these types of "
-#| "mailing lists, select Explicit Reply and set the Reply-To: address option "
-#| "to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1232,16 +1203,16 @@ msgstr ""
 "modificare» este recomandată pentru majoritatea listelor de discuții.\n"
 "Această opțiune controlează modul în care Mailman tratează antetul Răspunde-"
 "La: „Reply-To:” din mesajele care circulă prin această listă de discuții. "
-"Când opțiunea «Fără modificare» este activată, Mailman nu adaugă antetul "
-"„Răspunde-La:”, însă dacă acesta este prezent în mesajul original, poate fi "
+"Când opțiunea «Fără modificare» este activată, Mailman nu adaugă antetul „"
+"Răspunde-La:”, însă dacă acesta este prezent în mesajul original, poate fi "
 "eliminat în funcție valoarea de opțiunii «Mai întâi înlătură „Răspunde la”». "
 "Stabilirea acestei valori la «Răspunsul se trimite către listă» sau la "
 "oricare dintre valorile «Antet explicit „Răspunde la”» determină Mailman să "
 "insereze un antet „Răspunde-La:” specific în toate mesajele, fie adăugându-l "
-"la antetul din mesajul original, fie înlocuindu-l, în funcție de opțiunea "
-"«Mai întâi înlătură „Răspunde la”». «Antet explicit „Răspunde la”» inserează "
-"valoarea opțiunii «Adresă explicită pentru „Răspunde la”», opțiunea "
-"«Răspunsul se trimite către listă» inserează adresa de publicare a listei. "
+"la antetul din mesajul original, fie înlocuindu-l, în funcție de opțiunea «"
+"Mai întâi înlătură „Răspunde la”». «Antet explicit „Răspunde la”» inserează "
+"valoarea opțiunii «Adresă explicită pentru „Răspunde la”», opțiunea «"
+"Răspunsul se trimite către listă» inserează adresa de publicare a listei. "
 "Opțiunea «Antet explicit „Răspunde la” definit; fără „Cc” adăugat» este "
 "utila pentru listele numai pentru anunțuri, unde doriți să evitați ca cineva "
 "să răspundă la adresa listei. Există multe motive pentru a nu introduce sau "
@@ -2194,11 +2165,11 @@ msgstr "Această pagină fie nu există, fie a fost mutată în altă parte."
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "Prea multe cereri"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
-msgstr ""
+msgstr "Ați făcut prea multe cereri."
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2682,16 +2653,19 @@ msgstr "Acceptă"
 
 #: templates/postorius/lists/held_messages.html:31
 msgid "Accept: Deliver the selected messages to the list."
-msgstr ""
+msgstr "Acceptare: Trimite mesajele selectate către listă."
 
 #: templates/postorius/lists/held_messages.html:34
 msgid ""
 "Reject: Discard the messages and send a rejection notice to each sender."
 msgstr ""
+"Respingere: Elimină mesajele și trimite o notificare de respingere fiecărui "
+"expeditor."
 
 #: templates/postorius/lists/held_messages.html:37
 msgid "Discard: Silently delete the messages without notifying the senders."
 msgstr ""
+"Eliminare: Șterge mesajele în mod discret, fără a-i anunța pe expeditori."
 
 #: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
@@ -2744,19 +2718,21 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:128
 msgid "Accept: Deliver this message to the list."
-msgstr ""
+msgstr "Acceptare: Trimite acest mesaj către listă."
 
 #: templates/postorius/lists/held_messages.html:131
 msgid "Reject: Discard this message and send a rejection notice to the sender."
 msgstr ""
+"Respingere: Elimină acest mesaj și trimite o notificare de respingere "
+"expeditorului."
 
 #: templates/postorius/lists/held_messages.html:134
 msgid "Discard: Silently delete this message without notifying the sender."
-msgstr ""
+msgstr "Eliminare: Șterge silențios acest mesaj fără a-l anunța pe expeditor."
 
 #: templates/postorius/lists/held_messages.html:139
 msgid "Show Source"
-msgstr ""
+msgstr "Afișează sursa"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
