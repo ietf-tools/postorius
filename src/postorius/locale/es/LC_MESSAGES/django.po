@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-19 11:53-0700\n"
+"POT-Creation-Date: 2026-05-23 17:19+0000\n"
 "PO-Revision-Date: 2026-03-07 11:09+0000\n"
 "Last-Translator: Francisco Serrador <fserrador@gmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -356,7 +356,6 @@ msgid "Your name (optional)"
 msgstr "Su nombre (opcional)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
-#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Dirección principal ({})"
 
@@ -868,12 +867,10 @@ msgstr ""
 "miembros a \"Descartar\"."
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Alias de regexp inválido: {}: {}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Alias de correo electrónico no válido: {}"
 
@@ -1037,12 +1034,11 @@ msgstr ""
 "\n"
 "    Ninguno: sin personalización.\n"
 "\n"
-"\tIndividual: cada miembro recibe una copia única del mensaje, con "
-"algunas\t\tvariables de sustitución adicionales, pero no se modificarán "
-"cabeceras.\n"
+"\tIndividual: cada miembro recibe una copia única del mensaje, con algunas\t"
+"\tvariables de sustitución adicionales, pero no se modificarán cabeceras.\n"
 "\n"
-"\tCompleto: las personalizaciones de \"Individual\" y la modificación "
-"de\t\tlas cabeceras del receptor. "
+"\tCompleto: las personalizaciones de \"Individual\" y la modificación de\t"
+"\tlas cabeceras del receptor. "
 
 #: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:32
 #: templates/postorius/lists/held_messages.html:129
@@ -1186,8 +1182,8 @@ msgstr "Cabecera Responder a (Reply-to) definida; no añadir Cc"
 #| "There are many reasons not to introduce or override the Reply-To: header. "
 #| "One is that some posters depend on their own Reply-To: settings to convey "
 #| "their valid return address. Another is that modifying Reply-To: makes it "
-#| "much more difficult to send private replies. See <a href=\"http://"
-#| "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
+#| "much more difficult to send private replies. See <a href=\"http://marc."
+#| "merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
 #| "Considered Harmful</a> for a general discussion of this issue. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
 #| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
@@ -1246,12 +1242,12 @@ msgstr ""
 "modificar el Reply-To: : hace que sea mucho más difícil enviar respuestas "
 "privadas. Consulta <a href=\"http://marc.merlins.org/netrants/reply-to-"
 "harmful.html\">`Reply-To' El munging se Considera Perjudicial</a>si deseas "
-"ver una discusión general sobre este tema. Consulta <a href=\"http://"
-"marc.merlins.org/netrants/reply-to-useful.html\"> `Reply-To' Munging "
-"Considered Useful</a>para una opinión discordante. Algunas listas de correo "
-"tienen privilegios de envío restringidos, con una lista paralela dedicada a "
-"las discusiones. Ejemplos de ello son las listas de `parches' o `checkin', "
-"donde los cambios en programas se publican por un sistema de control de "
+"ver una discusión general sobre este tema. Consulta <a href=\"http://marc."
+"merlins.org/netrants/reply-to-useful.html\"> `Reply-To' Munging Considered "
+"Useful</a>para una opinión discordante. Algunas listas de correo tienen "
+"privilegios de envío restringidos, con una lista paralela dedicada a las "
+"discusiones. Ejemplos de ello son las listas de `parches' o `checkin', donde "
+"los cambios en programas se publican por un sistema de control de "
 "revisiones, pero la discusión sobre los cambios se da en una lista de correo "
 "de desarrolladores. Para admitir estos tipos de listas de correo, selecciona "
 "Respuesta Explícita y configura la opción Responder-A: una dirección que "
@@ -1383,8 +1379,8 @@ msgstr "Auto-responder al propietario de la lista"
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
-"¿Debe Mailman enviar una auto-respuesta a mensajes enviados a la dirección "
-"-owner?"
+"¿Debe Mailman enviar una auto-respuesta a mensajes enviados a la dirección -"
+"owner?"
 
 #: forms/list_forms.py:1015
 msgid "Autoresponse owner text"
@@ -1438,8 +1434,8 @@ msgstr "Período de gracia de auto-respuesta"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Número de días entre auto-respuestas a la lista o a la dirección -request/-"
@@ -1885,7 +1881,6 @@ msgstr ""
 "para sus notificaciones por correo y similares."
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "No se puede establecer delivery_status a {}"
 
@@ -1907,8 +1902,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1921,15 +1916,15 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Nota: No añada ningún contenido secreto en las plantillas, ya que son de "
 "acceso público.\n"
 "Puede utilizar estas variables en las plantillas. \n"
-"$hyperkitty_url: Permalink al mensaje archivado en Hyperkitty - sólo en "
-"list:member:regular:footer y list:member:regular:header\n"
+"$hyperkitty_url: Permalink al mensaje archivado en Hyperkitty - sólo en list:"
+"member:regular:footer y list:member:regular:header\n"
 "$listname: Nombre de la lista de correo, por ejemplo ant@example.com \n"
 "$list_id: La cabecera List-ID, por ejemplo ant.example.com \n"
 "$display_name: Mostrar nombre de la lista de correo, por ejemplo Ant \n"
@@ -1944,8 +1939,8 @@ msgstr ""
 "$language: El código de idioma de dos letras para el idioma preferido de la "
 "lista e.g. fr, en, de \n"
 "Algunas plantillas aceptan variables adicionales. Véase <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">este documento</a> \n"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">este documento</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2875,13 +2870,13 @@ msgstr "Tienes que iniciar sesión para visitar los archivos de esta lista."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archivos</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archivos</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2923,16 +2918,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Para suscribirse, enviar un mensaje con 'subscribe' en el "
 "asunto a\n"
-"                  <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                  <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                  o usar el siguiente formulario:\n"
 "            "
 
@@ -3329,22 +3324,18 @@ msgid "The domain could not be deleted: %s"
 msgstr "El dominio no pudo ser eliminado: %s"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "Añadido {} como propietario de {}"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} no es propietario de {}"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "Eliminado {} como propietario de {}"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "La dirección de correo {} ha sido vetada."
 
@@ -3359,27 +3350,22 @@ msgid "Invalid data: %s"
 msgstr "Datos no válidos: %s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "A la dirección de correo {} se le ha quitado el veto"
 
 #: views/list.py:151
-#, python-brace-format
 msgid "List {}s"
 msgstr "Lista {}s"
 
 #: views/list.py:168
-#, python-brace-format
 msgid "Add {}"
 msgstr "Añadir {}"
 
 #: views/list.py:171
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "No se encontraron {}s que encajaran en la búsqueda."
 
 #: views/list.py:174
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "La lista no tiene {} s"
 
@@ -3409,7 +3395,6 @@ msgid "The member's moderation settings have been updated."
 msgstr "La configuración de moderación de miembros se ha actualizado."
 
 #: views/list.py:522
-#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "No está suscrito a {}."
 
@@ -3418,12 +3403,10 @@ msgid "You are already subscribed"
 msgstr "Ya está suscrito"
 
 #: views/list.py:549
-#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "La suscripción cambió a {}"
 
 #: views/list.py:554
-#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Algo ha ido mal. Por favor, inténtelo de nuevo. {} {}"
 
@@ -3537,12 +3520,10 @@ msgid "Held message was not found."
 msgstr "No se encontró el mensaje retenido."
 
 #: views/list.py:926
-#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "Acción de moderación para {} establecida a {}"
 
 #: views/list.py:934
-#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "Error al establecer la acción de moderación para: {}"
 
@@ -3724,13 +3705,12 @@ msgid "Subscription does not exist"
 msgstr "La suscripción no existe"
 
 #: views/user.py:457
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "Successfully updated addresses {}"
 msgid "Successfully updated addresses {}"
 msgstr "Direcciones modificadas correctamente"
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "Membresías actualizadas correctamente para {}"
 
@@ -3792,13 +3772,13 @@ msgstr "Cuenta eliminada correctamente"
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a href=\"%"
-#~ "(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a href="
+#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"
-#~ "                Puede gestionar su suscripción en <a href=\"%"
-#~ "(user_list_options_url)s\">la pagina de opciones de su lista</a>\n"
+#~ "                Puede gestionar su suscripción en <a href="
+#~ "\"%(user_list_options_url)s\">la pagina de opciones de su lista</a>\n"
 #~ "              "
 
 #~ msgid ""

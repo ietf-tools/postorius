@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-19 11:53-0700\n"
+"POT-Creation-Date: 2026-05-23 17:19+0000\n"
 "PO-Revision-Date: 2021-09-24 14:39+0000\n"
 "Last-Translator: Leonardo Robol <leo@robol.it>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -29,8 +29,8 @@ msgid ""
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
 "Il dominio per l'interfaccia grafica. Questo può essere un nome diverso dal "
-"server della posta. Puoi modificare la lista dei server disponibili <a "
-"href=\"%s\">qui</a>."
+"server della posta. Puoi modificare la lista dei server disponibili <a href="
+"\"%s\">qui</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -367,7 +367,6 @@ msgid "Your name (optional)"
 msgstr "Il tuo nome (opzionale)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
-#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Indirizzo principale ({})"
 
@@ -895,12 +894,10 @@ msgstr ""
 "processo di moderazione per i non membri a scarta."
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Espressione regolare per alias invalida: {}: {}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "E-mail alias invalida: {}"
 
@@ -1209,12 +1206,12 @@ msgstr "Reply-To impostato, nessun aggiunta in Cc"
 #| "Reply-To: makes it much more difficult to send private replies. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
 #| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
-#| "useful.html\">`Reply-To' Munging Considered Useful</a> for a dissenting "
-#| "opinion. Some mailing lists have restricted posting privileges, with a "
-#| "parallel list devoted to discussions. Examples are `patches' or `checkin' "
-#| "lists, where software changes are posted by a revision control system, "
-#| "but discussion about the changes occurs on a developers mailing list. To "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
+#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+#| "Some mailing lists have restricted posting privileges, with a parallel "
+#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
+#| "where software changes are posted by a revision control system, but "
+#| "discussion about the changes occurs on a developers mailing list. To "
 #| "support these types of mailing lists, select Explicit Reply and set the "
 #| "Reply-To: address option to point to the parallel list."
 msgid ""
@@ -1469,8 +1466,8 @@ msgstr "Periodo di grazia per la risposta automatica"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Numero di giorni fra le risposte automatiche per la lista or per gli "
@@ -1923,7 +1920,6 @@ msgstr ""
 "lingua utilizzata per le notifiche e-mail e simili."
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "Non puoi impostare delivery_status to {}"
 
@@ -1963,14 +1959,14 @@ msgstr "Invalido: \"{0}\" dovrebbe essere email o UUID"
 #| "$request_email: The email address for -request address \n"
 #| "$owner_email: The email address for -owner address \n"
 #| "$site_email: The email address to reach the owners of the site \n"
-#| "$language: The two letter language code for list's preferred language "
-#| "e.g. fr, en, de \n"
+#| "$language: The two letter language code for list's preferred language e."
+#| "g. fr, en, de \n"
 msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1983,9 +1979,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Nota: Non aggiungere nessun segreto al modello, è accessibile "
 "pubblicamente.\n"
@@ -2988,13 +2984,13 @@ msgstr "Devi accedere per visitare gli archivi della lista."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archivi</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archivi</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -3036,24 +3032,24 @@ msgstr "Iscriviti a a questa lista"
 #| "\n"
 #| "                  To subscribe you can send an email with 'subscribe' in "
 #| "the subject to\n"
-#| "                  <a href=\"mailto:%(address)s?"
-#| "subject=Subscribe\">%(address)s</a>\n"
+#| "                  <a href=\"mailto:%(address)s?subject=Subscribe\">"
+#| "%(address)s</a>\n"
 #| "                  or use the form below:\n"
 #| "              "
 msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                  Per iscriverti invia un e-mail con la parola 'subscribe' "
 "nell'oggetto a\n"
-"                  <a href=\"mailto:%(address)s?"
-"subject=subscribe\">%(address)s</a>\n"
+"                  <a href=\"mailto:%(address)s?subject=subscribe\">"
+"%(address)s</a>\n"
 "                  o usa il seguente formulario:\n"
 "              "
 
@@ -3489,22 +3485,18 @@ msgid "The domain could not be deleted: %s"
 msgstr "Il dominio non può essere eliminato: %s"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "Aggiunto {} come proprietario di {}"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} non è un proprietario di {}"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "Rimosso {} come proprietario di {}"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "L'e-mail {} è stata preclusa."
 
@@ -3519,27 +3511,22 @@ msgid "Invalid data: %s"
 msgstr "Dati non validi: %s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "L'e-mail {} è stata rimossa dalla preclusione"
 
 #: views/list.py:151
-#, python-brace-format
 msgid "List {}s"
 msgstr "Lista {}s"
 
 #: views/list.py:168
-#, python-brace-format
 msgid "Add {}"
 msgstr "Aggiungi {}"
 
 #: views/list.py:171
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Nessun {}s trovato per la ricerca."
 
 #: views/list.py:174
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "La lista non ha {}s"
 
@@ -3569,7 +3556,6 @@ msgid "The member's moderation settings have been updated."
 msgstr "Le impostazioni di moderazione per i membri sono state aggiornate."
 
 #: views/list.py:522
-#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "Non sei iscritto a {}."
 
@@ -3578,12 +3564,10 @@ msgid "You are already subscribed"
 msgstr "Sei già iscritto"
 
 #: views/list.py:549
-#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "Iscrizione cambiata a {}"
 
 #: views/list.py:554
-#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Qualcosa è andato storto. Per favore riprova. {} {}"
 
@@ -3699,12 +3683,10 @@ msgid "Held message was not found."
 msgstr "Il messaggio trattenuto non è stato trovato."
 
 #: views/list.py:926
-#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "Azione di moderazione per {} impostata a {}"
 
 #: views/list.py:934
-#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "Impossibile impostare l'azione di moderazione per {}"
 
@@ -3890,13 +3872,12 @@ msgid "Subscription does not exist"
 msgstr "Iscrizione non esistente"
 
 #: views/user.py:457
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "Currently banned addresses"
 msgid "Successfully updated addresses {}"
 msgstr "Indirizzi attualmente preclusi"
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr ""
 
@@ -3962,13 +3943,13 @@ msgstr "Indirizzi attualmente preclusi"
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a href=\"%"
-#~ "(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a href="
+#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"
-#~ "                Gestisci le iscrizioni a <a href=\"%"
-#~ "(user_list_options_url)s\">pagina delle opzioni</a>\n"
+#~ "                Gestisci le iscrizioni a <a href="
+#~ "\"%(user_list_options_url)s\">pagina delle opzioni</a>\n"
 #~ "              "
 
 #~ msgid ""

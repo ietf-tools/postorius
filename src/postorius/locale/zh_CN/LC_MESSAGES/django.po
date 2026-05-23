@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-19 11:54-0700\n"
+"POT-Creation-Date: 2026-05-23 17:19+0000\n"
 "PO-Revision-Date: 2026-02-13 06:09+0000\n"
 "Last-Translator: peterxy <peterxy99@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -34,8 +34,8 @@ msgid ""
 "same or different from the Mail Host. You can edit the list of available web "
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
-"你希望从中提供 Web UI 的域。 与邮件主机相同或不同都可以。 你可以在<a "
-"href=\"%s\">此处</a>编辑可用的 Web 主机列表。"
+"你希望从中提供 Web UI 的域。 与邮件主机相同或不同都可以。 你可以在<a href="
+"\"%s\">此处</a>编辑可用的 Web 主机列表。"
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -349,7 +349,6 @@ msgid "Your name (optional)"
 msgstr "你的名称（可选）"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
-#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "主要地址（{}）"
 
@@ -815,12 +814,10 @@ msgstr ""
 "核动作为丢弃。"
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "无效的别名正则表达式：{}：{}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "无效的别名电子邮件：{}"
 
@@ -1113,12 +1110,12 @@ msgstr "设定明确回复；不添加抄送"
 #| "Reply-To: makes it much more difficult to send private replies. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
 #| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
-#| "useful.html\">`Reply-To' Munging Considered Useful</a> for a dissenting "
-#| "opinion. Some mailing lists have restricted posting privileges, with a "
-#| "parallel list devoted to discussions. Examples are `patches' or `checkin' "
-#| "lists, where software changes are posted by a revision control system, "
-#| "but discussion about the changes occurs on a developers mailing list. To "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
+#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+#| "Some mailing lists have restricted posting privileges, with a parallel "
+#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
+#| "where software changes are posted by a revision control system, but "
+#| "discussion about the changes occurs on a developers mailing list. To "
 #| "support these types of mailing lists, select Explicit Reply and set the "
 #| "Reply-To: address option to point to the parallel list."
 msgid ""
@@ -1160,12 +1157,12 @@ msgstr ""
 "因是有些发帖人依赖于他们自己的 Reply-To: 设置来传达他们的有效回信地址。另一个"
 "是修改 Reply-To: 使得发送私人回复变得更加困难。有关此问题的一般性讨论，请参"
 "阅 <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
-"To' Munging Considered Harmful</a>。反对意见请参阅 <a href=\"http://"
-"marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' Munging "
-"Considered Useful</a>。一些邮件列表限制了发帖权限，并有一个专门用于讨论的并行"
-"列表。例如“补丁”或“签入”列表，软件更改由修订控制系统发布在其中，但有关更改的"
-"讨论发生在开发人员邮件列表中。要支持这些类型的邮件列表，请选择“明确回复”并将 "
-"Reply-To: 地址选项设置为指向并行列表。"
+"To' Munging Considered Harmful</a>。反对意见请参阅 <a href=\"http://marc."
+"merlins.org/netrants/reply-to-useful.html\">`Reply-To' Munging Considered "
+"Useful</a>。一些邮件列表限制了发帖权限，并有一个专门用于讨论的并行列表。例"
+"如“补丁”或“签入”列表，软件更改由修订控制系统发布在其中，但有关更改的讨论发生"
+"在开发人员邮件列表中。要支持这些类型的邮件列表，请选择“明确回复”并将 Reply-"
+"To: 地址选项设置为指向并行列表。"
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1231,9 +1228,9 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"在来信中允许 MIME 类型。常见类型的列表可以在<a href=\"https://"
-"developer.mozilla.org/zh-CN/docs/Web/HTTP/Basics_of_HTTP/MIME_types/"
-"Common_types\">这里</a>找到"
+"在来信中允许 MIME 类型。常见类型的列表可以在<a href=\"https://developer."
+"mozilla.org/zh-CN/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types\">这里"
+"</a>找到"
 
 #: forms/list_forms.py:961
 msgid "Pass extensions"
@@ -1339,12 +1336,12 @@ msgstr "自动响应宽限期"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
-"发至邮件列表或同个发帖人的 -request/-owner 地址的自动响应之间的天数。设为 0"
-"（或负值）则无宽限期（即对每条消息都自动响应）。"
+"发至邮件列表或同个发帖人的 -request/-owner 地址的自动响应之间的天数。设为 "
+"0（或负值）则无宽限期（即对每条消息都自动响应）。"
 
 #: forms/list_forms.py:1064
 msgid "Notify users of held messages"
@@ -1748,7 +1745,6 @@ msgstr ""
 "会影响你的电子邮件通知等使用的语言。"
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "无法设定 delivery_status 为 {}"
 
@@ -1781,14 +1777,14 @@ msgstr "无效：“{0}”应该是电子邮件或 UUID 中的一个"
 #| "$request_email: The email address for -request address \n"
 #| "$owner_email: The email address for -owner address \n"
 #| "$site_email: The email address to reach the owners of the site \n"
-#| "$language: The two letter language code for list's preferred language "
-#| "e.g. fr, en, de \n"
+#| "$language: The two letter language code for list's preferred language e."
+#| "g. fr, en, de \n"
 msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1801,9 +1797,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "注意：不要在模板里添加任何机密内容，因为它们是可公开访问的。\n"
 "你可以在模板里使用这些变量。\n"
@@ -2699,8 +2695,8 @@ msgstr "您必须先登录，才能访问本列表的档案。"
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
@@ -2747,15 +2743,15 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                要进行订阅，你可以发送带有“subscribe”主题的电子邮件至\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                或者使用下面的表格：\n"
 "            "
 
@@ -3143,22 +3139,18 @@ msgid "The domain could not be deleted: %s"
 msgstr "此域无法删除：%s"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "已添加 {} 作为 {} 的所有者"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} 不是 {} 的所有者"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "{} 作为 {} 的所有者已被移除"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "电子邮件 {} 已被封禁。"
 
@@ -3173,27 +3165,22 @@ msgid "Invalid data: %s"
 msgstr "无效的数据：%s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "电子邮件 {} 已被取消封禁"
 
 #: views/list.py:151
-#, python-brace-format
 msgid "List {}s"
 msgstr "{} 列表"
 
 #: views/list.py:168
-#, python-brace-format
 msgid "Add {}"
 msgstr "添加 {}"
 
 #: views/list.py:171
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "未找到符合搜索的 {}。"
 
 #: views/list.py:174
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "列表没有 {}"
 
@@ -3223,7 +3210,6 @@ msgid "The member's moderation settings have been updated."
 msgstr "成员的审核设置已被更新。"
 
 #: views/list.py:522
-#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "你没有订阅 {}。"
 
@@ -3232,12 +3218,10 @@ msgid "You are already subscribed"
 msgstr "你已经订阅"
 
 #: views/list.py:549
-#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "订阅已更改至 {}"
 
 #: views/list.py:554
-#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "发生了错误。请重试。{} {}"
 
@@ -3343,12 +3327,10 @@ msgid "Held message was not found."
 msgstr "未找到搁置的消息。"
 
 #: views/list.py:926
-#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "{} 的审核动作已设为 {}"
 
 #: views/list.py:934
-#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "设定 {} 的审核动作失败"
 
@@ -3530,12 +3512,10 @@ msgid "Subscription does not exist"
 msgstr "订阅不存在"
 
 #: views/user.py:457
-#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "成功更新地址 {}"
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "成功更新 {} 的成员关系"
 

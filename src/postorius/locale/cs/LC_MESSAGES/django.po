@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-19 11:53-0700\n"
+"POT-Creation-Date: 2026-05-23 17:19+0000\n"
 "PO-Revision-Date: 2022-11-21 19:47+0000\n"
 "Last-Translator: Jiří Setnička <setnicka@seznam.cz>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -30,8 +30,8 @@ msgid ""
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
 "Doména na které chcete provozovat webové prostředí. Ta může být shodná, ale "
-"i rozdílná, od Mail Host. Seznam dostupných web hostů můžete upravit <a "
-"href=\"%s\">zde</a>."
+"i rozdílná, od Mail Host. Seznam dostupných web hostů můžete upravit <a href="
+"\"%s\">zde</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -359,7 +359,6 @@ msgid "Your name (optional)"
 msgstr "Vaše jméno (volitelně)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
-#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Primární adresa ({})"
 
@@ -655,8 +654,8 @@ msgid ""
 "This checks to ensure that the list posting address or an acceptable alias "
 "explicitly appears in a To: or Cc: header in the post."
 msgstr ""
-"Tato kontrola zabezpečí, že se v hlavičce \"Příjemce\" (To:) nebo \"Kopie\" "
-"(Cc:) příspěvku vyskytuje buď adresa listu, nebo jeden z akceptovaných "
+"Tato kontrola zabezpečí, že se v hlavičce \"Příjemce\" (To:) nebo \"Kopie"
+"\" (Cc:) příspěvku vyskytuje buď adresa listu, nebo jeden z akceptovaných "
 "aliasů."
 
 #: forms/list_forms.py:479
@@ -858,12 +857,10 @@ msgstr ""
 "vhodnější pro \"známé\" nečleny využít seznam nečlenů."
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Neplatný regexp pro alias: {}: {}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Neplatný alias emailu: {}"
 
@@ -1295,8 +1292,8 @@ msgstr ""
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 
@@ -1670,7 +1667,6 @@ msgid ""
 msgstr ""
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr ""
 
@@ -1692,8 +1688,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1706,9 +1702,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 
 #: models.py:80
@@ -2575,8 +2571,8 @@ msgstr ""
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 
@@ -2619,8 +2615,8 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
@@ -2991,22 +2987,18 @@ msgid "The domain could not be deleted: %s"
 msgstr "Nelze smazat doménu: %s"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "Přidat {} jako vlastníka {}"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} není vlastník {}"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "Odstraněn {} jako vlastník {}"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "Email {} byl zabanován."
 
@@ -3021,27 +3013,22 @@ msgid "Invalid data: %s"
 msgstr "Neplatná data: %s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "Email {} byl odbanován"
 
 #: views/list.py:151
-#, python-brace-format
 msgid "List {}s"
 msgstr "Konference {}s"
 
 #: views/list.py:168
-#, python-brace-format
 msgid "Add {}"
 msgstr "Přidat {}"
 
 #: views/list.py:171
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Nebyly nalezeny žádné {}s vyhovující vyhledávání."
 
 #: views/list.py:174
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "Konference nemá žádné {}s"
 
@@ -3071,7 +3058,6 @@ msgid "The member's moderation settings have been updated."
 msgstr ""
 
 #: views/list.py:522
-#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "Nejste přihlášeni do {}."
 
@@ -3080,12 +3066,10 @@ msgid "You are already subscribed"
 msgstr ""
 
 #: views/list.py:549
-#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr ""
 
 #: views/list.py:554
-#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr ""
 
@@ -3191,12 +3175,10 @@ msgid "Held message was not found."
 msgstr ""
 
 #: views/list.py:926
-#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr ""
 
 #: views/list.py:934
-#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr ""
 
@@ -3378,12 +3360,10 @@ msgid "Subscription does not exist"
 msgstr ""
 
 #: views/user.py:457
-#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr ""
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr ""
 

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-19 11:53-0700\n"
+"POT-Creation-Date: 2026-05-23 17:19+0000\n"
 "PO-Revision-Date: 2024-08-09 18:09+0000\n"
 "Last-Translator: Дилян Палаузов <dpa-weblate@aegee.org>\n"
 "Language-Team: Bulgarian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -340,7 +340,6 @@ msgid "Your name (optional)"
 msgstr "Твоето име (по желание)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
-#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Основен адрес ({})"
 
@@ -797,12 +796,10 @@ msgid ""
 msgstr ""
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr ""
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr ""
 
@@ -1279,12 +1276,12 @@ msgstr ""
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
-"Брой дни между автоматични отговори, изпратени до пощенския списък или "
-"-request/-owner адреса от същия подател. Сложи нула (или отрицателна "
+"Брой дни между автоматични отговори, изпратени до пощенския списък или -"
+"request/-owner адреса от същия подател. Сложи нула (или отрицателна "
 "стойност) за да изпраща отговор на всяко отделно съобщение."
 
 #: forms/list_forms.py:1064
@@ -1708,7 +1705,6 @@ msgstr ""
 "се използва за уведомления по електронна поща и други."
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "Не мога да поставя delivery_status на {}"
 
@@ -1730,8 +1726,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1744,9 +1740,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Бележка: Не включвай таен текст в шаблоните, защото те са публично "
 "достъпни.\n"
@@ -1760,14 +1756,14 @@ msgstr ""
 "$domain: Домейнът на пощенския списък, например: example.com \n"
 "$info: Дългото описание на пощенския списък\n"
 "$request_email: Електронният адрес за -request команди \n"
-"$owner_email: Електронният адрес за връзка със собствениците на списъка "
-"( -owner адрес) \n"
+"$owner_email: Електронният адрес за връзка със собствениците на списъка ( -"
+"owner адрес) \n"
 "$site_email: Електронният адрес за контакт с управителя на сайта \n"
 "$language: Двубуквеният код на предпочитания за пощенския списък език, "
 "например: bg, fr, en, de \n"
-"Някои шаблони приемат допълнителни променливи.  Вж. <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">подробности</a>. \n"
+"Някои шаблони приемат допълнителни променливи.  Вж. <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">подробности</a>. \n"
 
 #: models.py:80
 msgid "owner"
@@ -2689,13 +2685,13 @@ msgstr "Необходимо е да влезеш, за да видиш архи
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Архиви</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Архиви</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2737,16 +2733,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                За да се запишеш, може да изпратиш писмо с думата "
 "'subscribe' като тема до\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                или да използваш формуляра по-долу:\n"
 "            "
 
@@ -3140,22 +3136,18 @@ msgid "The domain could not be deleted: %s"
 msgstr "Домейнът не беше изтрит: %s"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "{} е добавен като собственик на {}"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} не е собственик на {}"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "Отстрани {} като собственик на {}"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr ""
 
@@ -3170,27 +3162,22 @@ msgid "Invalid data: %s"
 msgstr "Невалидни данни: %s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr ""
 
 #: views/list.py:151
-#, python-brace-format
 msgid "List {}s"
 msgstr "Пощенски списък {}s"
 
 #: views/list.py:168
-#, python-brace-format
 msgid "Add {}"
 msgstr "Добави {}"
 
 #: views/list.py:171
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Не бяха намерени {}s отговарящи на търсенето."
 
 #: views/list.py:174
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "Пощенският списък няма {}s"
 
@@ -3220,7 +3207,6 @@ msgid "The member's moderation settings have been updated."
 msgstr "Настройките за модериране на абоната бяха обновени."
 
 #: views/list.py:522
-#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "Не си абонат на {}."
 
@@ -3229,12 +3215,10 @@ msgid "You are already subscribed"
 msgstr "Вече си абониран"
 
 #: views/list.py:549
-#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "Абонамент променен на {}"
 
 #: views/list.py:554
-#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "нещо се обърка. Моля опитай отново. {} {}"
 
@@ -3345,12 +3329,10 @@ msgid "Held message was not found."
 msgstr "Задържаното съобщение не беше намерено."
 
 #: views/list.py:926
-#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "Действието за модериране на {} вече е {}"
 
 #: views/list.py:934
-#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "Не можах да укажа действие за модериране при {}"
 
@@ -3532,12 +3514,10 @@ msgid "Subscription does not exist"
 msgstr "Абонаментът не съществува"
 
 #: views/user.py:457
-#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "Успешно променени адреси {}"
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "Успешно променен абонамент за {}"
 

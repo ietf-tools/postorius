@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-19 11:54-0700\n"
+"POT-Creation-Date: 2026-05-23 17:19+0000\n"
 "PO-Revision-Date: 2026-03-16 03:09+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -351,7 +351,6 @@ msgid "Your name (optional)"
 msgstr "உங்கள் பெயர் (விரும்பினால்)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
-#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "முதன்மை முகவரி ({})"
 
@@ -843,12 +842,10 @@ msgstr ""
 "மற்றும் நிராகரிக்கப்படாத மிதமான தன்மையை நிர்ணயிக்க விரும்பப்படுகிறது."
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "தவறான அல்லது regexp: {}: {}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "தவறான மாற்றுப்பெயர் மின்னஞ்சல்: {}"
 
@@ -1152,8 +1149,8 @@ msgstr "வெளிப்படையான பதில்-அமைக்க;
 #| "There are many reasons not to introduce or override the Reply-To: header. "
 #| "One is that some posters depend on their own Reply-To: settings to convey "
 #| "their valid return address. Another is that modifying Reply-To: makes it "
-#| "much more difficult to send private replies. See <a href=\"http://"
-#| "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
+#| "much more difficult to send private replies. See <a href=\"http://marc."
+#| "merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
 #| "Considered Harmful</a> for a general discussion of this issue. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
 #| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
@@ -1206,8 +1203,8 @@ msgstr ""
 "அறிமுகப்படுத்தவோ அல்லது மேலெழுதவோ கூடாது என்பதற்கு பல காரணங்கள் உள்ளன: தலைப்பு. ஒன்று, "
 "சில சுவரொட்டிகள் தங்கள் சொந்த பதிலைப் பொறுத்தது: அவர்களின் சரியான வருவாய் முகவரியைத் "
 "தெரிவிக்க அமைப்புகள். மற்றொன்று பதிலை மாற்றியமைப்பது: தனிப்பட்ட பதில்களை அனுப்புவது "
-"மிகவும் கடினம். <a href=\"http://marc.merlins.org/netrants/reply-to-"
-"harmful.html\"> `பதில்-to 'மங்கிங் தீங்கு விளைவிப்பதாகக் கருதப்படுகிறது </a> இந்தப் "
+"மிகவும் கடினம். <a href=\"http://marc.merlins.org/netrants/reply-to-harmful."
+"html\"> `பதில்-to 'மங்கிங் தீங்கு விளைவிப்பதாகக் கருதப்படுகிறது </a> இந்தப் "
 "பிரச்சினையின் பொதுவான கலந்துரையாடலுக்கு. <a href=\"http://marc.merlins.org/"
 "netrants/reply-to-useful.html\"> `பதில்-க்கு 'சுறுசுறுப்பாகக் கருதப்படுகிறது </a> "
 "ஒரு கருத்து வேறுபாடுக்கு. சில அஞ்சல் பட்டியல்கள் விவாதங்களுக்கு அர்ப்பணிக்கப்பட்ட ஒரு "
@@ -1397,8 +1394,8 @@ msgstr "ஆட்டார்ச்போன்ச் கிரேச் கா�
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "அதே சுவரொட்டியிலிருந்து அஞ்சல் பட்டியல் அல்லது -ரொக்வெச்ட்/-விலர் முகவரிக்கு தானாக "
@@ -1834,7 +1831,7 @@ msgstr ""
 "மொழி பயன்படுத்தப்படுகிறது என்பதை பாதிக்கிறது."
 
 #: forms/user_forms.py:170
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "Cannot set delivery_status to {}"
 msgid "Cannot set delivery_status to {}"
 msgstr "டெலிவரி_ச்டேட்டசை {to ஆக அமைக்க முடியாது"
@@ -1857,8 +1854,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1871,9 +1868,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "குறிப்பு: எந்தவொரு ரகசிய உள்ளடக்கத்தையும் வார்ப்புருக்கள் பகிரங்கமாக அணுகக்கூடியதால் "
 "அவற்றைச் சேர்க்க வேண்டாம்.\n"
@@ -1893,9 +1890,9 @@ msgstr ""
 "$ site_email: தளத்தின் உரிமையாளர்களை அடைய மின்னஞ்சல் முகவரி\n"
 "$ மொழி: பட்டியலின் விருப்பமான மொழிக்கான இரண்டு கடித மொழி குறியீடு எ.கா. fr, en, "
 "de\n"
-"சில வார்ப்புருக்கள் கூடுதல் மாறிகளை ஏற்றுக்கொள்கின்றன. <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">இந்த ஆவணம்</a> \n"
+"சில வார்ப்புருக்கள் கூடுதல் மாறிகளை ஏற்றுக்கொள்கின்றன. <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">இந்த ஆவணம்</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2811,13 +2808,13 @@ msgstr "இந்த பட்டியலின் காப்பகங்க�
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">காப்பகங்கள்</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">காப்பகங்கள்</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2859,15 +2856,15 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                குழுசேர நீங்கள் பொருள் 'குழுசேர்' உடன் மின்னஞ்சலை அனுப்பலாம்\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                அல்லது கீழே உள்ள படிவத்தைப் பயன்படுத்தவும்:\n"
 "            "
 
@@ -3255,24 +3252,23 @@ msgid "The domain could not be deleted: %s"
 msgstr "டொமைனை நீக்க முடியவில்லை: %s"
 
 #: views/domain.py:185
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "Added {} as an owner for {}"
 msgid "Added {} as an owner for {}"
 msgstr "{To க்கு உரிமையாளராக {} சேர்க்கப்பட்டது"
 
 #: views/domain.py:220
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "{} is not an owner for {}"
 msgid "{} is not an owner for {}"
 msgstr "{} {for க்கு உரிமையாளர் அல்ல"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "{} அகற்றப்பட்டது {} க்கு உரிமையாளராக"
 
 #: views/generic.py:116
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "The email {} has been banned."
 msgid "The email {} has been banned."
 msgstr "மின்னஞ்சல்}} தடைசெய்யப்பட்டுள்ளது."
@@ -3288,30 +3284,28 @@ msgid "Invalid data: %s"
 msgstr "தவறான தரவு: %s"
 
 #: views/generic.py:132
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "The email {} has been un-banned"
 msgid "The email {} has been un-banned"
 msgstr "மின்னஞ்சல்} ban தடை செய்யப்படவில்லை"
 
 #: views/list.py:151
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "List {}s"
 msgid "List {}s"
 msgstr "பட்டியல்}} கள்"
 
 #: views/list.py:168
-#, python-brace-format
 msgid "Add {}"
 msgstr "{} சேர்க்கவும்"
 
 #: views/list.py:171
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "No {}s were found matching the search."
 msgid "No {}s were found matching the search."
 msgstr "தேடலுடன் பொருந்தவில்லை."
 
 #: views/list.py:174
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "பட்டியலில் {} கள் இல்லை"
 
@@ -3341,7 +3335,7 @@ msgid "The member's moderation settings have been updated."
 msgstr "உறுப்பினரின் மிதமான அமைப்புகள் புதுப்பிக்கப்பட்டுள்ளன."
 
 #: views/list.py:522
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "You are not subscribed to {}."
 msgid "You are not subscribed to {}."
 msgstr "நீங்கள் {for க்கு குழுசேரவில்லை."
@@ -3351,13 +3345,12 @@ msgid "You are already subscribed"
 msgstr "நீங்கள் ஏற்கனவே சந்தா செலுத்தியுள்ளீர்கள்"
 
 #: views/list.py:549
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "Subscription changed to {}"
 msgid "Subscription changed to {}"
 msgstr "சந்தா {to ஆக மாற்றப்பட்டது"
 
 #: views/list.py:554
-#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "ஏதோ தவறு நடந்தது. மீண்டும் முயற்சிக்கவும். {} {}"
 
@@ -3468,12 +3461,11 @@ msgid "Held message was not found."
 msgstr "வைத்திருந்த செய்தி கிடைக்கவில்லை."
 
 #: views/list.py:926
-#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "{} க்கான மிதமான செயல் {}"
 
 #: views/list.py:934
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "Failed to set moderation action for {}"
 msgid "Failed to set moderation action for {}"
 msgstr "{For க்கு மிதமான செயலை அமைப்பதில் தோல்வி"
@@ -3656,12 +3648,11 @@ msgid "Subscription does not exist"
 msgstr "சந்தா இல்லை"
 
 #: views/user.py:457
-#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "வெற்றிகரமாக புதுப்பிக்கப்பட்ட முகவரிகள் {}"
 
 #: views/user.py:471
-#, fuzzy, python-brace-format
+#, fuzzy
 #| msgid "Successfully updated memberships for {}"
 msgid "Successfully updated memberships for {}"
 msgstr "{For க்கான உறுப்பினர்களை வெற்றிகரமாக புதுப்பிக்கப்பட்டது"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-19 11:54-0700\n"
+"POT-Creation-Date: 2026-05-23 17:19+0000\n"
 "PO-Revision-Date: 2025-11-15 19:28+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -357,7 +357,6 @@ msgid "Your name (optional)"
 msgstr "Ditt namn (valfritt)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
-#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Primär adress ({})"
 
@@ -854,12 +853,10 @@ msgstr ""
 "som en icke-medlem och ställa in icke-medlemmens moderering till Förkasta."
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Ogiltig regexp för alias: {}: {}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Ogiltigt e-postalias: {}"
 
@@ -1165,8 +1162,8 @@ msgstr "Uttrycklig Reply-to inställd; ingen Cc lades till"
 #| "There are many reasons not to introduce or override the Reply-To: header. "
 #| "One is that some posters depend on their own Reply-To: settings to convey "
 #| "their valid return address. Another is that modifying Reply-To: makes it "
-#| "much more difficult to send private replies. See <a href=\"http://"
-#| "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
+#| "much more difficult to send private replies. See <a href=\"http://marc."
+#| "merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
 #| "Considered Harmful</a> for a general discussion of this issue. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
 #| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
@@ -1221,15 +1218,15 @@ msgstr ""
 "åsidosätta rubriken Reply-To:. Ett är att vissa postare är beroende av sina "
 "egna Reply-To:-inställningar för att förmedla sin giltiga returadress. Ett "
 "annat är att om man ändrar Reply-To: blir det mycket svårare att skicka "
-"privata svar. Se <a href=\"http://marc.merlins.org/netrants/reply-to-"
-"harmful.html\">`Reply-To' Munging Considered Harmful</a> för en allmän "
-"diskussion om denna fråga. Se <a href=\"http://marc.merlins.org/netrants/"
-"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> för en "
-"avvikande åsikt. Vissa e-postlistor har begränsade rättigheter att publicera "
-"inlägg, med en parallell lista som ägnas åt diskussioner. Exempel på detta "
-"är \"patch\"- eller \"checkin\"-listor, där programvaruändringar publiceras "
-"av ett revisionskontrollsystem, men där diskussionen om ändringarna sker på "
-"en sändlista för utvecklare. För att stödja den här typen av e-postlistor "
+"privata svar. Se <a href=\"http://marc.merlins.org/netrants/reply-to-harmful."
+"html\">`Reply-To' Munging Considered Harmful</a> för en allmän diskussion om "
+"denna fråga. Se <a href=\"http://marc.merlins.org/netrants/reply-to-useful."
+"html\">`Reply-To' Munging Considered Useful</a> för en avvikande åsikt. "
+"Vissa e-postlistor har begränsade rättigheter att publicera inlägg, med en "
+"parallell lista som ägnas åt diskussioner. Exempel på detta är \"patch\"- "
+"eller \"checkin\"-listor, där programvaruändringar publiceras av ett "
+"revisionskontrollsystem, men där diskussionen om ändringarna sker på en "
+"sändlista för utvecklare. För att stödja den här typen av e-postlistor "
 "väljer du Explicit Reply och ställer in alternativet Reply-To: address så "
 "att det pekar på den parallella listan."
 
@@ -1414,8 +1411,8 @@ msgstr "Karenstid för automatiska svar"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Antal dagar mellan automatiska svar till antingen sändlistan eller -request/-"
@@ -1856,7 +1853,6 @@ msgstr ""
 "vilket språk som används för dina e-postmeddelanden och liknande."
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "Kan inte ställa in delivery_status till {}"
 
@@ -1878,8 +1874,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1892,9 +1888,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Observera: Lägg inte till något hemligt innehåll i mallarna eftersom de är "
 "tillgängliga för allmänheten.\n"
@@ -1914,9 +1910,9 @@ msgstr ""
 "$site_email: E-postadressen för att nå webbplatsens ägare \n"
 "$language: Språkkoden med två bokstäver för listans föredragna språk, t.ex. "
 "sv, en, de \n"
-"Vissa mallar accepterar ytterligare variabler. Se <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">detta dokument</a> \n"
+"Vissa mallar accepterar ytterligare variabler. Se <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">detta dokument</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2844,13 +2840,13 @@ msgstr "Du måste logga in för att besöka arkivet för denna lista."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Arkiv</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Arkiv</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2892,16 +2888,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                För att prenumerera kan du skicka ett e-postmeddelande med "
 "\"subscribe\" i ämnesraden till\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                eller använda formuläret nedan:\n"
 "            "
 
@@ -3293,22 +3289,18 @@ msgid "The domain could not be deleted: %s"
 msgstr "Domänen kunde inte tas bort: %s"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "Lade till {} som ägare till {}"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} är inte ägare till {}"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "Tog bort {} som ägare till {}"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "E-postmeddelandet {} har bannlysts."
 
@@ -3323,27 +3315,22 @@ msgid "Invalid data: %s"
 msgstr "Ogiltig data: %s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "E-postmeddelandet {} är inte längre bannlyst"
 
 #: views/list.py:151
-#, python-brace-format
 msgid "List {}s"
 msgstr "Lista {}s"
 
 #: views/list.py:168
-#, python-brace-format
 msgid "Add {}"
 msgstr "Lägg till {}"
 
 #: views/list.py:171
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Inga {}s hittades som matchade sökningen."
 
 #: views/list.py:174
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "Listan har inga {}s"
 
@@ -3373,7 +3360,6 @@ msgid "The member's moderation settings have been updated."
 msgstr "Medlemmens modereringsinställningar har uppdaterats."
 
 #: views/list.py:522
-#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "Du är inte prenumerant på {}."
 
@@ -3382,12 +3368,10 @@ msgid "You are already subscribed"
 msgstr "Du är redan prenumerant"
 
 #: views/list.py:549
-#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "Prenumeration ändrades till {}"
 
 #: views/list.py:554
-#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Något gick fel. Försök igen. {} {}"
 
@@ -3501,12 +3485,10 @@ msgid "Held message was not found."
 msgstr "Det kvarhållna meddelandet hittades inte."
 
 #: views/list.py:926
-#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "Modereringsåtgärd för {} inställd till {}"
 
 #: views/list.py:934
-#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "Misslyckades med att ställa in modereringsåtgärd för {}"
 
@@ -3688,12 +3670,10 @@ msgid "Subscription does not exist"
 msgstr "Prenumerationen finns inte"
 
 #: views/user.py:457
-#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "Adresser uppdaterades {}"
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "Medlemskap uppdaterades för {}"
 

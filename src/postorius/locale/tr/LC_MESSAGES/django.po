@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-19 11:54-0700\n"
+"POT-Creation-Date: 2026-05-23 17:19+0000\n"
 "PO-Revision-Date: 2025-10-05 18:02+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -352,7 +352,6 @@ msgid "Your name (optional)"
 msgstr "Adınız (isteğe bağlı)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
-#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Birincil Adres ({})"
 
@@ -855,12 +854,10 @@ msgstr ""
 "ayarlamak tercih edilmektedir."
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Geçersiz takma ad düzenli ifadesi: {}: {}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Geçersiz takma ad e-postası: {}"
 
@@ -1166,8 +1163,8 @@ msgstr "Açık şekilde Yanıtla ayarlandı; Bilgi eklenmedi"
 #| "There are many reasons not to introduce or override the Reply-To: header. "
 #| "One is that some posters depend on their own Reply-To: settings to convey "
 #| "their valid return address. Another is that modifying Reply-To: makes it "
-#| "much more difficult to send private replies. See <a href=\"http://"
-#| "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
+#| "much more difficult to send private replies. See <a href=\"http://marc."
+#| "merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
 #| "Considered Harmful</a> for a general discussion of this issue. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
 #| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
@@ -1220,8 +1217,8 @@ msgstr ""
 "kılmamak için birçok neden vardır. Birincisi, bazı göndericilerin kendi "
 "dönüş adreslerini bildirmek için Yanıtla: ayarlarına bağlı olmalarıdır. Bir "
 "diğeri ise Yanıtla: kısmının değiştirilmesi, özel yanıtlar göndermeyi çok "
-"daha zorlaştırmaktadır. Bu konuyla ilgili genel bir tartışma için <a "
-"href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To` "
+"daha zorlaştırmaktadır. Bu konuyla ilgili genel bir tartışma için <a href="
+"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To` "
 "Munging Considered Harmful</a> gönderisine bakın. Muhalif bir görüş için <a "
 "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To` "
 "Munging Considered Useful</a> gönderisine bakın. Bazı posta listeleri, "
@@ -1415,8 +1412,8 @@ msgstr "Otomatik yanıtlama bekleme periyodu"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Aynı kişiden e-posta listesine ya da -request (istek) / -owner (sahip) "
@@ -1857,7 +1854,6 @@ msgstr ""
 "bildirimleriniz vb. için hangi dilin kullanıldığını etkiler."
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "delivery_status, {} olarak ayarlanamıyor"
 
@@ -1879,8 +1875,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1893,9 +1889,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Not: Şablonlara herkese açık olarak erişilebilecekleri için hiçbir gizli "
 "içerik eklemeyin.\n"
@@ -1914,9 +1910,9 @@ msgstr ""
 "$site_email: Site sahiplerine ulaşmak için kullanılan e-posta adresi\n"
 "$language: Listenin tercih edilen dili için iki harfli dil kodu, örn. fr, "
 "en, de \n"
-"Bazı şablonlar ek değişkenler kabul eder. Daha fazla bilgi için <a "
-"href=\"https://docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/"
-"docs/templates.html#templated-texts\">bu sayfayı</a> inceleyin. \n"
+"Bazı şablonlar ek değişkenler kabul eder. Daha fazla bilgi için <a href="
+"\"https://docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">bu sayfayı</a> inceleyin. \n"
 
 #: models.py:80
 msgid "owner"
@@ -2836,13 +2832,13 @@ msgstr "Bu listenin arşivlerini ziyaret etmek için oturum açmanız gerekir."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Arşivler</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Arşivler</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2884,8 +2880,8 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
@@ -3283,22 +3279,18 @@ msgid "The domain could not be deleted: %s"
 msgstr "Etki alanı silinemedi: %s"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "{}, {}'in sahibi olarak eklendi"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{}, {} için bir sahip değil"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "{}, {} için sahiplerden kaldırıldı"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "{} e-posta adresi yasaklandı."
 
@@ -3313,27 +3305,22 @@ msgid "Invalid data: %s"
 msgstr "Geçersiz veri: %s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "{} e-posta adresinin yasağı kaldırıldı"
 
 #: views/list.py:151
-#, python-brace-format
 msgid "List {}s"
 msgstr "{} listele"
 
 #: views/list.py:168
-#, python-brace-format
 msgid "Add {}"
 msgstr "{} ekle"
 
 #: views/list.py:171
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Aramayla eşleşen {} bulunamadı."
 
 #: views/list.py:174
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "Listede {} yok"
 
@@ -3363,7 +3350,6 @@ msgid "The member's moderation settings have been updated."
 msgstr "Üyenin denetim ayarları güncellendi."
 
 #: views/list.py:522
-#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "{} listesine abone değilsiniz."
 
@@ -3372,12 +3358,10 @@ msgid "You are already subscribed"
 msgstr "Zaten abonesiniz"
 
 #: views/list.py:549
-#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "Abonelik {} olarak değiştirildi"
 
 #: views/list.py:554
-#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Bir şeyler yanlış gitti. Lütfen tekrar deneyin. {} {}"
 
@@ -3485,12 +3469,10 @@ msgid "Held message was not found."
 msgstr "Bekletilen mesaj bulunamadı."
 
 #: views/list.py:926
-#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "{} için denetim eylemi {} olarak ayarlandı"
 
 #: views/list.py:934
-#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "{} için denetim eylemi ayarlanamadı"
 
@@ -3672,12 +3654,10 @@ msgid "Subscription does not exist"
 msgstr "Abonelik mevcut değil"
 
 #: views/user.py:457
-#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "{} adresleri başarıyla güncellendi"
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "{} için üyelikler başarıyla güncellendi"
 
@@ -3740,8 +3720,8 @@ msgstr "Hesap başarıyla silindi"
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a href=\"%"
-#~ "(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a href="
+#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"
