@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-19 11:53-0700\n"
-"PO-Revision-Date: 2026-03-09 11:09+0000\n"
+"PO-Revision-Date: 2026-05-23 13:11+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/id/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.17-dev\n"
+"X-Generator: Weblate 2026.6.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2138,11 +2138,11 @@ msgstr "Halaman ini entah tidak ada atau telah dipindahkan ke suatu tempat."
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "Terlalu banyak permintaan"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
-msgstr ""
+msgstr "Anda membuat terlalu banyak permintaan."
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2627,16 +2627,17 @@ msgstr "Terima"
 
 #: templates/postorius/lists/held_messages.html:31
 msgid "Accept: Deliver the selected messages to the list."
-msgstr ""
+msgstr "Terima: Kirimkan pesan yang dipilih ke milis."
 
 #: templates/postorius/lists/held_messages.html:34
 msgid ""
 "Reject: Discard the messages and send a rejection notice to each sender."
 msgstr ""
+"Tolak: Buang pesan dan kirimkan pemberitahuan penolakan ke setiap pengirim."
 
 #: templates/postorius/lists/held_messages.html:37
 msgid "Discard: Silently delete the messages without notifying the senders."
-msgstr ""
+msgstr "Buang: Hapus pesan secara diam-diam tanpa memberi tahu pengirim."
 
 #: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
@@ -2689,19 +2690,20 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:128
 msgid "Accept: Deliver this message to the list."
-msgstr ""
+msgstr "Terima: Kirimkan pesan ini ke milis."
 
 #: templates/postorius/lists/held_messages.html:131
 msgid "Reject: Discard this message and send a rejection notice to the sender."
 msgstr ""
+"Tolak: Buang pesan ini dan kirimkan pemberitahuan penolakan kepada pengirim."
 
 #: templates/postorius/lists/held_messages.html:134
 msgid "Discard: Silently delete this message without notifying the sender."
-msgstr ""
+msgstr "Buang: Hapus pesan ini secara diam-diam tanpa memberi tahu pengirim."
 
 #: templates/postorius/lists/held_messages.html:139
 msgid "Show Source"
-msgstr ""
+msgstr "Tampilkan sumber"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
