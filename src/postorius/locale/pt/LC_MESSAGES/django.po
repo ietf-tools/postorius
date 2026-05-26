@@ -3,13 +3,13 @@
 # This file is distributed under the same license as the PACKAGE package.
 # João Tiago Antunes <jtiago.cbr@gmail.com>, 2021.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2021.
-# ssantos <ssantos@web.de>, 2021, 2022, 2023.
+# ssantos <ssantos@web.de>, 2021, 2022, 2023, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-23 17:19+0000\n"
-"PO-Revision-Date: 2023-03-12 14:40+0000\n"
+"PO-Revision-Date: 2026-05-26 23:49+0000\n"
 "Last-Translator: ssantos <ssantos@web.de>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/pt/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.16.2-dev\n"
+"X-Generator: Weblate 2026.6.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -72,17 +72,15 @@ msgstr ""
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
-msgstr ""
+msgstr "Url base"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
-#, fuzzy
-#| msgid "Please enter a valid domain name or nothing."
 msgid "Please enter a valid URL for accessing Postorius or nothing."
-msgstr "Por favor, digite um nome de domínio válido ou nada."
+msgstr "Insira uma URL válida para aceder o Postorious ou nada."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr ""
+msgstr "A URL principal para aceder o Postorius."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -130,7 +128,7 @@ msgstr "Desativado por Devoluções"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
-msgstr ""
+msgstr "Desativado a partir do MM<2.1"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
@@ -781,14 +779,6 @@ msgid "Accept these non-members"
 msgstr "Aceitar estes não-membros"
 
 #: forms/list_forms.py:570
-#, fuzzy
-#| msgid ""
-#| "This is a list, one per line, of regexps matching addresses that are "
-#| "allowed to post to this mailing list without subscribing to the list. "
-#| "Entries are regexps beginning with `^' and are matched against the sender "
-#| "addresses in the message. While non-regexp addresses can be entered here, "
-#| "it is preferred to add the address as a nonmember and set the nonmember's "
-#| "Moderation to Default Processing."
 msgid ""
 "This is a list, one per line, of regexps matching addresses or other lists "
 "on this server whose members are allowed to post to this mailing list "
@@ -799,13 +789,14 @@ msgid ""
 "add the address as a nonmember and set the nonmember's Moderation to Default "
 "Processing."
 msgstr ""
-"Esta é uma lista, um por linha, de endereços a corresponder a expressões "
-"regulares que são autorizados a postar nesta lista de discussão sem se "
-"inscrever na lista. As entradas são expressões regulares a começar com \"^\" "
-"e são correspondidas aos endereços do remetente na mensagem. Embora os "
-"endereços sem expressão regular possam ser inseridos aqui, é preferível "
-"adicionar o endereço como não-membro e definir a moderação de não-membro à "
-"opção Processamento padrão."
+"Esta é uma lista, uma por linha, de regexps que correspondem a endereços ou "
+"outras listas neste servidor cujos membros têm permissão para postar nesta "
+"lista de discussão sem se inscrever na lista. As entradas que começam com "
+"`^' são regexps e são comparadas com os endereços do remetente na mensagem. "
+"As entradas que começam com `@' são outras listas do mailman neste servidor "
+"cujos membros serão comparados. Embora endereços sem regexp possam ser "
+"inseridos aqui, é preferível adicionar o endereço como não membro e definir "
+"a moderação do não membro como processamento padrão."
 
 #: forms/list_forms.py:585
 msgid "Hold these non-members"
@@ -963,10 +954,8 @@ msgstr ""
 "De:."
 
 #: forms/list_forms.py:730
-#, fuzzy
-#| msgid "Addresses"
 msgid "DMARC Addresses"
-msgstr "Endereços"
+msgstr "Endereços DMARC"
 
 #: forms/list_forms.py:733
 msgid ""
@@ -975,6 +964,11 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
+"Os endereços de e-mail e os regexps que correspondam a endereços de e-mail, "
+"um por linha. Os regexps começam com \"^\", como em \"^.*@example\\.com\". A "
+"ação de atenuação do DMARC será aplicada às mensagens From: de um endereço "
+"que corresponda, sem distinção de casos, a um desses endereços ou padrões, "
+"independentemente da política DMARC do domínio From:."
 
 #: forms/list_forms.py:741
 msgid "DMARC rejection notice"
@@ -1127,7 +1121,7 @@ msgstr ""
 
 #: forms/list_forms.py:854
 msgid "First strip Reply-To"
-msgstr ""
+msgstr "Primeira faixa Responder para"
 
 #: forms/list_forms.py:856
 #, fuzzy
@@ -1275,17 +1269,14 @@ msgid "Filter content"
 msgstr "Filtrar conteúdo"
 
 #: forms/list_forms.py:932
-#, fuzzy
-#| msgid ""
-#| "Should Mailman filter the content of list traffic according to the "
-#| "settings below?"
 msgid ""
 "Should Mailman filter the content of list traffic according to the settings "
 "below?\n"
 "<b>None of the settings below have any effect if this is No.</b>"
 msgstr ""
 "O Mailman deve filtrar o conteúdo do tráfego da lista de acordo com as "
-"configurações abaixo?"
+"configurações abaixo?\n"
+"<b>Nenhuma das configurações abaixo terá qualquer efeito se for Não.</b>"
 
 #: forms/list_forms.py:938
 msgid "Filter types"
@@ -1762,10 +1753,10 @@ msgid "Pattern"
 msgstr "Expressão Regular"
 
 #: forms/list_forms.py:1390
-#, fuzzy
-#| msgid "Regular expression matching the header's value."
 msgid "Regular expression matching the header's value (case-insensitive)."
-msgstr "Expressão regular correspondente ao valor do cabeçalho."
+msgstr ""
+"Expressão regular correspondente ao valor do cabeçalho (sem distinção entre "
+"maiúsculas e minúsculas)."
 
 #: forms/list_forms.py:1394
 msgid "Please enter a pattern."
@@ -1900,23 +1891,6 @@ msgid "Invalid: \"{0}\" should be either email or UUID"
 msgstr "Inválido: \"{0}\" deve ser e-mail ou UUID"
 
 #: models.py:43
-#, fuzzy
-#| msgid ""
-#| "Note: Do not add any secret content in templates as they are publicly "
-#| "accessible.\n"
-#| "You can use these variables in the templates. \n"
-#| "$hyperkitty_url: Permalink to archived message in Hyperkitty\n"
-#| "$listname: Name of the Mailing List e.g. ant@example.com \n"
-#| "$list_id: The List-ID header e.g. ant.example.com \n"
-#| "$display_name: Display name of the mailing list e.g. Ant \n"
-#| "$short_listname: Local part of the listname e.g. ant \n"
-#| "$domain: The domain part of the listname e.g. example.com \n"
-#| "$info: The mailing list's longer descriptive text \n"
-#| "$request_email: The email address for -request address \n"
-#| "$owner_email: The email address for -owner address \n"
-#| "$site_email: The email address to reach the owners of the site \n"
-#| "$language: The two letter language code for list's preferred language e."
-#| "g. fr, en, de \n"
 msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
@@ -1940,21 +1914,26 @@ msgid ""
 "html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Nota: Não adicione nenhum conteúdo secreto aos modelos, pois eles são "
-"acessíveis ao público.\n"
-"Pode usar essas variáveis nos modelos.\n"
-"$hyperkitty_url: ligação permanente para mensagem arquivada no Hyperkitty\n"
+"acedáveis ao público.\n"
+"Pode usar estas variáveis nos modelos.\n"
+"$hyperkitty_url: Ligação permanente para mensagem arquivada no Hyperkitty  - "
+"apenas em list:member:regular:footer e list:member:regular:header\n"
 "$listname: Nome da lista de discussão, por exemplo formiga@example.com\n"
 "$list_id: o cabeçalho List-ID, por exemplo formiga.example.com\n"
 "$display_name: Nome de exibição da lista de discussão, por exemplo Formiga\n"
 "$short_listname: parte local do nome da lista, por exemplo formiga\n"
 "$domain: a parte do domínio do nome da lista, por exemplo example.com\n"
+"$description: Texto com uma descrição da lista de e-mails\n"
 "$info: o texto descritivo da lista de e-mails\n"
 "$request_email: O endereço de e-mail para solicitações automáticas\n"
 "$owner_email: O endereço de e-mail do proprietário da lista\n"
-"$site_email: o endereço de e-mail para entrar em contato com os "
+"$site_email: o endereço de e-mail para entrar em contacto com os "
 "proprietários do site\n"
 "$language: o código de duas letras do idioma preferido da lista, por exemplo "
 "fr, en, de, pt \n"
+"Alguns modelos aceitam variáveis adicionais. Consulte <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">este documento</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2172,7 +2151,7 @@ msgstr "Esta página não existe, ou foi movida para outro lugar."
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "Solicitações demais"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
@@ -2220,10 +2199,8 @@ msgstr "Atividade de publicação"
 
 #: templates/postorius/base.html:68 templates/postorius/base.html:144
 #: templates/postorius/base.html:173
-#, fuzzy
-#| msgid "Sign In"
 msgid "Sign Out"
-msgstr "Entrar"
+msgstr "Sair"
 
 #: templates/postorius/base.html:78
 msgid "Lists"
@@ -2548,7 +2525,7 @@ msgstr "Todas as configurações e dados dos inscritos serão perdidos!"
 
 #: templates/postorius/lists/confirm_delete.html:15
 msgid "Archives will NOT be deleted."
-msgstr ""
+msgstr "Os arquivos NÃO serão apagados."
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
@@ -2676,7 +2653,7 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
-msgstr ""
+msgstr "Clique no assunto da mensagem para obter mais opções."
 
 #: templates/postorius/lists/held_messages.html:47
 msgid "Subject"
@@ -2692,7 +2669,7 @@ msgstr "Razão"
 
 #: templates/postorius/lists/held_messages.html:50
 msgid "Size"
-msgstr ""
+msgstr "Tamanho"
 
 #: templates/postorius/lists/held_messages.html:51
 msgid "Hold Date"
@@ -2802,10 +2779,8 @@ msgid "Address"
 msgstr "Endereço"
 
 #: templates/postorius/lists/members.html:82
-#, fuzzy
-#| msgid "Delivery status"
 msgid "Delivery Status"
-msgstr "Estado da entrega"
+msgstr "Condição da entrega"
 
 #: templates/postorius/lists/members.html:85
 #: templates/postorius/user/subscriptions.html:24
@@ -2858,10 +2833,8 @@ msgid "Settings"
 msgstr "Configurações"
 
 #: templates/postorius/lists/subscription_requests.html:22
-#, fuzzy
-#| msgid "Hold Date"
 msgid "Date"
-msgstr "Data de Retenção"
+msgstr "Data"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
@@ -2879,10 +2852,8 @@ msgstr ""
 "mail:"
 
 #: templates/postorius/lists/summary.html:29
-#, fuzzy
-#| msgid "You have to login to visit the archives of this list."
 msgid "You have to sign in to visit the archives of this list."
-msgstr "Tem que fazer o login para visitar os arquivos desta lista."
+msgstr "Tem que se logar para visitar os arquivos desta lista."
 
 #: templates/postorius/lists/summary.html:35
 #, python-format
@@ -2963,14 +2934,6 @@ msgstr ""
 "favor contatar o administrador da lista."
 
 #: templates/postorius/lists/summary.html:105
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "        To subscribe or unsubscribe from this list, please log in first.\n"
-#| "        If you have not previously logged in, you may need to set up an "
-#| "account\n"
-#| "        with the appropriate email address.\n"
-#| "        "
 msgid ""
 "\n"
 "        To subscribe or unsubscribe from this list, please sign in first.\n"
@@ -2980,19 +2943,13 @@ msgid ""
 "        "
 msgstr ""
 "\n"
-"        Para se inscrever ou sair da lista, por favor se autentique "
+"        Para se inscrever ou sair da lista, por favor autentique-se "
 "primeiro.\n"
-"        Se nunca se autenticou, pode precisar criar uma conta\n"
-"        a usar um endereço de e-mail para uso nas listas.\n"
+"        Se nunca se autenticou, pode criar uma conta\n"
+"        usando um endereço de e-mail para uso nas listas.\n"
 "        "
 
 #: templates/postorius/lists/summary.html:116
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "        You can also subscribe without creating an account.\n"
-#| "        If you wish to do so, please use the form below.\n"
-#| "        "
 msgid ""
 "\n"
 "          You can also subscribe without creating an account.\n"
@@ -3000,9 +2957,9 @@ msgid ""
 "          "
 msgstr ""
 "\n"
-"        Pode também se inscrever sem criar uma conta.\n"
-"        Se quiser fazer isso, use o formulário abaixo.\n"
-"        "
+"          Pode também inscrever-se sem criar uma conta.\n"
+"          Se quiser fazê-lo, use o formulário abaixo.\n"
+"          "
 
 #: templates/postorius/lists/summary.html:134
 msgid "List metrics"
@@ -3134,16 +3091,12 @@ msgid "Each email address can have specific Mailman preferences."
 msgstr "Cada endereço de e-mail pode ter preferências específicas."
 
 #: templates/postorius/user/address_preferences.html:21
-#, fuzzy
-#| msgid ""
-#| "Any options showing as not set here have inherit at runtime from your "
-#| "global preferences (viewable on other tab)"
 msgid ""
 "Any options showing as not set here inherit at runtime from your global "
 "preferences (viewable on other tab)"
 msgstr ""
-"Todas as opções mostradas como não definidas aqui foram herdadas em tempo de "
-"execução das suas preferências globais (visíveis em outra guia)"
+"Quaisquer opções exibidas aqui como não definidas são herdadas durante o "
+"tempo de execução das suas preferências globais (visíveis noutra guia)"
 
 #: templates/postorius/user/all.html:20
 msgid "Search"
@@ -3226,16 +3179,12 @@ msgid "User has no subscriptions."
 msgstr "O utilizador não tem inscrições."
 
 #: templates/postorius/user/manage.html:88
-#, fuzzy
-#| msgid "Owners"
 msgid "Ownerships"
-msgstr "Donos"
+msgstr "Propriedade"
 
 #: templates/postorius/user/manage.html:111
-#, fuzzy
-#| msgid "User has no subscriptions."
 msgid "User has no ownerships."
-msgstr "O utilizador não tem inscrições."
+msgstr "O utilizador não tem propriedades."
 
 #: templates/postorius/user/manage.html:115
 msgid "Web Account"
@@ -3648,10 +3597,8 @@ msgid "Bounce Processing"
 msgstr "Processamento de Retornos"
 
 #: views/list.py:1331
-#, fuzzy
-#| msgid "Newsgroup moderation"
 msgid "Newsgroup Gateway"
-msgstr "Moderação do grupo de notícias"
+msgstr "Gateway do grupo de notícias"
 
 #: views/list.py:1399
 msgid "The settings have been updated."

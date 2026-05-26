@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-23 17:19+0000\n"
-"PO-Revision-Date: 2026-05-21 08:53+0000\n"
+"PO-Revision-Date: 2026-05-26 23:49+0000\n"
 "Last-Translator: iMark <imark@posteo.net>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/fr/>\n"
@@ -83,10 +83,9 @@ msgstr "URL de base"
 
 # Veuillez entrer un nom de domaine valide
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
-#, fuzzy
-#| msgid "Please enter a valid domain name or nothing."
 msgid "Please enter a valid URL for accessing Postorius or nothing."
-msgstr "Veuillez indiquer un nom de domaine correct sinon rien."
+msgstr ""
+"Veuillez saisir une URL valide pour accéder à Postorius, ou ne rien saisir."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
@@ -786,10 +785,8 @@ msgstr ""
 "vérification."
 
 #: forms/list_forms.py:560
-#, fuzzy
-#| msgid "Discard the message"
 msgid "Discard held posts after"
-msgstr "Ignorer le message"
+msgstr "Supprimer les messages conservés après"
 
 #: forms/list_forms.py:563
 msgid ""
@@ -805,14 +802,6 @@ msgid "Accept these non-members"
 msgstr "Accepter ces non-membres"
 
 #: forms/list_forms.py:570
-#, fuzzy
-#| msgid ""
-#| "This is a list, one per line, of regexps matching addresses that are "
-#| "allowed to post to this mailing list without subscribing to the list. "
-#| "Entries are regexps beginning with `^' and are matched against the sender "
-#| "addresses in the message. While non-regexp addresses can be entered here, "
-#| "it is preferred to add the address as a nonmember and set the nonmember's "
-#| "Moderation to Default Processing."
 msgid ""
 "This is a list, one per line, of regexps matching addresses or other lists "
 "on this server whose members are allowed to post to this mailing list "
@@ -823,13 +812,16 @@ msgid ""
 "add the address as a nonmember and set the nonmember's Moderation to Default "
 "Processing."
 msgstr ""
-"Il s'agit d'une liste d'expressions rationnelles, une par ligne, "
-"correspondant à des adresses qui sont autorisées à envoyer vers cette liste "
-"de diffusion sans être abonné à la liste. Les lignes sont des expressions "
-"rationnelles commençant par « ^ » et appliquées à l'adresse de l'expéditeur "
-"du message. Alors que des adresses qui ne sont pas des expressions "
-"rationnelles peuvent être employées ici, il est préférable d'ajouter ces "
-"adresses en tant que non-abonné et mettre la modération des non-abonnés à « "
+"Voici une liste, à raison d'une ligne par entrée, d'expressions régulières "
+"correspondant à des adresses ou à d'autres listes sur ce serveur, dont les "
+"membres sont autorisés à envoyer des messages à cette liste de diffusion "
+"sans s'y être abonnés. Les entrées commençant par « ^ » sont des expressions "
+"régulières qui sont comparées aux adresses d'expéditeur du message. Les "
+"entrées commençant par « @ » correspondent à d'autres listes Mailman "
+"hébergées sur ce serveur, dont les membres seront pris en compte. Bien qu'il "
+"soit possible de saisir ici des adresses ne respectant pas le format "
+"d'expression régulière, il est préférable d'ajouter l'adresse en tant que "
+"non-membre et de définir le paramètre « Modération » de ce non-membre sur « "
 "Traitement par défaut »."
 
 #: forms/list_forms.py:585
@@ -990,10 +982,8 @@ msgstr ""
 "domaine « From: »."
 
 #: forms/list_forms.py:730
-#, fuzzy
-#| msgid "Addresses"
 msgid "DMARC Addresses"
-msgstr "Adresses"
+msgstr "Adresses DMARC"
 
 #: forms/list_forms.py:733
 msgid ""
@@ -1164,19 +1154,14 @@ msgid "First strip Reply-To"
 msgstr "Commence par supprimer le champ « Répondre à »"
 
 #: forms/list_forms.py:856
-#, fuzzy
-#| msgid ""
-#| "Should any existing Reply-To: header found in the original message be "
-#| "stripped? If so, this will be done regardless of whether an explict Reply-"
-#| "To: header is added by Mailman or not."
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
 "To: header is added by Mailman or not."
 msgstr ""
-"Est-ce que les entêtes Reply-To: trouvées dans le message original doivent "
-"être extirpées ? Si tel est le cas, ceci sera fait indépendamment de l'ajout "
-"ou non d'une entête Reply-To: explicite par Mailman."
+"Faut-il supprimer l'en-tête « Reply-To: » présent dans le message "
+"d'origine ?Dans ce cas, cela se fera indépendamment du fait que Mailman "
+"ajoute ou non un en-tête « Reply-To: » explicite."
 
 #: forms/list_forms.py:862 forms/list_forms.py:868
 msgid "Reply goes to list"
@@ -1199,33 +1184,6 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "Reply-to explicite défini ; aucun « Cc » d'ajouté"
 
 #: forms/list_forms.py:873
-#, fuzzy
-#| msgid ""
-#| "Where are replies to list messages directed? No Munging is strongly "
-#| "recommended for most mailing lists. \n"
-#| "This option controls what Mailman does to the Reply-To: header in "
-#| "messages flowing through this mailing list. When set to No Munging, no "
-#| "Reply-To: header is added by Mailman, although if one is present in the "
-#| "original message, it is not stripped. Setting this value to either Reply "
-#| "to List, Explicit Reply, or Reply Only causes Mailman to insert a "
-#| "specific Reply-To: header in all messages, overriding the header in the "
-#| "original message if necessary (Explicit Reply inserts the value of "
-#| "reply_to_address). Explicit Reply-to set; no Cc added is useful "
-#| "forannounce-only lists where you want to avoid someone replying to the "
-#| "list address. There are many reasons not to introduce or override the "
-#| "Reply-To: header. One is that some posters depend on their own Reply-To: "
-#| "settings to convey their valid return address. Another is that modifying "
-#| "Reply-To: makes it much more difficult to send private replies. See <a "
-#| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
-#| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-#| "Some mailing lists have restricted posting privileges, with a parallel "
-#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
-#| "where software changes are posted by a revision control system, but "
-#| "discussion about the changes occurs on a developers mailing list. To "
-#| "support these types of mailing lists, select Explicit Reply and set the "
-#| "Reply-To: address option to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1254,36 +1212,40 @@ msgid ""
 "list. To support these types of mailing lists, select Explicit Reply and set "
 "the Reply-To: address option to point to the parallel list."
 msgstr ""
-"Vers quoi les réponses aux messages de la listes sont-elles dirigées ? « "
-"Aucune altération » est fortement recommandé pour la plupart des listes de "
-"diffusion. \n"
-"Cette option gère ce que Mailman fait à l'entête Reply-To: dans les messages "
-"passant par cette liste de diffusion. Quand positionnée à « Aucun "
-"altrération », aucune entête Reply-To: n'est ajoutée par Mailman et si une "
-"est présente dans le message original, elle n'est pas ôtée. Positionner "
-"cette valeur soit à  « Répondre à la liste », « Réponse explicite », ou « "
-"Répondre seulement » conduit Mailman à insérer une entête Reply-To: "
-"explicite dans tous les messages, remplaçant l'entête dans le message "
-"originel si nécessaire (« Réponse explicite » insère la valeur de "
-"reply_to_address). « Reply-to explicite défini ; aucun \"Cc\" d'ajouté » est "
-"utilie pour les listes réservées aux annonces pour lesquelles vous voulez "
-"éviter que quelqu'un réponde à l'adresse de la liste. Il y a de nombreuses "
-"raisons de ne pas introduire ou remplacer l'entête Reply-To:. L'une d'elles "
-"est que certains expéditeurs dépendent de leur propre configuration de Reply-"
-"To: pour communiquer leur adresse valide de retour. Une autre est que "
-"modifier Reply-To: rend beaucoup plus difficile d'envoyer des réponses "
-"privées. Voir <a href=\"http://marc.merlins.org/netrants/reply-to-harmful."
-"html\">« l'altération du Reply-To considérée comme dommageable »</a> pour "
-"une discussion générale de cette question. Voir <a href=\"http://marc."
-"merlins.org/netrants/reply-to-useful.html\">« l'altération de Reply-To "
-"considérée comme recommandable »</a> pour une opinion opposée. Certaines "
-"listes de diffusion ont des droits d'expédition restreints, avec une liste "
-"parallèle dédiée aux discussions. Des exemples sont les listes de « "
-"correctifs » ou « dépôt de code » où les changements logiciels sont expédiés "
-"par un système de gestion de versions mais pour lesquelles les discussions "
-"sur les changements se déroulent sur la liste de diffusion des développeurs. "
-"Pour gérer ces types de listes de diffusion, choisissez « Réponse explicite "
-"» et positionnez l'adresse Reply-To: pour diriger vers la liste parallèle."
+"Où sont envoyées les réponses aux messages de la liste ? Il est fortement "
+"recommandé de ne pas modifier le contenu des messages (« No Munging ») pour "
+"la plupart des listes de diffusion. \n"
+"Cette option permet de définir comment Mailman traite l'en-tête « Reply-To: "
+"» dans les messages transitant par cette liste de diffusion.Lorsque l'option "
+"« No Munging » est activée, Mailman n'ajoute pas d'en-tête « Reply-To: » ; "
+"toutefois, si un tel en-tête est présent dans le message d'origine, il peut "
+"être supprimé selon le paramètre « First strip Reply-To ».Si tu définis "
+"cette valeur sur « Répondre à la liste » ou sur l'un des paramètres de « "
+"Réponse explicite », Mailman insérera un en-tête « Reply-To: » spécifique "
+"dans tous les messages, en complétant ou en remplaçant l'en-tête du message "
+"d'origine, selon le paramètre « First Strip Reply-To ».« Réponse explicite » "
+"insère la valeur de « adresse_de_réponse_explicite », tandis que « Réponse à "
+"la liste » insère l'adresse de diffusion de la liste.Le paramètre « Reply-to "
+"» explicite ; l'absence de champ « Cc » est utile pour les listes de "
+"diffusion à usage exclusif, où tu souhaites éviter que quelqu'un réponde à "
+"l'adresse de la liste.Il y a de nombreuses raisons de ne pas définir ou de "
+"ne pas remplacer l'en-tête « Reply-To: ». L'une d'elles est que certains "
+"auteurs s'appuient sur leurs propres paramètres « Reply-To: » pour "
+"transmettre leur adresse de retour valide. Une autre raison est que la "
+"modification de « Reply-To: » complique considérablement l'envoi de réponses "
+"privées.Consulte l'article <a href=\"http://marc.merlins.org/netrants/reply-"
+"to-harmful.html\">« Reply-To » Munging Considered Harmful</a> pour découvrir "
+"un point de vue divergent.Consulte l'article <a href=\"http://"
+"marc.merlins.org/netrants/reply-to-useful.html\">« Reply-To » Munging "
+"Considered Useful</a> pour découvrir un avis divergent.Certaines listes de "
+"diffusion ont des droits de publication restreints, avec une liste parallèle "
+"dédiée aux discussions.On peut citer comme exemples les « correctifs » ou "
+"les listes de « check-in », où les modifications logicielles sont publiées "
+"par un système de contrôle de version, mais où les discussions à leur sujet "
+"ont lieu sur une liste de diffusion destinée aux développeurs.Pour prendre "
+"en charge ce type de listes de diffusion, sélectionne « Réponse explicite » "
+"et configure l'option d'adresse « Reply-To: » pour qu'elle pointe vers la "
+"liste parallèle."
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1312,17 +1274,15 @@ msgid "Filter content"
 msgstr "Contenus à filtrer"
 
 #: forms/list_forms.py:932
-#, fuzzy
-#| msgid ""
-#| "Should Mailman filter the content of list traffic according to the "
-#| "settings below?"
 msgid ""
 "Should Mailman filter the content of list traffic according to the settings "
 "below?\n"
 "<b>None of the settings below have any effect if this is No.</b>"
 msgstr ""
-"Mailman doit-il filtrer le contenu du trafic d'une liste selon les "
-"paramètres ci-dessous ?"
+"Est-ce que Mailman devrait filtrer le contenu des messages de la liste en "
+"fonction des paramètres ci-dessous ? \n"
+"Aucun des paramètres ci-dessous n'aura d'effet si cette option est réglée "
+"sur « Non »."
 
 #: forms/list_forms.py:938
 msgid "Filter types"
@@ -1809,10 +1769,10 @@ msgid "Pattern"
 msgstr "Motif"
 
 #: forms/list_forms.py:1390
-#, fuzzy
-#| msgid "Regular expression matching the header's value."
 msgid "Regular expression matching the header's value (case-insensitive)."
-msgstr "Expression rationnelle correspondant au contenu de l'entête."
+msgstr ""
+"Expression régulière correspondant à la valeur de l'en-tête (sans "
+"distinction de majuscules/minuscules)."
 
 #: forms/list_forms.py:1394
 msgid "Please enter a pattern."
@@ -1952,23 +1912,6 @@ msgid "Invalid: \"{0}\" should be either email or UUID"
 msgstr "Non valide : « {0} » doit être une adresse courriel ou un UUID"
 
 #: models.py:43
-#, fuzzy
-#| msgid ""
-#| "Note: Do not add any secret content in templates as they are publicly "
-#| "accessible.\n"
-#| "You can use these variables in the templates. \n"
-#| "$hyperkitty_url: Permalink to archived message in Hyperkitty\n"
-#| "$listname: Name of the Mailing List e.g. ant@example.com \n"
-#| "$list_id: The List-ID header e.g. ant.example.com \n"
-#| "$display_name: Display name of the mailing list e.g. Ant \n"
-#| "$short_listname: Local part of the listname e.g. ant \n"
-#| "$domain: The domain part of the listname e.g. example.com \n"
-#| "$info: The mailing list's longer descriptive text \n"
-#| "$request_email: The email address for -request address \n"
-#| "$owner_email: The email address for -owner address \n"
-#| "$site_email: The email address to reach the owners of the site \n"
-#| "$language: The two letter language code for list's preferred language e."
-#| "g. fr, en, de \n"
 msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
@@ -1991,23 +1934,28 @@ msgid ""
 "mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
 "html#templated-texts\">this doc</a> \n"
 msgstr ""
-"Attention : n'ajoutez rien de secret dans les modèles car ils sont "
-"accessibles publiquement.\n"
-"Vous pouvez utiliser ces variables dans les modèles. \n"
-"$hyperkitty_url : lien durable vers un message archivé par Hyperkitty\n"
-"$listname : adresse de la liste de diffusion, par exemple fourmi@example."
-"com \n"
-"$list_id : le contenu de l'entête List-ID, par exemple fourmi.example.com \n"
-"$display_name : nom public de la liste, par exemple Fourmi \n"
-"$short_listname : la partie locale de l'adresse de la liste, par exemple "
-"fourmi \n"
-"$domain : le domaine de la liste, par exemple example.com \n"
-"$info : le texte long décrivant la liste de diffusion\n"
-"$request_email : l'adresse de courriel pour -request \n"
-"$owner_email : l'adresse de courriel pour -owner \n"
-"$site_email : l'adresse courriel de contact des propriétaires du site \n"
-"$language : le code à deux lettres pour la langue utilisée de préférence sur "
-"la liste, par exemple fr, en ou de \n"
+"Attention : n'ajoute aucun contenu confidentiel dans les modèles, car ils "
+"sont accessibles à tous. \n"
+"Tu peux utiliser ces variables dans les modèles : \n"
+"$hyperkitty_url: Lien permanent vers un message archivé dans Hyperkitty "
+"(uniquement dans « list:member:regular:footer » et « "
+"list:member:regular:header ») \n"
+"$listname: Nom de la liste de diffusion, par exemple ant@example.com \n"
+"$list_id: L'en-tête List-ID, par exemple ant.example.com \n"
+"$display_name: Nom d'affichage de la liste de diffusion par exemple e.g. Ant "
+"\n"
+"$short_listname: Partie locale du nom de la liste par exemple ant \n"
+"$domain: La partie « domaine » du nom de la liste par exemple example.com \n"
+"$description: La brève description de la liste de diffusion \n"
+"$info: Le texte descriptif complet de la liste de diffusion \n"
+"$request_email: L'adresse e-mail pour « -request » \n"
+"$owner_email: L'adresse e-mail pour « -owner » \n"
+"$site_email: L'adresse e-mail pour contacter les propriétaires du site \n"
+"$language: Le code de langue à deux lettres correspondant à la langue "
+"préférée de la liste par exemple fr, en, de \n"
+"Certains modèles acceptent des variables supplémentaires.Consulte ce <a "
+"href=\"https://docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/"
+"docs/templates.html#templated-texts\">document</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2221,14 +2169,12 @@ msgid "This page either doesn't exist, or it moved somewhere else."
 msgstr "Soit cette page n'existe pas, soit elle a été déplacée."
 
 #: templates/429.html:5
-#, fuzzy
-#| msgid "Requests"
 msgid "Too Many Requests"
-msgstr "Demandes"
+msgstr "Trop de demandes"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
-msgstr ""
+msgstr "Tu envoies trop de requêtes."
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2272,10 +2218,8 @@ msgstr "Activité de postage"
 
 #: templates/postorius/base.html:68 templates/postorius/base.html:144
 #: templates/postorius/base.html:173
-#, fuzzy
-#| msgid "Sign In"
 msgid "Sign Out"
-msgstr "S'identifier"
+msgstr "Se déconnecter"
 
 #: templates/postorius/base.html:78
 msgid "Lists"
@@ -2910,10 +2854,8 @@ msgid "Settings"
 msgstr "Paramètres"
 
 #: templates/postorius/lists/subscription_requests.html:22
-#, fuzzy
-#| msgid "Hold Date"
 msgid "Date"
-msgstr "Date de rétention"
+msgstr "Date"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
@@ -2931,10 +2873,8 @@ msgstr ""
 "la liste :"
 
 #: templates/postorius/lists/summary.html:29
-#, fuzzy
-#| msgid "You have to login to visit the archives of this list."
 msgid "You have to sign in to visit the archives of this list."
-msgstr "Vous devez vous identifier pour consulter les archives de cette liste."
+msgstr "Tu dois te connecter pour consulter les archives de cette liste."
 
 #: templates/postorius/lists/summary.html:35
 #, python-format
@@ -3015,14 +2955,6 @@ msgstr ""
 "nouvelles rapidement vous pouvez contacter les propriétaires des la liste."
 
 #: templates/postorius/lists/summary.html:105
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "        To subscribe or unsubscribe from this list, please log in first.\n"
-#| "        If you have not previously logged in, you may need to set up an "
-#| "account\n"
-#| "        with the appropriate email address.\n"
-#| "        "
 msgid ""
 "\n"
 "        To subscribe or unsubscribe from this list, please sign in first.\n"
@@ -3032,19 +2964,13 @@ msgid ""
 "        "
 msgstr ""
 "\n"
-"        Connectez-vous pour vous abonner ou vous désabonner de cette liste.\n"
-"        Si vous n'êtes pas connecté·e vous avec peut-être besoin de créer un "
-"compte\n"
-"        avec l'adresse email appropriée.\n"
+"        Pour t'inscrire ou te désinscrire de cette liste, connecte-toi "
+"d'abord. \n"
+"        Si tu ne t'es pas encore connecté, tu devras peut-être créer un "
+"compte avec l'adresse e-mail appropriée.\n"
 "        "
 
 #: templates/postorius/lists/summary.html:116
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "        You can also subscribe without creating an account.\n"
-#| "        If you wish to do so, please use the form below.\n"
-#| "        "
 msgid ""
 "\n"
 "          You can also subscribe without creating an account.\n"
@@ -3052,9 +2978,9 @@ msgid ""
 "          "
 msgstr ""
 "\n"
-"        Vous pouvez aussi vous inscrire sans créer de compte.\n"
-"        Dans ce cas utilisez le formulaire ci-dessous.\n"
-"        "
+"          Tu peux aussi t'abonner sans créer de compte. \n"
+"        Si tu le souhaites, utilise le formulaire ci-dessous.\n"
+"          "
 
 #: templates/postorius/lists/summary.html:134
 msgid "List metrics"
@@ -3187,16 +3113,13 @@ msgstr ""
 "Chaque adresse email peut avoir des préférence spécifique dans Mailman."
 
 #: templates/postorius/user/address_preferences.html:21
-#, fuzzy
-#| msgid ""
-#| "Any options showing as not set here have inherit at runtime from your "
-#| "global preferences (viewable on other tab)"
 msgid ""
 "Any options showing as not set here inherit at runtime from your global "
 "preferences (viewable on other tab)"
 msgstr ""
-"Toute option apparaissant comme non-activée ici a hérité, à l'exécution, des "
-"valeurs de vos paramètres généraux (visibles dans l'autre onglet)"
+"Les options qui apparaissent ici comme non définies sont reprises au moment "
+"de l'exécution à partir de tes préférences générales (visibles dans un autre "
+"onglet)"
 
 #: templates/postorius/user/all.html:20
 msgid "Search"
@@ -3280,16 +3203,12 @@ msgid "User has no subscriptions."
 msgstr "L'utilisateur n'a aucun abonnement."
 
 #: templates/postorius/user/manage.html:88
-#, fuzzy
-#| msgid "Owners"
 msgid "Ownerships"
-msgstr "Propriétaires"
+msgstr "Propriétés"
 
 #: templates/postorius/user/manage.html:111
-#, fuzzy
-#| msgid "User has no subscriptions."
 msgid "User has no ownerships."
-msgstr "L'utilisateur n'a aucun abonnement."
+msgstr "L'utilisateur n'a aucun droit de propriété.."
 
 #: templates/postorius/user/manage.html:115
 msgid "Web Account"
@@ -3707,10 +3626,8 @@ msgid "Bounce Processing"
 msgstr "Traitement de rejet"
 
 #: views/list.py:1331
-#, fuzzy
-#| msgid "Newsgroup moderation"
 msgid "Newsgroup Gateway"
-msgstr "Modération des groupes de nouvelles"
+msgstr "Passerelle de groupes de discussion"
 
 #: views/list.py:1399
 msgid "The settings have been updated."
