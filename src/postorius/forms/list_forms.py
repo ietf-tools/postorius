@@ -1169,7 +1169,10 @@ class ListIdentityForm(ListSettingsForm):
     display_name = forms.CharField(
         label=_('Display name'),
         required=False,
-        help_text=_('Display name is the name shown in the web interface.'),
+        help_text=_('Display name is the name shown in the web interface '
+                    'and is also used in DMARC Mitigation (e.g., '
+                    'as part of the display name as in "From: poster '
+                    'via list_display_name <list@example.com>").'),
     )
     subject_prefix = forms.CharField(
         label=_('Subject prefix'),
