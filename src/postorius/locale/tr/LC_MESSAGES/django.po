@@ -2,14 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # Oğuz Ersen <oguzersen@protonmail.com>, 2020, 2021, 2022.
-# Oğuz Ersen <oguz@ersen.moe>, 2022, 2023, 2024, 2025.
+# Oğuz Ersen <oguz@ersen.moe>, 2022, 2023, 2024, 2025, 2026.
 # "M. Fatih Uluçam" <mulucam@gmail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-23 17:19+0000\n"
-"PO-Revision-Date: 2025-10-05 18:02+0000\n"
+"PO-Revision-Date: 2026-05-30 11:01+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/tr/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 2026.6.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1145,35 +1145,6 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "Açık şekilde Yanıtla ayarlandı; Bilgi eklenmedi"
 
 #: forms/list_forms.py:873
-#, fuzzy
-#| msgid ""
-#| "Where are replies to list messages directed? No Munging is strongly "
-#| "recommended for most mailing lists. \n"
-#| "This option controls what Mailman does to the Reply-To: header in "
-#| "messages flowing through this mailing list. When set to No Munging, no "
-#| "Reply-To: header is added by Mailman, although if one is present in the "
-#| "original message, it may be stripped depending on First strip Reply-To. "
-#| "Setting this value to Reply to List or either of the Explicit Reply "
-#| "settings causes Mailman to insert a specific Reply-To: header in all "
-#| "messages, either adding to or overriding the header in the original "
-#| "message depending on First Strip Reply-To. Explicit Reply inserts the "
-#| "value of Explicit reply-to_address, Reply goes to list inserts the list "
-#| "posting address. Explicit Reply-to set; no Cc added is useful forannounce-"
-#| "only lists where you want to avoid someone replying to the list address. "
-#| "There are many reasons not to introduce or override the Reply-To: header. "
-#| "One is that some posters depend on their own Reply-To: settings to convey "
-#| "their valid return address. Another is that modifying Reply-To: makes it "
-#| "much more difficult to send private replies. See <a href=\"http://marc."
-#| "merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
-#| "Considered Harmful</a> for a general discussion of this issue. See <a "
-#| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
-#| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
-#| "lists have restricted posting privileges, with a parallel list devoted to "
-#| "discussions. Examples are `patches' or `checkin' lists, where software "
-#| "changes are posted by a revision control system, but discussion about the "
-#| "changes occurs on a developers mailing list. To support these types of "
-#| "mailing lists, select Explicit Reply and set the Reply-To: address option "
-#| "to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1217,8 +1188,8 @@ msgstr ""
 "kılmamak için birçok neden vardır. Birincisi, bazı göndericilerin kendi "
 "dönüş adreslerini bildirmek için Yanıtla: ayarlarına bağlı olmalarıdır. Bir "
 "diğeri ise Yanıtla: kısmının değiştirilmesi, özel yanıtlar göndermeyi çok "
-"daha zorlaştırmaktadır. Bu konuyla ilgili genel bir tartışma için <a href="
-"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To` "
+"daha zorlaştırmaktadır. Bu konuyla ilgili genel bir tartışma için <a "
+"href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To` "
 "Munging Considered Harmful</a> gönderisine bakın. Muhalif bir görüş için <a "
 "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To` "
 "Munging Considered Useful</a> gönderisine bakın. Bazı posta listeleri, "
@@ -2125,11 +2096,11 @@ msgstr "Bu sayfa ya yok, ya da başka bir yere taşındı."
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "Çok Fazla İstek"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
-msgstr ""
+msgstr "Çok fazla istek gönderiyorsunuz."
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2614,16 +2585,16 @@ msgstr "Kabul et"
 
 #: templates/postorius/lists/held_messages.html:31
 msgid "Accept: Deliver the selected messages to the list."
-msgstr ""
+msgstr "Kabul et: Seçilen mesajları listeye teslim et."
 
 #: templates/postorius/lists/held_messages.html:34
 msgid ""
 "Reject: Discard the messages and send a rejection notice to each sender."
-msgstr ""
+msgstr "Reddet: Mesajları at ve her göndericiye bir red bildirimi gönder."
 
 #: templates/postorius/lists/held_messages.html:37
 msgid "Discard: Silently delete the messages without notifying the senders."
-msgstr ""
+msgstr "At: Göndericilere bildirimde bulunmadan mesajları sessizce sil."
 
 #: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
@@ -2676,19 +2647,19 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:128
 msgid "Accept: Deliver this message to the list."
-msgstr ""
+msgstr "Kabul et: Bu mesajı listeye teslim et."
 
 #: templates/postorius/lists/held_messages.html:131
 msgid "Reject: Discard this message and send a rejection notice to the sender."
-msgstr ""
+msgstr "Reddet: Bu mesajı at ve gönderene bir red bildirimi gönder."
 
 #: templates/postorius/lists/held_messages.html:134
 msgid "Discard: Silently delete this message without notifying the sender."
-msgstr ""
+msgstr "At: Gönderene bildirimde bulunmadan bu mesajı sessizce sil."
 
 #: templates/postorius/lists/held_messages.html:139
 msgid "Show Source"
-msgstr ""
+msgstr "Kaynağı Göster"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
