@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-23 17:19+0000\n"
-"PO-Revision-Date: 2026-05-21 01:11+0000\n"
+"PO-Revision-Date: 2026-06-04 11:01+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.6.dev0\n"
+"X-Generator: Weblate 2026.6\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -996,9 +996,7 @@ msgid ""
 msgstr ""
 "\n"
 "    なし: 宛先ごとにメッセージを変更できません。\n"
-"\n"
 "    個人: 宛先ごとにヘッダー以外のメッセージを変更できます。\n"
-"\n"
 "    全て: ヘッダーも含め、全文を宛先ごとに変更できます。 "
 
 #: forms/list_forms.py:780 templates/postorius/lists/held_messages.html:32
