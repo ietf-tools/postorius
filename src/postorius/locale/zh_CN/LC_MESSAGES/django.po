@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-23 17:19+0000\n"
-"PO-Revision-Date: 2026-02-13 06:09+0000\n"
+"PO-Revision-Date: 2026-06-04 11:01+0000\n"
 "Last-Translator: peterxy <peterxy99@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/gnu-mailman/postorius/zh_Hans/>\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2026.6\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -76,9 +76,8 @@ msgid "Normally empty.  Used only for unusual Postfix configs."
 msgstr "通常为空。仅用于特别的 Postfix 配置。"
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
-#, fuzzy
 msgid "Base Url"
-msgstr "基地址"
+msgstr "基础地址"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
 msgid "Please enter a valid URL for accessing Postorius or nothing."
@@ -730,16 +729,14 @@ msgstr ""
 "选项可用于阻止群发邮件被接受。值设为 0 则禁用该检查。"
 
 #: forms/list_forms.py:560
-#, fuzzy
-#| msgid "Discard the message"
 msgid "Discard held posts after"
-msgstr "丢弃此消息"
+msgstr "在……之后删除已保存的帖子"
 
 #: forms/list_forms.py:563
 msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
-msgstr ""
+msgstr "保留消息将在经过指定天数后自动删除。若不希望自动删除，请将该值设为零。"
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -915,6 +912,9 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
+"每行一个电子邮件地址或匹配电子邮件地址的正则表达式。正则表达式以“^”开头，例如"
+"“^.*@example\\.com”。DMARC缓解措施将适用于“From:”字段中地址与这些地址或模式（"
+"不区分大小写）匹配的邮件，无论“From:”域的DMARC策略如何。"
 
 #: forms/list_forms.py:741
 msgid "DMARC rejection notice"
@@ -1054,7 +1054,7 @@ msgstr ""
 
 #: forms/list_forms.py:854
 msgid "First strip Reply-To"
-msgstr ""
+msgstr "第一行“回复至”字段"
 
 #: forms/list_forms.py:856
 #, fuzzy
@@ -1407,7 +1407,7 @@ msgstr ""
 
 #: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
-msgstr ""
+msgstr "管理员通知已发送，并附有附件"
 
 #: forms/list_forms.py:1116
 msgid ""
@@ -1415,6 +1415,8 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
+"如果上述“管理员立即通知”设置为“是”，则被暂存消息的通知中应附带该消息。如果被"
+"暂存的垃圾邮件通知被管理员的垃圾邮件过滤器拦截，您可能需要将此设置改为“否”。"
 
 #: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
@@ -1992,11 +1994,11 @@ msgstr "此页面要么不存在，或者已看移到别处。"
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "请求太多"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
-msgstr ""
+msgstr "您发出的请求过多。"
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2365,7 +2367,7 @@ msgstr "所有设置和成员关系数据都将丢失！"
 
 #: templates/postorius/lists/confirm_delete.html:15
 msgid "Archives will NOT be deleted."
-msgstr ""
+msgstr "存档将不会被删除。"
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
@@ -2480,16 +2482,16 @@ msgstr "接受"
 
 #: templates/postorius/lists/held_messages.html:31
 msgid "Accept: Deliver the selected messages to the list."
-msgstr ""
+msgstr "接受：将选中的消息发送至该列表。"
 
 #: templates/postorius/lists/held_messages.html:34
 msgid ""
 "Reject: Discard the messages and send a rejection notice to each sender."
-msgstr ""
+msgstr "拒绝：丢弃这些消息，并向每位发件人发送拒绝通知。"
 
 #: templates/postorius/lists/held_messages.html:37
 msgid "Discard: Silently delete the messages without notifying the senders."
-msgstr ""
+msgstr "丢弃：在不通知发件人的情况下静默删除消息。"
 
 #: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
@@ -2540,19 +2542,19 @@ msgstr "发送给寄件人的消息拒绝理由。对于其他动作，会忽略
 
 #: templates/postorius/lists/held_messages.html:128
 msgid "Accept: Deliver this message to the list."
-msgstr ""
+msgstr "接受：将此消息发送至该邮件列表。"
 
 #: templates/postorius/lists/held_messages.html:131
 msgid "Reject: Discard this message and send a rejection notice to the sender."
-msgstr ""
+msgstr "拒绝：丢弃此消息，并向发件人发送拒绝通知。"
 
 #: templates/postorius/lists/held_messages.html:134
 msgid "Discard: Silently delete this message without notifying the sender."
-msgstr ""
+msgstr "丢弃：在不通知发件人的情况下静默删除此消息。"
 
 #: templates/postorius/lists/held_messages.html:139
 msgid "Show Source"
-msgstr ""
+msgstr "显示源代码"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
@@ -2781,12 +2783,6 @@ msgstr ""
 "        "
 
 #: templates/postorius/lists/summary.html:116
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "        You can also subscribe without creating an account.\n"
-#| "        If you wish to do so, please use the form below.\n"
-#| "        "
 msgid ""
 "\n"
 "          You can also subscribe without creating an account.\n"
@@ -2794,9 +2790,9 @@ msgid ""
 "          "
 msgstr ""
 "\n"
-"        你也可以直接订阅而不需要创建帐户。\n"
+"          你也可以直接订阅而不需要创建帐户。\n"
 "        如果你想要这么做，请填写下面的表格。\n"
-"        "
+"          "
 
 #: templates/postorius/lists/summary.html:134
 msgid "List metrics"
