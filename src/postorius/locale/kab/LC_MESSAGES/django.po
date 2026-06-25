@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-23 17:19+0000\n"
-"PO-Revision-Date: 2026-01-28 11:00+0000\n"
+"PO-Revision-Date: 2026-06-25 10:01+0000\n"
 "Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Kabyle <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/kab/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2026.7.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -108,7 +108,7 @@ msgstr "Yermed"
 
 #: forms/fields.py:45 forms/list_forms.py:165
 msgid "Disabled"
-msgstr ""
+msgstr "Ittwasens"
 
 #: forms/fields.py:46
 msgid "Disabled by Owner"
@@ -205,7 +205,7 @@ msgstr "Yal imalass"
 
 #: forms/list_forms.py:45
 msgid "Quarterly"
-msgstr ""
+msgstr "Yal tlata n wagguren"
 
 #: forms/list_forms.py:46
 msgid "Monthly"
@@ -265,7 +265,7 @@ msgstr ""
 
 #: forms/list_forms.py:94 forms/list_forms.py:1154
 msgid "Short Description"
-msgstr ""
+msgstr "Aglam awezlan"
 
 #: forms/list_forms.py:104
 msgid "Choose an existing Domain."
@@ -308,12 +308,12 @@ msgstr ""
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
 #: forms/system.py:38
 msgid "Please enter an email address."
-msgstr ""
+msgstr "Ma ulac aɣilif mudd-d tansa imayl."
 
 #: forms/list_forms.py:180 forms/list_forms.py:211 forms/member_forms.py:31
 #: forms/system.py:39
 msgid "Please enter a valid email address."
-msgstr ""
+msgstr "Ma ulac aɣilif, sekcem tansa imayl tameɣtut."
 
 #: forms/list_forms.py:185 forms/list_forms.py:216
 msgid "Your name (optional)"
@@ -334,7 +334,7 @@ msgstr "Serggeg"
 
 #: forms/list_forms.py:235
 msgid "Moderate"
-msgstr ""
+msgstr "Ddeqs-is"
 
 #: forms/list_forms.py:236
 msgid "Confirm, then moderate"
@@ -519,7 +519,7 @@ msgstr ""
 
 #: forms/list_forms.py:393
 msgid "Plain text"
-msgstr ""
+msgstr "Adris aččuran"
 
 #: forms/list_forms.py:394
 msgid "Markdown text"
@@ -845,7 +845,7 @@ msgstr "Ula yiwen"
 
 #: forms/list_forms.py:763
 msgid "Individual"
-msgstr ""
+msgstr "Yiwen n umdan"
 
 #: forms/list_forms.py:764
 msgid "Full"
@@ -867,7 +867,7 @@ msgstr ""
 #: templates/postorius/lists/held_messages.html:129
 #: templates/postorius/lists/subscription_requests.html:46
 msgid "Reject"
-msgstr ""
+msgstr "Agi"
 
 #: forms/list_forms.py:781
 msgid "Forward"
@@ -1273,7 +1273,7 @@ msgstr ""
 
 #: forms/list_forms.py:1180
 msgid "Preferred Language"
-msgstr ""
+msgstr "Tutlayt tamenyaft"
 
 #: forms/list_forms.py:1186
 msgid "Members List Visibility"
@@ -1453,7 +1453,7 @@ msgstr "Isefka"
 
 #: forms/member_forms.py:28
 msgid "Email Address"
-msgstr ""
+msgstr "Tansa n yimayl"
 
 #: forms/member_forms.py:35 forms/user_forms.py:341
 msgid "Display Name"
@@ -1515,7 +1515,7 @@ msgstr ""
 
 #: forms/user_forms.py:112
 msgid "Preferred language"
-msgstr ""
+msgstr "Tutlayt tamenyaft"
 
 #: forms/user_forms.py:114
 msgid ""
@@ -1530,7 +1530,7 @@ msgstr ""
 
 #: forms/user_forms.py:268
 msgid "Verified"
-msgstr ""
+msgstr "Yettwasefqed"
 
 #: forms/user_forms.py:269
 msgid "Specifies whether or not this email address is verified"
@@ -1571,7 +1571,7 @@ msgstr "bab-is"
 
 #: models.py:81
 msgid "member"
-msgstr ""
+msgstr "aɛeggal"
 
 #: models.py:82
 msgid "nonmember"
@@ -1734,7 +1734,7 @@ msgstr ""
 
 #: templates/404.html:5
 msgid "Page not found"
-msgstr ""
+msgstr "Asebter ur yettwaf ara"
 
 #: templates/404.html:6
 msgid "This page either doesn't exist, or it moved somewhere else."
@@ -1742,7 +1742,7 @@ msgstr ""
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "Ddeqs n tuttriwin"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
@@ -1750,7 +1750,7 @@ msgstr ""
 
 #: templates/500.html:18
 msgid "Server error"
-msgstr ""
+msgstr "Tuccḍa n uqeddac"
 
 #: templates/500.html:19
 msgid "An error occurred while processing your request."
@@ -1767,11 +1767,11 @@ msgstr ""
 #: templates/postorius/base.html:34 templates/postorius/base.html:117
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
-msgstr ""
+msgstr "Qqen"
 
 #: templates/postorius/base.html:38 templates/postorius/base.html:121
 msgid "Sign Up"
-msgstr ""
+msgstr "Jerred"
 
 #: templates/postorius/base.html:53 templates/postorius/base.html:130
 #: templates/postorius/base.html:158
@@ -1791,7 +1791,7 @@ msgstr ""
 #: templates/postorius/base.html:68 templates/postorius/base.html:144
 #: templates/postorius/base.html:173
 msgid "Sign Out"
-msgstr ""
+msgstr "Tuffɣa"
 
 #: templates/postorius/base.html:78
 msgid "Lists"
@@ -1808,7 +1808,7 @@ msgstr ""
 
 #: templates/postorius/base.html:96
 msgid "System Information"
-msgstr ""
+msgstr "Talɣut n unagraw"
 
 #: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:65
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
@@ -1837,7 +1837,7 @@ msgstr ""
 
 #: templates/postorius/domain/confirm_delete.html:13
 msgid "Confirm deletion"
-msgstr ""
+msgstr "Sentem tukksa"
 
 #: templates/postorius/domain/confirm_delete.html:17
 msgid "Are you sure you want to permanently delete"
@@ -1929,7 +1929,7 @@ msgstr ""
 
 #: templates/postorius/domain/new.html:6
 msgid "Add domain"
-msgstr ""
+msgstr "Rnu taɣult"
 
 #: templates/postorius/domain/new.html:12
 msgid "Add a new domain"
@@ -1964,7 +1964,7 @@ msgstr "Sekles"
 
 #: templates/postorius/domain/template_delete.html:11
 msgid "Delete Template"
-msgstr ""
+msgstr "Kkes taneɣruft"
 
 #: templates/postorius/domain/template_delete.html:22
 #, python-format
@@ -1978,7 +1978,7 @@ msgstr ""
 #: templates/postorius/domain/template_index.html:16
 #: templates/postorius/lists/template_list.html:15
 msgid "New Template"
-msgstr ""
+msgstr "Taneɣruft tamaynut"
 
 #: templates/postorius/domain/template_index.html:25
 #: templates/postorius/lists/template_list.html:24
@@ -1992,7 +1992,7 @@ msgstr ""
 
 #: templates/postorius/errors/generic.html:5
 msgid "Something went wrong"
-msgstr ""
+msgstr "Yella wayen ur neddi ara"
 
 #: templates/postorius/fragments/bans.html:14
 msgid "Ban email"
@@ -2028,11 +2028,11 @@ msgstr "Bab-is"
 
 #: templates/postorius/index.html:47
 msgid "Moderator"
-msgstr ""
+msgstr "Aseɣyad"
 
 #: templates/postorius/index.html:52
 msgid "Member"
-msgstr ""
+msgstr "Imttekki"
 
 #: templates/postorius/index.html:57
 msgid "Non-member"
@@ -2098,7 +2098,7 @@ msgstr ""
 
 #: templates/postorius/lists/confirm_delete.html:13
 msgid "Are you sure you want to permanently delete this list?"
-msgstr ""
+msgstr "Tebɣiḍ s tidet ad tekkseḍ umuɣ-a i lebda?"
 
 #: templates/postorius/lists/confirm_delete.html:14
 msgid "All settings and membership data will be lost!"
@@ -2130,7 +2130,7 @@ msgstr ""
 
 #: templates/postorius/lists/confirm_remove_role.html:19
 msgid "Are you sure?"
-msgstr ""
+msgstr "Tetḥeqqeḍ?"
 
 #: templates/postorius/lists/confirm_remove_role.html:22
 #, python-format
@@ -2191,7 +2191,7 @@ msgstr ""
 #: templates/postorius/user/list_options.html:28
 #: templates/postorius/user/mailman_settings.html:23
 msgid "Save changes"
-msgstr ""
+msgstr "Sekles ibeddilen"
 
 #: templates/postorius/lists/header_matches.html:70
 msgid "Changes pending, click on the button to save them."
@@ -2226,7 +2226,7 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:47
 msgid "Subject"
-msgstr ""
+msgstr "Asentel"
 
 #: templates/postorius/lists/held_messages.html:48
 msgid "Sender"
@@ -2247,11 +2247,11 @@ msgstr ""
 #: templates/postorius/lists/held_messages.html:63
 #: templates/postorius/lists/held_messages.html:71
 msgid "No Subject"
-msgstr ""
+msgstr "War asentel"
 
 #: templates/postorius/lists/held_messages.html:101
 msgid "Attachments"
-msgstr ""
+msgstr "Imeddayen"
 
 #: templates/postorius/lists/held_messages.html:112
 msgid "Set member moderation"
@@ -2285,7 +2285,7 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
-msgstr ""
+msgstr "Sken iqerra"
 
 #: templates/postorius/lists/held_messages.html:149
 msgid "There are currently no held messages."
@@ -2336,7 +2336,7 @@ msgstr ""
 
 #: templates/postorius/lists/members.html:62
 msgid "Remove Selected"
-msgstr ""
+msgstr "Kkes ifuyla yettwafernen"
 
 #: templates/postorius/lists/members.html:78
 #: templates/postorius/user/address_preferences.html:32
@@ -2368,16 +2368,16 @@ msgstr ""
 
 #: templates/postorius/lists/new.html:6 templates/postorius/lists/new.html:17
 msgid "Create list"
-msgstr ""
+msgstr "Snulfu-d tabdart"
 
 #: templates/postorius/lists/new.html:12
 msgid "Create a new list"
-msgstr ""
+msgstr "Snulfu-d tabdart tamaynut"
 
 #: templates/postorius/lists/pending_confirmations.html:19
 #: templates/postorius/lists/subscription_requests.html:21
 msgid "E-Mail Address"
-msgstr ""
+msgstr "Tansa imayl"
 
 #: templates/postorius/lists/pending_confirmations.html:20
 #: templates/postorius/lists/subscription_requests.html:23
@@ -2387,7 +2387,7 @@ msgstr "Tigawin"
 #: templates/postorius/lists/pending_confirmations.html:38
 #: templates/postorius/lists/subscription_requests.html:44
 msgid "Ban"
-msgstr ""
+msgstr "Gdel aseqdac"
 
 #: templates/postorius/lists/pending_confirmations.html:48
 #: templates/postorius/lists/subscription_requests.html:57
@@ -2451,7 +2451,7 @@ msgstr "Sefrek"
 #: templates/postorius/lists/summary.html:56
 #: templates/postorius/lists/summary.html:77
 msgid "Unsubscribe"
-msgstr ""
+msgstr "Sefsex amulteɣ"
 
 #: templates/postorius/lists/summary.html:63
 #: templates/postorius/user/subscription_preferences.html:49
@@ -2460,7 +2460,7 @@ msgstr ""
 
 #: templates/postorius/lists/summary.html:71
 msgid "Manage Subscription"
-msgstr ""
+msgstr "Sefrek amulteɣ"
 
 #: templates/postorius/lists/summary.html:86
 msgid "Subscribe to this list"
@@ -2481,7 +2481,7 @@ msgstr ""
 #: templates/postorius/lists/summary.html:96
 #: templates/postorius/lists/summary.html:124
 msgid "Subscribe"
-msgstr ""
+msgstr "Lteɣ"
 
 #: templates/postorius/lists/summary.html:100
 msgid ""
@@ -2513,7 +2513,7 @@ msgstr ""
 
 #: templates/postorius/lists/summary.html:136
 msgid "Created at"
-msgstr ""
+msgstr "Yettwarna di"
 
 #: templates/postorius/lists/summary.html:141
 msgid "Last post at"
@@ -2539,7 +2539,7 @@ msgstr ""
 #: templates/postorius/menu/list_nav.html:24
 #: templates/postorius/menu/list_nav.html:41
 msgid "Pending Approval"
-msgstr ""
+msgstr "Asentem yettṛaǧun"
 
 #: templates/postorius/menu/list_nav.html:30
 #: templates/postorius/menu/list_nav.html:44
@@ -2582,7 +2582,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:49
 #: templates/postorius/user/subscriptions.html:8 templatetags/nav_helpers.py:43
 msgid "Subscriptions"
-msgstr ""
+msgstr "Ijerriden"
 
 #: templates/postorius/menu/user_nav.html:8
 msgid "Global Mailman preferences"
@@ -2598,7 +2598,7 @@ msgstr ""
 
 #: templates/postorius/system_information.html:6
 msgid "System Configuration"
-msgstr ""
+msgstr "Tawila n unagraw"
 
 #: templates/postorius/system_information.html:11
 msgid "Mailman System"
@@ -2606,7 +2606,7 @@ msgstr ""
 
 #: templates/postorius/system_information.html:23
 msgid "Queues"
-msgstr ""
+msgstr "Yettwarna ar udras"
 
 #: templates/postorius/user/address_preferences.html:8
 #: templates/postorius/user/subscription_preferences.html:7
@@ -2653,7 +2653,7 @@ msgstr "Yettwarna-d"
 #: templates/postorius/user/confirm_delete.html:22
 #: templates/postorius/user/manage.html:141
 msgid "Delete Account"
-msgstr ""
+msgstr "Kkes amiḍan"
 
 #: templates/postorius/user/confirm_delete.html:17
 msgid ""
@@ -2682,11 +2682,11 @@ msgstr ""
 
 #: templates/postorius/user/mailman_settings.html:7
 msgid "Subscription settings"
-msgstr ""
+msgstr "Iɣewwaṛen n ujerred"
 
 #: templates/postorius/user/manage.html:8
 msgid "Manage user"
-msgstr ""
+msgstr "Sefrek aseqdac"
 
 #: templates/postorius/user/manage.html:18
 msgid "Addresses"
@@ -2737,12 +2737,12 @@ msgstr ""
 
 #: templates/postorius/user/manage.html:130
 msgid "Date joined"
-msgstr ""
+msgstr "Azemz n ujerred"
 
 #: templates/postorius/user/manage.html:135
 #: templates/postorius/user/manage.html:138
 msgid "Change password"
-msgstr ""
+msgstr "Beddel awal n uɛeddi"
 
 #: templates/postorius/user/subscription_preferences.html:21
 msgid "Each list subscription can have specific Mailman preferences."
@@ -2750,7 +2750,7 @@ msgstr ""
 
 #: templates/postorius/user/subscription_preferences.html:32
 msgid "Subscription"
-msgstr ""
+msgstr "Amulteɣ"
 
 #: templates/postorius/user/subscriptions.html:17
 msgid "You are subscribed to the following mailing lists:"
@@ -2770,7 +2770,7 @@ msgstr ""
 
 #: templatetags/nav_helpers.py:29
 msgid "Delete List"
-msgstr ""
+msgstr "Kkes tabdart"
 
 #: templatetags/nav_helpers.py:30
 msgid "Held Messages"
@@ -2786,7 +2786,7 @@ msgstr ""
 
 #: templatetags/nav_helpers.py:33
 msgid "Subscription Options"
-msgstr ""
+msgstr "Tufrinin n ujerred"
 
 #: templatetags/nav_helpers.py:34
 msgid "List Settings"
@@ -2810,7 +2810,7 @@ msgstr ""
 
 #: templatetags/nav_helpers.py:42
 msgid "Global Settings"
-msgstr ""
+msgstr "Iɣewwaren Imuta"
 
 #: utils.py:42
 msgid "Mailman REST API not available. Please start Mailman core."
@@ -2858,7 +2858,7 @@ msgstr ""
 #: views/generic.py:122 views/generic.py:137 views/list.py:1576
 #, python-format
 msgid "An error occurred: %s"
-msgstr ""
+msgstr "Tella-d tuccḍa: %s"
 
 #: views/generic.py:125 views/generic.py:139
 #, python-format
@@ -2896,7 +2896,7 @@ msgstr ""
 
 #: views/list.py:255
 msgid "Member does not exist"
-msgstr ""
+msgstr "Aseqdac ulac-it"
 
 #: views/list.py:281
 msgid "The member's preferences have been updated."
@@ -2916,7 +2916,7 @@ msgstr ""
 
 #: views/list.py:537
 msgid "You are already subscribed"
-msgstr ""
+msgstr "Tjerrdeḍ yakan"
 
 #: views/list.py:549
 msgid "Subscription changed to {}"
@@ -3182,11 +3182,11 @@ msgstr ""
 
 #: views/rest.py:59
 msgid "Message does not exist"
-msgstr ""
+msgstr "Izen ulac-it"
 
 #: views/rest.py:106
 msgid "Attachment does not exist"
-msgstr ""
+msgstr "Afaylu yeddan ulac-it"
 
 #: views/system.py:31
 msgid "Mailman Core Version"
