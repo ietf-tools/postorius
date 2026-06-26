@@ -100,7 +100,9 @@
                                 <a href="{% url 'list_summary' list_id=list.list_id %}">{{ list.display_name }}</a>
                                 {% if check_advertised %}
                                   {% if user.is_superuser and not list.advertised %}
-                                    ({% trans 'unadvertised' %}*)
+                                    <span class="fa fa-eye-slash ms-1"
+                                    title="{% trans 'This list is unadvertised and hidden from non-admins.' %}"
+                                    aria-label="{% trans 'Private list' %}"></span>
                                   {% endif %}
                                 {% endif %}
                             </td>
@@ -140,7 +142,8 @@
             <br/>
         {% endif %}
         {% if user.is_superuser %}
-            <small>* {% trans 'Only admins see unadvertised lists in the list index.' %}</small>
+            <small><span class="fa fa-eye-slash" aria-hidden="true"></span>
+            {% trans 'Only admins see unadvertised lists in the list index.' %}</small>
         {% endif %}
         {% if not user.is_authenticated or "all-lists" in request.GET %}
             {% paginator lists %}

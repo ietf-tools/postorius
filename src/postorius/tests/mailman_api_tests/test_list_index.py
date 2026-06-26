@@ -94,6 +94,8 @@ class ListIndexPageTest(ViewTestCase):
             b'Only admins see unadvertised lists in the list index.'
             in response.content
         )
+        # The unadvertised list is flagged with an eye-slash icon.
+        self.assertIn(b'fa fa-eye-slash', response.content)
 
     def test_list_index_all_lists(self):
         # Test that list index page for a logged-in user.
