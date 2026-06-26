@@ -24,6 +24,9 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 
 (202?-??-??)
 
+* List overview page: Mark unadvertised (private) lists with an eye-slash
+  ("hidden") icon instead of the previous ``(unadvertised)`` text, including
+  an accessible hover tooltip. Shown to admins on the all-lists view.
 * Add ``POSTORIUS_DEFAULTS`` setting to allow setting default values for
   Postorius settings. The first default value is for the Pre Verified
   option in mass subscription form (Fixes #563)
