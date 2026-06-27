@@ -224,3 +224,13 @@ class ListMembersOptionsTest(ViewTestCase):
         # and not the owner object.
         self.assertEqual(member.role, 'nonmember')
         self.assertEqual(member.email, 'aperson@example.com')
+        # Now, let's try to update the moderation action for this user.
+        response = self.client.post(
+            url, {'formname': 'moderation', 'moderation_action': 'hold'}
+        )
+        self.assertRedirects(response, url)
+        self.assertHasSuccessMessage(response)
+        member = self.foo_list.find_members(
+            address='aperson@example.com', role='nonmember'
+        )[0]
+        self.assertEqual(member.moderation_action, 'hold')
