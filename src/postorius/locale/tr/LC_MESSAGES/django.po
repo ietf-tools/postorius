@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-23 17:19+0000\n"
+"POT-Creation-Date: 2026-06-27 00:51+0000\n"
 "PO-Revision-Date: 2026-05-30 11:01+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -1188,8 +1188,8 @@ msgstr ""
 "kılmamak için birçok neden vardır. Birincisi, bazı göndericilerin kendi "
 "dönüş adreslerini bildirmek için Yanıtla: ayarlarına bağlı olmalarıdır. Bir "
 "diğeri ise Yanıtla: kısmının değiştirilmesi, özel yanıtlar göndermeyi çok "
-"daha zorlaştırmaktadır. Bu konuyla ilgili genel bir tartışma için <a "
-"href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To` "
+"daha zorlaştırmaktadır. Bu konuyla ilgili genel bir tartışma için <a href="
+"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To` "
 "Munging Considered Harmful</a> gönderisine bakın. Muhalif bir görüş için <a "
 "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To` "
 "Munging Considered Useful</a> gönderisine bakın. Bazı posta listeleri, "
@@ -2118,70 +2118,70 @@ msgstr "Genel Yasaklamalar"
 msgid "Mailman logo"
 msgstr "Mailman logosu"
 
-#: templates/postorius/base.html:34 templates/postorius/base.html:117
+#: templates/postorius/base.html:34 templates/postorius/base.html:119
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
 msgstr "Oturum Aç"
 
-#: templates/postorius/base.html:38 templates/postorius/base.html:121
+#: templates/postorius/base.html:39 templates/postorius/base.html:124
 msgid "Sign Up"
 msgstr "Kaydol"
 
-#: templates/postorius/base.html:53 templates/postorius/base.html:130
-#: templates/postorius/base.html:158
+#: templates/postorius/base.html:55 templates/postorius/base.html:134
+#: templates/postorius/base.html:162
 msgid "Account"
 msgstr "Hesap"
 
-#: templates/postorius/base.html:57 templates/postorius/base.html:134
-#: templates/postorius/base.html:162
+#: templates/postorius/base.html:59 templates/postorius/base.html:138
+#: templates/postorius/base.html:166
 msgid "Mailman settings"
 msgstr "Mailman ayarları"
 
-#: templates/postorius/base.html:62 templates/postorius/base.html:139
-#: templates/postorius/base.html:167
+#: templates/postorius/base.html:64 templates/postorius/base.html:143
+#: templates/postorius/base.html:171
 msgid "Posting activity"
 msgstr "Gönderme etkinliği"
 
-#: templates/postorius/base.html:68 templates/postorius/base.html:144
-#: templates/postorius/base.html:173
+#: templates/postorius/base.html:70 templates/postorius/base.html:148
+#: templates/postorius/base.html:177
 msgid "Sign Out"
 msgstr "Oturumu Kapat"
 
-#: templates/postorius/base.html:78
+#: templates/postorius/base.html:80
 msgid "Lists"
 msgstr "Listeler"
 
-#: templates/postorius/base.html:84 templates/postorius/domain/index.html:5
+#: templates/postorius/base.html:86 templates/postorius/domain/index.html:5
 #: templates/postorius/domain/index.html:11
 msgid "Domains"
 msgstr "Etki alanları"
 
-#: templates/postorius/base.html:90
+#: templates/postorius/base.html:92
 msgid "Bans"
 msgstr "Yasaklamalar"
 
-#: templates/postorius/base.html:96
+#: templates/postorius/base.html:98
 msgid "System Information"
 msgstr "Sistem Bilgileri"
 
-#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:65
+#: templates/postorius/base.html:104 templates/postorius/menu/list_nav.html:65
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
 msgid "Users"
 msgstr "Kullanıcılar"
 
-#: templates/postorius/base.html:109 templates/postorius/lists/summary.html:33
+#: templates/postorius/base.html:111 templates/postorius/lists/summary.html:33
 msgid "Archives"
 msgstr "Arşivler"
 
-#: templates/postorius/base.html:197
+#: templates/postorius/base.html:201
 msgid "Postorius Documentation"
 msgstr "Postorius Belgelendirmesi"
 
-#: templates/postorius/base.html:201
+#: templates/postorius/base.html:205
 msgid "Postorius Version"
 msgstr "Postorius Sürümü"
 
-#: templates/postorius/base.html:204
+#: templates/postorius/base.html:208
 msgid "Happy Mailman Day!"
 msgstr "Postacı Gününüz kutlu olsun!"
 
@@ -2435,11 +2435,17 @@ msgstr "Bekletilen mesajlar"
 msgid "Subscription requests"
 msgstr "Abonelik istekleri"
 
-#: templates/postorius/index.html:105
-msgid "unadvertised"
-msgstr "tanıtılmayan"
+#: templates/postorius/index.html:106
+msgid "This list is unadvertised and hidden from non-admins."
+msgstr ""
 
-#: templates/postorius/index.html:141
+#: templates/postorius/index.html:107
+#, fuzzy
+#| msgid "Create list"
+msgid "Private list"
+msgstr "Liste oluştur"
+
+#: templates/postorius/index.html:143
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
@@ -2448,11 +2454,11 @@ msgstr ""
 "gösterilmektedir. Tüm listeleri görmek için <a href=\"?all-lists\">tıklayın</"
 "a>."
 
-#: templates/postorius/index.html:145
+#: templates/postorius/index.html:148
 msgid "Only admins see unadvertised lists in the list index."
 msgstr "Yalnızca yöneticiler liste dizininde tanıtılmayan listeleri görür."
 
-#: templates/postorius/index.html:151
+#: templates/postorius/index.html:154
 msgid "There are currently no mailing lists."
 msgstr "Şu anda posta listesi yok."
 
@@ -3643,6 +3649,9 @@ msgstr "Parola başarıyla güncellendi"
 #: views/user.py:528
 msgid "Successfully deleted account"
 msgstr "Hesap başarıyla silindi"
+
+#~ msgid "unadvertised"
+#~ msgstr "tanıtılmayan"
 
 #~ msgid "You do not have permissions to visit this page."
 #~ msgstr "Bu sayfayı ziyaret etme izniniz yok."

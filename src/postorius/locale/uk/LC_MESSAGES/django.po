@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-23 17:19+0000\n"
+"POT-Creation-Date: 2026-06-27 00:51+0000\n"
 "PO-Revision-Date: 2025-06-26 04:01+0000\n"
 "Last-Translator: Максим Горпиніч <maksimgorpinic4@gmail.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -2160,70 +2160,70 @@ msgstr "Глобальні блокування (бан)"
 msgid "Mailman logo"
 msgstr "Лого Mailman"
 
-#: templates/postorius/base.html:34 templates/postorius/base.html:117
+#: templates/postorius/base.html:34 templates/postorius/base.html:119
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
 msgstr "Увійти"
 
-#: templates/postorius/base.html:38 templates/postorius/base.html:121
+#: templates/postorius/base.html:39 templates/postorius/base.html:124
 msgid "Sign Up"
 msgstr "Зареєструватися"
 
-#: templates/postorius/base.html:53 templates/postorius/base.html:130
-#: templates/postorius/base.html:158
+#: templates/postorius/base.html:55 templates/postorius/base.html:134
+#: templates/postorius/base.html:162
 msgid "Account"
 msgstr "Обліковий запис"
 
-#: templates/postorius/base.html:57 templates/postorius/base.html:134
-#: templates/postorius/base.html:162
+#: templates/postorius/base.html:59 templates/postorius/base.html:138
+#: templates/postorius/base.html:166
 msgid "Mailman settings"
 msgstr "Налаштування Mailman"
 
-#: templates/postorius/base.html:62 templates/postorius/base.html:139
-#: templates/postorius/base.html:167
+#: templates/postorius/base.html:64 templates/postorius/base.html:143
+#: templates/postorius/base.html:171
 msgid "Posting activity"
 msgstr "Активність"
 
-#: templates/postorius/base.html:68 templates/postorius/base.html:144
-#: templates/postorius/base.html:173
+#: templates/postorius/base.html:70 templates/postorius/base.html:148
+#: templates/postorius/base.html:177
 msgid "Sign Out"
 msgstr "Вийти"
 
-#: templates/postorius/base.html:78
+#: templates/postorius/base.html:80
 msgid "Lists"
 msgstr "Списки"
 
-#: templates/postorius/base.html:84 templates/postorius/domain/index.html:5
+#: templates/postorius/base.html:86 templates/postorius/domain/index.html:5
 #: templates/postorius/domain/index.html:11
 msgid "Domains"
 msgstr "Домени"
 
-#: templates/postorius/base.html:90
+#: templates/postorius/base.html:92
 msgid "Bans"
 msgstr "Бани"
 
-#: templates/postorius/base.html:96
+#: templates/postorius/base.html:98
 msgid "System Information"
 msgstr "Системна інформація"
 
-#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:65
+#: templates/postorius/base.html:104 templates/postorius/menu/list_nav.html:65
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
 msgid "Users"
 msgstr "Користувачі"
 
-#: templates/postorius/base.html:109 templates/postorius/lists/summary.html:33
+#: templates/postorius/base.html:111 templates/postorius/lists/summary.html:33
 msgid "Archives"
 msgstr "Архіви"
 
-#: templates/postorius/base.html:197
+#: templates/postorius/base.html:201
 msgid "Postorius Documentation"
 msgstr "Документація Postorius"
 
-#: templates/postorius/base.html:201
+#: templates/postorius/base.html:205
 msgid "Postorius Version"
 msgstr "Версія Postorius"
 
-#: templates/postorius/base.html:204
+#: templates/postorius/base.html:208
 msgid "Happy Mailman Day!"
 msgstr "Щасливого Дня Mailman!"
 
@@ -2477,11 +2477,17 @@ msgstr "Затримані повідомлення"
 msgid "Subscription requests"
 msgstr "Запити на підписку"
 
-#: templates/postorius/index.html:105
-msgid "unadvertised"
-msgstr "не опубліковано"
+#: templates/postorius/index.html:106
+msgid "This list is unadvertised and hidden from non-admins."
+msgstr ""
 
-#: templates/postorius/index.html:141
+#: templates/postorius/index.html:107
+#, fuzzy
+#| msgid "Create list"
+msgid "Private list"
+msgstr "Створити список"
+
+#: templates/postorius/index.html:143
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
@@ -2489,11 +2495,11 @@ msgstr ""
 "Тут відбражаються лише ті списки, де Ви є власником, модератором чи "
 "підписником. Клацніть для <a href=\"?all-lists\"> перегляду усіх списків</a>."
 
-#: templates/postorius/index.html:145
+#: templates/postorius/index.html:148
 msgid "Only admins see unadvertised lists in the list index."
 msgstr "Неопубліковані списки в індексі списків бачать лише адміністратори."
 
-#: templates/postorius/index.html:151
+#: templates/postorius/index.html:154
 msgid "There are currently no mailing lists."
 msgstr "Наразі списків розсилки немає."
 
@@ -3691,6 +3697,9 @@ msgstr "Пароль успішно оновлений"
 #: views/user.py:528
 msgid "Successfully deleted account"
 msgstr "Обліковий запис успішно видалений"
+
+#~ msgid "unadvertised"
+#~ msgstr "не опубліковано"
 
 #~ msgid "You do not have permissions to visit this page."
 #~ msgstr "Ви не маєте дозволу на перегляд цієї сторінки."

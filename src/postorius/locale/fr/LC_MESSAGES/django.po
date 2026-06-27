@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-23 17:19+0000\n"
+"POT-Creation-Date: 2026-06-27 00:51+0000\n"
 "PO-Revision-Date: 2026-05-26 23:49+0000\n"
 "Last-Translator: iMark <imark@posteo.net>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -1159,9 +1159,9 @@ msgid ""
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
 "To: header is added by Mailman or not."
 msgstr ""
-"Faut-il supprimer l'en-tête « Reply-To: » présent dans le message "
-"d'origine ?Dans ce cas, cela se fera indépendamment du fait que Mailman "
-"ajoute ou non un en-tête « Reply-To: » explicite."
+"Faut-il supprimer l'en-tête « Reply-To: » présent dans le message d'origine ?"
+"Dans ce cas, cela se fera indépendamment du fait que Mailman ajoute ou non "
+"un en-tête « Reply-To: » explicite."
 
 #: forms/list_forms.py:862 forms/list_forms.py:868
 msgid "Reply goes to list"
@@ -1235,17 +1235,16 @@ msgstr ""
 "modification de « Reply-To: » complique considérablement l'envoi de réponses "
 "privées.Consulte l'article <a href=\"http://marc.merlins.org/netrants/reply-"
 "to-harmful.html\">« Reply-To » Munging Considered Harmful</a> pour découvrir "
-"un point de vue divergent.Consulte l'article <a href=\"http://"
-"marc.merlins.org/netrants/reply-to-useful.html\">« Reply-To » Munging "
-"Considered Useful</a> pour découvrir un avis divergent.Certaines listes de "
-"diffusion ont des droits de publication restreints, avec une liste parallèle "
-"dédiée aux discussions.On peut citer comme exemples les « correctifs » ou "
-"les listes de « check-in », où les modifications logicielles sont publiées "
-"par un système de contrôle de version, mais où les discussions à leur sujet "
-"ont lieu sur une liste de diffusion destinée aux développeurs.Pour prendre "
-"en charge ce type de listes de diffusion, sélectionne « Réponse explicite » "
-"et configure l'option d'adresse « Reply-To: » pour qu'elle pointe vers la "
-"liste parallèle."
+"un point de vue divergent.Consulte l'article <a href=\"http://marc.merlins."
+"org/netrants/reply-to-useful.html\">« Reply-To » Munging Considered Useful</"
+"a> pour découvrir un avis divergent.Certaines listes de diffusion ont des "
+"droits de publication restreints, avec une liste parallèle dédiée aux "
+"discussions.On peut citer comme exemples les « correctifs » ou les listes de "
+"« check-in », où les modifications logicielles sont publiées par un système "
+"de contrôle de version, mais où les discussions à leur sujet ont lieu sur "
+"une liste de diffusion destinée aux développeurs.Pour prendre en charge ce "
+"type de listes de diffusion, sélectionne « Réponse explicite » et configure "
+"l'option d'adresse « Reply-To: » pour qu'elle pointe vers la liste parallèle."
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1938,12 +1937,12 @@ msgstr ""
 "sont accessibles à tous. \n"
 "Tu peux utiliser ces variables dans les modèles : \n"
 "$hyperkitty_url: Lien permanent vers un message archivé dans Hyperkitty "
-"(uniquement dans « list:member:regular:footer » et « "
-"list:member:regular:header ») \n"
+"(uniquement dans « list:member:regular:footer » et « list:member:regular:"
+"header ») \n"
 "$listname: Nom de la liste de diffusion, par exemple ant@example.com \n"
 "$list_id: L'en-tête List-ID, par exemple ant.example.com \n"
-"$display_name: Nom d'affichage de la liste de diffusion par exemple e.g. Ant "
-"\n"
+"$display_name: Nom d'affichage de la liste de diffusion par exemple e.g. "
+"Ant \n"
 "$short_listname: Partie locale du nom de la liste par exemple ant \n"
 "$domain: La partie « domaine » du nom de la liste par exemple example.com \n"
 "$description: La brève description de la liste de diffusion \n"
@@ -1953,9 +1952,9 @@ msgstr ""
 "$site_email: L'adresse e-mail pour contacter les propriétaires du site \n"
 "$language: Le code de langue à deux lettres correspondant à la langue "
 "préférée de la liste par exemple fr, en, de \n"
-"Certains modèles acceptent des variables supplémentaires.Consulte ce <a "
-"href=\"https://docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/"
-"docs/templates.html#templated-texts\">document</a> \n"
+"Certains modèles acceptent des variables supplémentaires.Consulte ce <a href="
+"\"https://docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">document</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2192,70 +2191,70 @@ msgstr "Bannissements globaux"
 msgid "Mailman logo"
 msgstr "Logo de Mailman"
 
-#: templates/postorius/base.html:34 templates/postorius/base.html:117
+#: templates/postorius/base.html:34 templates/postorius/base.html:119
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
 msgstr "S'identifier"
 
-#: templates/postorius/base.html:38 templates/postorius/base.html:121
+#: templates/postorius/base.html:39 templates/postorius/base.html:124
 msgid "Sign Up"
 msgstr "S'inscrire"
 
-#: templates/postorius/base.html:53 templates/postorius/base.html:130
-#: templates/postorius/base.html:158
+#: templates/postorius/base.html:55 templates/postorius/base.html:134
+#: templates/postorius/base.html:162
 msgid "Account"
 msgstr "Compte"
 
-#: templates/postorius/base.html:57 templates/postorius/base.html:134
-#: templates/postorius/base.html:162
+#: templates/postorius/base.html:59 templates/postorius/base.html:138
+#: templates/postorius/base.html:166
 msgid "Mailman settings"
 msgstr "Paramètres de Mailman"
 
-#: templates/postorius/base.html:62 templates/postorius/base.html:139
-#: templates/postorius/base.html:167
+#: templates/postorius/base.html:64 templates/postorius/base.html:143
+#: templates/postorius/base.html:171
 msgid "Posting activity"
 msgstr "Activité de postage"
 
-#: templates/postorius/base.html:68 templates/postorius/base.html:144
-#: templates/postorius/base.html:173
+#: templates/postorius/base.html:70 templates/postorius/base.html:148
+#: templates/postorius/base.html:177
 msgid "Sign Out"
 msgstr "Se déconnecter"
 
-#: templates/postorius/base.html:78
+#: templates/postorius/base.html:80
 msgid "Lists"
 msgstr "Listes"
 
-#: templates/postorius/base.html:84 templates/postorius/domain/index.html:5
+#: templates/postorius/base.html:86 templates/postorius/domain/index.html:5
 #: templates/postorius/domain/index.html:11
 msgid "Domains"
 msgstr "Domaines"
 
-#: templates/postorius/base.html:90
+#: templates/postorius/base.html:92
 msgid "Bans"
 msgstr "Bannissements"
 
-#: templates/postorius/base.html:96
+#: templates/postorius/base.html:98
 msgid "System Information"
 msgstr "Système d'information"
 
-#: templates/postorius/base.html:102 templates/postorius/menu/list_nav.html:65
+#: templates/postorius/base.html:104 templates/postorius/menu/list_nav.html:65
 #: templates/postorius/user/all.html:8 templates/postorius/user/all.html:13
 msgid "Users"
 msgstr "Utilisateurs"
 
-#: templates/postorius/base.html:109 templates/postorius/lists/summary.html:33
+#: templates/postorius/base.html:111 templates/postorius/lists/summary.html:33
 msgid "Archives"
 msgstr "Archives"
 
-#: templates/postorius/base.html:197
+#: templates/postorius/base.html:201
 msgid "Postorius Documentation"
 msgstr "Documentation de Postorius"
 
-#: templates/postorius/base.html:201
+#: templates/postorius/base.html:205
 msgid "Postorius Version"
 msgstr "Version de Postorius"
 
-#: templates/postorius/base.html:204
+#: templates/postorius/base.html:208
 msgid "Happy Mailman Day!"
 msgstr "Joyeuse journée de Mailman !"
 
@@ -2509,11 +2508,17 @@ msgstr "Messages retenus"
 msgid "Subscription requests"
 msgstr "Demandes d'abonnement"
 
-#: templates/postorius/index.html:105
-msgid "unadvertised"
-msgstr "sans publicité"
+#: templates/postorius/index.html:106
+msgid "This list is unadvertised and hidden from non-admins."
+msgstr ""
 
-#: templates/postorius/index.html:141
+#: templates/postorius/index.html:107
+#, fuzzy
+#| msgid "Create list"
+msgid "Private list"
+msgstr "Créer la liste"
+
+#: templates/postorius/index.html:143
 msgid ""
 "Only lists that you are owner, moderator or subscriber for are shown here. "
 "Click to <a href=\"?all-lists\"> see all lists</a>."
@@ -2522,13 +2527,13 @@ msgstr ""
 "affichées ici. Cliquer pour voir <a href=\"?all-lists\">toutes les listes</"
 "a>."
 
-#: templates/postorius/index.html:145
+#: templates/postorius/index.html:148
 msgid "Only admins see unadvertised lists in the list index."
 msgstr ""
 "Seuls les administrateurs peuvent voir les listes non-publiées dans l'index "
 "des listes."
 
-#: templates/postorius/index.html:151
+#: templates/postorius/index.html:154
 msgid "There are currently no mailing lists."
 msgstr "Il n'y a aucune liste pour l'instant."
 
@@ -3735,6 +3740,9 @@ msgstr "Mot de passe mis à jour avec succès"
 #: views/user.py:528
 msgid "Successfully deleted account"
 msgstr "Le compte a bien été supprimé"
+
+#~ msgid "unadvertised"
+#~ msgstr "sans publicité"
 
 #~ msgid "You do not have permissions to visit this page."
 #~ msgstr "Vous n'avez pas l'autorisation de consulter cette page."
