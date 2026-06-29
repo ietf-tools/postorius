@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-27 00:51+0000\n"
-"PO-Revision-Date: 2026-06-28 02:01+0000\n"
+"PO-Revision-Date: 2026-06-29 07:01+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/he/>\n"
@@ -26,7 +26,7 @@ msgid ""
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
 "שם התחום ממנו יוגש מנשק המשתמש המקוון. יכול להיות זהה למארח הדוא״ל. ניתן "
-"לערוך את רשימת המארחים הזמינים דרך <a href=\"%s\">כאן</a>."
+"לערוך את רשימת המארחים הזמינים מ<a href=\"%s\">כאן</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -3555,7 +3555,7 @@ msgstr "המשתמש עודכן בהצלחה."
 
 #: views/user.py:490
 msgid "Password updated successfully"
-msgstr "הססמה עודכנה בהצלחה"
+msgstr "הסיסמה עודכנה בהצלחה"
 
 #: views/user.py:528
 msgid "Successfully deleted account"
