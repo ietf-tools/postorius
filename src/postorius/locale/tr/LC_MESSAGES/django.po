@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-27 00:51+0000\n"
-"PO-Revision-Date: 2026-05-30 11:01+0000\n"
+"PO-Revision-Date: 2026-06-29 07:01+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/tr/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.6.dev0\n"
+"X-Generator: Weblate 2026.7.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2437,13 +2437,11 @@ msgstr "Abonelik istekleri"
 
 #: templates/postorius/index.html:106
 msgid "This list is unadvertised and hidden from non-admins."
-msgstr ""
+msgstr "Bu liste tanıtılmıyor ve yönetici olmayan kullanıcılardan gizlendi."
 
 #: templates/postorius/index.html:107
-#, fuzzy
-#| msgid "Create list"
 msgid "Private list"
-msgstr "Liste oluştur"
+msgstr "Özel liste"
 
 #: templates/postorius/index.html:143
 msgid ""
