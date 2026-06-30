@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-27 00:51+0000\n"
-"PO-Revision-Date: 2026-05-21 08:53+0000\n"
+"PO-Revision-Date: 2026-06-29 07:01+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ro/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.6.dev0\n"
+"X-Generator: Weblate 2026.7.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2503,12 +2503,12 @@ msgstr "Cereri de abonare"
 #: templates/postorius/index.html:106
 msgid "This list is unadvertised and hidden from non-admins."
 msgstr ""
+"Această listă nu este făcută publică și este ascunsă utilizatorilor care nu "
+"sunt administratori."
 
 #: templates/postorius/index.html:107
-#, fuzzy
-#| msgid "Create list"
 msgid "Private list"
-msgstr "Creare listă"
+msgstr "Listă privată"
 
 #: templates/postorius/index.html:143
 msgid ""
