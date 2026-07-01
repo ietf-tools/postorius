@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-27 00:51+0000\n"
-"PO-Revision-Date: 2026-06-04 11:01+0000\n"
+"PO-Revision-Date: 2026-07-01 01:01+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.6\n"
+"X-Generator: Weblate 2026.7.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2377,13 +2377,11 @@ msgstr "入会申請"
 
 #: templates/postorius/index.html:106
 msgid "This list is unadvertised and hidden from non-admins."
-msgstr ""
+msgstr "このメーリングリストは非公開です。管理者以外には表示されません。"
 
 #: templates/postorius/index.html:107
-#, fuzzy
-#| msgid "Create list"
 msgid "Private list"
-msgstr "リストを作成"
+msgstr "非公開メーリングリスト"
 
 #: templates/postorius/index.html:143
 msgid ""
