@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-27 00:51+0000\n"
-"PO-Revision-Date: 2026-07-01 01:01+0000\n"
+"PO-Revision-Date: 2026-07-02 12:01+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -2528,7 +2528,7 @@ msgstr "選択したメッセージに処理を実行する"
 #: templates/postorius/lists/held_messages.html:126
 #: templates/postorius/lists/subscription_requests.html:42
 msgid "Accept"
-msgstr "許可"
+msgstr "承認"
 
 #: templates/postorius/lists/held_messages.html:31
 msgid "Accept: Deliver the selected messages to the list."
@@ -3354,7 +3354,7 @@ msgstr "メールアドレス {address} を {list} から退会しました。"
 
 #: views/list.py:859
 msgid "The selected messages were accepted"
-msgstr "選択したメッセージを受理しました"
+msgstr "選択したメッセージを承認しました"
 
 #: views/list.py:864
 msgid "The selected messages were rejected"
