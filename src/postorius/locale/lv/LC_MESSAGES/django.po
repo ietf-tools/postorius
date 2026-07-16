@@ -1,23 +1,22 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
-#, fuzzy
+# "ℂ𝕠𝕠𝕠𝕝 (𝕘𝕚𝕥𝕙𝕦𝕓.𝕔𝕠𝕞/ℂ𝕠𝕠𝕠𝕝)" <coool@mail.lv>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-27 00:51+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"PO-Revision-Date: 2026-07-16 16:01+0000\n"
+"Last-Translator: \"ℂ𝕠𝕠𝕠𝕝 (𝕘𝕚𝕥𝕙𝕦𝕓.𝕔𝕠𝕞/ℂ𝕠𝕠𝕠𝕝)\" <coool@mail.lv>\n"
+"Language-Team: Latvian <https://hosted.weblate.org/projects/gnu-mailman/"
+"postorius/lv/>\n"
+"Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
-"2);\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2;\n"
+"X-Generator: Weblate 2026.8.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -49,7 +48,7 @@ msgstr ""
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
 #: templates/postorius/index.html:89
 msgid "Description"
-msgstr ""
+msgstr "Apraksts"
 
 #: forms/domain_forms.py:59 templates/postorius/domain/index.html:23
 msgid "Alias Domain"
@@ -520,7 +519,7 @@ msgstr ""
 
 #: forms/list_forms.py:393
 msgid "Plain text"
-msgstr ""
+msgstr "Vienkāršs teksts"
 
 #: forms/list_forms.py:394
 msgid "Markdown text"
@@ -1531,7 +1530,7 @@ msgstr ""
 
 #: forms/user_forms.py:268
 msgid "Verified"
-msgstr ""
+msgstr "Apstiprināta"
 
 #: forms/user_forms.py:269
 msgid "Specifies whether or not this email address is verified"
@@ -1777,12 +1776,12 @@ msgstr ""
 #: templates/postorius/base.html:55 templates/postorius/base.html:134
 #: templates/postorius/base.html:162
 msgid "Account"
-msgstr ""
+msgstr "Konts"
 
 #: templates/postorius/base.html:59 templates/postorius/base.html:138
 #: templates/postorius/base.html:166
 msgid "Mailman settings"
-msgstr ""
+msgstr "Mailman iestatījumi"
 
 #: templates/postorius/base.html:64 templates/postorius/base.html:143
 #: templates/postorius/base.html:171
@@ -1861,7 +1860,7 @@ msgstr ""
 #: templates/postorius/lists/template_list.html:33
 #: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
-msgstr ""
+msgstr "Dzēst"
 
 #: templates/postorius/domain/confirm_delete.html:34
 #: templates/postorius/domain/template_delete.html:28
@@ -1884,7 +1883,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:46
 #: templates/postorius/user/manage.html:82
 msgid "Update"
-msgstr ""
+msgstr "Atjaunināt"
 
 #: templates/postorius/domain/index.html:14
 msgid "Add Domain"
@@ -1909,7 +1908,7 @@ msgstr ""
 
 #: templates/postorius/domain/index.html:56
 msgid "Add"
-msgstr ""
+msgstr "Pievienot"
 
 #: templates/postorius/domain/index.html:59
 #: templates/postorius/domain/template_add.html:6
@@ -2228,7 +2227,7 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:47
 msgid "Subject"
-msgstr ""
+msgstr "Temats"
 
 #: templates/postorius/lists/held_messages.html:48
 msgid "Sender"
@@ -2403,7 +2402,7 @@ msgstr ""
 
 #: templates/postorius/lists/subscription_requests.html:22
 msgid "Date"
-msgstr ""
+msgstr "Datums"
 
 #: templates/postorius/lists/subscription_requests.html:45
 msgid "Rejection reason"
@@ -2580,7 +2579,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:49
 #: templates/postorius/user/subscriptions.html:8 templatetags/nav_helpers.py:43
 msgid "Subscriptions"
-msgstr ""
+msgstr "Abonementi"
 
 #: templates/postorius/menu/user_nav.html:8
 msgid "Global Mailman preferences"
@@ -2636,7 +2635,7 @@ msgstr ""
 
 #: templates/postorius/user/all.html:20
 msgid "Search"
-msgstr ""
+msgstr "Meklēt"
 
 #: templates/postorius/user/all.html:35
 msgid "User"
@@ -2651,7 +2650,7 @@ msgstr ""
 #: templates/postorius/user/confirm_delete.html:22
 #: templates/postorius/user/manage.html:141
 msgid "Delete Account"
-msgstr ""
+msgstr "Dzēst kontu"
 
 #: templates/postorius/user/confirm_delete.html:17
 msgid ""
@@ -2697,7 +2696,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:60
 #: templates/postorius/user/manage.html:96
 msgid "List"
-msgstr ""
+msgstr "Saraksts"
 
 #: templates/postorius/user/manage.html:62
 #: templates/postorius/user/manage.html:98
@@ -2723,7 +2722,7 @@ msgstr ""
 
 #: templates/postorius/user/manage.html:118
 msgid "Username"
-msgstr ""
+msgstr "Lietotājvārds"
 
 #: templates/postorius/user/manage.html:122
 msgid "Superuser"
@@ -3228,4 +3227,4 @@ msgstr ""
 
 #: views/user.py:528
 msgid "Successfully deleted account"
-msgstr ""
+msgstr "Konts veiksmīgi izdzēsts"
