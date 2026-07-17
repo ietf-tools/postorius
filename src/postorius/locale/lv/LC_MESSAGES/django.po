@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-27 00:51+0000\n"
-"PO-Revision-Date: 2026-07-16 16:01+0000\n"
+"PO-Revision-Date: 2026-07-17 18:01+0000\n"
 "Last-Translator: \"ℂ𝕠𝕠𝕠𝕝 (𝕘𝕚𝕥𝕙𝕦𝕓.𝕔𝕠𝕞/ℂ𝕠𝕠𝕠𝕝)\" <coool@mail.lv>\n"
 "Language-Team: Latvian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/lv/>\n"
@@ -330,7 +330,7 @@ msgstr ""
 #: forms/list_forms.py:234 templates/postorius/domain/template_delete.html:27
 #: templates/postorius/lists/template_delete.html:24
 msgid "Confirm"
-msgstr ""
+msgstr "Apstiprināt"
 
 #: forms/list_forms.py:235
 msgid "Moderate"
