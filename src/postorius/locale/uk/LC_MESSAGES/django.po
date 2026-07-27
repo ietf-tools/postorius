@@ -6,7 +6,7 @@
 # Artem <artem@molotov.work>, 2022.
 # Serhii Horichenko <m@sgg.im>, 2023, 2024.
 # Сергій <sergiy.goncharuk.1@gmail.com>, 2024.
-# Serhii Horichenko <serhii@horichenko.com>, 2024, 2025.
+# Serhii Horichenko <serhii@horichenko.com>, 2024, 2025, 2026.
 # Максим Горпиніч <maksimgorpinic2005a@gmail.com>, 2025.
 # Максим Горпиніч <maksimgorpinic4@gmail.com>, 2025.
 msgid ""
@@ -14,17 +14,17 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-27 00:51+0000\n"
-"PO-Revision-Date: 2025-06-26 04:01+0000\n"
-"Last-Translator: Максим Горпиніч <maksimgorpinic4@gmail.com>\n"
+"PO-Revision-Date: 2026-07-27 23:01+0000\n"
+"Last-Translator: Serhii Horichenko <serhii@horichenko.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/uk/>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.13-dev\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 2026.8.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -699,7 +699,7 @@ msgstr ""
 "Відкинути: це просто відкидає повідомлення, без надсилання сповіщення "
 "авторові допису.\n"
 "Схвалити: схвалює будь-які дописи без подальших перевірок.\n"
-"Типова дія: запустити додаткові перевірки і схвалити повідомлення."
+"Типова дія: запустити додаткові перевірки та схвалити повідомлення."
 
 #: forms/list_forms.py:512
 msgid "Default action to take when a non-member posts to the list"
@@ -1206,33 +1206,33 @@ msgid ""
 "the Reply-To: address option to point to the parallel list."
 msgstr ""
 "Куди спрямовуються відповіді на повідомлення списку розсилки? Для більшості "
-"списків розсилки наполегливо рекомендується використовувати опцію «Без "
-"змін».\n"
-"Ця опція контролює дії Mailman із заголовком «Відповісти:» у повідомленнях, "
-"що проходять через цей список розсилки. Якщо встановлено значення «Без "
-"змін», Mailman не додає заголовок «Відповісти:», хоча, якщо він присутній у "
-"вихідному повідомленні, його можна видалити залежно від налаштувань "
-"«Відповісти на першу смугу». Встановлення цього значення на «Відповісти на "
+"списків розсилки наполегливо рекомендується використовувати опцію \"Без "
+"змін\" (No Munging).\n"
+"Ця опція контролює дії Mailman із заголовком Reply-To: у повідомленнях, що "
+"проходять через цей список розсилки. Якщо встановлено значення \"Без змін\" "
+"(No Munging), Mailman не додає заголовок Reply-To:, хоча, якщо він присутній "
+"у вихідному повідомленні, його можна видалити залежно від налаштувань «"
+"Відповісти на першу смугу». Встановлення цього значення на «Відповісти на "
 "список» або будь-якого з налаштувань «Явна відповідь» призведе до того, що "
-"Mailman вставлятиме певний заголовок «Відповісти:» у всі повідомлення, "
-"додаючи або замінюючи заголовок у вихідному повідомленні залежно від "
-"налаштувань «Відповісти на першу смугу». «Явна відповідь» вставляє значення "
-"«Явна адреса відповіді», «Відповісти йде до списку» вставляє адресу "
-"надсилання списку розсилки. «Явна відповідь на» встановлена; «Копія не "
-"додана» корисна для списків розсилки лише для оголошень, де ви хочете "
-"уникнути відповіді на адресу списку розсилки. Існує багато причин не вводити "
-"або замінювати заголовок «Відповісти:». Одна з них полягає в тому, що деякі "
-"автори розсилки залежать від власних налаштувань «Відповісти:» для передачі "
-"своєї дійсної адреси зворотного зв'язку. Ще одна причина полягає в тому, що "
-"зміна поля «Відповісти:» значно ускладнює надсилання приватних відповідей. "
-"Загальне обговорення цього питання див. у статті <a href=\"http://marc."
-"merlins.org/netrants/reply-to-harmful.html\">«Зміна відповіді: вважається "
-"шкідливою»</a>. Окрему думку див. у статті <a href=\"http://marc.merlins.org/"
-"netrants/reply-to-useful.html\">«Зміна відповіді: вважається корисною»</a>. "
-"Деякі списки розсилки мають обмежені права на публікації, а паралельний "
-"список призначений для обговорень. Прикладами є «патчі» або «списки "
-"перевірки», де зміни програмного забезпечення публікуються системою контролю "
-"версій, але обговорення змін відбувається у списку розсилки розробників. Щоб "
+"Mailman вставлятиме певний заголовок Reply-To: у всі повідомлення, додаючи "
+"або замінюючи заголовок у вихідному повідомленні залежно від налаштувань «"
+"Відповісти на першу смугу». «Явна відповідь» вставляє значення «Явна адреса "
+"відповіді», «Відповісти йде до списку» вставляє адресу надсилання списку "
+"розсилки. «Явна відповідь на» встановлена; «Копія не додана» корисна для "
+"списків розсилки лише для оголошень, де ви хочете уникнути відповіді на "
+"адресу списку розсилки. Існує багато причин не вводити або замінювати "
+"заголовок Reply-To:. Одна з них полягає в тому, що деякі автори розсилки "
+"залежать від власних налаштувань Reply-To: для передачі своєї дійсної адреси "
+"зворотного зв'язку. Ще одна причина полягає в тому, що зміна поля Reply-To: "
+"значно ускладнює надсилання приватних відповідей. Загальне обговорення цього "
+"питання див. у статті <a href=\"http://marc.merlins.org/netrants/reply-to-"
+"harmful.html\">`Reply-To' вважається шкідливим</a>. Окрему думку див. у "
+"статті <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">"
+"Зміна `Reply-To' вважається корисною</a>. Деякі списки розсилки мають "
+"обмежені права на публікації, а паралельний список призначений для "
+"обговорень. Прикладами є \"патчі\" або \"списки перевірки\", де зміни "
+"програмного забезпечення публікуються системою контролю версій, але "
+"обговорення змін відбувається у списку розсилки розробників. Щоб "
 "підтримувати ці типи списків розсилки, виберіть «Явна відповідь» і "
 "встановіть параметр адреси «Відповісти:» так, щоб він вказував на "
 "паралельний список."
@@ -2138,11 +2138,11 @@ msgstr "Сторінка або не існує, або була переміщ�
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "Забагато запитів"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
-msgstr ""
+msgstr "Ви робите забагато запитів."
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2479,13 +2479,11 @@ msgstr "Запити на підписку"
 
 #: templates/postorius/index.html:106
 msgid "This list is unadvertised and hidden from non-admins."
-msgstr ""
+msgstr "Цей список прихований від неадміністраторів."
 
 #: templates/postorius/index.html:107
-#, fuzzy
-#| msgid "Create list"
 msgid "Private list"
-msgstr "Створити список"
+msgstr "Приватний список"
 
 #: templates/postorius/index.html:143
 msgid ""
@@ -2632,16 +2630,18 @@ msgstr "Прийняти"
 
 #: templates/postorius/lists/held_messages.html:31
 msgid "Accept: Deliver the selected messages to the list."
-msgstr ""
+msgstr "Прийняти: Доставити вибрані повідомлення до списку."
 
 #: templates/postorius/lists/held_messages.html:34
 msgid ""
 "Reject: Discard the messages and send a rejection notice to each sender."
 msgstr ""
+"Відхилити: Відкинути ці повідомлення та надіслати сповіщення про відхилення "
+"кожному відправникові."
 
 #: templates/postorius/lists/held_messages.html:37
 msgid "Discard: Silently delete the messages without notifying the senders."
-msgstr ""
+msgstr "Відкинути: Тихо видалити ці повідомлення без сповіщень відправникам."
 
 #: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
@@ -2694,19 +2694,21 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:128
 msgid "Accept: Deliver this message to the list."
-msgstr ""
+msgstr "Прийняти: Доставити це повідомлення до цього списку."
 
 #: templates/postorius/lists/held_messages.html:131
 msgid "Reject: Discard this message and send a rejection notice to the sender."
 msgstr ""
+"Відхилити: Відкинути це повідомлення та надіслати сповіщення про відхилення "
+"відправникові."
 
 #: templates/postorius/lists/held_messages.html:134
 msgid "Discard: Silently delete this message without notifying the sender."
-msgstr ""
+msgstr "Відкинути: Тихо видалити це повідомлення без сповіщень відправникові."
 
 #: templates/postorius/lists/held_messages.html:139
 msgid "Show Source"
-msgstr ""
+msgstr "Показати джерело"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
