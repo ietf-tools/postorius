@@ -59,6 +59,7 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
   template. (see !1119)
 * Guard account_signup navbar links when SOCIALACCOUNT_ONLY=True (See !1117)
 * Fix moderation action can't be set if nonmember is also owner.  (Closes #646)
+* Update help text for Display Name to clarify DMARC usage. (Fixes #629)
 
 Security
 --------
