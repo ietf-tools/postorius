@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-27 00:51+0000\n"
+"POT-Creation-Date: 2026-08-04 10:51-0700\n"
 "PO-Revision-Date: 2025-10-10 18:07+0000\n"
 "Last-Translator: Besnik Bleta <besnik@programeshqip.org>\n"
 "Language-Team: Albanian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -195,7 +195,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Moderim"
 
-#: forms/fields.py:191 forms/list_forms.py:1311
+#: forms/fields.py:191 forms/list_forms.py:1314
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Parazgjedhje liste"
@@ -351,7 +351,8 @@ msgstr "Ju lutemi, jepni një adresë email të vlefshme."
 msgid "Your name (optional)"
 msgstr "Emri juaj (në daçi)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:554
+#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Adresë Parësore ({})"
 
@@ -436,8 +437,8 @@ msgstr "Përgjegjës Sajti"
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
-#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
-#: forms/list_forms.py:1309 forms/user_forms.py:63
+#: forms/list_forms.py:1211 forms/list_forms.py:1220 forms/list_forms.py:1244
+#: forms/list_forms.py:1312 forms/user_forms.py:63
 msgid "Yes"
 msgstr "Po"
 
@@ -449,8 +450,8 @@ msgstr "Po"
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
-#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
-#: forms/list_forms.py:1310 forms/user_forms.py:63
+#: forms/list_forms.py:1211 forms/list_forms.py:1220 forms/list_forms.py:1244
+#: forms/list_forms.py:1313 forms/user_forms.py:63
 msgid "No"
 msgstr "Jo"
 
@@ -639,8 +640,8 @@ msgstr ""
 "është e aktivizuar.  Zërat janë ose adresa email ose shprehje të rregullta "
 "që kanë përputhje me adresa email.  Shprehjet e rregullta janë zëra që "
 "fillojnë meh `^' dhe për të cilat kërkohen përputhje kundrejt çdo adrese "
-"marrësi te mesazhi. Kërkimi i përputhjeve kryhet përmes funksionit Python re."
-"match(), që do të thotë se përdoren në fillim të vargut."
+"marrësi te mesazhi. Kërkimi i përputhjeve kryhet përmes funksionit Python "
+"re.match(), që do të thotë se përdoren në fillim të vargut."
 
 #: forms/list_forms.py:469
 msgid "Require Explicit Destination"
@@ -856,10 +857,12 @@ msgstr ""
 "dhe Moderimi për jo-anëtarë të vihet si Hidhe Tej."
 
 #: forms/list_forms.py:641
+#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Shprehje e rregullt e pavlefshme aliasi: {}: {}"
 
 #: forms/list_forms.py:648
+#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Email i pavlefshëm aliasi: {}"
 
@@ -964,11 +967,11 @@ msgid ""
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
 "Adresa email dhe shprehje të rregullta që kërkojnë për përputhje në adresa "
-"email, një për rresht. Shprehjet e rregullta fillojnë me '^', si te '^."
-"*@example\\.com'. Veprimi për zbutje DMARC do të aplikohet në postime Nga: "
-"të një adrese që ka përputhje, pa u marrë parasysh dallimi shkonjë e madhe "
-"shkronjë e vogël, një nga këto adresa, ose rregullsi, pavarësisht rregullash "
-"DMARC mbi Nga: të përkatësisë."
+"email, një për rresht. Shprehjet e rregullta fillojnë me '^', si te "
+"'^.*@example\\.com'. Veprimi për zbutje DMARC do të aplikohet në postime "
+"Nga: të një adrese që ka përputhje, pa u marrë parasysh dallimi shkonjë e "
+"madhe shkronjë e vogël, një nga këto adresa, ose rregullsi, pavarësisht "
+"rregullash DMARC mbi Nga: të përkatësisë."
 
 #: forms/list_forms.py:741
 msgid "DMARC rejection notice"
@@ -1349,8 +1352,8 @@ msgid ""
 "If you choose yes, decide whether you want Mailman to discard the original "
 "email, or forward it on to the system as a normal mail command."
 msgstr ""
-"A duhet Mailman-i të dërgojë një vetëpërgjigje te email-e dërguar te adresa -"
-"request? Nëse zgjidhni po, vendosni nëse doni që Mailman-i të hedhë tej "
+"A duhet Mailman-i të dërgojë një vetëpërgjigje te email-e dërguar te adresa "
+"-request? Nëse zgjidhni po, vendosni nëse doni që Mailman-i të hedhë tej "
 "email-in origjinal, apo ta përcjellë te sistemi si urdhër normal poste."
 
 #: forms/list_forms.py:1046
@@ -1367,8 +1370,8 @@ msgstr "Periudhë afati vetëpërgjigjesh"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Numër ditësh mes vetëpërgjigjesh për adresën e listës së postimeve, ose atë "
@@ -1389,7 +1392,7 @@ msgstr ""
 "mbajtur për miratim. Nëse thoni “Jo”, përdoruesve s’do t’u dërgohen njoftime "
 "rreth pritjes për miratim për mesazhe të tyre."
 
-#: forms/list_forms.py:1075 forms/list_forms.py:1316
+#: forms/list_forms.py:1075 forms/list_forms.py:1319
 msgid "Send welcome message"
 msgstr "Dërgo mesazh mirëseardhjeje"
 
@@ -1507,30 +1510,33 @@ msgid "Display name"
 msgstr "Emër në ekran"
 
 #: forms/list_forms.py:1172
-msgid "Display name is the name shown in the web interface."
-msgstr "Emri në ekran është emri i shfaqur te ndërfaqja web."
+msgid ""
+"Display name is the name shown in the web interface and is also used in "
+"DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
+"list_display_name <list@example.com>\")."
+msgstr ""
 
-#: forms/list_forms.py:1175
+#: forms/list_forms.py:1178
 msgid "Subject prefix"
 msgstr "Parashtesë subjekti"
 
-#: forms/list_forms.py:1180
+#: forms/list_forms.py:1183
 msgid "Preferred Language"
 msgstr "Gjuhë e Parapëlqyer"
 
-#: forms/list_forms.py:1186
+#: forms/list_forms.py:1189
 msgid "Members List Visibility"
 msgstr "Dukshmëri Anëtarësh Liste"
 
-#: forms/list_forms.py:1191
+#: forms/list_forms.py:1194
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "Cilit i lejohet të shohë listë anëtarësh për këtë Listë Postimesh?"
 
-#: forms/list_forms.py:1210
+#: forms/list_forms.py:1213
 msgid "Gateway to mail"
 msgstr "Kanal për postë"
 
-#: forms/list_forms.py:1212
+#: forms/list_forms.py:1215
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
@@ -1538,11 +1544,11 @@ msgstr ""
 "Flamurkë që tregon se postimet te grupi i lidhur i lajmeve duhen kaluar te "
 "lista"
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1222
 msgid "Gateway to news"
 msgstr "Kanal për lajme"
 
-#: forms/list_forms.py:1221
+#: forms/list_forms.py:1224
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
@@ -1550,28 +1556,28 @@ msgstr ""
 "Flamurkë që tregon se postimet te lista duhen kaluar te grupi i lidhur i "
 "lajmeve."
 
-#: forms/list_forms.py:1226
+#: forms/list_forms.py:1229
 msgid "Linked Newsgroup"
 msgstr "Grup Lajmesh i Lidhur"
 
-#: forms/list_forms.py:1228
+#: forms/list_forms.py:1231
 msgid "The name of the linked newsgroup."
 msgstr "Emri i grupit të lidhur të lajmeve."
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1234
 msgid "Newsgroup moderation"
 msgstr "Moderim grupi lajmesh"
 
-#: forms/list_forms.py:1236
+#: forms/list_forms.py:1239
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr ""
 "Rregullat e moderimit të grupit të lidhur të lajmeve, nëse ka të tilla."
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1246
 msgid "NNTP Include subject prefix "
 msgstr "Parashtesë subjekti NNTP Include "
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1248
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1579,11 +1585,11 @@ msgstr ""
 "Flamurkë që tregon nëse “Parashtesa Subjektesh” i listës duhet përfshirë apo "
 "jo te postime të kaluar te usenet."
 
-#: forms/list_forms.py:1255
+#: forms/list_forms.py:1258
 msgid "Emails to mass subscribe"
 msgstr "Email-e për pajtim në masë"
 
-#: forms/list_forms.py:1257
+#: forms/list_forms.py:1260
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1601,43 +1607,43 @@ msgstr ""
 "gjonnika@shembull.com (Gjon Nika)\n"
 "Për përshoqërim emri në ekran me adresën përdorni tre të fundit\n"
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1271
 msgid "Pre confirm"
 msgstr "Pararipohojeni"
 
-#: forms/list_forms.py:1271
+#: forms/list_forms.py:1274
 msgid "If checked, users will not have to confirm their subscription."
 msgstr ""
 "Nëse i vihet shenjë, përdoruesve s’do t’ju duhet të ripohojnë pajtimin e "
 "tyre."
 
-#: forms/list_forms.py:1277
+#: forms/list_forms.py:1280
 msgid "Pre approved"
 msgstr "I paramiratuar"
 
-#: forms/list_forms.py:1280
+#: forms/list_forms.py:1283
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "Nëse i vihet shenjë, moderatorëve s’do t’ju duhet të miratojnë kërkesën për "
 "pajtim."
 
-#: forms/list_forms.py:1287
+#: forms/list_forms.py:1290
 msgid "Pre Verified"
 msgstr "E paraverifikuar"
 
-#: forms/list_forms.py:1290
+#: forms/list_forms.py:1293
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "Nëse i vihet shenjë, përdoruesve s’do t’ju duhet të verifikojnë se adresa e "
 "tyre email është e vlefshme."
 
-#: forms/list_forms.py:1297
+#: forms/list_forms.py:1300
 msgid "Invitation"
 msgstr "Ftesë"
 
-#: forms/list_forms.py:1300
+#: forms/list_forms.py:1303
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1646,7 +1652,7 @@ msgstr ""
 "dërgohet një ftesë për të marrë pjesë te lista dhe do të pajtohen në të, në "
 "rast pranimi."
 
-#: forms/list_forms.py:1318
+#: forms/list_forms.py:1321
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1656,71 +1662,71 @@ msgstr ""
 "send_welcome_message do të shpërfillet për këta pajtimtarë dhe do të "
 "dërgohet ose jo një mesazh mirëseardhjeje, bazuar te zgjedhja."
 
-#: forms/list_forms.py:1358
+#: forms/list_forms.py:1361
 msgid "Emails to Unsubscribe"
 msgstr "Email-e për Shpajtim"
 
-#: forms/list_forms.py:1359
+#: forms/list_forms.py:1362
 msgid "Add one email address on each line"
 msgstr "Shtoni një adresë email në secilin rresht"
 
-#: forms/list_forms.py:1375
+#: forms/list_forms.py:1378
 msgid "Default antispam action"
 msgstr "Veprim antispam parazgjedhje"
 
-#: forms/list_forms.py:1380
+#: forms/list_forms.py:1383
 msgid "Header"
 msgstr "Krye"
 
-#: forms/list_forms.py:1381
+#: forms/list_forms.py:1384
 msgid "Email header to filter on (case-insensitive)."
 msgstr ""
 "Krye email-i për t’u filtruar (shkrimi me të mëdha a të vogla s’ndryshon "
 "gjë)."
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1386
 msgid "Please enter a header."
 msgstr "Ju lutemi, jepni një krye."
 
-#: forms/list_forms.py:1384
+#: forms/list_forms.py:1387
 msgid "Please enter a valid header."
 msgstr "Ju lutemi, jepni një krye të vlefshme."
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1391
 msgid "Pattern"
 msgstr "Rregullsi"
 
-#: forms/list_forms.py:1390
+#: forms/list_forms.py:1393
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
 "Shprehje e rregullt për përputhje me vlerën e kreut (s’merret parasysh "
 "dallimi shkronjë e madhe shkronjë e vogël)."
 
-#: forms/list_forms.py:1394
+#: forms/list_forms.py:1397
 msgid "Please enter a pattern."
 msgstr "Ju lutemi, jepni një rregullsi."
 
-#: forms/list_forms.py:1395
+#: forms/list_forms.py:1398
 msgid "Please enter a valid pattern."
 msgstr "Ju lutemi, jepni një rregullsi të vlefshme."
 
-#: forms/list_forms.py:1399 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1402 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "Veprim"
 
-#: forms/list_forms.py:1400
+#: forms/list_forms.py:1403
 msgid "Please enter a valid action."
 msgstr "Ju lutemi, jepni një veprim të vlefshëm."
 
-#: forms/list_forms.py:1403
+#: forms/list_forms.py:1406
 msgid "Action to take when a header matches"
 msgstr "Veprim për t’u bërë kur ka përputhje me një krye"
 
-#: forms/list_forms.py:1438
+#: forms/list_forms.py:1441
 msgid "Select Email"
 msgstr "Përzgjidhni Email"
 
-#: forms/list_forms.py:1464
+#: forms/list_forms.py:1467
 msgid "Data"
 msgstr "Të dhëna"
 
@@ -1812,6 +1818,7 @@ msgstr ""
 "përdoret për njoftime tuajat me email dhe gjëra të tilla të ngjashme."
 
 #: forms/user_forms.py:170
+#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "S’caktohet dot delivery_status si {}"
 
@@ -1833,8 +1840,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1847,9 +1854,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Shënim: Mos shtoni te gjedhe ndonjë lëndë të fshehtë, ngaqë janë të "
 "përdorshme publikisht.\n"
@@ -1868,9 +1875,9 @@ msgstr ""
 "$site_email: Adresa email për t’u lidhur me të zotët e sajtit \n"
 "$language: Kodi me dy shkronja i gjuhës për gjuhën e parapëlqyer të listës, "
 "për shembull, sq, fr, it \n"
-"Disa gjedhe pranojnë ndryshore shtesë. Shihni <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">këtë dokumentim</a> \n"
+"Disa gjedhe pranojnë ndryshore shtesë. Shihni <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">këtë dokumentim</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2550,8 +2557,8 @@ msgid "Header filters"
 msgstr "Filtra kryesh"
 
 #: templates/postorius/lists/header_matches.html:68
-#: templates/postorius/lists/memberoptions.html:20
-#: templates/postorius/lists/memberoptions.html:28
+#: templates/postorius/lists/memberoptions.html:21
+#: templates/postorius/lists/memberoptions.html:31
 #: templates/postorius/lists/settings.html:30
 #: templates/postorius/user/list_options.html:28
 #: templates/postorius/user/mailman_settings.html:23
@@ -2791,13 +2798,13 @@ msgstr "Që të vizitoni arkivat e kësaj liste, duhet të bëni hyrjen."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Arkiva</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Arkiva</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2839,16 +2846,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Për t’u pajtuar, mund të dërgoni një email me 'subscribe' te "
 "subjekti, për\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>,\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>,\n"
 "                ose të përdorni formularin më poshtë:\n"
 "            "
 
@@ -3225,7 +3232,7 @@ msgstr "U regjistrua Përkatësi e Re"
 msgid "Domain %s updated"
 msgstr "U përditësua përkatësia %s"
 
-#: views/domain.py:132 views/list.py:1034
+#: views/domain.py:132 views/list.py:1044
 msgid "Please check the errors below"
 msgstr "Ju lutemi, kontrolloni gabimet më poshtë"
 
@@ -3240,22 +3247,26 @@ msgid "The domain could not be deleted: %s"
 msgstr "Përkatësia s’u fshi dot: %s"
 
 #: views/domain.py:185
+#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "U shtua {} si pronar për {}"
 
 #: views/domain.py:220
+#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} s’është pronar për {}"
 
 #: views/domain.py:230
+#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "U hoq {} si pronar për {}"
 
 #: views/generic.py:116
+#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "Email-i {} është dëbuar."
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1576
+#: views/generic.py:122 views/generic.py:137 views/list.py:1586
 #, python-format
 msgid "An error occurred: %s"
 msgstr "Ndodhi një gabim: %s"
@@ -3266,67 +3277,75 @@ msgid "Invalid data: %s"
 msgstr "Të dhëna të pavlefshme: %s"
 
 #: views/generic.py:132
+#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "Email-it {} i është hequr dëbimi"
 
-#: views/list.py:151
+#: views/list.py:152
+#, python-brace-format
 msgid "List {}s"
 msgstr "Lista {}s"
 
-#: views/list.py:168
+#: views/list.py:169
+#, python-brace-format
 msgid "Add {}"
 msgstr "Shtoni {}"
 
-#: views/list.py:171
+#: views/list.py:172
+#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "S’u gjetën {}s që përputhen me kërkimin."
 
-#: views/list.py:174
+#: views/list.py:175
+#, python-brace-format
 msgid "List has no {}s"
 msgstr "Lista s’ka {}s"
 
-#: views/list.py:186
+#: views/list.py:187
 msgid "The selected members have been unsubscribed"
 msgstr "Anëtarët e përzgjedhur u shpajtuan"
 
-#: views/list.py:206
+#: views/list.py:207
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
 msgstr "{email} u shtua me rolin {role}"
 
-#: views/list.py:255
+#: views/list.py:256
 msgid "Member does not exist"
 msgstr "Anëtari s’ekziston"
 
-#: views/list.py:281
+#: views/list.py:289
 msgid "The member's preferences have been updated."
 msgstr "Parapëlqimet e anëtarit u përditësuan."
 
-#: views/list.py:291
+#: views/list.py:300
 msgid "No change to the member's moderation."
 msgstr "Pa ndryshime te moderimi i anëtarëve."
 
-#: views/list.py:307
+#: views/list.py:316
 msgid "The member's moderation settings have been updated."
 msgstr "Rregullimet mbi moderimin e anëtarëve janë përditësuar."
 
-#: views/list.py:522
+#: views/list.py:532
+#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "S’jeni i pajtuar te {}."
 
-#: views/list.py:537
+#: views/list.py:547
 msgid "You are already subscribed"
 msgstr "Jeni i regjistruar tashmë"
 
-#: views/list.py:549
+#: views/list.py:559
+#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "Pajtimi u ndryshua në {}"
 
-#: views/list.py:554
+#: views/list.py:564
+#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Diç shkoi ters. Ju lutemi, riprovoni. {} {}"
 
-#: views/list.py:608
+#: views/list.py:618
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
@@ -3334,29 +3353,29 @@ msgstr ""
 "Kërkesa juaj për pajtim u parashtrua dhe është në pritje të miratimit nga "
 "moderatorë."
 
-#: views/list.py:616
+#: views/list.py:626
 #, python-format
 msgid "You are subscribed to %s."
 msgstr "Jeni pajtuar te %s."
 
-#: views/list.py:621 views/list.py:657
+#: views/list.py:631 views/list.py:667
 msgid "Something went wrong. Please try again."
 msgstr "Diç shkoi ters. Ju lutemi, riprovoni."
 
-#: views/list.py:653
+#: views/list.py:663
 msgid "Please check your inbox for further instructions"
 msgstr "Për udhëzime të mëtejshme kontrolloni mesazhet tuaj të marrë"
 
-#: views/list.py:677
+#: views/list.py:687
 msgid "You can only unsubscribe yourself."
 msgstr "Mund të shpajtoni vetëm veten."
 
-#: views/list.py:683
+#: views/list.py:693
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr "Keni një shpajtim pezull në pritje të miratimit nga moderatorë."
 
-#: views/list.py:694
+#: views/list.py:704
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
@@ -3364,22 +3383,22 @@ msgstr ""
 "Kërkesa juaj për shpajtim u parashtrua dhe është në pritje të miratimit nga "
 "moderatorë."
 
-#: views/list.py:702
+#: views/list.py:712
 #, python-format
 msgid "%s has been unsubscribed from this list."
 msgstr "%s është shpajtuar prej kësaj liste."
 
-#: views/list.py:739
+#: views/list.py:749
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
 msgstr "Adresa %(address)s është ftuar te %(list)s."
 
-#: views/list.py:744
+#: views/list.py:754
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
 msgstr "Adresa %(address)s është pajtuar te %(list)s."
 
-#: views/list.py:749
+#: views/list.py:759
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
@@ -3387,202 +3406,204 @@ msgstr ""
 " Pajtimi mund të jetë në pritje të verifikimit të adresës, ripohimit ose "
 "miratimit si i saktë."
 
-#: views/list.py:767 views/list.py:837
+#: views/list.py:777 views/list.py:847
 #, python-format
 msgid "The email address %s is not valid."
 msgstr "Adresa email %s s’është e vlefshme."
 
-#: views/list.py:806
+#: views/list.py:816
 msgid "Please fill out the form correctly."
 msgstr "Ju lutemi, plotësojeni saktë formularin."
 
-#: views/list.py:824
+#: views/list.py:834
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr "Këto adresa {address} janë shpajtuar prej {list}."
 
-#: views/list.py:859
+#: views/list.py:869
 msgid "The selected messages were accepted"
 msgstr "Mesazhet e përzgjedhur u pranuan"
 
-#: views/list.py:864
+#: views/list.py:874
 msgid "The selected messages were rejected"
 msgstr "Mesazhet e përzgjedhur u hodhën poshtë"
 
-#: views/list.py:869
+#: views/list.py:879
 msgid "The selected messages were discarded"
 msgstr "Mesazhet e përzgjedhur u hodhën tej"
 
-#: views/list.py:872
+#: views/list.py:882
 msgid "Message could not be found"
 msgstr "Mesazhi s’u gjet dot"
 
-#: views/list.py:903
+#: views/list.py:913
 msgid "The message was accepted"
 msgstr "Mesazhi u pranua"
 
-#: views/list.py:906
+#: views/list.py:916
 msgid "The message was rejected"
 msgstr "Mesazhi u hodh poshtë"
 
-#: views/list.py:909
+#: views/list.py:919
 msgid "The message was discarded"
 msgstr "Mesazhi u hodh tej"
 
-#: views/list.py:912
+#: views/list.py:922
 msgid "Held message was not found."
 msgstr "S’u gjetën mesazhe të mbajtur."
 
-#: views/list.py:926
+#: views/list.py:936
+#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "Veprim moderimi për {} u caktua si {}"
 
-#: views/list.py:934
+#: views/list.py:944
+#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "S’u arrit të caktohet veprim moderimi për {}"
 
-#: views/list.py:990
+#: views/list.py:1000
 msgid "Choose a Domain"
 msgstr "Zgjidhni Përkatësi"
 
-#: views/list.py:1014
+#: views/list.py:1024
 msgid "List created"
 msgstr "Lista u krijuar"
 
-#: views/list.py:1026
+#: views/list.py:1036
 msgid "Mailing List already exists."
 msgstr "Lista e Postimeve ekziston tashmë."
 
-#: views/list.py:1206
+#: views/list.py:1216
 msgid "Subscriptions pending user confirmation"
 msgstr "Pajtime në pritje të ripohimit nga përdoruesi"
 
-#: views/list.py:1219
+#: views/list.py:1229
 msgid "Subscriptions pending approval"
 msgstr "Pajtime në pritje të miratimit"
 
-#: views/list.py:1232
+#: views/list.py:1242
 msgid "Un-subscriptions pending approval"
 msgstr "Shpajtime në pritje të miratimit"
 
-#: views/list.py:1281
+#: views/list.py:1291
 msgid "The request has been accepted."
 msgstr "Kërkesa u pranua."
 
-#: views/list.py:1282
+#: views/list.py:1292
 msgid "The request has been rejected."
 msgstr "Kërkesa u hodh poshtë."
 
-#: views/list.py:1283
+#: views/list.py:1293
 msgid "The request has been discarded."
 msgstr "Kërkesa u hodh tej."
 
-#: views/list.py:1284
+#: views/list.py:1294
 msgid "The request has been defered."
 msgstr "Kërkesa është shtyrë."
 
-#: views/list.py:1304
+#: views/list.py:1314
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "Kërkesa është moderuar tashmë: %s"
 
-#: views/list.py:1308
+#: views/list.py:1318
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "Kërkesa s’u moderua dot: %s"
 
-#: views/list.py:1322
+#: views/list.py:1332
 msgid "List Identity"
 msgstr "Identitet Liste"
 
-#: views/list.py:1323
+#: views/list.py:1333
 msgid "Automatic Responses"
 msgstr "Përgjigje të Automatizuara"
 
-#: views/list.py:1324
+#: views/list.py:1334
 msgid "Alter Messages"
 msgstr "Pas Mesazhesh"
 
-#: views/list.py:1325
+#: views/list.py:1335
 msgid "DMARC Mitigations"
 msgstr "Zbutje efektesh DMARC"
 
-#: views/list.py:1326
+#: views/list.py:1336
 msgid "Digest"
 msgstr "Përmbledhje"
 
-#: views/list.py:1327
+#: views/list.py:1337
 msgid "Message Acceptance"
 msgstr "Pranim Mesazhesh"
 
-#: views/list.py:1328
+#: views/list.py:1338
 msgid "Archiving"
 msgstr "Arkivim"
 
-#: views/list.py:1329
+#: views/list.py:1339
 msgid "Member Policy"
 msgstr "Rregulla Anëtari"
 
-#: views/list.py:1330
+#: views/list.py:1340
 msgid "Bounce Processing"
 msgstr "Përpunim Kthimesh"
 
-#: views/list.py:1331
+#: views/list.py:1341
 msgid "Newsgroup Gateway"
 msgstr "Kanal Grupi Lajmesh"
 
-#: views/list.py:1399
+#: views/list.py:1409
 msgid "The settings have been updated."
 msgstr "Rregullimet u përditësuan."
 
-#: views/list.py:1402
+#: views/list.py:1412
 msgid "An error occurred: "
 msgstr "Ndodhi një gabim: "
 
-#: views/list.py:1436
+#: views/list.py:1446
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "Përdoruesi %(email)s s’gjendet te grupi %(role)s"
 
-#: views/list.py:1443
+#: views/list.py:1453
 msgid "Removing the last owner is impossible"
 msgstr "Është e pamundur të hiqet i zoti i fundit"
 
-#: views/list.py:1461
+#: views/list.py:1471
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "Përdoruesi s’u hoq dot: %(msg)s"
 
-#: views/list.py:1467
+#: views/list.py:1477
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "Përdoruesi %(address)s është hequr prej grupit %(role)s."
 
-#: views/list.py:1488
+#: views/list.py:1498
 msgid "No member is subscribed to the list currently."
 msgstr "Hëpërhë s’ka përdorues të pajtuar te lista."
 
-#: views/list.py:1501
+#: views/list.py:1511
 msgid "All members have been unsubscribed from the list."
 msgstr "Krejt anëtarët janë shpajtuar prej kësaj liste."
 
-#: views/list.py:1580
+#: views/list.py:1590
 msgid "The header matches were successfully modified."
 msgstr "Përputhjet për kryet u ndryshuan me sukses."
 
-#: views/list.py:1587
+#: views/list.py:1597
 msgid "New header"
 msgstr "Krye e re"
 
-#: views/list.py:1588
+#: views/list.py:1598
 msgid "New pattern"
 msgstr "Rregullsi e re"
 
-#: views/list.py:1620
+#: views/list.py:1630
 msgid "Invalid confirmation token"
 msgstr "Token i pavlefshëm ripohimi"
 
-#: views/list.py:1630 views/list.py:1646
+#: views/list.py:1640 views/list.py:1656
 msgid "Token expired or invalid."
 msgstr "Token i skaduar ose i pavlefshëm."
 
@@ -3619,10 +3640,12 @@ msgid "Subscription does not exist"
 msgstr "Pajtimi s’ekziston"
 
 #: views/user.py:457
+#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "Adresa të përditësuara me sukses {}"
 
 #: views/user.py:471
+#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "Anëtarësime të përditësuara me sukses për {}"
 
@@ -3637,6 +3660,9 @@ msgstr "Fjalëkalimi u përditësua me sukses"
 #: views/user.py:528
 msgid "Successfully deleted account"
 msgstr "Llogaria u fshi me sukses"
+
+#~ msgid "Display name is the name shown in the web interface."
+#~ msgstr "Emri në ekran është emri i shfaqur te ndërfaqja web."
 
 #~ msgid "unadvertised"
 #~ msgstr "e pareklamuar"
@@ -3689,13 +3715,13 @@ msgstr "Llogaria u fshi me sukses"
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a href="
-#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a href=\"%"
+#~ "(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"
-#~ "                Pajtimin tuaj mund ta administroni te <a href="
-#~ "\"%(user_list_options_url)s\">faqja e mundësive të listës tuaj</a>\n"
+#~ "                Pajtimin tuaj mund ta administroni te <a href=\"%"
+#~ "(user_list_options_url)s\">faqja e mundësive të listës tuaj</a>\n"
 #~ "              "
 
 #~ msgid ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-27 00:51+0000\n"
+"POT-Creation-Date: 2026-08-04 10:51-0700\n"
 "PO-Revision-Date: 2024-08-09 18:09+0000\n"
 "Last-Translator: Дилян Палаузов <dpa-weblate@aegee.org>\n"
 "Language-Team: Bulgarian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -194,7 +194,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Модерация"
 
-#: forms/fields.py:191 forms/list_forms.py:1311
+#: forms/fields.py:191 forms/list_forms.py:1314
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr ""
@@ -339,7 +339,8 @@ msgstr "Моля въведи правилен електронен адрес."
 msgid "Your name (optional)"
 msgstr "Твоето име (по желание)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:554
+#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Основен адрес ({})"
 
@@ -424,8 +425,8 @@ msgstr "Администратор на сървъра"
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
-#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
-#: forms/list_forms.py:1309 forms/user_forms.py:63
+#: forms/list_forms.py:1211 forms/list_forms.py:1220 forms/list_forms.py:1244
+#: forms/list_forms.py:1312 forms/user_forms.py:63
 msgid "Yes"
 msgstr "Да"
 
@@ -437,8 +438,8 @@ msgstr "Да"
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
-#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
-#: forms/list_forms.py:1310 forms/user_forms.py:63
+#: forms/list_forms.py:1211 forms/list_forms.py:1220 forms/list_forms.py:1244
+#: forms/list_forms.py:1313 forms/user_forms.py:63
 msgid "No"
 msgstr "Не"
 
@@ -796,10 +797,12 @@ msgid ""
 msgstr ""
 
 #: forms/list_forms.py:641
+#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr ""
 
 #: forms/list_forms.py:648
+#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr ""
 
@@ -1276,12 +1279,12 @@ msgstr ""
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
-"Брой дни между автоматични отговори, изпратени до пощенския списък или -"
-"request/-owner адреса от същия подател. Сложи нула (или отрицателна "
+"Брой дни между автоматични отговори, изпратени до пощенския списък или "
+"-request/-owner адреса от същия подател. Сложи нула (или отрицателна "
 "стойност) за да изпраща отговор на всяко отделно съобщение."
 
 #: forms/list_forms.py:1064
@@ -1298,7 +1301,7 @@ msgstr ""
 "Ако избереш „Не“, на подателите няма да се изпраща съобщение, че писмото им "
 "е задържано за проверка."
 
-#: forms/list_forms.py:1075 forms/list_forms.py:1316
+#: forms/list_forms.py:1075 forms/list_forms.py:1319
 msgid "Send welcome message"
 msgstr "Изпрати съобщение за добре дошъл"
 
@@ -1410,76 +1413,79 @@ msgid "Display name"
 msgstr "Име"
 
 #: forms/list_forms.py:1172
-msgid "Display name is the name shown in the web interface."
-msgstr "Това е името показано на интернет страницата."
+msgid ""
+"Display name is the name shown in the web interface and is also used in "
+"DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
+"list_display_name <list@example.com>\")."
+msgstr ""
 
-#: forms/list_forms.py:1175
+#: forms/list_forms.py:1178
 msgid "Subject prefix"
 msgstr "Представка за темата"
 
-#: forms/list_forms.py:1180
+#: forms/list_forms.py:1183
 msgid "Preferred Language"
 msgstr "Предпочитан език"
 
-#: forms/list_forms.py:1186
+#: forms/list_forms.py:1189
 msgid "Members List Visibility"
 msgstr "Видимост на абонатите"
 
-#: forms/list_forms.py:1191
+#: forms/list_forms.py:1194
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "Кой може да вижда членовете на пощенския списък?"
 
-#: forms/list_forms.py:1210
+#: forms/list_forms.py:1213
 msgid "Gateway to mail"
 msgstr ""
 
-#: forms/list_forms.py:1212
+#: forms/list_forms.py:1215
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1222
 msgid "Gateway to news"
 msgstr ""
 
-#: forms/list_forms.py:1221
+#: forms/list_forms.py:1224
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
 
-#: forms/list_forms.py:1226
+#: forms/list_forms.py:1229
 msgid "Linked Newsgroup"
 msgstr ""
 
-#: forms/list_forms.py:1228
+#: forms/list_forms.py:1231
 msgid "The name of the linked newsgroup."
 msgstr ""
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1234
 msgid "Newsgroup moderation"
 msgstr ""
 
-#: forms/list_forms.py:1236
+#: forms/list_forms.py:1239
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr ""
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1246
 msgid "NNTP Include subject prefix "
 msgstr ""
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1248
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr ""
 
-#: forms/list_forms.py:1255
+#: forms/list_forms.py:1258
 msgid "Emails to mass subscribe"
 msgstr "Електронни адреси за масово записване"
 
-#: forms/list_forms.py:1257
+#: forms/list_forms.py:1260
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1497,43 +1503,43 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "Изполвай последните три валианта за се свърже име към адреса\n"
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1271
 msgid "Pre confirm"
 msgstr ""
 
-#: forms/list_forms.py:1271
+#: forms/list_forms.py:1274
 msgid "If checked, users will not have to confirm their subscription."
 msgstr ""
 "Ако е избрано, потребителите няма нужда да потвърждават желанието да се "
 "абонират."
 
-#: forms/list_forms.py:1277
+#: forms/list_forms.py:1280
 msgid "Pre approved"
 msgstr ""
 
-#: forms/list_forms.py:1280
+#: forms/list_forms.py:1283
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "Ако е избрано, модераторите няма да е нужно да одобряват тези заявки за "
 "включване."
 
-#: forms/list_forms.py:1287
+#: forms/list_forms.py:1290
 msgid "Pre Verified"
 msgstr ""
 
-#: forms/list_forms.py:1290
+#: forms/list_forms.py:1293
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "Ако избрано, потребителите няма да потвърждават, че техният електронен адрес "
 "е действителен."
 
-#: forms/list_forms.py:1297
+#: forms/list_forms.py:1300
 msgid "Invitation"
 msgstr "Покана"
 
-#: forms/list_forms.py:1300
+#: forms/list_forms.py:1303
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1541,7 +1547,7 @@ msgstr ""
 "Ако е избрано, останалите кутийки се пренебрегват. Потребителите ще получат "
 "покана за абониране и ще бъдат абонирани, щом я приемат."
 
-#: forms/list_forms.py:1318
+#: forms/list_forms.py:1321
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1551,67 +1557,67 @@ msgstr ""
 "send_welcome_message ще бъдат пренебрегнати и дали ще се изпрати съобщение "
 "за Добре дошъл зависи от избора тук."
 
-#: forms/list_forms.py:1358
+#: forms/list_forms.py:1361
 msgid "Emails to Unsubscribe"
 msgstr "Електронни адреси за отписване"
 
-#: forms/list_forms.py:1359
+#: forms/list_forms.py:1362
 msgid "Add one email address on each line"
 msgstr "Добави по един електронен адрес на всеки ред"
 
-#: forms/list_forms.py:1375
+#: forms/list_forms.py:1378
 msgid "Default antispam action"
 msgstr ""
 
-#: forms/list_forms.py:1380
+#: forms/list_forms.py:1383
 msgid "Header"
 msgstr ""
 
-#: forms/list_forms.py:1381
+#: forms/list_forms.py:1384
 msgid "Email header to filter on (case-insensitive)."
 msgstr ""
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1386
 msgid "Please enter a header."
 msgstr "Моля въведи поле."
 
-#: forms/list_forms.py:1384
+#: forms/list_forms.py:1387
 msgid "Please enter a valid header."
 msgstr "Моля въведи валидно поле."
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1391
 msgid "Pattern"
 msgstr ""
 
-#: forms/list_forms.py:1390
+#: forms/list_forms.py:1393
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
 
-#: forms/list_forms.py:1394
+#: forms/list_forms.py:1397
 msgid "Please enter a pattern."
 msgstr ""
 
-#: forms/list_forms.py:1395
+#: forms/list_forms.py:1398
 msgid "Please enter a valid pattern."
 msgstr ""
 
-#: forms/list_forms.py:1399 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1402 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "Действие"
 
-#: forms/list_forms.py:1400
+#: forms/list_forms.py:1403
 msgid "Please enter a valid action."
 msgstr "Моля избери валидно действие."
 
-#: forms/list_forms.py:1403
+#: forms/list_forms.py:1406
 msgid "Action to take when a header matches"
 msgstr ""
 
-#: forms/list_forms.py:1438
+#: forms/list_forms.py:1441
 msgid "Select Email"
 msgstr "Избери електронен адрес"
 
-#: forms/list_forms.py:1464
+#: forms/list_forms.py:1467
 msgid "Data"
 msgstr "Данни"
 
@@ -1705,6 +1711,7 @@ msgstr ""
 "се използва за уведомления по електронна поща и други."
 
 #: forms/user_forms.py:170
+#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "Не мога да поставя delivery_status на {}"
 
@@ -1726,8 +1733,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1740,9 +1747,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Бележка: Не включвай таен текст в шаблоните, защото те са публично "
 "достъпни.\n"
@@ -1756,14 +1763,14 @@ msgstr ""
 "$domain: Домейнът на пощенския списък, например: example.com \n"
 "$info: Дългото описание на пощенския списък\n"
 "$request_email: Електронният адрес за -request команди \n"
-"$owner_email: Електронният адрес за връзка със собствениците на списъка ( -"
-"owner адрес) \n"
+"$owner_email: Електронният адрес за връзка със собствениците на списъка "
+"( -owner адрес) \n"
 "$site_email: Електронният адрес за контакт с управителя на сайта \n"
 "$language: Двубуквеният код на предпочитания за пощенския списък език, "
 "например: bg, fr, en, de \n"
-"Някои шаблони приемат допълнителни променливи.  Вж. <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">подробности</a>. \n"
+"Някои шаблони приемат допълнителни променливи.  Вж. <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">подробности</a>. \n"
 
 #: models.py:80
 msgid "owner"
@@ -2446,8 +2453,8 @@ msgid "Header filters"
 msgstr ""
 
 #: templates/postorius/lists/header_matches.html:68
-#: templates/postorius/lists/memberoptions.html:20
-#: templates/postorius/lists/memberoptions.html:28
+#: templates/postorius/lists/memberoptions.html:21
+#: templates/postorius/lists/memberoptions.html:31
 #: templates/postorius/lists/settings.html:30
 #: templates/postorius/user/list_options.html:28
 #: templates/postorius/user/mailman_settings.html:23
@@ -2691,13 +2698,13 @@ msgstr "Необходимо е да влезеш, за да видиш архи
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Архиви</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Архиви</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2739,16 +2746,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                За да се запишеш, може да изпратиш писмо с думата "
 "'subscribe' като тема до\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                или да използваш формуляра по-долу:\n"
 "            "
 
@@ -3127,7 +3134,7 @@ msgstr "Нов домейн беше регистриран"
 msgid "Domain %s updated"
 msgstr "Домейнът %s е обновен"
 
-#: views/domain.py:132 views/list.py:1034
+#: views/domain.py:132 views/list.py:1044
 msgid "Please check the errors below"
 msgstr "Моля провери грешките долу"
 
@@ -3142,22 +3149,26 @@ msgid "The domain could not be deleted: %s"
 msgstr "Домейнът не беше изтрит: %s"
 
 #: views/domain.py:185
+#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "{} е добавен като собственик на {}"
 
 #: views/domain.py:220
+#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} не е собственик на {}"
 
 #: views/domain.py:230
+#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "Отстрани {} като собственик на {}"
 
 #: views/generic.py:116
+#, python-brace-format
 msgid "The email {} has been banned."
 msgstr ""
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1576
+#: views/generic.py:122 views/generic.py:137 views/list.py:1586
 #, python-format
 msgid "An error occurred: %s"
 msgstr "Появи се грешка: %s"
@@ -3168,96 +3179,104 @@ msgid "Invalid data: %s"
 msgstr "Невалидни данни: %s"
 
 #: views/generic.py:132
+#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr ""
 
-#: views/list.py:151
+#: views/list.py:152
+#, python-brace-format
 msgid "List {}s"
 msgstr "Пощенски списък {}s"
 
-#: views/list.py:168
+#: views/list.py:169
+#, python-brace-format
 msgid "Add {}"
 msgstr "Добави {}"
 
-#: views/list.py:171
+#: views/list.py:172
+#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Не бяха намерени {}s отговарящи на търсенето."
 
-#: views/list.py:174
+#: views/list.py:175
+#, python-brace-format
 msgid "List has no {}s"
 msgstr "Пощенският списък няма {}s"
 
-#: views/list.py:186
+#: views/list.py:187
 msgid "The selected members have been unsubscribed"
 msgstr "Избраните абонати бяха изтрити"
 
-#: views/list.py:206
+#: views/list.py:207
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
 msgstr "{email} е добавен с роля {role}"
 
-#: views/list.py:255
+#: views/list.py:256
 msgid "Member does not exist"
 msgstr "Абонатът не съществува"
 
-#: views/list.py:281
+#: views/list.py:289
 msgid "The member's preferences have been updated."
 msgstr "Предпочитанията на абоната бяха обновени."
 
-#: views/list.py:291
+#: views/list.py:300
 msgid "No change to the member's moderation."
 msgstr "Без промяна на модерирането на абоната."
 
-#: views/list.py:307
+#: views/list.py:316
 msgid "The member's moderation settings have been updated."
 msgstr "Настройките за модериране на абоната бяха обновени."
 
-#: views/list.py:522
+#: views/list.py:532
+#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "Не си абонат на {}."
 
-#: views/list.py:537
+#: views/list.py:547
 msgid "You are already subscribed"
 msgstr "Вече си абониран"
 
-#: views/list.py:549
+#: views/list.py:559
+#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "Абонамент променен на {}"
 
-#: views/list.py:554
+#: views/list.py:564
+#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "нещо се обърка. Моля опитай отново. {} {}"
 
-#: views/list.py:608
+#: views/list.py:618
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "Желанието ти да се абонираш е прието и очаква одобрение на модератор."
 
-#: views/list.py:616
+#: views/list.py:626
 #, python-format
 msgid "You are subscribed to %s."
 msgstr "Абониран си за %s."
 
-#: views/list.py:621 views/list.py:657
+#: views/list.py:631 views/list.py:667
 msgid "Something went wrong. Please try again."
 msgstr "Нещо се обърка. Моля опитай отново."
 
-#: views/list.py:653
+#: views/list.py:663
 msgid "Please check your inbox for further instructions"
 msgstr "Провери си електронната поща за допълнителни инструкции"
 
-#: views/list.py:677
+#: views/list.py:687
 msgid "You can only unsubscribe yourself."
 msgstr "Можеш да отпишеш само себе си."
 
-#: views/list.py:683
+#: views/list.py:693
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr ""
 "Имаш заявено желание за отписване, което модераторът трябва да потвърди."
 
-#: views/list.py:694
+#: views/list.py:704
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
@@ -3265,22 +3284,22 @@ msgstr ""
 "Твоето желание да се отпишеш е получено и чака да бъде потвърдено от "
 "модератор."
 
-#: views/list.py:702
+#: views/list.py:712
 #, python-format
 msgid "%s has been unsubscribed from this list."
 msgstr "%s е изтрит от този пощенски списък."
 
-#: views/list.py:739
+#: views/list.py:749
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
 msgstr "Адресът %(address)s беше поканен към списък %(list)s."
 
-#: views/list.py:744
+#: views/list.py:754
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
 msgstr "Адресът %(address)s е абониран за %(list)s."
 
-#: views/list.py:749
+#: views/list.py:759
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
@@ -3288,202 +3307,204 @@ msgstr ""
 " Абонаментът може да чака за потвърждение на електронния адрес, одобрение от "
 "потребителя или модератора."
 
-#: views/list.py:767 views/list.py:837
+#: views/list.py:777 views/list.py:847
 #, python-format
 msgid "The email address %s is not valid."
 msgstr "Електронният адрес %s е грешен."
 
-#: views/list.py:806
+#: views/list.py:816
 msgid "Please fill out the form correctly."
 msgstr "Моля попълни формуляра правилно."
 
-#: views/list.py:824
+#: views/list.py:834
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr "Адресите {address} бяха премахнати от {list}."
 
-#: views/list.py:859
+#: views/list.py:869
 msgid "The selected messages were accepted"
 msgstr "Избраните съобщения бяха приети"
 
-#: views/list.py:864
+#: views/list.py:874
 msgid "The selected messages were rejected"
 msgstr "Избраното съобщение беше отхвърлено/върнато"
 
-#: views/list.py:869
+#: views/list.py:879
 msgid "The selected messages were discarded"
 msgstr "Избраните съобщения бяха изтрити"
 
-#: views/list.py:872
+#: views/list.py:882
 msgid "Message could not be found"
 msgstr "Съобщението не беше намерено"
 
-#: views/list.py:903
+#: views/list.py:913
 msgid "The message was accepted"
 msgstr "Съобщението беше прието"
 
-#: views/list.py:906
+#: views/list.py:916
 msgid "The message was rejected"
 msgstr "Съобщението беше върнато"
 
-#: views/list.py:909
+#: views/list.py:919
 msgid "The message was discarded"
 msgstr "Съобщението беше изтрито"
 
-#: views/list.py:912
+#: views/list.py:922
 msgid "Held message was not found."
 msgstr "Задържаното съобщение не беше намерено."
 
-#: views/list.py:926
+#: views/list.py:936
+#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "Действието за модериране на {} вече е {}"
 
-#: views/list.py:934
+#: views/list.py:944
+#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "Не можах да укажа действие за модериране при {}"
 
-#: views/list.py:990
+#: views/list.py:1000
 msgid "Choose a Domain"
 msgstr "Избери домейн"
 
-#: views/list.py:1014
+#: views/list.py:1024
 msgid "List created"
 msgstr "Списъкът е създаден"
 
-#: views/list.py:1026
+#: views/list.py:1036
 msgid "Mailing List already exists."
 msgstr "Този пощенски списък вече съществува."
 
-#: views/list.py:1206
+#: views/list.py:1216
 msgid "Subscriptions pending user confirmation"
 msgstr "Записвания очакващи потвърждения от потребителя"
 
-#: views/list.py:1219
+#: views/list.py:1229
 msgid "Subscriptions pending approval"
 msgstr "Записвания чакащи одобрение"
 
-#: views/list.py:1232
+#: views/list.py:1242
 msgid "Un-subscriptions pending approval"
 msgstr "От-/Записвания чакащи одобрение"
 
-#: views/list.py:1281
+#: views/list.py:1291
 msgid "The request has been accepted."
 msgstr "Искането беше прието."
 
-#: views/list.py:1282
+#: views/list.py:1292
 msgid "The request has been rejected."
 msgstr "Заявката беше отхвърлена/върната."
 
-#: views/list.py:1283
+#: views/list.py:1293
 msgid "The request has been discarded."
 msgstr "Заявката беше изтрита без уведомяване на подателя."
 
-#: views/list.py:1284
+#: views/list.py:1294
 msgid "The request has been defered."
 msgstr ""
 
-#: views/list.py:1304
+#: views/list.py:1314
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "Заявката вече беше модерирана: %s"
 
-#: views/list.py:1308
+#: views/list.py:1318
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "Заявката не можеше да бъде модерирана: %s"
 
-#: views/list.py:1322
+#: views/list.py:1332
 msgid "List Identity"
 msgstr ""
 
-#: views/list.py:1323
+#: views/list.py:1333
 msgid "Automatic Responses"
 msgstr "Автоматични отговори"
 
-#: views/list.py:1324
+#: views/list.py:1334
 msgid "Alter Messages"
 msgstr "Промени съобщенията"
 
-#: views/list.py:1325
+#: views/list.py:1335
 msgid "DMARC Mitigations"
 msgstr ""
 
-#: views/list.py:1326
+#: views/list.py:1336
 msgid "Digest"
 msgstr "Сборно писмо"
 
-#: views/list.py:1327
+#: views/list.py:1337
 msgid "Message Acceptance"
 msgstr "Приемане на съобщения"
 
-#: views/list.py:1328
+#: views/list.py:1338
 msgid "Archiving"
 msgstr "Архивиране"
 
-#: views/list.py:1329
+#: views/list.py:1339
 msgid "Member Policy"
 msgstr "Политика за записване и отписване"
 
-#: views/list.py:1330
+#: views/list.py:1340
 msgid "Bounce Processing"
 msgstr "Обработка на върналите се писма"
 
-#: views/list.py:1331
+#: views/list.py:1341
 msgid "Newsgroup Gateway"
 msgstr ""
 
-#: views/list.py:1399
+#: views/list.py:1409
 msgid "The settings have been updated."
 msgstr "Настройките бяха съхранени."
 
-#: views/list.py:1402
+#: views/list.py:1412
 msgid "An error occurred: "
 msgstr "Появи се грешка: "
 
-#: views/list.py:1436
+#: views/list.py:1446
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "Потребителят %(email)s не в групата%(role)s"
 
-#: views/list.py:1443
+#: views/list.py:1453
 msgid "Removing the last owner is impossible"
 msgstr "Изтриването на последния собственик не е разрешено"
 
-#: views/list.py:1461
+#: views/list.py:1471
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "Потребителят не можа да бъде премахнат: %(msg)s"
 
-#: views/list.py:1467
+#: views/list.py:1477
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "Потребител %(address)s беше изтрит от група %(role)s."
 
-#: views/list.py:1488
+#: views/list.py:1498
 msgid "No member is subscribed to the list currently."
 msgstr "Пощенският списък няма абонати."
 
-#: views/list.py:1501
+#: views/list.py:1511
 msgid "All members have been unsubscribed from the list."
 msgstr "Всички абонати бяха изтрити от пощенския списък."
 
-#: views/list.py:1580
+#: views/list.py:1590
 msgid "The header matches were successfully modified."
 msgstr ""
 
-#: views/list.py:1587
+#: views/list.py:1597
 msgid "New header"
 msgstr ""
 
-#: views/list.py:1588
+#: views/list.py:1598
 msgid "New pattern"
 msgstr ""
 
-#: views/list.py:1620
+#: views/list.py:1630
 msgid "Invalid confirmation token"
 msgstr ""
 
-#: views/list.py:1630 views/list.py:1646
+#: views/list.py:1640 views/list.py:1656
 msgid "Token expired or invalid."
 msgstr ""
 
@@ -3520,10 +3541,12 @@ msgid "Subscription does not exist"
 msgstr "Абонаментът не съществува"
 
 #: views/user.py:457
+#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "Успешно променени адреси {}"
 
 #: views/user.py:471
+#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "Успешно променен абонамент за {}"
 
@@ -3538,6 +3561,9 @@ msgstr "Паролата беше променена"
 #: views/user.py:528
 msgid "Successfully deleted account"
 msgstr "Успешно изтрих регистрацията"
+
+#~ msgid "Display name is the name shown in the web interface."
+#~ msgstr "Това е името показано на интернет страницата."
 
 #~ msgid "unadvertised"
 #~ msgstr "не-рекламиран"

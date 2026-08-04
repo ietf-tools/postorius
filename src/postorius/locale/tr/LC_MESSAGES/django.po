@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-27 00:51+0000\n"
+"POT-Creation-Date: 2026-08-04 10:51-0700\n"
 "PO-Revision-Date: 2026-06-29 07:01+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -196,7 +196,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "Denetim"
 
-#: forms/fields.py:191 forms/list_forms.py:1311
+#: forms/fields.py:191 forms/list_forms.py:1314
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "Liste öntanımlı değeri"
@@ -351,7 +351,8 @@ msgstr "Lütfen geçerli bir e-posta adresi girin."
 msgid "Your name (optional)"
 msgstr "Adınız (isteğe bağlı)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:554
+#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "Birincil Adres ({})"
 
@@ -437,8 +438,8 @@ msgstr "Site Yöneticisi"
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
-#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
-#: forms/list_forms.py:1309 forms/user_forms.py:63
+#: forms/list_forms.py:1211 forms/list_forms.py:1220 forms/list_forms.py:1244
+#: forms/list_forms.py:1312 forms/user_forms.py:63
 msgid "Yes"
 msgstr "Evet"
 
@@ -450,8 +451,8 @@ msgstr "Evet"
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
-#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
-#: forms/list_forms.py:1310 forms/user_forms.py:63
+#: forms/list_forms.py:1211 forms/list_forms.py:1220 forms/list_forms.py:1244
+#: forms/list_forms.py:1313 forms/user_forms.py:63
 msgid "No"
 msgstr "Hayır"
 
@@ -854,10 +855,12 @@ msgstr ""
 "ayarlamak tercih edilmektedir."
 
 #: forms/list_forms.py:641
+#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Geçersiz takma ad düzenli ifadesi: {}: {}"
 
 #: forms/list_forms.py:648
+#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Geçersiz takma ad e-postası: {}"
 
@@ -1188,8 +1191,8 @@ msgstr ""
 "kılmamak için birçok neden vardır. Birincisi, bazı göndericilerin kendi "
 "dönüş adreslerini bildirmek için Yanıtla: ayarlarına bağlı olmalarıdır. Bir "
 "diğeri ise Yanıtla: kısmının değiştirilmesi, özel yanıtlar göndermeyi çok "
-"daha zorlaştırmaktadır. Bu konuyla ilgili genel bir tartışma için <a href="
-"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To` "
+"daha zorlaştırmaktadır. Bu konuyla ilgili genel bir tartışma için <a "
+"href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To` "
 "Munging Considered Harmful</a> gönderisine bakın. Muhalif bir görüş için <a "
 "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To` "
 "Munging Considered Useful</a> gönderisine bakın. Bazı posta listeleri, "
@@ -1383,8 +1386,8 @@ msgstr "Otomatik yanıtlama bekleme periyodu"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Aynı kişiden e-posta listesine ya da -request (istek) / -owner (sahip) "
@@ -1406,7 +1409,7 @@ msgstr ""
 "'Hayır' derseniz, kullanıcılara mesajlarının bekleyen onayları hakkında "
 "hiçbir bildirim gönderilmez."
 
-#: forms/list_forms.py:1075 forms/list_forms.py:1316
+#: forms/list_forms.py:1075 forms/list_forms.py:1319
 msgid "Send welcome message"
 msgstr "Hoş geldiniz mesajı gönder"
 
@@ -1526,30 +1529,33 @@ msgid "Display name"
 msgstr "Görünen ad"
 
 #: forms/list_forms.py:1172
-msgid "Display name is the name shown in the web interface."
-msgstr "Görünen ad, web arayüzünde gösterilen addır."
+msgid ""
+"Display name is the name shown in the web interface and is also used in "
+"DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
+"list_display_name <list@example.com>\")."
+msgstr ""
 
-#: forms/list_forms.py:1175
+#: forms/list_forms.py:1178
 msgid "Subject prefix"
 msgstr "Konu ön eki"
 
-#: forms/list_forms.py:1180
+#: forms/list_forms.py:1183
 msgid "Preferred Language"
 msgstr "Tercih Edilen Dil"
 
-#: forms/list_forms.py:1186
+#: forms/list_forms.py:1189
 msgid "Members List Visibility"
 msgstr "Üye Listesi Görünürlüğü"
 
-#: forms/list_forms.py:1191
+#: forms/list_forms.py:1194
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "Bu posta listesi için üye listesini kimler görebilir?"
 
-#: forms/list_forms.py:1210
+#: forms/list_forms.py:1213
 msgid "Gateway to mail"
 msgstr "E-postaya aktarma"
 
-#: forms/list_forms.py:1212
+#: forms/list_forms.py:1215
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
@@ -1557,11 +1563,11 @@ msgstr ""
 "Bağlantılı haber grubuna gönderilen mesajların listeye aktarılması "
 "gerektiğini belirten işaret"
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1222
 msgid "Gateway to news"
 msgstr "Haber grubuna aktarma"
 
-#: forms/list_forms.py:1221
+#: forms/list_forms.py:1224
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
@@ -1569,27 +1575,27 @@ msgstr ""
 "Listeye gönderilen mesajların haber grubuna aktarılması gerektiğini belirten "
 "işaret."
 
-#: forms/list_forms.py:1226
+#: forms/list_forms.py:1229
 msgid "Linked Newsgroup"
 msgstr "Bağlantılı Haber Grubu"
 
-#: forms/list_forms.py:1228
+#: forms/list_forms.py:1231
 msgid "The name of the linked newsgroup."
 msgstr "Bağlantılı haber grubunun adı."
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1234
 msgid "Newsgroup moderation"
 msgstr "Haber grubu denetimi"
 
-#: forms/list_forms.py:1236
+#: forms/list_forms.py:1239
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "Eğer varsa, bağlantılı haber grubu için denetim politikası."
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1246
 msgid "NNTP Include subject prefix "
 msgstr "NNTP Include konu ön eki "
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1248
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1597,11 +1603,11 @@ msgstr ""
 "Usenet'e gönderilen mesajlara listenin \"Konu Ön Eki\"nin eklenip "
 "eklenmeyeceğini belirten işaret."
 
-#: forms/list_forms.py:1255
+#: forms/list_forms.py:1258
 msgid "Emails to mass subscribe"
 msgstr "Toplu abone olacak e-postalar"
 
-#: forms/list_forms.py:1257
+#: forms/list_forms.py:1260
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1619,41 +1625,41 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "Görünen adı adresle ilişkilendirmek için son üçü kullanın\n"
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1271
 msgid "Pre confirm"
 msgstr "Ön doğrulama"
 
-#: forms/list_forms.py:1271
+#: forms/list_forms.py:1274
 msgid "If checked, users will not have to confirm their subscription."
 msgstr ""
 "İşaretlenirse, kullanıcıların aboneliklerini doğrulamaları gerekmeyecektir."
 
-#: forms/list_forms.py:1277
+#: forms/list_forms.py:1280
 msgid "Pre approved"
 msgstr "Önden onaylanmış"
 
-#: forms/list_forms.py:1280
+#: forms/list_forms.py:1283
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "İşaretlenirse, moderatörlerin abonelik talebini onaylamaları gerekmeyecektir."
 
-#: forms/list_forms.py:1287
+#: forms/list_forms.py:1290
 msgid "Pre Verified"
 msgstr "Önden Doğrulanmış"
 
-#: forms/list_forms.py:1290
+#: forms/list_forms.py:1293
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "İşaretlenirse, kullanıcıların e-posta adreslerinin geçerli olduğunu "
 "doğrulamaları gerekmeyecektir."
 
-#: forms/list_forms.py:1297
+#: forms/list_forms.py:1300
 msgid "Invitation"
 msgstr "Davet"
 
-#: forms/list_forms.py:1300
+#: forms/list_forms.py:1303
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1661,7 +1667,7 @@ msgstr ""
 "İşaretlenirse, diğer onay kutuları yok sayılır ve kullanıcılara listeye "
 "katılmaları için bir davet gönderilir ve kabul ettiklerinde abone olurlar."
 
-#: forms/list_forms.py:1318
+#: forms/list_forms.py:1321
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1671,68 +1677,68 @@ msgstr ""
 "send_welcome_message ayarı bu aboneler için yok sayılacak ve seçime bağlı "
 "olarak bir hoş geldiniz mesajı gönderilecek veya gönderilmeyecektir."
 
-#: forms/list_forms.py:1358
+#: forms/list_forms.py:1361
 msgid "Emails to Unsubscribe"
 msgstr "Abonelikten çıkacak e-postalar"
 
-#: forms/list_forms.py:1359
+#: forms/list_forms.py:1362
 msgid "Add one email address on each line"
 msgstr "Her satıra bir e-posta adresi ekleyin"
 
-#: forms/list_forms.py:1375
+#: forms/list_forms.py:1378
 msgid "Default antispam action"
 msgstr "Öntanımlı antispam eylemi"
 
-#: forms/list_forms.py:1380
+#: forms/list_forms.py:1383
 msgid "Header"
 msgstr "Başlık"
 
-#: forms/list_forms.py:1381
+#: forms/list_forms.py:1384
 msgid "Email header to filter on (case-insensitive)."
 msgstr "Filtrelenecek e-posta başlığı (büyük/küçük harf duyarlı)."
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1386
 msgid "Please enter a header."
 msgstr "Lütfen bir başlık girin."
 
-#: forms/list_forms.py:1384
+#: forms/list_forms.py:1387
 msgid "Please enter a valid header."
 msgstr "Lütfen geçerli bir başlık girin."
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1391
 msgid "Pattern"
 msgstr "Kalıp"
 
-#: forms/list_forms.py:1390
+#: forms/list_forms.py:1393
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr ""
 "Başlığın değeriyle eşleşen düzenli ifade (büyük/küçük harf duyarlı olmadan)."
 
-#: forms/list_forms.py:1394
+#: forms/list_forms.py:1397
 msgid "Please enter a pattern."
 msgstr "Lütfen bir kalıp girin."
 
-#: forms/list_forms.py:1395
+#: forms/list_forms.py:1398
 msgid "Please enter a valid pattern."
 msgstr "Lütfen geçerli bir kalıp girin."
 
-#: forms/list_forms.py:1399 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1402 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "Eylem"
 
-#: forms/list_forms.py:1400
+#: forms/list_forms.py:1403
 msgid "Please enter a valid action."
 msgstr "Lütfen geçerli bir eylem girin."
 
-#: forms/list_forms.py:1403
+#: forms/list_forms.py:1406
 msgid "Action to take when a header matches"
 msgstr "Bir başlık eşleştiğinde gerçekleştirilecek eylem"
 
-#: forms/list_forms.py:1438
+#: forms/list_forms.py:1441
 msgid "Select Email"
 msgstr "E-posta Seç"
 
-#: forms/list_forms.py:1464
+#: forms/list_forms.py:1467
 msgid "Data"
 msgstr "Veri"
 
@@ -1825,6 +1831,7 @@ msgstr ""
 "bildirimleriniz vb. için hangi dilin kullanıldığını etkiler."
 
 #: forms/user_forms.py:170
+#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "delivery_status, {} olarak ayarlanamıyor"
 
@@ -1846,8 +1853,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1860,9 +1867,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Not: Şablonlara herkese açık olarak erişilebilecekleri için hiçbir gizli "
 "içerik eklemeyin.\n"
@@ -1881,9 +1888,9 @@ msgstr ""
 "$site_email: Site sahiplerine ulaşmak için kullanılan e-posta adresi\n"
 "$language: Listenin tercih edilen dili için iki harfli dil kodu, örn. fr, "
 "en, de \n"
-"Bazı şablonlar ek değişkenler kabul eder. Daha fazla bilgi için <a href="
-"\"https://docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">bu sayfayı</a> inceleyin. \n"
+"Bazı şablonlar ek değişkenler kabul eder. Daha fazla bilgi için <a "
+"href=\"https://docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/"
+"docs/templates.html#templated-texts\">bu sayfayı</a> inceleyin. \n"
 
 #: models.py:80
 msgid "owner"
@@ -2565,8 +2572,8 @@ msgid "Header filters"
 msgstr "Başlık filtreleri"
 
 #: templates/postorius/lists/header_matches.html:68
-#: templates/postorius/lists/memberoptions.html:20
-#: templates/postorius/lists/memberoptions.html:28
+#: templates/postorius/lists/memberoptions.html:21
+#: templates/postorius/lists/memberoptions.html:31
 #: templates/postorius/lists/settings.html:30
 #: templates/postorius/user/list_options.html:28
 #: templates/postorius/user/mailman_settings.html:23
@@ -2807,13 +2814,13 @@ msgstr "Bu listenin arşivlerini ziyaret etmek için oturum açmanız gerekir."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Arşivler</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Arşivler</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2855,8 +2862,8 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
@@ -3239,7 +3246,7 @@ msgstr "Yeni etki alanı kaydedildi"
 msgid "Domain %s updated"
 msgstr "%s etki alanı güncellendi"
 
-#: views/domain.py:132 views/list.py:1034
+#: views/domain.py:132 views/list.py:1044
 msgid "Please check the errors below"
 msgstr "Lütfen aşağıdaki hataları gözden geçirin"
 
@@ -3254,22 +3261,26 @@ msgid "The domain could not be deleted: %s"
 msgstr "Etki alanı silinemedi: %s"
 
 #: views/domain.py:185
+#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "{}, {}'in sahibi olarak eklendi"
 
 #: views/domain.py:220
+#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{}, {} için bir sahip değil"
 
 #: views/domain.py:230
+#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "{}, {} için sahiplerden kaldırıldı"
 
 #: views/generic.py:116
+#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "{} e-posta adresi yasaklandı."
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1576
+#: views/generic.py:122 views/generic.py:137 views/list.py:1586
 #, python-format
 msgid "An error occurred: %s"
 msgstr "Bir hata oluştu: %s"
@@ -3280,116 +3291,124 @@ msgid "Invalid data: %s"
 msgstr "Geçersiz veri: %s"
 
 #: views/generic.py:132
+#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "{} e-posta adresinin yasağı kaldırıldı"
 
-#: views/list.py:151
+#: views/list.py:152
+#, python-brace-format
 msgid "List {}s"
 msgstr "{} listele"
 
-#: views/list.py:168
+#: views/list.py:169
+#, python-brace-format
 msgid "Add {}"
 msgstr "{} ekle"
 
-#: views/list.py:171
+#: views/list.py:172
+#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Aramayla eşleşen {} bulunamadı."
 
-#: views/list.py:174
+#: views/list.py:175
+#, python-brace-format
 msgid "List has no {}s"
 msgstr "Listede {} yok"
 
-#: views/list.py:186
+#: views/list.py:187
 msgid "The selected members have been unsubscribed"
 msgstr "Seçilen üyeler abonelikten çıkarıldı"
 
-#: views/list.py:206
+#: views/list.py:207
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
 msgstr "{email}, {role} ile eklendi"
 
-#: views/list.py:255
+#: views/list.py:256
 msgid "Member does not exist"
 msgstr "Üye mevcut değil"
 
-#: views/list.py:281
+#: views/list.py:289
 msgid "The member's preferences have been updated."
 msgstr "Üyenin tercihleri güncellendi."
 
-#: views/list.py:291
+#: views/list.py:300
 msgid "No change to the member's moderation."
 msgstr "Üyenin denetiminde değişiklik yok."
 
-#: views/list.py:307
+#: views/list.py:316
 msgid "The member's moderation settings have been updated."
 msgstr "Üyenin denetim ayarları güncellendi."
 
-#: views/list.py:522
+#: views/list.py:532
+#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "{} listesine abone değilsiniz."
 
-#: views/list.py:537
+#: views/list.py:547
 msgid "You are already subscribed"
 msgstr "Zaten abonesiniz"
 
-#: views/list.py:549
+#: views/list.py:559
+#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "Abonelik {} olarak değiştirildi"
 
-#: views/list.py:554
+#: views/list.py:564
+#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Bir şeyler yanlış gitti. Lütfen tekrar deneyin. {} {}"
 
-#: views/list.py:608
+#: views/list.py:618
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "Abonelik isteğiniz gönderildi ve moderatör onayını bekliyor."
 
-#: views/list.py:616
+#: views/list.py:626
 #, python-format
 msgid "You are subscribed to %s."
 msgstr "%s'e abone oldunuz."
 
-#: views/list.py:621 views/list.py:657
+#: views/list.py:631 views/list.py:667
 msgid "Something went wrong. Please try again."
 msgstr "Bir şeyler yanlış gitti. Lütfen tekrar deneyin."
 
-#: views/list.py:653
+#: views/list.py:663
 msgid "Please check your inbox for further instructions"
 msgstr "Lütfen sonraki talimatlar için gelen kutunuza bakın"
 
-#: views/list.py:677
+#: views/list.py:687
 msgid "You can only unsubscribe yourself."
 msgstr "Yalnızca kendinizi abonelikten çıkarabilirsiniz."
 
-#: views/list.py:683
+#: views/list.py:693
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr "Moderatör onayını bekleyen bir abonelik iptali isteğiniz var."
 
-#: views/list.py:694
+#: views/list.py:704
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "Abonelikten çıkma isteğiniz gönderildi ve moderatör onayını bekliyor."
 
-#: views/list.py:702
+#: views/list.py:712
 #, python-format
 msgid "%s has been unsubscribed from this list."
 msgstr "%s bu liste aboneliğinden çıktı."
 
-#: views/list.py:739
+#: views/list.py:749
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
 msgstr "%(address)s adresi %(list)s'e davet edildi."
 
-#: views/list.py:744
+#: views/list.py:754
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
 msgstr "%(address)s adresi %(list)s'e abone oldu."
 
-#: views/list.py:749
+#: views/list.py:759
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
@@ -3397,202 +3416,204 @@ msgstr ""
 " Abonelik; adres doğrulama, doğrulama veya onay bekleme durumlarından "
 "birinde olabilir."
 
-#: views/list.py:767 views/list.py:837
+#: views/list.py:777 views/list.py:847
 #, python-format
 msgid "The email address %s is not valid."
 msgstr "%s e-posta adresi geçerli değil."
 
-#: views/list.py:806
+#: views/list.py:816
 msgid "Please fill out the form correctly."
 msgstr "Lütfen formu doğru bir şekilde doldurun."
 
-#: views/list.py:824
+#: views/list.py:834
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr "Bu {address} adresleri, {list} aboneliğinden çıkarıldı."
 
-#: views/list.py:859
+#: views/list.py:869
 msgid "The selected messages were accepted"
 msgstr "Seçilen mesajlar kabul edildi"
 
-#: views/list.py:864
+#: views/list.py:874
 msgid "The selected messages were rejected"
 msgstr "Seçili mesajlar reddedildi"
 
-#: views/list.py:869
+#: views/list.py:879
 msgid "The selected messages were discarded"
 msgstr "Seçili mesajlar atıldı"
 
-#: views/list.py:872
+#: views/list.py:882
 msgid "Message could not be found"
 msgstr "Mesaj bulunamadı"
 
-#: views/list.py:903
+#: views/list.py:913
 msgid "The message was accepted"
 msgstr "Mesaj kabul edildi"
 
-#: views/list.py:906
+#: views/list.py:916
 msgid "The message was rejected"
 msgstr "Mesaj reddedildi"
 
-#: views/list.py:909
+#: views/list.py:919
 msgid "The message was discarded"
 msgstr "Mesaj atıldı"
 
-#: views/list.py:912
+#: views/list.py:922
 msgid "Held message was not found."
 msgstr "Bekletilen mesaj bulunamadı."
 
-#: views/list.py:926
+#: views/list.py:936
+#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "{} için denetim eylemi {} olarak ayarlandı"
 
-#: views/list.py:934
+#: views/list.py:944
+#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "{} için denetim eylemi ayarlanamadı"
 
-#: views/list.py:990
+#: views/list.py:1000
 msgid "Choose a Domain"
 msgstr "Bir Etki Alanı Seçin"
 
-#: views/list.py:1014
+#: views/list.py:1024
 msgid "List created"
 msgstr "Liste oluşturuldu"
 
-#: views/list.py:1026
+#: views/list.py:1036
 msgid "Mailing List already exists."
 msgstr "Posta Listesi zaten var."
 
-#: views/list.py:1206
+#: views/list.py:1216
 msgid "Subscriptions pending user confirmation"
 msgstr "Kullanıcı doğrulaması bekleyen abonelikler"
 
-#: views/list.py:1219
+#: views/list.py:1229
 msgid "Subscriptions pending approval"
 msgstr "Onay bekleyen abonelikler"
 
-#: views/list.py:1232
+#: views/list.py:1242
 msgid "Un-subscriptions pending approval"
 msgstr "Onay bekleyen abonelikten çıkmalar"
 
-#: views/list.py:1281
+#: views/list.py:1291
 msgid "The request has been accepted."
 msgstr "İstek kabul edildi."
 
-#: views/list.py:1282
+#: views/list.py:1292
 msgid "The request has been rejected."
 msgstr "İstek reddedildi."
 
-#: views/list.py:1283
+#: views/list.py:1293
 msgid "The request has been discarded."
 msgstr "İstek atıldı."
 
-#: views/list.py:1284
+#: views/list.py:1294
 msgid "The request has been defered."
 msgstr "İstek ertelendi."
 
-#: views/list.py:1304
+#: views/list.py:1314
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "İstek zaten denetlendi: %s"
 
-#: views/list.py:1308
+#: views/list.py:1318
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "İstek denetlenemedi: %s"
 
-#: views/list.py:1322
+#: views/list.py:1332
 msgid "List Identity"
 msgstr "Liste Kimliği"
 
-#: views/list.py:1323
+#: views/list.py:1333
 msgid "Automatic Responses"
 msgstr "Otomatik Yanıtlar"
 
-#: views/list.py:1324
+#: views/list.py:1334
 msgid "Alter Messages"
 msgstr "Mesajları Değiştir"
 
-#: views/list.py:1325
+#: views/list.py:1335
 msgid "DMARC Mitigations"
 msgstr "DMARC Önlemleri"
 
-#: views/list.py:1326
+#: views/list.py:1336
 msgid "Digest"
 msgstr "Özet"
 
-#: views/list.py:1327
+#: views/list.py:1337
 msgid "Message Acceptance"
 msgstr "Mesaj Kabulü"
 
-#: views/list.py:1328
+#: views/list.py:1338
 msgid "Archiving"
 msgstr "Arşivleme"
 
-#: views/list.py:1329
+#: views/list.py:1339
 msgid "Member Policy"
 msgstr "Üye Politikası"
 
-#: views/list.py:1330
+#: views/list.py:1340
 msgid "Bounce Processing"
 msgstr "Geri Dönme İşleme"
 
-#: views/list.py:1331
+#: views/list.py:1341
 msgid "Newsgroup Gateway"
 msgstr "Haber Grubu Ağ Geçidi"
 
-#: views/list.py:1399
+#: views/list.py:1409
 msgid "The settings have been updated."
 msgstr "Ayarlar güncellendi."
 
-#: views/list.py:1402
+#: views/list.py:1412
 msgid "An error occurred: "
 msgstr "Bir hata oluştu: "
 
-#: views/list.py:1436
+#: views/list.py:1446
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "%(email)s kullanıcısı %(role)s grubunda değil"
 
-#: views/list.py:1443
+#: views/list.py:1453
 msgid "Removing the last owner is impossible"
 msgstr "Son sahibi kaldırmak mümkün değil"
 
-#: views/list.py:1461
+#: views/list.py:1471
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "Kullanıcı kaldırılamadı: %(msg)s"
 
-#: views/list.py:1467
+#: views/list.py:1477
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "%(address)s kullanıcısı %(role)s grubundan kaldırıldı."
 
-#: views/list.py:1488
+#: views/list.py:1498
 msgid "No member is subscribed to the list currently."
 msgstr "Şu anda listeye hiçbir üye abone değil."
 
-#: views/list.py:1501
+#: views/list.py:1511
 msgid "All members have been unsubscribed from the list."
 msgstr "Tüm üyeler liste aboneliğinden çıkarıldı."
 
-#: views/list.py:1580
+#: views/list.py:1590
 msgid "The header matches were successfully modified."
 msgstr "Başlık eşleşmeleri başarıyla değiştirildi."
 
-#: views/list.py:1587
+#: views/list.py:1597
 msgid "New header"
 msgstr "Yeni başlık"
 
-#: views/list.py:1588
+#: views/list.py:1598
 msgid "New pattern"
 msgstr "Yeni kalıp"
 
-#: views/list.py:1620
+#: views/list.py:1630
 msgid "Invalid confirmation token"
 msgstr "Geçersiz doğrulama belirteci"
 
-#: views/list.py:1630 views/list.py:1646
+#: views/list.py:1640 views/list.py:1656
 msgid "Token expired or invalid."
 msgstr "Belirtecin süresi doldu veya geçersiz."
 
@@ -3629,10 +3650,12 @@ msgid "Subscription does not exist"
 msgstr "Abonelik mevcut değil"
 
 #: views/user.py:457
+#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "{} adresleri başarıyla güncellendi"
 
 #: views/user.py:471
+#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "{} için üyelikler başarıyla güncellendi"
 
@@ -3647,6 +3670,9 @@ msgstr "Parola başarıyla güncellendi"
 #: views/user.py:528
 msgid "Successfully deleted account"
 msgstr "Hesap başarıyla silindi"
+
+#~ msgid "Display name is the name shown in the web interface."
+#~ msgstr "Görünen ad, web arayüzünde gösterilen addır."
 
 #~ msgid "unadvertised"
 #~ msgstr "tanıtılmayan"
@@ -3698,8 +3724,8 @@ msgstr "Hesap başarıyla silindi"
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a href="
-#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a href=\"%"
+#~ "(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"
