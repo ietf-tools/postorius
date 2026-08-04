@@ -11,13 +11,21 @@
 # LS-Shandong <LS-Shandong@users.noreply.hosted.weblate.org>, 2024.
 # "Cheng R.Zhu" <zcr@users.noreply.hosted.weblate.org>, 2025.
 # peterxy <peterxy99@outlook.com>, 2026.
+# reducedradius <137701630+flytothehighest@users.noreply.github.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-08-04 10:51-0700\n"
 "PO-Revision-Date: 2026-06-04 11:01+0000\n"
 "Last-Translator: peterxy <peterxy99@outlook.com>\n"
+=======
+"POT-Creation-Date: 2026-06-27 00:51+0000\n"
+"PO-Revision-Date: 2026-08-04 17:59+0000\n"
+"Last-Translator: reducedradius "
+"<137701630+flytothehighest@users.noreply.github.com>\n"
+>>>>>>> e8d1ca61 (Translated using Weblate (Chinese (Simplified Han script)))
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/gnu-mailman/postorius/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -25,7 +33,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.6\n"
+"X-Generator: Weblate 2026.8.1.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2342,7 +2350,7 @@ msgstr "订阅请求"
 
 #: templates/postorius/index.html:106
 msgid "This list is unadvertised and hidden from non-admins."
-msgstr ""
+msgstr "该列表未公开，且对非管理员隐藏。"
 
 #: templates/postorius/index.html:107
 #, fuzzy
