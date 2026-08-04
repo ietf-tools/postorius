@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-27 00:51+0000\n"
+"POT-Creation-Date: 2026-08-04 10:51-0700\n"
 "PO-Revision-Date: 2026-06-04 11:01+0000\n"
 "Last-Translator: peterxy <peterxy99@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -34,8 +34,8 @@ msgid ""
 "same or different from the Mail Host. You can edit the list of available web "
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
-"你希望从中提供 Web UI 的域。 与邮件主机相同或不同都可以。 你可以在<a href="
-"\"%s\">此处</a>编辑可用的 Web 主机列表。"
+"你希望从中提供 Web UI 的域。 与邮件主机相同或不同都可以。 你可以在<a "
+"href=\"%s\">此处</a>编辑可用的 Web 主机列表。"
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -196,7 +196,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "审核"
 
-#: forms/fields.py:191 forms/list_forms.py:1311
+#: forms/fields.py:191 forms/list_forms.py:1314
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "列表默认"
@@ -347,7 +347,8 @@ msgstr "请输入有效的电子邮件地址。"
 msgid "Your name (optional)"
 msgstr "你的名称（可选）"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:554
+#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "主要地址（{}）"
 
@@ -428,8 +429,8 @@ msgstr "站点管理员"
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
-#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
-#: forms/list_forms.py:1309 forms/user_forms.py:63
+#: forms/list_forms.py:1211 forms/list_forms.py:1220 forms/list_forms.py:1244
+#: forms/list_forms.py:1312 forms/user_forms.py:63
 msgid "Yes"
 msgstr "是"
 
@@ -441,8 +442,8 @@ msgstr "是"
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
-#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
-#: forms/list_forms.py:1310 forms/user_forms.py:63
+#: forms/list_forms.py:1211 forms/list_forms.py:1220 forms/list_forms.py:1244
+#: forms/list_forms.py:1313 forms/user_forms.py:63
 msgid "No"
 msgstr "否"
 
@@ -811,10 +812,12 @@ msgstr ""
 "核动作为丢弃。"
 
 #: forms/list_forms.py:641
+#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "无效的别名正则表达式：{}：{}"
 
 #: forms/list_forms.py:648
+#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "无效的别名电子邮件：{}"
 
@@ -1110,12 +1113,12 @@ msgstr "设定明确回复；不添加抄送"
 #| "Reply-To: makes it much more difficult to send private replies. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
 #| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-#| "Some mailing lists have restricted posting privileges, with a parallel "
-#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
-#| "where software changes are posted by a revision control system, but "
-#| "discussion about the changes occurs on a developers mailing list. To "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
+#| "useful.html\">`Reply-To' Munging Considered Useful</a> for a dissenting "
+#| "opinion. Some mailing lists have restricted posting privileges, with a "
+#| "parallel list devoted to discussions. Examples are `patches' or `checkin' "
+#| "lists, where software changes are posted by a revision control system, "
+#| "but discussion about the changes occurs on a developers mailing list. To "
 #| "support these types of mailing lists, select Explicit Reply and set the "
 #| "Reply-To: address option to point to the parallel list."
 msgid ""
@@ -1157,12 +1160,12 @@ msgstr ""
 "因是有些发帖人依赖于他们自己的 Reply-To: 设置来传达他们的有效回信地址。另一个"
 "是修改 Reply-To: 使得发送私人回复变得更加困难。有关此问题的一般性讨论，请参"
 "阅 <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
-"To' Munging Considered Harmful</a>。反对意见请参阅 <a href=\"http://marc."
-"merlins.org/netrants/reply-to-useful.html\">`Reply-To' Munging Considered "
-"Useful</a>。一些邮件列表限制了发帖权限，并有一个专门用于讨论的并行列表。例"
-"如“补丁”或“签入”列表，软件更改由修订控制系统发布在其中，但有关更改的讨论发生"
-"在开发人员邮件列表中。要支持这些类型的邮件列表，请选择“明确回复”并将 Reply-"
-"To: 地址选项设置为指向并行列表。"
+"To' Munging Considered Harmful</a>。反对意见请参阅 <a href=\"http://"
+"marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' Munging "
+"Considered Useful</a>。一些邮件列表限制了发帖权限，并有一个专门用于讨论的并行"
+"列表。例如“补丁”或“签入”列表，软件更改由修订控制系统发布在其中，但有关更改的"
+"讨论发生在开发人员邮件列表中。要支持这些类型的邮件列表，请选择“明确回复”并将 "
+"Reply-To: 地址选项设置为指向并行列表。"
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1228,9 +1231,9 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"在来信中允许 MIME 类型。常见类型的列表可以在<a href=\"https://developer."
-"mozilla.org/zh-CN/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types\">这里"
-"</a>找到"
+"在来信中允许 MIME 类型。常见类型的列表可以在<a href=\"https://"
+"developer.mozilla.org/zh-CN/docs/Web/HTTP/Basics_of_HTTP/MIME_types/"
+"Common_types\">这里</a>找到"
 
 #: forms/list_forms.py:961
 msgid "Pass extensions"
@@ -1336,12 +1339,12 @@ msgstr "自动响应宽限期"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
-"发至邮件列表或同个发帖人的 -request/-owner 地址的自动响应之间的天数。设为 "
-"0（或负值）则无宽限期（即对每条消息都自动响应）。"
+"发至邮件列表或同个发帖人的 -request/-owner 地址的自动响应之间的天数。设为 0"
+"（或负值）则无宽限期（即对每条消息都自动响应）。"
 
 #: forms/list_forms.py:1064
 msgid "Notify users of held messages"
@@ -1356,7 +1359,7 @@ msgstr ""
 "Mailman 是否要通知用户他们的消息被搁置等待批准。如果选择“否”，则不会向用户发"
 "送有关其消息待批准的通知。"
 
-#: forms/list_forms.py:1075 forms/list_forms.py:1316
+#: forms/list_forms.py:1075 forms/list_forms.py:1319
 msgid "Send welcome message"
 msgstr "发送欢迎消息"
 
@@ -1468,76 +1471,79 @@ msgid "Display name"
 msgstr "显示名称"
 
 #: forms/list_forms.py:1172
-msgid "Display name is the name shown in the web interface."
-msgstr "显示名称时展示在 web 界面的名称。"
+msgid ""
+"Display name is the name shown in the web interface and is also used in "
+"DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
+"list_display_name <list@example.com>\")."
+msgstr ""
 
-#: forms/list_forms.py:1175
+#: forms/list_forms.py:1178
 msgid "Subject prefix"
 msgstr "主题前缀"
 
-#: forms/list_forms.py:1180
+#: forms/list_forms.py:1183
 msgid "Preferred Language"
 msgstr "首选语言"
 
-#: forms/list_forms.py:1186
+#: forms/list_forms.py:1189
 msgid "Members List Visibility"
 msgstr "成员列表可见性"
 
-#: forms/list_forms.py:1191
+#: forms/list_forms.py:1194
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "允许谁可以查看此邮件列表的成员列表？"
 
-#: forms/list_forms.py:1210
+#: forms/list_forms.py:1213
 msgid "Gateway to mail"
 msgstr "邮件的网关"
 
-#: forms/list_forms.py:1212
+#: forms/list_forms.py:1215
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr "标志，指示发至链接的新闻组的帖子应该为通向列表。"
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1222
 msgid "Gateway to news"
 msgstr "新闻的网关"
 
-#: forms/list_forms.py:1221
+#: forms/list_forms.py:1224
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr "标志，指示发至列表的帖子应该通向链接的新闻组。"
 
-#: forms/list_forms.py:1226
+#: forms/list_forms.py:1229
 msgid "Linked Newsgroup"
 msgstr "链接的新闻组"
 
-#: forms/list_forms.py:1228
+#: forms/list_forms.py:1231
 msgid "The name of the linked newsgroup."
 msgstr "链接的新闻组的名称。"
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1234
 msgid "Newsgroup moderation"
 msgstr "新闻组审核"
 
-#: forms/list_forms.py:1236
+#: forms/list_forms.py:1239
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "用于链接的新闻组的审核策略，如果存在的话。"
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1246
 msgid "NNTP Include subject prefix "
 msgstr "NNTP 包含主题前缀 "
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1248
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr "标志，指示列表的“主题前缀”是否要包含在通向 usenet 的发帖中。"
 
-#: forms/list_forms.py:1255
+#: forms/list_forms.py:1258
 msgid "Emails to mass subscribe"
 msgstr "要批量订阅的电子邮件"
 
-#: forms/list_forms.py:1257
+#: forms/list_forms.py:1260
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1555,37 +1561,37 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "使用后三个格式可以关联显示名称与地址\n"
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1271
 msgid "Pre confirm"
 msgstr "预确认"
 
-#: forms/list_forms.py:1271
+#: forms/list_forms.py:1274
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "如果勾选，用户将不用确认他们的订阅。"
 
-#: forms/list_forms.py:1277
+#: forms/list_forms.py:1280
 msgid "Pre approved"
 msgstr "预批准"
 
-#: forms/list_forms.py:1280
+#: forms/list_forms.py:1283
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr "如果勾选，版主将不用批准订阅请求。"
 
-#: forms/list_forms.py:1287
+#: forms/list_forms.py:1290
 msgid "Pre Verified"
 msgstr "预验证"
 
-#: forms/list_forms.py:1290
+#: forms/list_forms.py:1293
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr "如果勾选，用户将不用验证他们的电子邮件是否有效。"
 
-#: forms/list_forms.py:1297
+#: forms/list_forms.py:1300
 msgid "Invitation"
 msgstr "邀请"
 
-#: forms/list_forms.py:1300
+#: forms/list_forms.py:1303
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1593,7 +1599,7 @@ msgstr ""
 "如果勾选，将忽略其他复选框并且用户将被发送邀请以加入列表，然后在接受后完成订"
 "阅。"
 
-#: forms/list_forms.py:1318
+#: forms/list_forms.py:1321
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1602,67 +1608,67 @@ msgstr ""
 "如果设为“是”或“否”，将对这些订阅者忽略列表的 send_welcome_message 默认设置，"
 "并且根据选择发送或不发送欢迎消息。"
 
-#: forms/list_forms.py:1358
+#: forms/list_forms.py:1361
 msgid "Emails to Unsubscribe"
 msgstr "要退订的电子邮件"
 
-#: forms/list_forms.py:1359
+#: forms/list_forms.py:1362
 msgid "Add one email address on each line"
 msgstr "没一行添加一个电子邮件地址"
 
-#: forms/list_forms.py:1375
+#: forms/list_forms.py:1378
 msgid "Default antispam action"
 msgstr "默认反垃圾动作"
 
-#: forms/list_forms.py:1380
+#: forms/list_forms.py:1383
 msgid "Header"
 msgstr "首部"
 
-#: forms/list_forms.py:1381
+#: forms/list_forms.py:1384
 msgid "Email header to filter on (case-insensitive)."
 msgstr "要过滤的电子邮件首部（区分大小写）。"
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1386
 msgid "Please enter a header."
 msgstr "请输入首部。"
 
-#: forms/list_forms.py:1384
+#: forms/list_forms.py:1387
 msgid "Please enter a valid header."
 msgstr "请输入有效的首部。"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1391
 msgid "Pattern"
 msgstr "模式"
 
-#: forms/list_forms.py:1390
+#: forms/list_forms.py:1393
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "匹配首部值的正则表达式 (不区分大小写）。"
 
-#: forms/list_forms.py:1394
+#: forms/list_forms.py:1397
 msgid "Please enter a pattern."
 msgstr "请输入模式。"
 
-#: forms/list_forms.py:1395
+#: forms/list_forms.py:1398
 msgid "Please enter a valid pattern."
 msgstr "请输入游戏的模式。"
 
-#: forms/list_forms.py:1399 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1402 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "动作"
 
-#: forms/list_forms.py:1400
+#: forms/list_forms.py:1403
 msgid "Please enter a valid action."
 msgstr "请输入有效的动作。"
 
-#: forms/list_forms.py:1403
+#: forms/list_forms.py:1406
 msgid "Action to take when a header matches"
 msgstr "当首部匹配时采取的动作"
 
-#: forms/list_forms.py:1438
+#: forms/list_forms.py:1441
 msgid "Select Email"
 msgstr "选择电子邮件"
 
-#: forms/list_forms.py:1464
+#: forms/list_forms.py:1467
 msgid "Data"
 msgstr "数据"
 
@@ -1747,6 +1753,7 @@ msgstr ""
 "会影响你的电子邮件通知等使用的语言。"
 
 #: forms/user_forms.py:170
+#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "无法设定 delivery_status 为 {}"
 
@@ -1779,14 +1786,14 @@ msgstr "无效：“{0}”应该是电子邮件或 UUID 中的一个"
 #| "$request_email: The email address for -request address \n"
 #| "$owner_email: The email address for -owner address \n"
 #| "$site_email: The email address to reach the owners of the site \n"
-#| "$language: The two letter language code for list's preferred language e."
-#| "g. fr, en, de \n"
+#| "$language: The two letter language code for list's preferred language "
+#| "e.g. fr, en, de \n"
 msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1799,9 +1806,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "注意：不要在模板里添加任何机密内容，因为它们是可公开访问的。\n"
 "你可以在模板里使用这些变量。\n"
@@ -2464,8 +2471,8 @@ msgid "Header filters"
 msgstr "首部过滤器"
 
 #: templates/postorius/lists/header_matches.html:68
-#: templates/postorius/lists/memberoptions.html:20
-#: templates/postorius/lists/memberoptions.html:28
+#: templates/postorius/lists/memberoptions.html:21
+#: templates/postorius/lists/memberoptions.html:31
 #: templates/postorius/lists/settings.html:30
 #: templates/postorius/user/list_options.html:28
 #: templates/postorius/user/mailman_settings.html:23
@@ -2703,8 +2710,8 @@ msgstr "您必须先登录，才能访问本列表的档案。"
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
@@ -2751,15 +2758,15 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                要进行订阅，你可以发送带有“subscribe”主题的电子邮件至\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                或者使用下面的表格：\n"
 "            "
 
@@ -3126,7 +3133,7 @@ msgstr "已注册新域"
 msgid "Domain %s updated"
 msgstr "已更新域 %s"
 
-#: views/domain.py:132 views/list.py:1034
+#: views/domain.py:132 views/list.py:1044
 msgid "Please check the errors below"
 msgstr "请检查下面的错误"
 
@@ -3141,22 +3148,26 @@ msgid "The domain could not be deleted: %s"
 msgstr "此域无法删除：%s"
 
 #: views/domain.py:185
+#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "已添加 {} 作为 {} 的所有者"
 
 #: views/domain.py:220
+#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} 不是 {} 的所有者"
 
 #: views/domain.py:230
+#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "{} 作为 {} 的所有者已被移除"
 
 #: views/generic.py:116
+#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "电子邮件 {} 已被封禁。"
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1576
+#: views/generic.py:122 views/generic.py:137 views/list.py:1586
 #, python-format
 msgid "An error occurred: %s"
 msgstr "发生错误：%s"
@@ -3167,317 +3178,327 @@ msgid "Invalid data: %s"
 msgstr "无效的数据：%s"
 
 #: views/generic.py:132
+#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "电子邮件 {} 已被取消封禁"
 
-#: views/list.py:151
+#: views/list.py:152
+#, python-brace-format
 msgid "List {}s"
 msgstr "{} 列表"
 
-#: views/list.py:168
+#: views/list.py:169
+#, python-brace-format
 msgid "Add {}"
 msgstr "添加 {}"
 
-#: views/list.py:171
+#: views/list.py:172
+#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "未找到符合搜索的 {}。"
 
-#: views/list.py:174
+#: views/list.py:175
+#, python-brace-format
 msgid "List has no {}s"
 msgstr "列表没有 {}"
 
-#: views/list.py:186
+#: views/list.py:187
 msgid "The selected members have been unsubscribed"
 msgstr "所选成员已被退订"
 
-#: views/list.py:206
+#: views/list.py:207
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
 msgstr "{email} 已被添加为角色 {role}"
 
-#: views/list.py:255
+#: views/list.py:256
 msgid "Member does not exist"
 msgstr "成员不存在"
 
-#: views/list.py:281
+#: views/list.py:289
 msgid "The member's preferences have been updated."
 msgstr "成员的首选项已被更新。"
 
-#: views/list.py:291
+#: views/list.py:300
 msgid "No change to the member's moderation."
 msgstr "成员的审核设置未作更改。"
 
-#: views/list.py:307
+#: views/list.py:316
 msgid "The member's moderation settings have been updated."
 msgstr "成员的审核设置已被更新。"
 
-#: views/list.py:522
+#: views/list.py:532
+#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "你没有订阅 {}。"
 
-#: views/list.py:537
+#: views/list.py:547
 msgid "You are already subscribed"
 msgstr "你已经订阅"
 
-#: views/list.py:549
+#: views/list.py:559
+#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "订阅已更改至 {}"
 
-#: views/list.py:554
+#: views/list.py:564
+#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "发生了错误。请重试。{} {}"
 
-#: views/list.py:608
+#: views/list.py:618
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "你的订阅请求已被提交并等待版主批准。"
 
-#: views/list.py:616
+#: views/list.py:626
 #, python-format
 msgid "You are subscribed to %s."
 msgstr "你已经订阅 %s。"
 
-#: views/list.py:621 views/list.py:657
+#: views/list.py:631 views/list.py:667
 msgid "Something went wrong. Please try again."
 msgstr "发生了错误。请重试。"
 
-#: views/list.py:653
+#: views/list.py:663
 msgid "Please check your inbox for further instructions"
 msgstr "请检查你的收件箱以获取更多说明"
 
-#: views/list.py:677
+#: views/list.py:687
 msgid "You can only unsubscribe yourself."
 msgstr "你只能取消订阅自己。"
 
-#: views/list.py:683
+#: views/list.py:693
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr "你有待定的退订请求正等待版主批准。"
 
-#: views/list.py:694
+#: views/list.py:704
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "你的退订请求已被提交并等待版主批准。"
 
-#: views/list.py:702
+#: views/list.py:712
 #, python-format
 msgid "%s has been unsubscribed from this list."
 msgstr "%s 已从此列表退订。"
 
-#: views/list.py:739
+#: views/list.py:749
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
 msgstr "地址 %(address)s 已被邀请至 %(list)s。"
 
-#: views/list.py:744
+#: views/list.py:754
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
 msgstr "地址 %(address)s 已经订阅至 %(list)s。"
 
-#: views/list.py:749
+#: views/list.py:759
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
 msgstr " 订阅可能正在等待正确的地址验证、确认或者批准。"
 
-#: views/list.py:767 views/list.py:837
+#: views/list.py:777 views/list.py:847
 #, python-format
 msgid "The email address %s is not valid."
 msgstr "电子邮件地址 %s 无效。"
 
-#: views/list.py:806
+#: views/list.py:816
 msgid "Please fill out the form correctly."
 msgstr "请正确填写表格。"
 
-#: views/list.py:824
+#: views/list.py:834
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr "这些地址 {address} 已经从 {list} 退订。"
 
-#: views/list.py:859
+#: views/list.py:869
 msgid "The selected messages were accepted"
 msgstr "所选消息已被接受"
 
-#: views/list.py:864
+#: views/list.py:874
 msgid "The selected messages were rejected"
 msgstr "所选消息已被拒绝"
 
-#: views/list.py:869
+#: views/list.py:879
 msgid "The selected messages were discarded"
 msgstr "所选消息已被丢弃"
 
-#: views/list.py:872
+#: views/list.py:882
 msgid "Message could not be found"
 msgstr "消息未找到"
 
-#: views/list.py:903
+#: views/list.py:913
 msgid "The message was accepted"
 msgstr "此消息已被接受"
 
-#: views/list.py:906
+#: views/list.py:916
 msgid "The message was rejected"
 msgstr "此消息已被拒绝"
 
-#: views/list.py:909
+#: views/list.py:919
 msgid "The message was discarded"
 msgstr "此消息已被丢弃"
 
-#: views/list.py:912
+#: views/list.py:922
 msgid "Held message was not found."
 msgstr "未找到搁置的消息。"
 
-#: views/list.py:926
+#: views/list.py:936
+#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "{} 的审核动作已设为 {}"
 
-#: views/list.py:934
+#: views/list.py:944
+#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "设定 {} 的审核动作失败"
 
-#: views/list.py:990
+#: views/list.py:1000
 msgid "Choose a Domain"
 msgstr "选择域"
 
-#: views/list.py:1014
+#: views/list.py:1024
 msgid "List created"
 msgstr "列表已创建"
 
-#: views/list.py:1026
+#: views/list.py:1036
 msgid "Mailing List already exists."
 msgstr "邮件列表已存在。"
 
-#: views/list.py:1206
+#: views/list.py:1216
 msgid "Subscriptions pending user confirmation"
 msgstr "订阅等待用户确认"
 
-#: views/list.py:1219
+#: views/list.py:1229
 msgid "Subscriptions pending approval"
 msgstr "订阅等待批准"
 
-#: views/list.py:1232
+#: views/list.py:1242
 msgid "Un-subscriptions pending approval"
 msgstr "退订等待批准"
 
-#: views/list.py:1281
+#: views/list.py:1291
 msgid "The request has been accepted."
 msgstr "此请求已被接受。"
 
-#: views/list.py:1282
+#: views/list.py:1292
 msgid "The request has been rejected."
 msgstr "此请求已被拒绝。"
 
-#: views/list.py:1283
+#: views/list.py:1293
 msgid "The request has been discarded."
 msgstr "此请求已被丢弃。"
 
-#: views/list.py:1284
+#: views/list.py:1294
 msgid "The request has been defered."
 msgstr "此请求已被延迟。"
 
-#: views/list.py:1304
+#: views/list.py:1314
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "此请求已被审核：%s"
 
-#: views/list.py:1308
+#: views/list.py:1318
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "此请求无法审核：%s"
 
-#: views/list.py:1322
+#: views/list.py:1332
 msgid "List Identity"
 msgstr "列表标识"
 
-#: views/list.py:1323
+#: views/list.py:1333
 msgid "Automatic Responses"
 msgstr "自动回复"
 
-#: views/list.py:1324
+#: views/list.py:1334
 msgid "Alter Messages"
 msgstr "更改消息"
 
-#: views/list.py:1325
+#: views/list.py:1335
 msgid "DMARC Mitigations"
 msgstr "DMARC 缓解措施"
 
-#: views/list.py:1326
+#: views/list.py:1336
 msgid "Digest"
 msgstr "摘要"
 
-#: views/list.py:1327
+#: views/list.py:1337
 msgid "Message Acceptance"
 msgstr "消息接受"
 
-#: views/list.py:1328
+#: views/list.py:1338
 msgid "Archiving"
 msgstr "存档"
 
-#: views/list.py:1329
+#: views/list.py:1339
 msgid "Member Policy"
 msgstr "成员策略"
 
-#: views/list.py:1330
+#: views/list.py:1340
 msgid "Bounce Processing"
 msgstr "退信处理"
 
-#: views/list.py:1331
+#: views/list.py:1341
 msgid "Newsgroup Gateway"
 msgstr "新闻组门户"
 
-#: views/list.py:1399
+#: views/list.py:1409
 msgid "The settings have been updated."
 msgstr "设置已更新。"
 
-#: views/list.py:1402
+#: views/list.py:1412
 msgid "An error occurred: "
 msgstr "发生错误： "
 
-#: views/list.py:1436
+#: views/list.py:1446
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "用户 %(email)s 不在 %(role)s 组内"
 
-#: views/list.py:1443
+#: views/list.py:1453
 msgid "Removing the last owner is impossible"
 msgstr "无法移除最后一个的所有者"
 
-#: views/list.py:1461
+#: views/list.py:1471
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "用户无法被移除：%(msg)s"
 
-#: views/list.py:1467
+#: views/list.py:1477
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "用户 %(address)s 已从 %(role)s 组移除。"
 
-#: views/list.py:1488
+#: views/list.py:1498
 msgid "No member is subscribed to the list currently."
 msgstr "当前没有成员订阅此列表。"
 
-#: views/list.py:1501
+#: views/list.py:1511
 msgid "All members have been unsubscribed from the list."
 msgstr "所有成员都已从此列表退订。"
 
-#: views/list.py:1580
+#: views/list.py:1590
 msgid "The header matches were successfully modified."
 msgstr "首部匹配项都已成功修改。"
 
-#: views/list.py:1587
+#: views/list.py:1597
 msgid "New header"
 msgstr "新首部"
 
-#: views/list.py:1588
+#: views/list.py:1598
 msgid "New pattern"
 msgstr "新模式"
 
-#: views/list.py:1620
+#: views/list.py:1630
 msgid "Invalid confirmation token"
 msgstr "无效的确认令牌"
 
-#: views/list.py:1630 views/list.py:1646
+#: views/list.py:1640 views/list.py:1656
 msgid "Token expired or invalid."
 msgstr "令牌过期或无效。"
 
@@ -3514,10 +3535,12 @@ msgid "Subscription does not exist"
 msgstr "订阅不存在"
 
 #: views/user.py:457
+#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "成功更新地址 {}"
 
 #: views/user.py:471
+#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "成功更新 {} 的成员关系"
 
@@ -3532,6 +3555,9 @@ msgstr "密码更新成功"
 #: views/user.py:528
 msgid "Successfully deleted account"
 msgstr "成功删除账户"
+
+#~ msgid "Display name is the name shown in the web interface."
+#~ msgstr "显示名称时展示在 web 界面的名称。"
 
 #~ msgid "unadvertised"
 #~ msgstr "不公布"

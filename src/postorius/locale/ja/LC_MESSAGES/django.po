@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-27 00:51+0000\n"
+"POT-Creation-Date: 2026-08-04 10:51-0700\n"
 "PO-Revision-Date: 2026-07-02 12:01+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -195,7 +195,7 @@ msgstr ""
 msgid "Moderation"
 msgstr "審査設定"
 
-#: forms/fields.py:191 forms/list_forms.py:1311
+#: forms/fields.py:191 forms/list_forms.py:1314
 #: templatetags/membership_helpers.py:93
 msgid "List default"
 msgstr "リストのデフォルト処理設定"
@@ -350,7 +350,8 @@ msgstr "正しいメールアドレスを入力してください。"
 msgid "Your name (optional)"
 msgstr "あなたの名前 (任意)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1457 views/list.py:544
+#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:554
+#, python-brace-format
 msgid "Primary Address ({})"
 msgstr "{} (メインメールアドレス)"
 
@@ -433,8 +434,8 @@ msgstr "サイト管理者"
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
-#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
-#: forms/list_forms.py:1309 forms/user_forms.py:63
+#: forms/list_forms.py:1211 forms/list_forms.py:1220 forms/list_forms.py:1244
+#: forms/list_forms.py:1312 forms/user_forms.py:63
 msgid "Yes"
 msgstr "はい"
 
@@ -446,8 +447,8 @@ msgstr "はい"
 #: forms/list_forms.py:966 forms/list_forms.py:983 forms/list_forms.py:1061
 #: forms/list_forms.py:1072 forms/list_forms.py:1086 forms/list_forms.py:1098
 #: forms/list_forms.py:1112 forms/list_forms.py:1123 forms/list_forms.py:1146
-#: forms/list_forms.py:1208 forms/list_forms.py:1217 forms/list_forms.py:1241
-#: forms/list_forms.py:1310 forms/user_forms.py:63
+#: forms/list_forms.py:1211 forms/list_forms.py:1220 forms/list_forms.py:1244
+#: forms/list_forms.py:1313 forms/user_forms.py:63
 msgid "No"
 msgstr "いいえ"
 
@@ -833,10 +834,12 @@ msgstr ""
 "査設定」オプションを「破棄 (通知なし)」に設定することを推奨します。"
 
 #: forms/list_forms.py:641
+#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "無効なエイリアス正規表現: {}: {}"
 
 #: forms/list_forms.py:648
+#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "エイリアスのメールアドレスが無効です: {}"
 
@@ -1240,9 +1243,9 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"投稿に許可するパートを MIME タイプで指定します。<a href=\"https://developer."
-"mozilla.org/ja-JP/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types\">一般"
-"的なタイプのリストはこちら</a>でご覧いただけます"
+"投稿に許可するパートを MIME タイプで指定します。<a href=\"https://"
+"developer.mozilla.org/ja-JP/docs/Web/HTTP/Basics_of_HTTP/MIME_types/"
+"Common_types\">一般的なタイプのリストはこちら</a>でご覧いただけます"
 
 #: forms/list_forms.py:961
 msgid "Pass extensions"
@@ -1353,8 +1356,8 @@ msgstr "自動応答の猶予期間"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "同一の送信者からの投稿や -request/-owner アドレス宛の申請に対して自動応答する"
@@ -1374,7 +1377,7 @@ msgstr ""
 "投稿メッセージが保留 (審査待ち) されたときに投稿者に通知しますか?「いいえ」に"
 "設定すると、審査待ちを知らせるメッセージはユーザーに送られません。"
 
-#: forms/list_forms.py:1075 forms/list_forms.py:1316
+#: forms/list_forms.py:1075 forms/list_forms.py:1319
 msgid "Send welcome message"
 msgstr "挨拶メッセージを送信"
 
@@ -1491,68 +1494,71 @@ msgid "Display name"
 msgstr "表示名"
 
 #: forms/list_forms.py:1172
-msgid "Display name is the name shown in the web interface."
-msgstr "表示名はウェブインターフェイスに表示される名前です。"
+msgid ""
+"Display name is the name shown in the web interface and is also used in "
+"DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
+"list_display_name <list@example.com>\")."
+msgstr ""
 
-#: forms/list_forms.py:1175
+#: forms/list_forms.py:1178
 msgid "Subject prefix"
 msgstr "件名プレフィックス"
 
-#: forms/list_forms.py:1180
+#: forms/list_forms.py:1183
 msgid "Preferred Language"
 msgstr "優先言語"
 
-#: forms/list_forms.py:1186
+#: forms/list_forms.py:1189
 msgid "Members List Visibility"
 msgstr "メンバーリストの可視性"
 
-#: forms/list_forms.py:1191
+#: forms/list_forms.py:1194
 msgid "Who is allowed to see members list for this MailingList?"
 msgstr "誰がこのメーリングリストのメンバーリストを見ることができますか?"
 
-#: forms/list_forms.py:1210
+#: forms/list_forms.py:1213
 msgid "Gateway to mail"
 msgstr "メーリングリストに転送"
 
-#: forms/list_forms.py:1212
+#: forms/list_forms.py:1215
 msgid ""
 "Flag indicating that posts to the linked newsgroup should be gated to the "
 "list"
 msgstr ""
 "リンク先のニュースグループへの投稿をリストに転送するかどうかを指定します"
 
-#: forms/list_forms.py:1219
+#: forms/list_forms.py:1222
 msgid "Gateway to news"
 msgstr "ニュースグループへの転送"
 
-#: forms/list_forms.py:1221
+#: forms/list_forms.py:1224
 msgid ""
 "Flag indicating that posts to the list should be gated to the linked "
 "newsgroup."
 msgstr ""
 "リンク先のリストへの投稿をニュースグループに転送するかどうかを指定します。"
 
-#: forms/list_forms.py:1226
+#: forms/list_forms.py:1229
 msgid "Linked Newsgroup"
 msgstr "関連するニュースグループ"
 
-#: forms/list_forms.py:1228
+#: forms/list_forms.py:1231
 msgid "The name of the linked newsgroup."
 msgstr "関連するニュースグループの名前。"
 
-#: forms/list_forms.py:1231
+#: forms/list_forms.py:1234
 msgid "Newsgroup moderation"
 msgstr "ニュースグループの審査"
 
-#: forms/list_forms.py:1236
+#: forms/list_forms.py:1239
 msgid "The moderation policy for the linked newsgroup, if there is one."
 msgstr "関連するニュースグループの審査ポリシーがある場合。"
 
-#: forms/list_forms.py:1243
+#: forms/list_forms.py:1246
 msgid "NNTP Include subject prefix "
 msgstr "NNTP に件名プレフィックスを適用 "
 
-#: forms/list_forms.py:1245
+#: forms/list_forms.py:1248
 msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
@@ -1560,11 +1566,11 @@ msgstr ""
 "Usenet に転送する投稿にリストの「件名プレフィックス」を追加するかどうかを指定"
 "します。"
 
-#: forms/list_forms.py:1255
+#: forms/list_forms.py:1258
 msgid "Emails to mass subscribe"
 msgstr "一括入会するメールアドレス"
 
-#: forms/list_forms.py:1257
+#: forms/list_forms.py:1260
 msgid ""
 "The following formats are accepted:\n"
 "jdoe@example.com\n"
@@ -1582,40 +1588,40 @@ msgstr ""
 "jdoe@example.com (John Doe)\n"
 "最後の3つは、表示名とアドレスを関連付けるために使用します。\n"
 
-#: forms/list_forms.py:1268
+#: forms/list_forms.py:1271
 msgid "Pre confirm"
 msgstr "事前確認済み"
 
-#: forms/list_forms.py:1271
+#: forms/list_forms.py:1274
 msgid "If checked, users will not have to confirm their subscription."
 msgstr "チェックした場合、ユーザーが入会するかを確認する必要がなくなります。"
 
-#: forms/list_forms.py:1277
+#: forms/list_forms.py:1280
 msgid "Pre approved"
 msgstr "事前承認済み"
 
-#: forms/list_forms.py:1280
+#: forms/list_forms.py:1283
 msgid ""
 "If checked, moderators will not have to approve the subscription request."
 msgstr ""
 "チェックした場合、モデレーターが入会申請を承認手続する必要がなくなります。"
 
-#: forms/list_forms.py:1287
+#: forms/list_forms.py:1290
 msgid "Pre Verified"
 msgstr "事前検証済み"
 
-#: forms/list_forms.py:1290
+#: forms/list_forms.py:1293
 msgid ""
 "If checked, users will not have to verify that their email address is valid."
 msgstr ""
 "チェックした場合、ユーザーが自分のメールアドレスが有効かどうかを確認する必要"
 "がなくなります。"
 
-#: forms/list_forms.py:1297
+#: forms/list_forms.py:1300
 msgid "Invitation"
 msgstr "招待"
 
-#: forms/list_forms.py:1300
+#: forms/list_forms.py:1303
 msgid ""
 "If checked, the other checkboxes are ignored and the users will be sent an "
 "invitation to join the list and will be subscribed upon acceptance thereof."
@@ -1623,7 +1629,7 @@ msgstr ""
 "チェックした場合、他のチェックボックスは無視され、ユーザーにはメーリングリス"
 "トへの招待メールが送られ、それを承諾した時点でメンバーに登録されます。"
 
-#: forms/list_forms.py:1318
+#: forms/list_forms.py:1321
 msgid ""
 "If set to \"Yes\" or \"No\", List's default setting of send_welcome_message "
 "will be ignored for these subscribers and a welcome message will be sent or "
@@ -1632,67 +1638,67 @@ msgstr ""
 "「はい」または「いいえ」に設定するとそれに従い、リストのデフォルト (「挨拶"
 "メッセージを送信」設定) は無視されます。"
 
-#: forms/list_forms.py:1358
+#: forms/list_forms.py:1361
 msgid "Emails to Unsubscribe"
 msgstr "退会するメールアドレス"
 
-#: forms/list_forms.py:1359
+#: forms/list_forms.py:1362
 msgid "Add one email address on each line"
 msgstr "各行にメールアドレスを1つずつ追加します"
 
-#: forms/list_forms.py:1375
+#: forms/list_forms.py:1378
 msgid "Default antispam action"
 msgstr "デフォルトの迷惑メール処理"
 
-#: forms/list_forms.py:1380
+#: forms/list_forms.py:1383
 msgid "Header"
 msgstr "ヘッダー"
 
-#: forms/list_forms.py:1381
+#: forms/list_forms.py:1384
 msgid "Email header to filter on (case-insensitive)."
 msgstr "フィルターするメールヘッダー (大文字・小文字の区別なし)。"
 
-#: forms/list_forms.py:1383
+#: forms/list_forms.py:1386
 msgid "Please enter a header."
 msgstr "ヘッダーを入力してください。"
 
-#: forms/list_forms.py:1384
+#: forms/list_forms.py:1387
 msgid "Please enter a valid header."
 msgstr "有効なヘッダーを入力してください。"
 
-#: forms/list_forms.py:1388
+#: forms/list_forms.py:1391
 msgid "Pattern"
 msgstr "パターン"
 
-#: forms/list_forms.py:1390
+#: forms/list_forms.py:1393
 msgid "Regular expression matching the header's value (case-insensitive)."
 msgstr "ヘッダーの値と照合する正規表現 (大文字・小文字の区別なし)。"
 
-#: forms/list_forms.py:1394
+#: forms/list_forms.py:1397
 msgid "Please enter a pattern."
 msgstr "パターンを入力してください。"
 
-#: forms/list_forms.py:1395
+#: forms/list_forms.py:1398
 msgid "Please enter a valid pattern."
 msgstr "有効なパターンを入力してください。"
 
-#: forms/list_forms.py:1399 templates/postorius/domain/index.html:27
+#: forms/list_forms.py:1402 templates/postorius/domain/index.html:27
 msgid "Action"
 msgstr "処理"
 
-#: forms/list_forms.py:1400
+#: forms/list_forms.py:1403
 msgid "Please enter a valid action."
 msgstr "有効な処理を入力してください。"
 
-#: forms/list_forms.py:1403
+#: forms/list_forms.py:1406
 msgid "Action to take when a header matches"
 msgstr "ヘッダーが一致した場合に取るべき処理"
 
-#: forms/list_forms.py:1438
+#: forms/list_forms.py:1441
 msgid "Select Email"
 msgstr "メールアドレスを選択"
 
-#: forms/list_forms.py:1464
+#: forms/list_forms.py:1467
 msgid "Data"
 msgstr "データ"
 
@@ -1784,6 +1790,7 @@ msgstr ""
 "先言語よりも優先されます。これはメール通知などに使用される言語に影響します。"
 
 #: forms/user_forms.py:170
+#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "delivery_statusを{}に設定できません"
 
@@ -1805,8 +1812,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1819,15 +1826,15 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "注意: テンプレートは一般に公開されるため、テンプレート内に機密情報を記載しな"
 "いでください。\n"
 "テンプレートでは以下の変数を使用できます。\n"
-"$hyperkitty_url: HyperKitty のアーカイブメッセージへのリンク (list:member:"
-"regular:footer、list:member:regular:header 内のみ)\n"
+"$hyperkitty_url: HyperKitty のアーカイブメッセージへのリンク "
+"(list:member:regular:footer、list:member:regular:header 内のみ)\n"
 "$listname: メーリングリストの名前 (例: ant@example.com)\n"
 "$list_id: List-ID: ヘッダー (例: ant.example.com)\n"
 "$display_name: メーリングリストの表示名 (例: Ant)\n"
@@ -1840,9 +1847,9 @@ msgstr ""
 "$site_email: サイトのオーナーに連絡するためのメールアドレス \n"
 "$language: メーリングリストの優先言語を表わす 2 文字の言語コード (例: ja、"
 "en、de) \n"
-"いくつかのテンプレートはほかの変数も使用可能です。<a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">こちらの文書を参照</a>。 \n"
+"いくつかのテンプレートはほかの変数も使用可能です。<a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">こちらの文書を参照</a>。 \n"
 
 #: models.py:80
 msgid "owner"
@@ -2507,8 +2514,8 @@ msgid "Header filters"
 msgstr "ヘッダーフィルター"
 
 #: templates/postorius/lists/header_matches.html:68
-#: templates/postorius/lists/memberoptions.html:20
-#: templates/postorius/lists/memberoptions.html:28
+#: templates/postorius/lists/memberoptions.html:21
+#: templates/postorius/lists/memberoptions.html:31
 #: templates/postorius/lists/settings.html:30
 #: templates/postorius/user/list_options.html:28
 #: templates/postorius/user/mailman_settings.html:23
@@ -2750,8 +2757,8 @@ msgstr "このリストのアーカイブを見るにはログインが必要で
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
@@ -2798,15 +2805,15 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                リストに入会するには件名に「subscribe」と書いたメールを\n"
-"                  <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                  <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                  に送信するか、あるいは下のフォームを使ってください:\n"
 "            "
 
@@ -3180,7 +3187,7 @@ msgstr "新しいドメインを登録しました"
 msgid "Domain %s updated"
 msgstr "ドメイン %s を更新しました"
 
-#: views/domain.py:132 views/list.py:1034
+#: views/domain.py:132 views/list.py:1044
 msgid "Please check the errors below"
 msgstr "以下のエラーを確認してください"
 
@@ -3195,22 +3202,26 @@ msgid "The domain could not be deleted: %s"
 msgstr "ドメインは削除できませんでした: %s"
 
 #: views/domain.py:185
+#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "{} のオーナーとして{}を追加しました"
 
 #: views/domain.py:220
+#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{}は{}のオーナーではありません"
 
 #: views/domain.py:230
+#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "オーナー {} をドメイン {} から削除しました"
 
 #: views/generic.py:116
+#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "メールアドレス {} をブロックしました。"
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1576
+#: views/generic.py:122 views/generic.py:137 views/list.py:1586
 #, python-format
 msgid "An error occurred: %s"
 msgstr "エラーが発生しました: %s"
@@ -3221,116 +3232,124 @@ msgid "Invalid data: %s"
 msgstr "無効なデータ: %s"
 
 #: views/generic.py:132
+#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "メールアドレス {} をブロック解除しました"
 
-#: views/list.py:151
+#: views/list.py:152
+#, python-brace-format
 msgid "List {}s"
 msgstr "リスト{}s"
 
-#: views/list.py:168
+#: views/list.py:169
+#, python-brace-format
 msgid "Add {}"
 msgstr "{}を追加します"
 
-#: views/list.py:171
+#: views/list.py:172
+#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "検索に一致する{}は見つかりませんでした。"
 
-#: views/list.py:174
+#: views/list.py:175
+#, python-brace-format
 msgid "List has no {}s"
 msgstr "リストには{}がありません"
 
-#: views/list.py:186
+#: views/list.py:187
 msgid "The selected members have been unsubscribed"
 msgstr "選択したメンバーを退会しました"
 
-#: views/list.py:206
+#: views/list.py:207
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
 msgstr "{email} を役割 {role} で追加しました"
 
-#: views/list.py:255
+#: views/list.py:256
 msgid "Member does not exist"
 msgstr "メンバーが存在しません"
 
-#: views/list.py:281
+#: views/list.py:289
 msgid "The member's preferences have been updated."
 msgstr "メンバーのオプションを更新しました。"
 
-#: views/list.py:291
+#: views/list.py:300
 msgid "No change to the member's moderation."
 msgstr "メンバーの審査設定に変更はありません。"
 
-#: views/list.py:307
+#: views/list.py:316
 msgid "The member's moderation settings have been updated."
 msgstr "メンバーの審査設定を更新しました。"
 
-#: views/list.py:522
+#: views/list.py:532
+#, python-brace-format
 msgid "You are not subscribed to {}."
 msgstr "{} は入会していません。"
 
-#: views/list.py:537
+#: views/list.py:547
 msgid "You are already subscribed"
 msgstr "すでに入会済みです"
 
-#: views/list.py:549
+#: views/list.py:559
+#, python-brace-format
 msgid "Subscription changed to {}"
 msgstr "入会を {} に変更しました"
 
-#: views/list.py:554
+#: views/list.py:564
+#, python-brace-format
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "何かエラーが発生しました。もう一度お試しください。{} {}"
 
-#: views/list.py:608
+#: views/list.py:618
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "入会申請が送信され、モデレーターの審査待ちとなっています。"
 
-#: views/list.py:616
+#: views/list.py:626
 #, python-format
 msgid "You are subscribed to %s."
 msgstr "あなたは %s に入会しています。"
 
-#: views/list.py:621 views/list.py:657
+#: views/list.py:631 views/list.py:667
 msgid "Something went wrong. Please try again."
 msgstr "何かエラーが発生しました。もう一度お試しください。"
 
-#: views/list.py:653
+#: views/list.py:663
 msgid "Please check your inbox for further instructions"
 msgstr "詳細はメール受信箱をご確認ください"
 
-#: views/list.py:677
+#: views/list.py:687
 msgid "You can only unsubscribe yourself."
 msgstr "退会は自分自身でのみ行えます。"
 
-#: views/list.py:683
+#: views/list.py:693
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr "モデレーターの審査待ちの退会申請があります。"
 
-#: views/list.py:694
+#: views/list.py:704
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "退会申請が送信され、モデレーターの審査待ちとなっています。"
 
-#: views/list.py:702
+#: views/list.py:712
 #, python-format
 msgid "%s has been unsubscribed from this list."
 msgstr "%s をこのメーリングリストから退会しました。"
 
-#: views/list.py:739
+#: views/list.py:749
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
 msgstr "メールアドレス %(address)s を %(list)s に招待しました。"
 
-#: views/list.py:744
+#: views/list.py:754
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
 msgstr "メールアドレス %(address)s が %(list)s に入会しました。"
 
-#: views/list.py:749
+#: views/list.py:759
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
@@ -3338,202 +3357,204 @@ msgstr ""
 " 入会申請は、メールアドレスの検証と入会の確認待ち、または審査待ちになる場合が"
 "あります。"
 
-#: views/list.py:767 views/list.py:837
+#: views/list.py:777 views/list.py:847
 #, python-format
 msgid "The email address %s is not valid."
 msgstr "メールアドレス %s は正しくありません。"
 
-#: views/list.py:806
+#: views/list.py:816
 msgid "Please fill out the form correctly."
 msgstr "フォームに正しくご記入ください。"
 
-#: views/list.py:824
+#: views/list.py:834
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr "メールアドレス {address} を {list} から退会しました。"
 
-#: views/list.py:859
+#: views/list.py:869
 msgid "The selected messages were accepted"
 msgstr "選択したメッセージを承認しました"
 
-#: views/list.py:864
+#: views/list.py:874
 msgid "The selected messages were rejected"
 msgstr "選択したメッセージを拒否しました"
 
-#: views/list.py:869
+#: views/list.py:879
 msgid "The selected messages were discarded"
 msgstr "選択したメッセージを破棄しました"
 
-#: views/list.py:872
+#: views/list.py:882
 msgid "Message could not be found"
 msgstr "メッセージが見つかりません"
 
-#: views/list.py:903
+#: views/list.py:913
 msgid "The message was accepted"
 msgstr "メッセージを承認しました"
 
-#: views/list.py:906
+#: views/list.py:916
 msgid "The message was rejected"
 msgstr "メッセージを拒否しました"
 
-#: views/list.py:909
+#: views/list.py:919
 msgid "The message was discarded"
 msgstr "メッセージを破棄しました"
 
-#: views/list.py:912
+#: views/list.py:922
 msgid "Held message was not found."
 msgstr "保留されたメッセージは見つかりませんでした。"
 
-#: views/list.py:926
+#: views/list.py:936
+#, python-brace-format
 msgid "Moderation action for {} set to {}"
 msgstr "{} の審査処理を {} に設定しました"
 
-#: views/list.py:934
+#: views/list.py:944
+#, python-brace-format
 msgid "Failed to set moderation action for {}"
 msgstr "{} の審査処理を設定できませんでした"
 
-#: views/list.py:990
+#: views/list.py:1000
 msgid "Choose a Domain"
 msgstr "ドメインを選択"
 
-#: views/list.py:1014
+#: views/list.py:1024
 msgid "List created"
 msgstr "メーリングリストを作成しました"
 
-#: views/list.py:1026
+#: views/list.py:1036
 msgid "Mailing List already exists."
 msgstr "メーリングリストが既に存在します。"
 
-#: views/list.py:1206
+#: views/list.py:1216
 msgid "Subscriptions pending user confirmation"
 msgstr "ユーザーの確認待ちの入会申請"
 
-#: views/list.py:1219
+#: views/list.py:1229
 msgid "Subscriptions pending approval"
 msgstr "審査待ちの入会申請"
 
-#: views/list.py:1232
+#: views/list.py:1242
 msgid "Un-subscriptions pending approval"
 msgstr "審査待ちの退会申請"
 
-#: views/list.py:1281
+#: views/list.py:1291
 msgid "The request has been accepted."
 msgstr "申請を承認しました。"
 
-#: views/list.py:1282
+#: views/list.py:1292
 msgid "The request has been rejected."
 msgstr "申請を拒否しました。"
 
-#: views/list.py:1283
+#: views/list.py:1293
 msgid "The request has been discarded."
 msgstr "申請を破棄しました。"
 
-#: views/list.py:1284
+#: views/list.py:1294
 msgid "The request has been defered."
 msgstr "申請を保留しました。"
 
-#: views/list.py:1304
+#: views/list.py:1314
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "申請はすでに処理済みです: %s"
 
-#: views/list.py:1308
+#: views/list.py:1318
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "申請を処理できませんでした: %s"
 
-#: views/list.py:1322
+#: views/list.py:1332
 msgid "List Identity"
 msgstr "リスト識別設定"
 
-#: views/list.py:1323
+#: views/list.py:1333
 msgid "Automatic Responses"
 msgstr "自動応答設定"
 
-#: views/list.py:1324
+#: views/list.py:1334
 msgid "Alter Messages"
 msgstr "メッセージ変更"
 
-#: views/list.py:1325
+#: views/list.py:1335
 msgid "DMARC Mitigations"
 msgstr "DMARC 対策"
 
-#: views/list.py:1326
+#: views/list.py:1336
 msgid "Digest"
 msgstr "ダイジェスト"
 
-#: views/list.py:1327
+#: views/list.py:1337
 msgid "Message Acceptance"
 msgstr "メッセージ受付"
 
-#: views/list.py:1328
+#: views/list.py:1338
 msgid "Archiving"
 msgstr "アーカイブ設定"
 
-#: views/list.py:1329
+#: views/list.py:1339
 msgid "Member Policy"
 msgstr "入退会ポリシー"
 
-#: views/list.py:1330
+#: views/list.py:1340
 msgid "Bounce Processing"
 msgstr "バウンス処理"
 
-#: views/list.py:1331
+#: views/list.py:1341
 msgid "Newsgroup Gateway"
 msgstr "ニュースグループゲートウェイ"
 
-#: views/list.py:1399
+#: views/list.py:1409
 msgid "The settings have been updated."
 msgstr "設定を更新しました。"
 
-#: views/list.py:1402
+#: views/list.py:1412
 msgid "An error occurred: "
 msgstr "エラーが発生しました: "
 
-#: views/list.py:1436
+#: views/list.py:1446
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "ユーザー %(email)s は %(role)s グループに属していません"
 
-#: views/list.py:1443
+#: views/list.py:1453
 msgid "Removing the last owner is impossible"
 msgstr "最後のオーナーを削除することはできません"
 
-#: views/list.py:1461
+#: views/list.py:1471
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "ユーザーを削除できませんでした: %(msg)s"
 
-#: views/list.py:1467
+#: views/list.py:1477
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "ユーザー %(address)s を %(role)s グループから削除しました。"
 
-#: views/list.py:1488
+#: views/list.py:1498
 msgid "No member is subscribed to the list currently."
 msgstr "メーリングリストに入会しているメンバーはいません。"
 
-#: views/list.py:1501
+#: views/list.py:1511
 msgid "All members have been unsubscribed from the list."
 msgstr "全メンバーがリストから退会しました。"
 
-#: views/list.py:1580
+#: views/list.py:1590
 msgid "The header matches were successfully modified."
 msgstr "ヘッダーの条件を変更しました。"
 
-#: views/list.py:1587
+#: views/list.py:1597
 msgid "New header"
 msgstr "新しいヘッダー"
 
-#: views/list.py:1588
+#: views/list.py:1598
 msgid "New pattern"
 msgstr "新しいパターン"
 
-#: views/list.py:1620
+#: views/list.py:1630
 msgid "Invalid confirmation token"
 msgstr "無効な確認トークン"
 
-#: views/list.py:1630 views/list.py:1646
+#: views/list.py:1640 views/list.py:1656
 msgid "Token expired or invalid."
 msgstr "トークンの有効期限が切れているか、無効です。"
 
@@ -3570,10 +3591,12 @@ msgid "Subscription does not exist"
 msgstr "入会は存在しません"
 
 #: views/user.py:457
+#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "アドレス {} を更新しました"
 
 #: views/user.py:471
+#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "{} のメンバーシップを更新しました"
 
@@ -3588,6 +3611,9 @@ msgstr "パスワードを更新しました"
 #: views/user.py:528
 msgid "Successfully deleted account"
 msgstr "アカウントを削除しました"
+
+#~ msgid "Display name is the name shown in the web interface."
+#~ msgstr "表示名はウェブインターフェイスに表示される名前です。"
 
 #~ msgid "unadvertised"
 #~ msgstr "非公開"
