@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-04 10:51-0700\n"
-"PO-Revision-Date: 2026-04-18 02:09+0000\n"
+"PO-Revision-Date: 2026-08-06 10:01+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/lo/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.17.1-dev\n"
+"X-Generator: Weblate 2026.8.1.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1094,35 +1094,6 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "ກຳນົດ Reply-to ຢ່າງຊັດເຈນ; ບໍ່ມີການເພີ່ມ Cc"
 
 #: forms/list_forms.py:873
-#, fuzzy
-#| msgid ""
-#| "Where are replies to list messages directed? No Munging is strongly "
-#| "recommended for most mailing lists. \n"
-#| "This option controls what Mailman does to the Reply-To: header in "
-#| "messages flowing through this mailing list. When set to No Munging, no "
-#| "Reply-To: header is added by Mailman, although if one is present in the "
-#| "original message, it may be stripped depending on First strip Reply-To. "
-#| "Setting this value to Reply to List or either of the Explicit Reply "
-#| "settings causes Mailman to insert a specific Reply-To: header in all "
-#| "messages, either adding to or overriding the header in the original "
-#| "message depending on First Strip Reply-To. Explicit Reply inserts the "
-#| "value of Explicit reply-to_address, Reply goes to list inserts the list "
-#| "posting address. Explicit Reply-to set; no Cc added is useful forannounce-"
-#| "only lists where you want to avoid someone replying to the list address. "
-#| "There are many reasons not to introduce or override the Reply-To: header. "
-#| "One is that some posters depend on their own Reply-To: settings to convey "
-#| "their valid return address. Another is that modifying Reply-To: makes it "
-#| "much more difficult to send private replies. See <a href=\"http://"
-#| "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
-#| "Considered Harmful</a> for a general discussion of this issue. See <a "
-#| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
-#| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
-#| "lists have restricted posting privileges, with a parallel list devoted to "
-#| "discussions. Examples are `patches' or `checkin' lists, where software "
-#| "changes are posted by a revision control system, but discussion about the "
-#| "changes occurs on a developers mailing list. To support these types of "
-#| "mailing lists, select Explicit Reply and set the Reply-To: address option "
-#| "to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1153,26 +1124,24 @@ msgid ""
 msgstr ""
 "ການຕອບກັບຂໍ້ຄວາມໃນລາຍຊື່ຖືກສົ່ງໄປໃສ? No Munging (ບໍ່ມີການດັດແປງ) ແມ່ນແນະນຳຢ່າງຍິ່ງສຳລັບ "
 "mailing lists ສ່ວນໃຫຍ່. \n"
-"ຕົວເລືອກນີ້ຄວບຄຸມສິ່ງທີ່ Mailman ເຮັດກັບສ່ວນຫົວ Reply-To: ໃນຂໍ້ຄວາມທີ່ຜ່ານ mailing list ນີ້. "
-"ເມື່ອຕັ້ງເປັນ No Munging, ຈະບໍ່ມີການເພີ່ມສ່ວນຫົວ Reply-To: ໂດຍ Mailman, "
-"ເຖິງແມ່ນວ່າຖ້າມີຢູ່ໃນຂໍ້ຄວາມຕົ້ນສະບັບ, ມັນອາດຈະຖືກລົບອອກໂດຍຂຶ້ນກັບການຕັ້ງຄ່າ First strip Reply-"
-"To. ການຕັ້ງຄ່ານີ້ເປັນ Reply to List ຫຼື ການຕັ້ງຄ່າ Explicit Reply ໃດໜຶ່ງ ຈະເຮັດໃຫ້ Mailman "
-"ແຊກສ່ວນຫົວ Reply-To: ທີ່ລະບຸໄວ້ລົງໃນທຸກຂໍ້ຄວາມ, ບໍ່ວ່າຈະເປັນການເພີ່ມ ຫຼື "
-"ຂຽນທັບສ່ວນຫົວໃນຂໍ້ຄວາມຕົ້ນສະບັບ ໂດຍຂຶ້ນກັບ First Strip Reply-To. Explicit Reply "
-"ແຊກຄ່າຂອງ Explicit reply-to_address, Reply goes to list ແຊກທີ່ຢູ່ໂພສຂອງລາຍຊື່. "
-"Explicit Reply-to set; no Cc added ແມ່ນເປັນປະໂຫຍດສຳລັບລາຍຊື່ປະກາດເທົ່ານັ້ນ "
-"ທີ່ທ່ານຕ້ອງການຫຼີກລ້ຽງບໍ່ໃຫ້ມີຄົນຕອບກັບໄປທີ່ທີ່ຢູ່ລາຍຊື່. ມີຫຼາຍເຫດຜົນທີ່ຈະບໍ່ແນະນຳ ຫຼື ຂຽນທັບສ່ວນຫົວ Reply-"
-"To:. ໜຶ່ງໃນນັ້ນແມ່ນຜູ້ໂພສບາງຄົນຂຶ້ນກັບການຕັ້ງຄ່າ Reply-To: ຂອງຕົນເອງ "
-"ເພື່ອສື່ສານທີ່ຢູ່ຕອບກັບທີ່ຖືກຕ້ອງຂອງພວກເຂົາ. ອີກຢ່າງໜຶ່ງແມ່ນການດັດແປງ Reply-To: "
-"ເຮັດໃຫ້ການຕອບກັບສ່ວນຕົວມີຄວາມຫຍຸ້ງຍາກຫຼາຍຂຶ້ນ. ເບິ່ງ <a href=\"http://marc.merlins.org/"
-"netrants/reply-to-harmful.html\">`Reply-To' Munging Considered Harmful</a> "
-"ສຳລັບການສົນທະນາທົ່ວໄປກ່ຽວກັບບັນຫານີ້. ເບິ່ງ <a href=\"http://marc.merlins.org/netrants/"
-"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> "
-"ສຳລັບຄວາມຄິດເຫັນທີ່ແຕກຕ່າງ. mailing lists ບາງອັນມີສິດທິການໂພສທີ່ຈຳກັດ, "
-"ໂດຍມີລາຍຊື່ຄູ່ຂະໜານທີ່ອຸທິດໃຫ້ການສົນທະນາ. ຕົວຢ່າງແມ່ນລາຍຊື່ `patches' ຫຼື `checkin', "
-"ບ່ອນທີ່ມີການໂພສການປ່ຽນແປງຊອບແວໂດຍລະບົບຄວບຄຸມເວີຊັນ, ແຕ່ການສົນທະນາກ່ຽວກັບການປ່ຽນແປງເກີດຂຶ້ນໃນ "
-"mailing list ຂອງນັກພັດທະນາ. ເພື່ອສະໜັບສະໜູນ mailing lists ປະເພດເຫຼົ່ານີ້, ໃຫ້ເລືອກ "
-"Explicit Reply ແລະ ຕັ້ງຄ່າຕົວເລືອກທີ່ຢູ່ Reply-To: ໃຫ້ຊີ້ໄປຫາລາຍຊື່ຄູ່ຂະໜານນັ້ນ."
+"ຕົວເລືອກນີ້ຄວບຄຸມສິ່ງທີ່ Mailman ເຮັດກັບສ່ວນຫົວ Reply-To: ໃນຂໍ້ຄວາມທີ່ຜ່ານ mailing list ນີ້. ເມື່ອຕັ້"
+"ງເປັນ No Munging, ຈະບໍ່ມີການເພີ່ມສ່ວນຫົວ Reply-To: ໂດຍ Mailman, ເຖິງແມ່ນວ່າຖ້າມີຢູ່ໃນຂໍ້ຄວາມຕົ້ນ"
+"ສະບັບ, ມັນອາດຈະຖືກລົບອອກໂດຍຂຶ້ນກັບການຕັ້ງຄ່າ First strip Reply-To. ການຕັ້ງຄ່ານີ້ເປັນ Reply "
+"to List ຫຼື ການຕັ້ງຄ່າ Explicit Reply ໃດໜຶ່ງ ຈະເຮັດໃຫ້ Mailman ແຊກສ່ວນຫົວ Reply-To: ທີ່ລະບຸ"
+"ໄວ້ລົງໃນທຸກຂໍ້ຄວາມ, ບໍ່ວ່າຈະເປັນການເພີ່ມ ຫຼື ຂຽນທັບສ່ວນຫົວໃນຂໍ້ຄວາມຕົ້ນສະບັບ ໂດຍຂຶ້ນກັບ First Strip "
+"Reply-To. Explicit Reply ແຊກຄ່າຂອງ Explicit reply-to_address, Reply goes to "
+"list ແຊກທີ່ຢູ່ໂພສຂອງລາຍຊື່. Explicit Reply-to set; no Cc added ແມ່ນເປັນປະໂຫຍດສຳລັບລາຍຊື່"
+"ປະກາດເທົ່ານັ້ນ ທີ່ທ່ານຕ້ອງການຫຼີກລ້ຽງບໍ່ໃຫ້ມີຄົນຕອບກັບໄປທີ່ທີ່ຢູ່ລາຍຊື່. ມີຫຼາຍເຫດຜົນທີ່ຈະບໍ່ແນະນຳ ຫຼື ຂຽນທັບສ່ວນ"
+"ຫົວ Reply-To:. ໜຶ່ງໃນນັ້ນແມ່ນຜູ້ໂພສບາງຄົນຂຶ້ນກັບການຕັ້ງຄ່າ Reply-To: ຂອງຕົນເອງ ເພື່ອສື່ສານທີ່ຢູ່ຕອບກັບ"
+"ທີ່ຖືກຕ້ອງຂອງພວກເຂົາ. ອີກຢ່າງໜຶ່ງແມ່ນການດັດແປງ Reply-To: ເຮັດໃຫ້ການຕອບກັບສ່ວນຕົວມີຄວາມຫຍຸ້ງຍາກຫຼາ"
+"ຍຂຶ້ນ. ເບິ່ງ <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">"
+"`Reply-To' Munging Considered Harmful</a> ສຳລັບການສົນທະນາທົ່ວໄປກ່ຽວກັບບັນຫານີ້. ເບິ່ງ "
+"<a href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
+"Munging Considered Useful</a> ສຳລັບຄວາມຄິດເຫັນທີ່ແຕກຕ່າງ. mailing lists ບາງອັນມີສິດທິກາ"
+"ນໂພສທີ່ຈຳກັດ, ໂດຍມີລາຍຊື່ຄູ່ຂະໜານທີ່ອຸທິດໃຫ້ການສົນທະນາ. ຕົວຢ່າງແມ່ນລາຍຊື່ `patches' ຫຼື "
+"`checkin', ບ່ອນທີ່ມີການໂພສການປ່ຽນແປງຊອບແວໂດຍລະບົບຄວບຄຸມເວີຊັນ, ແຕ່ການສົນທະນາກ່ຽວກັບການປ່ຽນແ"
+"ປງເກີດຂຶ້ນໃນ mailing list ຂອງນັກພັດທະນາ. ເພື່ອສະໜັບສະໜູນ mailing lists ປະເພດເຫຼົ່ານີ້, ໃຫ້ເລື"
+"ອກ Explicit Reply ແລະ ຕັ້ງຄ່າຕົວເລືອກທີ່ຢູ່ Reply-To: ໃຫ້ຊີ້ໄປຫາລາຍຊື່ຄູ່ຂະໜານນັ້ນ."
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1489,6 +1458,9 @@ msgid ""
 "DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
 "list_display_name <list@example.com>\")."
 msgstr ""
+"ຊື່ທີ່ສະແດງ ແມ່ນຊື່ທີ່ປະກົດຢູ່ໃນສ່ວນຕິດຕໍ່ເວັບ ແລະ ຍັງຖືກນຳໃຊ້ເຂົ້າໃນການຫຼຸດຜ່ອນຜົນກະທົບ DMARC (ຕົວຢ່າງ: ເ"
+"ປັນສ່ວນໜຶ່ງຂອງຊື່ທີ່ສະແດງ ຄືໃນ \"From: poster via list_display_name "
+"list@example.com\")."
 
 #: forms/list_forms.py:1178
 msgid "Subject prefix"
@@ -2005,11 +1977,11 @@ msgstr "ໜ້ານີ້ອາດຈະບໍ່ມີຢູ່ ຫຼື ມ�
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "ມີການຮ້ອງຂໍຫຼາຍເກີນໄປ"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
-msgstr ""
+msgstr "ທ່ານກຳລັງສົ່ງການຮ້ອງຂໍຫຼາຍເກີນໄປ."
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2174,7 +2146,7 @@ msgstr "ເອົາອອກ"
 
 #: templates/postorius/domain/index.html:56
 msgid "Add"
-msgstr "Add"
+msgstr "ເພີ່ມ"
 
 #: templates/postorius/domain/index.html:59
 #: templates/postorius/domain/template_add.html:6
@@ -2346,13 +2318,11 @@ msgstr "ຄຳຮ້ອງຂໍການບອກຮັບ"
 
 #: templates/postorius/index.html:106
 msgid "This list is unadvertised and hidden from non-admins."
-msgstr ""
+msgstr "ລາຍຊື່ນີ້ບໍ່ໄດ້ຖືກໂຄສະນາ ແລະ ຖືກເຊື່ອງໄວ້ຈາກຜູ້ທີ່ບໍ່ແມ່ນຜູ້ດູແລລະບົບ."
 
 #: templates/postorius/index.html:107
-#, fuzzy
-#| msgid "Create list"
 msgid "Private list"
-msgstr "ສ້າງລາຍຊື່"
+msgstr "ລາຍຊື່ສ່ວນຕົວ"
 
 #: templates/postorius/index.html:143
 msgid ""
@@ -2499,16 +2469,16 @@ msgstr "ຍອມຮັບ"
 
 #: templates/postorius/lists/held_messages.html:31
 msgid "Accept: Deliver the selected messages to the list."
-msgstr ""
+msgstr "ຍອມຮັບ: ສົ່ງຂໍ້ຄວາມທີ່ເລືອກໄປຍັງລາຍຊື່."
 
 #: templates/postorius/lists/held_messages.html:34
 msgid ""
 "Reject: Discard the messages and send a rejection notice to each sender."
-msgstr ""
+msgstr "ປະຕິເສດ: ຖິ້ມຂໍ້ຄວາມ ແລະ ສົ່ງແຈ້ງການປະຕິເສດໄປຫາຜູ້ສົ່ງແຕ່ລະຄົນ."
 
 #: templates/postorius/lists/held_messages.html:37
 msgid "Discard: Silently delete the messages without notifying the senders."
-msgstr ""
+msgstr "ຖິ້ມ: ລຶບຂໍ້ຄວາມໂດຍບໍ່ແຈ້ງໃຫ້ຜູ້ສົ່ງຊາບ."
 
 #: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
@@ -2559,19 +2529,19 @@ msgstr "ເຫດຜົນທີ່ສົ່ງໃຫ້ຜູ້ສົ່ງສ
 
 #: templates/postorius/lists/held_messages.html:128
 msgid "Accept: Deliver this message to the list."
-msgstr ""
+msgstr "ຍອມຮັບ: ສົ່ງຂໍ້ຄວາມນີ້ໄປຍັງລາຍຊື່."
 
 #: templates/postorius/lists/held_messages.html:131
 msgid "Reject: Discard this message and send a rejection notice to the sender."
-msgstr ""
+msgstr "ປະຕິເສດ: ຖິ້ມຂໍ້ຄວາມນີ້ ແລະ ສົ່ງແຈ້ງການປະຕິເສດໄປຫາຜູ້ສົ່ງ."
 
 #: templates/postorius/lists/held_messages.html:134
 msgid "Discard: Silently delete this message without notifying the sender."
-msgstr ""
+msgstr "ຖິ້ມ: ລຶບຂໍ້ຄວາມນີ້ໂດຍບໍ່ແຈ້ງໃຫ້ຜູ້ສົ່ງຊາບ."
 
 #: templates/postorius/lists/held_messages.html:139
 msgid "Show Source"
-msgstr ""
+msgstr "ສະແດງແຫຼ່ງທີ່ມາ"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
