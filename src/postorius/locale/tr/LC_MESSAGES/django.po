@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-04 10:51-0700\n"
-"PO-Revision-Date: 2026-06-29 07:01+0000\n"
+"PO-Revision-Date: 2026-08-06 10:02+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/tr/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.7.dev0\n"
+"X-Generator: Weblate 2026.8.1.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1251,7 +1251,7 @@ msgid ""
 msgstr ""
 "Gelen gönderilerden filtrelenecek MIME türleri. Yaygın türlerin bir listesi "
 "<a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
-"MIME_types/Common_types\">burada</a> bulunabilir"
+"MIME_types/Common_types\">burada </a>bulunabilir"
 
 #: forms/list_forms.py:947
 msgid "Filter extensions"
@@ -1273,7 +1273,7 @@ msgid ""
 msgstr ""
 "Gelen gönderilerde izin verilecek MIME türleri. Yaygın türlerin bir listesi "
 "<a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
-"MIME_types/Common_types\">burada</a> bulunabilir"
+"MIME_types/Common_types\">burada </a>bulunabilir"
 
 #: forms/list_forms.py:961
 msgid "Pass extensions"
@@ -1534,6 +1534,9 @@ msgid ""
 "DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
 "list_display_name <list@example.com>\")."
 msgstr ""
+"Görünen ad, web arayüzünde gösterilen addır ve DMARC önlemlerinde de "
+"kullanılır (örneğin, \"From: poster via list_display_name <list@example.com>"
+"\" ifadesinde olduğu gibi, görünen adın bir parçası olarak)."
 
 #: forms/list_forms.py:1178
 msgid "Subject prefix"
