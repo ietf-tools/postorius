@@ -176,16 +176,23 @@ class ListMembersViews(UserShowListMembersMixin, MailingListView):
 
         return render(request, 'postorius/lists/members.html', context)
 
-    def _member_post(self, request, role):
-        """Handle POST for members. Unsubscribe all the members selected."""
+    def _remove_selected_post(self, request, role):
+        """Remove all selected members from the requested roster."""
         form = MultipleChoiceForm(request.POST)
         if form.is_valid():
-            members = form.cleaned_data['choices']
-            for member in members:
-                self.mailing_list.unsubscribe(member)
-            messages.success(
-                request, _('The selected members have been unsubscribed')
-            )
+            addresses = form.cleaned_data['choices']
+            if role == 'member':
+                for address in addresses:
+                    self.mailing_list.unsubscribe(address)
+                messages.success(
+                    request, _('The selected members have been unsubscribed')
+                )
+            elif role == 'nonmember':
+                for address in addresses:
+                    self.mailing_list.remove_role(role, address)
+                messages.success(
+                    request, _('The selected non-members have been removed')
+                )
         return redirect('list_members', self.mailing_list.list_id, role)
 
     def _non_member_post(self, request, role):
@@ -214,15 +221,16 @@ class ListMembersViews(UserShowListMembersMixin, MailingListView):
             messages.error(request, member_form.errors)
         return redirect('list_members', self.mailing_list.list_id, role)
 
+    @method_decorator(list_owner_required)
     def post(self, request, list_id, role=None):
         """Handle POST for list members page.
 
         List members page have more than one forms, depending on the membership
         type.
 
-        - Regular subscribers have a MultipleChoiceForm, which returns a list
-          of emails that needs to be unsubscribed from the MailingList. This is
-          handled by :func:`self._member_post` method.
+        - Regular subscribers and non-members have a MultipleChoiceForm, which
+          returns a list of emails to remove from the requested roster. This is
+          handled by :func:`self._remove_selected_post` method.
 
         - Owners, moderators and non-members have a MemberForm which allows
           adding new members with the given roles. This is handled by
@@ -232,10 +240,18 @@ class ListMembersViews(UserShowListMembersMixin, MailingListView):
         if role not in self.allowed_roles:
             return redirect('list_members', list_id, 'member')
 
-        if role in ('member',):
-            return self._member_post(request, role)
-        else:
-            return self._non_member_post(request, role)
+        if role == 'member':
+            return self._remove_selected_post(request, role)
+
+        if role == 'nonmember':
+            formname = request.POST.get('formname')
+            if formname == 'remove_selected':
+                return self._remove_selected_post(request, role)
+            if formname == 'add_role':
+                return self._non_member_post(request, role)
+            return redirect('list_members', list_id, role)
+
+        return self._non_member_post(request, role)
 
 
 @login_required

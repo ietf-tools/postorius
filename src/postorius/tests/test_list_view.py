@@ -16,6 +16,7 @@
 # Postorius.  If not, see <http://www.gnu.org/licenses/>.
 
 
+from django.contrib.auth.models import User
 from django.contrib.messages.storage.base import BaseStorage, Message
 from django.test import TestCase
 from django.test.client import RequestFactory
@@ -49,12 +50,23 @@ class TestListView(TestCase):
         mailing_list_data = {'list_id': 'test_list.example.com'}
         mailing_list = MailingList(None, None, data=mailing_list_data)
         view = ListMembersViews(mailing_list=mailing_list)
-        request_data = {'email': ['.*@example.com'], 'display_name': ['']}
+        request_data = {
+            'formname': 'add_role',
+            'email': ['.*@example.com'],
+            'display_name': [''],
+        }
         request = self.request_factory.post(
             '/postorius/lists/test_list.example.com/members/nonmember/',
             data=request_data,
         )
+        request.user = User.objects.create_superuser(
+            'testsu', 'su@example.com', 'testpass'
+        )
         request._messages = LocalStorage(request)
-        view.post(request, 'test_list.example.com', role='nonmember')
+        view.post(
+            request,
+            list_id='test_list.example.com',
+            role='nonmember',
+        )
         self.assertTrue(len(request._messages))
         self.assertIsInstance(list(request._messages)[0], Message)
