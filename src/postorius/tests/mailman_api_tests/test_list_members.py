@@ -119,6 +119,27 @@ class ListMembersAccessTest(ViewTestCase):
         )
         self.assertEqual(response.status_code, 200)
 
+    def test_moderator_cannot_remove_selected_nonmembers(self):
+        self.foo_list.add_role(
+            address='nonmember@example.com', role='nonmember'
+        )
+        self.client.login(username='testmoderator', password='testpass')
+        response = self.client.post(
+            reverse(
+                'list_members',
+                args=('foo.example.com', 'nonmember'),
+            ),
+            {
+                'formname': 'remove_selected',
+                'choices': ['nonmember@example.com'],
+            },
+        )
+        self.assertEqual(response.status_code, 403)
+        self.assertEqual(
+            [member.email for member in self.foo_list.nonmembers],
+            ['nonmember@example.com'],
+        )
+
 
 class AddRemoveOwnerTest(ViewTestCase):
     """Tests for the list members page.
@@ -338,6 +359,36 @@ class ListMembersTest(ViewTestCase):
         ):
             self.assertContains(response, each)
 
+    def test_remove_selected_members(self):
+        self.client.login(username='testsu', password='testpass')
+        for member in (
+            'member-1@example.com',
+            'member-2@example.com',
+            'member-3@example.com',
+        ):
+            self.foo_list.subscribe(
+                member,
+                pre_verified=True,
+                pre_confirmed=True,
+                pre_approved=True,
+            )
+        url = reverse('list_members', args=['foo.example.com', 'member'])
+        response = self.client.post(
+            url,
+            {
+                'choices': [
+                    'member-1@example.com',
+                    'member-3@example.com',
+                ],
+            },
+        )
+        self.assertRedirects(response, url)
+        self.assertHasSuccessMessage(response)
+        self.assertEqual(
+            [member.email for member in self.foo_list.members],
+            ['member-2@example.com'],
+        )
+
     def test_csv_export(self):
         """Test that CSV Export includes requested info."""
         self.client.login(username='testsu', password='testpass')
@@ -436,13 +487,19 @@ class ListNonMembersTest(ViewTestCase):
         self.superuser = User.objects.create_superuser(
             'testsu', 'su@example.com', 'testpass'
         )
-        EmailAddress.objects.create(
-            user=self.superuser, email=self.superuser.email, verified=True
+        self.owner = User.objects.create_user(
+            'testowner', 'owner@example.com', 'testpass'
         )
+        for user in (self.superuser, self.owner):
+            EmailAddress.objects.create(
+                user=user, email=user.email, verified=True
+            )
+        self.foo_list.add_owner(self.owner.email)
 
     def tearDown(self):
         self.foo_list.delete()
         self.superuser.delete()
+        self.owner.delete()
         self.domain.delete()
 
     def test_show_nonmembers(self):
@@ -466,6 +523,40 @@ class ListNonMembersTest(ViewTestCase):
         self.assertContains(response, 'nonmember-2@example.com')
         self.assertContains(response, 'nonmember-3@example.com')
         self.assertContains(response, '<small>(3)</small>')
+        self.assertContains(response, 'name="choices"', count=3)
+        self.assertContains(response, 'Remove Selected')
+        self.assertContains(response, 'id="all-members-checkbox"')
+        self.assertNotContains(response, 'CSV Export')
+        self.assertNotContains(response, 'Remove ALL members')
+
+    def test_remove_selected_nonmembers(self):
+        self.client.login(username='testowner', password='testpass')
+        self.foo_list.add_role(
+            address='nonmember-1@example.com', role='nonmember'
+        )
+        self.foo_list.add_role(
+            address='nonmember-2@example.com', role='nonmember'
+        )
+        self.foo_list.add_role(
+            address='nonmember-3@example.com', role='nonmember'
+        )
+        url = reverse('list_members', args=['foo.example.com', 'nonmember'])
+        response = self.client.post(
+            url,
+            {
+                'formname': 'remove_selected',
+                'choices': [
+                    'nonmember-1@example.com',
+                    'nonmember-3@example.com',
+                ],
+            },
+        )
+        self.assertRedirects(response, url)
+        self.assertHasSuccessMessage(response)
+        self.assertEqual(
+            [member.email for member in self.foo_list.nonmembers],
+            ['nonmember-2@example.com'],
+        )
 
     def test_search_nonmembers(self):
         self.client.login(username='testsu', password='testpass')
@@ -511,7 +602,11 @@ class ListNonMembersTest(ViewTestCase):
             ),
         )
         response = self.client.post(
-            url, {'email': 'new.nonmember@example.com'}
+            url,
+            {
+                'formname': 'add_role',
+                'email': 'new.nonmember@example.com',
+            },
         )
         self.assertRedirects(response, url)
         response = self.client.get(
