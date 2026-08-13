@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-04 10:51-0700\n"
+"POT-Creation-Date: 2026-08-13 19:10+0000\n"
 "PO-Revision-Date: 2026-08-06 10:01+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -339,8 +339,7 @@ msgstr "ກະລຸນາໃສ່ທີ່ຢູ່ອີເມວທີ່ຖ
 msgid "Your name (optional)"
 msgstr "ຊື່ຂອງທ່ານ (ທາງເລືອກ)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:554
-#, python-brace-format
+#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:570
 msgid "Primary Address ({})"
 msgstr "ທີ່ຢູ່ຫຼັກ ({})"
 
@@ -811,12 +810,10 @@ msgstr ""
 "nonmember ແລະ ຕັ້ງຄ່າການກວດສອບຂອງ nonmember ເປັນ Discard ຈະດີກວ່າ."
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Regexp ຂອງຊື່ແຝງບໍ່ຖືກຕ້ອງ: {}: {}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "ອີເມວຊື່ແຝງບໍ່ຖືກຕ້ອງ: {}"
 
@@ -914,8 +911,8 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
-"ທີ່ຢູ່ອີເມວ ແລະ regexps ທີ່ກົງກັບທີ່ຢູ່ອີເມວ, ໜຶ່ງອັນຕໍ່ແຖວ. Regexps ຂຶ້ນຕົ້ນດ້ວຍ '^' ເຊັ່ນ "
-"'^.*@example\\.com'. ການກະທຳການຫຼຸດຜ່ອນຜົນກະທົບ DMARC ຈະນຳໃຊ້ກັບໂພສທີ່ From: ທີ່ຢູ່ທີ່ກົງກັນ "
+"ທີ່ຢູ່ອີເມວ ແລະ regexps ທີ່ກົງກັບທີ່ຢູ່ອີເມວ, ໜຶ່ງອັນຕໍ່ແຖວ. Regexps ຂຶ້ນຕົ້ນດ້ວຍ '^' ເຊັ່ນ '^."
+"*@example\\.com'. ການກະທຳການຫຼຸດຜ່ອນຜົນກະທົບ DMARC ຈະນຳໃຊ້ກັບໂພສທີ່ From: ທີ່ຢູ່ທີ່ກົງກັນ "
 "(ບໍ່ສົນຕົວພິມນ້ອຍ/ໃຫຍ່) ກັບໜຶ່ງໃນທີ່ຢູ່ ຫຼື ຮູບແບບເຫຼົ່ານີ້ ໂດຍບໍ່ສົນໃຈນະໂຍບາຍ DMARC ຂອງໂດເມນ From:."
 
 #: forms/list_forms.py:741
@@ -1124,24 +1121,26 @@ msgid ""
 msgstr ""
 "ການຕອບກັບຂໍ້ຄວາມໃນລາຍຊື່ຖືກສົ່ງໄປໃສ? No Munging (ບໍ່ມີການດັດແປງ) ແມ່ນແນະນຳຢ່າງຍິ່ງສຳລັບ "
 "mailing lists ສ່ວນໃຫຍ່. \n"
-"ຕົວເລືອກນີ້ຄວບຄຸມສິ່ງທີ່ Mailman ເຮັດກັບສ່ວນຫົວ Reply-To: ໃນຂໍ້ຄວາມທີ່ຜ່ານ mailing list ນີ້. ເມື່ອຕັ້"
-"ງເປັນ No Munging, ຈະບໍ່ມີການເພີ່ມສ່ວນຫົວ Reply-To: ໂດຍ Mailman, ເຖິງແມ່ນວ່າຖ້າມີຢູ່ໃນຂໍ້ຄວາມຕົ້ນ"
-"ສະບັບ, ມັນອາດຈະຖືກລົບອອກໂດຍຂຶ້ນກັບການຕັ້ງຄ່າ First strip Reply-To. ການຕັ້ງຄ່ານີ້ເປັນ Reply "
-"to List ຫຼື ການຕັ້ງຄ່າ Explicit Reply ໃດໜຶ່ງ ຈະເຮັດໃຫ້ Mailman ແຊກສ່ວນຫົວ Reply-To: ທີ່ລະບຸ"
-"ໄວ້ລົງໃນທຸກຂໍ້ຄວາມ, ບໍ່ວ່າຈະເປັນການເພີ່ມ ຫຼື ຂຽນທັບສ່ວນຫົວໃນຂໍ້ຄວາມຕົ້ນສະບັບ ໂດຍຂຶ້ນກັບ First Strip "
-"Reply-To. Explicit Reply ແຊກຄ່າຂອງ Explicit reply-to_address, Reply goes to "
-"list ແຊກທີ່ຢູ່ໂພສຂອງລາຍຊື່. Explicit Reply-to set; no Cc added ແມ່ນເປັນປະໂຫຍດສຳລັບລາຍຊື່"
-"ປະກາດເທົ່ານັ້ນ ທີ່ທ່ານຕ້ອງການຫຼີກລ້ຽງບໍ່ໃຫ້ມີຄົນຕອບກັບໄປທີ່ທີ່ຢູ່ລາຍຊື່. ມີຫຼາຍເຫດຜົນທີ່ຈະບໍ່ແນະນຳ ຫຼື ຂຽນທັບສ່ວນ"
-"ຫົວ Reply-To:. ໜຶ່ງໃນນັ້ນແມ່ນຜູ້ໂພສບາງຄົນຂຶ້ນກັບການຕັ້ງຄ່າ Reply-To: ຂອງຕົນເອງ ເພື່ອສື່ສານທີ່ຢູ່ຕອບກັບ"
-"ທີ່ຖືກຕ້ອງຂອງພວກເຂົາ. ອີກຢ່າງໜຶ່ງແມ່ນການດັດແປງ Reply-To: ເຮັດໃຫ້ການຕອບກັບສ່ວນຕົວມີຄວາມຫຍຸ້ງຍາກຫຼາ"
-"ຍຂຶ້ນ. ເບິ່ງ <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">"
-"`Reply-To' Munging Considered Harmful</a> ສຳລັບການສົນທະນາທົ່ວໄປກ່ຽວກັບບັນຫານີ້. ເບິ່ງ "
-"<a href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
-"Munging Considered Useful</a> ສຳລັບຄວາມຄິດເຫັນທີ່ແຕກຕ່າງ. mailing lists ບາງອັນມີສິດທິກາ"
-"ນໂພສທີ່ຈຳກັດ, ໂດຍມີລາຍຊື່ຄູ່ຂະໜານທີ່ອຸທິດໃຫ້ການສົນທະນາ. ຕົວຢ່າງແມ່ນລາຍຊື່ `patches' ຫຼື "
-"`checkin', ບ່ອນທີ່ມີການໂພສການປ່ຽນແປງຊອບແວໂດຍລະບົບຄວບຄຸມເວີຊັນ, ແຕ່ການສົນທະນາກ່ຽວກັບການປ່ຽນແ"
-"ປງເກີດຂຶ້ນໃນ mailing list ຂອງນັກພັດທະນາ. ເພື່ອສະໜັບສະໜູນ mailing lists ປະເພດເຫຼົ່ານີ້, ໃຫ້ເລື"
-"ອກ Explicit Reply ແລະ ຕັ້ງຄ່າຕົວເລືອກທີ່ຢູ່ Reply-To: ໃຫ້ຊີ້ໄປຫາລາຍຊື່ຄູ່ຂະໜານນັ້ນ."
+"ຕົວເລືອກນີ້ຄວບຄຸມສິ່ງທີ່ Mailman ເຮັດກັບສ່ວນຫົວ Reply-To: ໃນຂໍ້ຄວາມທີ່ຜ່ານ mailing list ນີ້. "
+"ເມື່ອຕັ້ງເປັນ No Munging, ຈະບໍ່ມີການເພີ່ມສ່ວນຫົວ Reply-To: ໂດຍ Mailman, "
+"ເຖິງແມ່ນວ່າຖ້າມີຢູ່ໃນຂໍ້ຄວາມຕົ້ນສະບັບ, ມັນອາດຈະຖືກລົບອອກໂດຍຂຶ້ນກັບການຕັ້ງຄ່າ First strip Reply-"
+"To. ການຕັ້ງຄ່ານີ້ເປັນ Reply to List ຫຼື ການຕັ້ງຄ່າ Explicit Reply ໃດໜຶ່ງ ຈະເຮັດໃຫ້ Mailman "
+"ແຊກສ່ວນຫົວ Reply-To: ທີ່ລະບຸໄວ້ລົງໃນທຸກຂໍ້ຄວາມ, ບໍ່ວ່າຈະເປັນການເພີ່ມ ຫຼື "
+"ຂຽນທັບສ່ວນຫົວໃນຂໍ້ຄວາມຕົ້ນສະບັບ ໂດຍຂຶ້ນກັບ First Strip Reply-To. Explicit Reply "
+"ແຊກຄ່າຂອງ Explicit reply-to_address, Reply goes to list ແຊກທີ່ຢູ່ໂພສຂອງລາຍຊື່. "
+"Explicit Reply-to set; no Cc added ແມ່ນເປັນປະໂຫຍດສຳລັບລາຍຊື່ປະກາດເທົ່ານັ້ນ "
+"ທີ່ທ່ານຕ້ອງການຫຼີກລ້ຽງບໍ່ໃຫ້ມີຄົນຕອບກັບໄປທີ່ທີ່ຢູ່ລາຍຊື່. ມີຫຼາຍເຫດຜົນທີ່ຈະບໍ່ແນະນຳ ຫຼື ຂຽນທັບສ່ວນຫົວ Reply-"
+"To:. ໜຶ່ງໃນນັ້ນແມ່ນຜູ້ໂພສບາງຄົນຂຶ້ນກັບການຕັ້ງຄ່າ Reply-To: ຂອງຕົນເອງ "
+"ເພື່ອສື່ສານທີ່ຢູ່ຕອບກັບທີ່ຖືກຕ້ອງຂອງພວກເຂົາ. ອີກຢ່າງໜຶ່ງແມ່ນການດັດແປງ Reply-To: "
+"ເຮັດໃຫ້ການຕອບກັບສ່ວນຕົວມີຄວາມຫຍຸ້ງຍາກຫຼາຍຂຶ້ນ. ເບິ່ງ <a href=\"http://marc.merlins.org/"
+"netrants/reply-to-harmful.html\">`Reply-To' Munging Considered Harmful</a> "
+"ສຳລັບການສົນທະນາທົ່ວໄປກ່ຽວກັບບັນຫານີ້. ເບິ່ງ <a href=\"http://marc.merlins.org/netrants/"
+"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> "
+"ສຳລັບຄວາມຄິດເຫັນທີ່ແຕກຕ່າງ. mailing lists ບາງອັນມີສິດທິການໂພສທີ່ຈຳກັດ, "
+"ໂດຍມີລາຍຊື່ຄູ່ຂະໜານທີ່ອຸທິດໃຫ້ການສົນທະນາ. ຕົວຢ່າງແມ່ນລາຍຊື່ `patches' ຫຼື `checkin', "
+"ບ່ອນທີ່ມີການໂພສການປ່ຽນແປງຊອບແວໂດຍລະບົບຄວບຄຸມເວີຊັນ, ແຕ່ການສົນທະນາກ່ຽວກັບການປ່ຽນແປງເກີດຂຶ້ນໃນ "
+"mailing list ຂອງນັກພັດທະນາ. ເພື່ອສະໜັບສະໜູນ mailing lists ປະເພດເຫຼົ່ານີ້, ໃຫ້ເລືອກ "
+"Explicit Reply ແລະ ຕັ້ງຄ່າຕົວເລືອກທີ່ຢູ່ Reply-To: ໃຫ້ຊີ້ໄປຫາລາຍຊື່ຄູ່ຂະໜານນັ້ນ."
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1186,8 +1185,8 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"ປະເພດ MIME ທີ່ຈະກັ່ນຕອງອອກຈາກໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a "
-"href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
+"ປະເພດ MIME ທີ່ຈະກັ່ນຕອງອອກຈາກໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a href="
+"\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
 "MIME_types/Common_types\">ທີ່ນີ້ </a>"
 
 #: forms/list_forms.py:947
@@ -1208,8 +1207,8 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"ປະເພດ MIME ທີ່ຈະອະນຸຍາດໃນໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a "
-"href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
+"ປະເພດ MIME ທີ່ຈະອະນຸຍາດໃນໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a href="
+"\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
 "MIME_types/Common_types\">ທີ່ນີ້ </a>"
 
 #: forms/list_forms.py:961
@@ -1317,8 +1316,8 @@ msgstr "ໄລຍະຜ່ອນຜັນການຕອບກັບອັດຕ
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "ຈຳນວນມື້ລະຫວ່າງການຕອບກັບອັດຕະໂນມັດ ຕໍ່ mailing list ຫຼື ທີ່ຢູ່ -request/-owner "
@@ -1458,9 +1457,9 @@ msgid ""
 "DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
 "list_display_name <list@example.com>\")."
 msgstr ""
-"ຊື່ທີ່ສະແດງ ແມ່ນຊື່ທີ່ປະກົດຢູ່ໃນສ່ວນຕິດຕໍ່ເວັບ ແລະ ຍັງຖືກນຳໃຊ້ເຂົ້າໃນການຫຼຸດຜ່ອນຜົນກະທົບ DMARC (ຕົວຢ່າງ: ເ"
-"ປັນສ່ວນໜຶ່ງຂອງຊື່ທີ່ສະແດງ ຄືໃນ \"From: poster via list_display_name "
-"list@example.com\")."
+"ຊື່ທີ່ສະແດງ ແມ່ນຊື່ທີ່ປະກົດຢູ່ໃນສ່ວນຕິດຕໍ່ເວັບ ແລະ ຍັງຖືກນຳໃຊ້ເຂົ້າໃນການຫຼຸດຜ່ອນຜົນກະທົບ DMARC (ຕົວຢ່າງ: "
+"ເປັນສ່ວນໜຶ່ງຂອງຊື່ທີ່ສະແດງ ຄືໃນ \"From: poster via list_display_name list@example.com"
+"\")."
 
 #: forms/list_forms.py:1178
 msgid "Subject prefix"
@@ -1740,7 +1739,6 @@ msgstr ""
 "MailingList. ສິ່ງນີ້ມີຜົນຕໍ່ພາສາທີ່ໃຊ້ສຳລັບການແຈ້ງເຕືອນທາງອີເມວຂອງທ່ານ ແລະ ອື່ນໆ."
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "ບໍ່ສາມາດຕັ້ງ delivery_status ເປັນ {} ໄດ້"
 
@@ -1762,8 +1760,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1776,14 +1774,14 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "ໝາຍເຫດ: ຫ້າມເພີ່ມເນື້ອໃນທີ່ເປັນຄວາມລັບລົງໃນແມ່ແບບ ເພາະວ່າພວກມັນຖືກເປີດເຜີຍເປັນສາທາລະນະ.\n"
 "ທ່ານສາມາດນຳໃຊ້ຕົວປ່ຽນເຫຼົ່ານີ້ໃນແມ່ແບບ.\n"
-"$hyperkitty_url: ລິ້ງຖາວອນໄປຫາຂໍ້ຄວາມທີ່ຖືກຈັດເກັບໄວ້ໃນ Hyperkitty - ມີສະເພາະໃນ "
-"list:member:regular:footer ແລະ list:member:regular:header\n"
+"$hyperkitty_url: ລິ້ງຖາວອນໄປຫາຂໍ້ຄວາມທີ່ຖືກຈັດເກັບໄວ້ໃນ Hyperkitty - ມີສະເພາະໃນ list:"
+"member:regular:footer ແລະ list:member:regular:header\n"
 "$listname: ຊື່ຂອງລາຍຊື່ຜູ້ຮັບເມລ ຕົວຢ່າງ: ant@example.com\n"
 "$list_id: ສ່ວນຫົວ List-ID ຕົວຢ່າງ: ant.example.com\n"
 "$display_name: ຊື່ສະແດງຂອງລາຍຊື່ຜູ້ຮັບເມລ ຕົວຢ່າງ: Ant\n"
@@ -1796,8 +1794,8 @@ msgstr ""
 "$site_email: ທີ່ຢູ່ອີເມລເພື່ອຕິດຕໍ່ເຈົ້າຂອງເວັບໄຊ\n"
 "$language: ລະຫັດພາສາສອງຕົວອັກສອນສຳລັບພາສາທີ່ລາຍຊື່ຕ້ອງການ ຕົວຢ່າງ: fr, en, de\n"
 "ບາງແມ່ແບບຮອງຮັບຕົວປ່ຽນເພີ່ມເຕີມ. ເບິ່ງ <a href=\"https://docs.mailman3.org/projects/"
-"mailman/en/latest/src/mailman/rest/docs/templates.html#templated-"
-"texts\">ເອກະສານນີ້</a> \n"
+"mailman/en/latest/src/mailman/rest/docs/templates.html#templated-texts"
+"\">ເອກະສານນີ້</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2093,8 +2091,8 @@ msgstr ""
 #: templates/postorius/domain/index.html:61
 #: templates/postorius/domain/template_index.html:35
 #: templates/postorius/lists/confirm_delete.html:5
-#: templates/postorius/lists/members.html:168
-#: templates/postorius/lists/members.html:179
+#: templates/postorius/lists/members.html:184
+#: templates/postorius/lists/members.html:195
 #: templates/postorius/lists/template_list.html:33
 #: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
@@ -2402,7 +2400,7 @@ msgstr ""
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:21
 #: templates/postorius/lists/mass_removal.html:17
-#: templates/postorius/lists/members.html:63
+#: templates/postorius/lists/members.html:73
 msgid "Remove ALL members"
 msgstr "ເອົາສະມາຊິກທັງໝົດອອກ"
 
@@ -2586,43 +2584,49 @@ msgstr "ເຈົ້າບໍ່ແມ່ນເຈົ້າຂອງລາຍຊ
 msgid "List members"
 msgstr "ສະມາຊິກລາຍຊື່"
 
-#: templates/postorius/lists/members.html:44
+#: templates/postorius/lists/members.html:47
 msgid "Search members..."
 msgstr "ຄົ້ນຫາສະມາຊິກ..."
 
-#: templates/postorius/lists/members.html:60
+#: templates/postorius/lists/members.html:68
 msgid "CSV Export"
 msgstr "ສົ່ງອອກ CSV"
 
-#: templates/postorius/lists/members.html:62
+#: templates/postorius/lists/members.html:71
 msgid "Remove Selected"
 msgstr "ເອົາລາຍການທີ່ເລືອກອອກ"
 
-#: templates/postorius/lists/members.html:78
+#: templates/postorius/lists/members.html:85
+#, fuzzy
+#| msgid "Select Email"
+msgid "Select all entries"
+msgstr "ເລືອກອີເມວ"
+
+#: templates/postorius/lists/members.html:90
 #: templates/postorius/user/address_preferences.html:32
 #: templates/postorius/user/manage.html:61
 #: templates/postorius/user/manage.html:97
 msgid "Address"
 msgstr "ທີ່ຢູ່"
 
-#: templates/postorius/lists/members.html:82
+#: templates/postorius/lists/members.html:94
 msgid "Delivery Status"
 msgstr "ສະຖານະການຈັດສົ່ງ"
 
-#: templates/postorius/lists/members.html:85
+#: templates/postorius/lists/members.html:97
 #: templates/postorius/user/subscriptions.html:24
 msgid "Delivery Mode"
 msgstr "ໂຫມດການຈັດສົ່ງ"
 
-#: templates/postorius/lists/members.html:88
+#: templates/postorius/lists/members.html:100
 msgid "Moderation Action"
 msgstr "ການກະທຳຂອງການຄວບຄຸມ"
 
-#: templates/postorius/lists/members.html:93
+#: templates/postorius/lists/members.html:105
 msgid "Bounce Score"
 msgstr "ຄະແນນການຕີກັບ"
 
-#: templates/postorius/lists/members.html:119
+#: templates/postorius/lists/members.html:133
 msgid "Masked per the user request"
 msgstr "ຖືກປິດບັງຕາມຄຳຮ້ອງຂໍຂອງຜູ້ໃຊ້"
 
@@ -2684,13 +2688,13 @@ msgstr "ເຈົ້າຕ້ອງເຂົ້າສູ່ລະບົບເພ
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">ຄັງເກັບ</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">ຄັງເກັບ</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2732,15 +2736,15 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                ເພື່ອບອກຮັບ ເຈົ້າສາມາດສົ່ງອີເມວທີ່ມີຄຳວ່າ 'subscribe' ໃນຫົວຂໍ້ໄປທີ່\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                ຫຼື ໃຊ້ແບບຟອມລຸ່ມນີ້:\n"
 "            "
 
@@ -3107,7 +3111,7 @@ msgstr "ໄດ້ລົງທະບຽນໂດເມນໃໝ່ແລ້ວ"
 msgid "Domain %s updated"
 msgstr "ອັບເດດໂດເມນ %s ແລ້ວ"
 
-#: views/domain.py:132 views/list.py:1044
+#: views/domain.py:132 views/list.py:1060
 msgid "Please check the errors below"
 msgstr "ກະລຸນາກວດເບິ່ງຂໍ້ຜິດພາດລຸ່ມນີ້"
 
@@ -3122,26 +3126,22 @@ msgid "The domain could not be deleted: %s"
 msgstr "ບໍ່ສາມາດລຶບໂດເມນໄດ້: %s"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "ເພີ່ມ {} ເປັນເຈົ້າຂອງສຳລັບ {} ແລ້ວ"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} ບໍ່ແມ່ນເຈົ້າຂອງສຳລັບ {}"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "ເອົາ {} ອອກຈາກການເປັນເຈົ້າຂອງສຳລັບ {} ແລ້ວ"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "ອີເມວ {} ຖືກແບນແລ້ວ."
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1586
+#: views/generic.py:122 views/generic.py:137 views/list.py:1602
 #, python-format
 msgid "An error occurred: %s"
 msgstr "ເກີດຂໍ້ຜິດພາດຂຶ້ນ: %s"
@@ -3152,327 +3152,323 @@ msgid "Invalid data: %s"
 msgstr "ຂໍ້ມູນບໍ່ຖືກຕ້ອງ: %s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "ອີເມວ {} ຖືກຍົກເລີກການແບນແລ້ວ"
 
 #: views/list.py:152
-#, python-brace-format
 msgid "List {}s"
 msgstr "ລາຍການ {}"
 
 #: views/list.py:169
-#, python-brace-format
 msgid "Add {}"
 msgstr "ເພີ່ມ {}"
 
 #: views/list.py:172
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "ບໍ່ພົບ {} ທີ່ກົງກັບການຄົ້ນຫາ."
 
 #: views/list.py:175
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "ລາຍຊື່ບໍ່ມີ {}"
 
-#: views/list.py:187
+#: views/list.py:188
 msgid "The selected members have been unsubscribed"
 msgstr "ສະມາຊິກທີ່ເລືອກໄດ້ຖືກຍົກເລີກການບອກຮັບແລ້ວ"
 
-#: views/list.py:207
+#: views/list.py:194
+#, fuzzy
+#| msgid "The selected members have been unsubscribed"
+msgid "The selected non-members have been removed"
+msgstr "ສະມາຊິກທີ່ເລືອກໄດ້ຖືກຍົກເລີກການບອກຮັບແລ້ວ"
+
+#: views/list.py:214
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
 msgstr "{email} ຖືກເພີ່ມດ້ວຍບົດບາດ {role} ແລ້ວ"
 
-#: views/list.py:256
+#: views/list.py:272
 msgid "Member does not exist"
 msgstr "ບໍ່ມີສະມາຊິກນີ້"
 
-#: views/list.py:289
+#: views/list.py:305
 msgid "The member's preferences have been updated."
 msgstr "ຄວາມມັກຂອງສະມາຊິກຖືກອັບເດດແລ້ວ."
 
-#: views/list.py:300
+#: views/list.py:316
 msgid "No change to the member's moderation."
 msgstr "ບໍ່ມີການປ່ຽນແປງຕໍ່ການຄວບຄຸມສະມາຊິກ."
 
-#: views/list.py:316
+#: views/list.py:332
 msgid "The member's moderation settings have been updated."
 msgstr "ການຕັ້ງຄ່າການຄວບຄຸມສະມາຊິກຖືກອັບເດດແລ້ວ."
 
-#: views/list.py:532
-#, python-brace-format
+#: views/list.py:548
 msgid "You are not subscribed to {}."
 msgstr "ເຈົ້າບໍ່ໄດ້ບອກຮັບ {}."
 
-#: views/list.py:547
+#: views/list.py:563
 msgid "You are already subscribed"
 msgstr "ເຈົ້າໄດ້ບອກຮັບແລ້ວ"
 
-#: views/list.py:559
-#, python-brace-format
+#: views/list.py:575
 msgid "Subscription changed to {}"
 msgstr "ການບອກຮັບປ່ຽນເປັນ {}"
 
-#: views/list.py:564
-#, python-brace-format
+#: views/list.py:580
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "ມີບາງຢ່າງຜິດພາດ. ກະລຸນາລອງໃໝ່ອີກຄັ້ງ. {} {}"
 
-#: views/list.py:618
+#: views/list.py:634
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "ຄຳຮ້ອງຂໍການບອກຮັບຂອງເຈົ້າຖືກສົ່ງແລ້ວ ແລະ ກຳລັງລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
 
-#: views/list.py:626
+#: views/list.py:642
 #, python-format
 msgid "You are subscribed to %s."
 msgstr "ເຈົ້າໄດ້ບອກຮັບ %s ແລ້ວ."
 
-#: views/list.py:631 views/list.py:667
+#: views/list.py:647 views/list.py:683
 msgid "Something went wrong. Please try again."
 msgstr "ມີບາງຢ່າງຜິດພາດ. ກະລຸນາລອງໃໝ່ອີກຄັ້ງ."
 
-#: views/list.py:663
+#: views/list.py:679
 msgid "Please check your inbox for further instructions"
 msgstr "ກະລຸນາກວດເບິ່ງກ່ອງຈົດໝາຍຂອງເຈົ້າສຳລັບຄຳແນະນຳເພີ່ມເຕີມ"
 
-#: views/list.py:687
+#: views/list.py:703
 msgid "You can only unsubscribe yourself."
 msgstr "ເຈົ້າສາມາດຍົກເລີກການບອກຮັບຂອງຕົນເອງເທົ່ານັ້ນ."
 
-#: views/list.py:693
+#: views/list.py:709
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr "ເຈົ້າມີຄຳຮ້ອງຂໍຍົກເລີກການບອກຮັບທີ່ຄ້າງຢູ່ ເຊິ່ງກຳລັງລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
 
-#: views/list.py:704
+#: views/list.py:720
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "ຄຳຮ້ອງຂໍຍົກເລີກການບອກຮັບຂອງເຈົ້າຖືກສົ່ງແລ້ວ ແລະ ກຳລັງລໍຖ້າການອະນຸມັດຈາກຜູ້ຄວບຄຸມ."
 
-#: views/list.py:712
+#: views/list.py:728
 #, python-format
 msgid "%s has been unsubscribed from this list."
 msgstr "%s ໄດ້ຖືກຍົກເລີກການບອກຮັບຈາກລາຍຊື່ນີ້ແລ້ວ."
 
-#: views/list.py:749
+#: views/list.py:765
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
 msgstr "ທີ່ຢູ່ %(address)s ຖືກເຊີນເຂົ້າຮ່ວມ %(list)s ແລ້ວ."
 
-#: views/list.py:754
+#: views/list.py:770
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
 msgstr "ທີ່ຢູ່ %(address)s ໄດ້ບອກຮັບ %(list)s ແລ້ວ."
 
-#: views/list.py:759
+#: views/list.py:775
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
 msgstr " ການບອກຮັບອາດຈະລໍຖ້າການກວດສອບທີ່ຢູ່, ການຢືນຢັນ ຫຼື ການອະນຸມັດ ຕາມຄວາມເໝາະສົມ."
 
-#: views/list.py:777 views/list.py:847
+#: views/list.py:793 views/list.py:863
 #, python-format
 msgid "The email address %s is not valid."
 msgstr "ທີ່ຢູ່ອີເມວ %s ບໍ່ຖືກຕ້ອງ."
 
-#: views/list.py:816
+#: views/list.py:832
 msgid "Please fill out the form correctly."
 msgstr "ກະລຸນາຕື່ມຂໍ້ມູນໃສ່ແບບຟອມໃຫ້ຖືກຕ້ອງ."
 
-#: views/list.py:834
+#: views/list.py:850
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr "ທີ່ຢູ່ເຫຼົ່ານີ້ {address} ໄດ້ຖືກຍົກເລີກການບອກຮັບຈາກ {list} ແລ້ວ."
 
-#: views/list.py:869
+#: views/list.py:885
 msgid "The selected messages were accepted"
 msgstr "ຂໍ້ຄວາມທີ່ເລືອກຖືກຍອມຮັບແລ້ວ"
 
-#: views/list.py:874
+#: views/list.py:890
 msgid "The selected messages were rejected"
 msgstr "ຂໍ້ຄວາມທີ່ເລືອກຖືກປະຕິເສດແລ້ວ"
 
-#: views/list.py:879
+#: views/list.py:895
 msgid "The selected messages were discarded"
 msgstr "ຂໍ້ຄວາມທີ່ເລືອກຖືກຖິ້ມແລ້ວ"
 
-#: views/list.py:882
+#: views/list.py:898
 msgid "Message could not be found"
 msgstr "ບໍ່ພົບຂໍ້ຄວາມ"
 
-#: views/list.py:913
+#: views/list.py:929
 msgid "The message was accepted"
 msgstr "ຂໍ້ຄວາມຖືກຍອມຮັບແລ້ວ"
 
-#: views/list.py:916
+#: views/list.py:932
 msgid "The message was rejected"
 msgstr "ຂໍ້ຄວາມຖືກປະຕິເສດແລ້ວ"
 
-#: views/list.py:919
+#: views/list.py:935
 msgid "The message was discarded"
 msgstr "ຂໍ້ຄວາມຖືກຖິ້ມແລ້ວ"
 
-#: views/list.py:922
+#: views/list.py:938
 msgid "Held message was not found."
 msgstr "ບໍ່ພົບຂໍ້ຄວາມທີ່ຖືກພັກໄວ້."
 
-#: views/list.py:936
-#, python-brace-format
+#: views/list.py:952
 msgid "Moderation action for {} set to {}"
 msgstr "ການກະທຳຄວບຄຸມສຳລັບ {} ຖືກຕັ້ງເປັນ {}"
 
-#: views/list.py:944
-#, python-brace-format
+#: views/list.py:960
 msgid "Failed to set moderation action for {}"
 msgstr "ບໍ່ສາມາດຕັ້ງຄ່າການກະທຳຄວບຄຸມສຳລັບ {}"
 
-#: views/list.py:1000
+#: views/list.py:1016
 msgid "Choose a Domain"
 msgstr "ເລືອກໂດເມນ"
 
-#: views/list.py:1024
+#: views/list.py:1040
 msgid "List created"
 msgstr "ສ້າງລາຍຊື່ແລ້ວ"
 
-#: views/list.py:1036
+#: views/list.py:1052
 msgid "Mailing List already exists."
 msgstr "ມີລາຍຊື່ຈົດໝາຍນີ້ຢູ່ແລ້ວ."
 
-#: views/list.py:1216
+#: views/list.py:1232
 msgid "Subscriptions pending user confirmation"
 msgstr "ການບອກຮັບທີ່ລໍຖ້າການຢືນຢັນຈາກຜູ້ໃຊ້"
 
-#: views/list.py:1229
+#: views/list.py:1245
 msgid "Subscriptions pending approval"
 msgstr "ການບອກຮັບທີ່ລໍຖ້າການອະນຸມັດ"
 
-#: views/list.py:1242
+#: views/list.py:1258
 msgid "Un-subscriptions pending approval"
 msgstr "ການຍົກເລີກການບອກຮັບທີ່ລໍຖ້າການອະນຸມັດ"
 
-#: views/list.py:1291
+#: views/list.py:1307
 msgid "The request has been accepted."
 msgstr "ຄຳຮ້ອງຂໍຖືກຍອມຮັບແລ້ວ."
 
-#: views/list.py:1292
+#: views/list.py:1308
 msgid "The request has been rejected."
 msgstr "ຄຳຮ້ອງຂໍຖືກປະຕິເສດແລ້ວ."
 
-#: views/list.py:1293
+#: views/list.py:1309
 msgid "The request has been discarded."
 msgstr "ຄຳຮ້ອງຂໍຖືກຖິ້ມແລ້ວ."
 
-#: views/list.py:1294
+#: views/list.py:1310
 msgid "The request has been defered."
 msgstr "ຄຳຮ້ອງຂໍຖືກເລື່ອນອອກໄປ."
 
-#: views/list.py:1314
+#: views/list.py:1330
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "ຄຳຮ້ອງຂໍຖືກຄວບຄຸມແລ້ວ: %s"
 
-#: views/list.py:1318
+#: views/list.py:1334
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "ບໍ່ສາມາດຄວບຄຸມຄຳຮ້ອງຂໍໄດ້: %s"
 
-#: views/list.py:1332
+#: views/list.py:1348
 msgid "List Identity"
 msgstr "ອັດຕະລັກລາຍຊື່"
 
-#: views/list.py:1333
+#: views/list.py:1349
 msgid "Automatic Responses"
 msgstr "ການຕອບກັບອັດຕະໂນມັດ"
 
-#: views/list.py:1334
+#: views/list.py:1350
 msgid "Alter Messages"
 msgstr "ດັດແປງຂໍ້ຄວາມ"
 
-#: views/list.py:1335
+#: views/list.py:1351
 msgid "DMARC Mitigations"
 msgstr "ການຫຼຸດຜ່ອນ DMARC"
 
-#: views/list.py:1336
+#: views/list.py:1352
 msgid "Digest"
 msgstr "ສະບັບລວມ"
 
-#: views/list.py:1337
+#: views/list.py:1353
 msgid "Message Acceptance"
 msgstr "ການຍອມຮັບຂໍ້ຄວາມ"
 
-#: views/list.py:1338
+#: views/list.py:1354
 msgid "Archiving"
 msgstr "ການເກັບເຂົ້າຄັງ"
 
-#: views/list.py:1339
+#: views/list.py:1355
 msgid "Member Policy"
 msgstr "ນະໂຍບາຍສະມາຊິກ"
 
-#: views/list.py:1340
+#: views/list.py:1356
 msgid "Bounce Processing"
 msgstr "ການປະມວນຜົນການຕີກັບ"
 
-#: views/list.py:1341
+#: views/list.py:1357
 msgid "Newsgroup Gateway"
 msgstr "ເກດເວກຸ່ມຂ່າວ"
 
-#: views/list.py:1409
+#: views/list.py:1425
 msgid "The settings have been updated."
 msgstr "ການຕັ້ງຄ່າຖືກອັບເດດແລ້ວ."
 
-#: views/list.py:1412
+#: views/list.py:1428
 msgid "An error occurred: "
 msgstr "ເກີດຂໍ້ຜິດພາດຂຶ້ນ: "
 
-#: views/list.py:1446
+#: views/list.py:1462
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "ຜູ້ໃຊ້ %(email)s ບໍ່ຢູ່ໃນກຸ່ມ %(role)s"
 
-#: views/list.py:1453
+#: views/list.py:1469
 msgid "Removing the last owner is impossible"
 msgstr "ບໍ່ສາມາດເອົາເຈົ້າຂອງຄົນສຸດທ້າຍອອກໄດ້"
 
-#: views/list.py:1471
+#: views/list.py:1487
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "ບໍ່ສາມາດເອົາຜູ້ໃຊ້ອອກໄດ້: %(msg)s"
 
-#: views/list.py:1477
+#: views/list.py:1493
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "ຜູ້ໃຊ້ %(address)s ຖືກເອົາອອກຈາກກຸ່ມ %(role)s ແລ້ວ."
 
-#: views/list.py:1498
+#: views/list.py:1514
 msgid "No member is subscribed to the list currently."
 msgstr "ປັດຈຸບັນບໍ່ມີສະມາຊິກບອກຮັບລາຍຊື່."
 
-#: views/list.py:1511
+#: views/list.py:1527
 msgid "All members have been unsubscribed from the list."
 msgstr "ສະມາຊິກທັງໝົດຖືກຍົກເລີກການບອກຮັບຈາກລາຍຊື່ແລ້ວ."
 
-#: views/list.py:1590
+#: views/list.py:1606
 msgid "The header matches were successfully modified."
 msgstr "ການຈັບຄູ່ສ່ວນຫົວຖືກດັດແກ້ສຳເລັດແລ້ວ."
 
-#: views/list.py:1597
+#: views/list.py:1613
 msgid "New header"
 msgstr "ສ່ວນຫົວໃໝ່"
 
-#: views/list.py:1598
+#: views/list.py:1614
 msgid "New pattern"
 msgstr "ຮູບແບບໃໝ່"
 
-#: views/list.py:1630
+#: views/list.py:1646
 msgid "Invalid confirmation token"
 msgstr "ໂທເຄັນການຢືນຢັນບໍ່ຖືກຕ້ອງ"
 
-#: views/list.py:1640 views/list.py:1656
+#: views/list.py:1656 views/list.py:1672
 msgid "Token expired or invalid."
 msgstr "ໂທເຄັນໝົດອາຍຸ ຫຼື ບໍ່ຖືກຕ້ອງ."
 
@@ -3509,12 +3505,10 @@ msgid "Subscription does not exist"
 msgstr "ບໍ່ມີການບອກຮັບ"
 
 #: views/user.py:457
-#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "ອັບເດດທີ່ຢູ່ {} ສຳເລັດແລ້ວ"
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "ອັບເດດການເປັນສະມາຊິກສຳລັບ {} ສຳເລັດແລ້ວ"
 

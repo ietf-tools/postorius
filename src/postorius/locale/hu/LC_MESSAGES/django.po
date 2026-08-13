@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-04 10:51-0700\n"
+"POT-Creation-Date: 2026-08-13 19:10+0000\n"
 "PO-Revision-Date: 2024-12-05 14:00+0000\n"
 "Last-Translator: Peter Donka <peter.donka@gmail.com>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -357,8 +357,7 @@ msgstr "Írjon be egy érvényes e-mail címet."
 msgid "Your name (optional)"
 msgstr "Neve (nem kötelező)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:554
-#, python-brace-format
+#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:570
 msgid "Primary Address ({})"
 msgstr "Eldősleges Cím ({})"
 
@@ -858,12 +857,10 @@ msgstr ""
 "eldobási listához."
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Érvénytelen álnév regexp: {}: {}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Érvénytelen email álnév: {}"
 
@@ -1177,12 +1174,12 @@ msgstr "Egyéni \"Reply-to\" küldés beállítása; nincs Cc hozzá"
 #| "Reply-To: makes it much more difficult to send private replies. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
 #| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
-#| "useful.html\">`Reply-To' Munging Considered Useful</a> for a dissenting "
-#| "opinion. Some mailing lists have restricted posting privileges, with a "
-#| "parallel list devoted to discussions. Examples are `patches' or `checkin' "
-#| "lists, where software changes are posted by a revision control system, "
-#| "but discussion about the changes occurs on a developers mailing list. To "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
+#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+#| "Some mailing lists have restricted posting privileges, with a parallel "
+#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
+#| "where software changes are posted by a revision control system, but "
+#| "discussion about the changes occurs on a developers mailing list. To "
 #| "support these types of mailing lists, select Explicit Reply and set the "
 #| "Reply-To: address option to point to the parallel list."
 msgid ""
@@ -1419,8 +1416,8 @@ msgstr "Automatikus válasz türelmi ideje"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Napok száma a levelezési listára vagy a -request/owner címre adott "
@@ -1863,7 +1860,6 @@ msgstr ""
 "befolyásolja az e-mailes értesítésekhez használt nyelvet és így tovább."
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "A delivery_status nem állítható be {} értékre"
 
@@ -1885,8 +1881,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1899,9 +1895,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Megjegyzés: Ne adjon hozzá semmilyen titkos tartalmat a sablonokban, mivel "
 "nyilvánosan hozzáférhetőek.\n"
@@ -1919,9 +1915,9 @@ msgstr ""
 "$owner_email: Az e-mail cím -tulajdonos címe\n"
 "$site_email: Az e-mail cím, hogy elérje a webhely tulajdonosait\n"
 "$language: A lista preferált nyelvének két betűnyelvi kódja, pl. f, en, de\n"
-"Néhány sablon elfogadja a további változókat. Lásd <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Néhány sablon elfogadja a további változókat. Lásd <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2252,8 +2248,8 @@ msgstr ""
 #: templates/postorius/domain/index.html:61
 #: templates/postorius/domain/template_index.html:35
 #: templates/postorius/lists/confirm_delete.html:5
-#: templates/postorius/lists/members.html:168
-#: templates/postorius/lists/members.html:179
+#: templates/postorius/lists/members.html:184
+#: templates/postorius/lists/members.html:195
 #: templates/postorius/lists/template_list.html:33
 #: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
@@ -2564,7 +2560,7 @@ msgstr ""
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:21
 #: templates/postorius/lists/mass_removal.html:17
-#: templates/postorius/lists/members.html:63
+#: templates/postorius/lists/members.html:73
 msgid "Remove ALL members"
 msgstr "MINDEN tag eltávolítása"
 
@@ -2750,45 +2746,51 @@ msgstr "Nem Ön a lista tulajdonosa"
 msgid "List members"
 msgstr "A tagok listája"
 
-#: templates/postorius/lists/members.html:44
+#: templates/postorius/lists/members.html:47
 msgid "Search members..."
 msgstr "Tagok keresése..."
 
-#: templates/postorius/lists/members.html:60
+#: templates/postorius/lists/members.html:68
 msgid "CSV Export"
 msgstr "CSV exportálása"
 
-#: templates/postorius/lists/members.html:62
+#: templates/postorius/lists/members.html:71
 msgid "Remove Selected"
 msgstr "Kiválasztott eltávolítása"
 
-#: templates/postorius/lists/members.html:78
+#: templates/postorius/lists/members.html:85
+#, fuzzy
+#| msgid "Select Email"
+msgid "Select all entries"
+msgstr "E-mail kiválasztása"
+
+#: templates/postorius/lists/members.html:90
 #: templates/postorius/user/address_preferences.html:32
 #: templates/postorius/user/manage.html:61
 #: templates/postorius/user/manage.html:97
 msgid "Address"
 msgstr "Cím"
 
-#: templates/postorius/lists/members.html:82
+#: templates/postorius/lists/members.html:94
 #, fuzzy
 #| msgid "Delivery status"
 msgid "Delivery Status"
 msgstr "Kézbesítés állapota"
 
-#: templates/postorius/lists/members.html:85
+#: templates/postorius/lists/members.html:97
 #: templates/postorius/user/subscriptions.html:24
 msgid "Delivery Mode"
 msgstr "Kézbesítési mód"
 
-#: templates/postorius/lists/members.html:88
+#: templates/postorius/lists/members.html:100
 msgid "Moderation Action"
 msgstr "Moderálási művelet"
 
-#: templates/postorius/lists/members.html:93
+#: templates/postorius/lists/members.html:105
 msgid "Bounce Score"
 msgstr "Visszapattanási pontszám"
 
-#: templates/postorius/lists/members.html:119
+#: templates/postorius/lists/members.html:133
 msgid "Masked per the user request"
 msgstr "A felhasználó kérésére maszkolt"
 
@@ -2852,13 +2854,13 @@ msgstr "Be kell jelentkeznie, hogy láthassa a lista archívumait."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archívum</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archívum</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2900,8 +2902,8 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
@@ -3286,7 +3288,7 @@ msgstr "Új domain regisztrálva"
 msgid "Domain %s updated"
 msgstr "A %s domain frissítve"
 
-#: views/domain.py:132 views/list.py:1044
+#: views/domain.py:132 views/list.py:1060
 msgid "Please check the errors below"
 msgstr "Kérjük, ellenőrizze az alábbi hibákat"
 
@@ -3301,26 +3303,22 @@ msgid "The domain could not be deleted: %s"
 msgstr "A domain nem törölhető: %s"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "{} hozzáadva a(z) {} tulajdonosaként"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} nem tulajdonosa a következőnek: {}"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "{} eltávolítása a(z) {} tulajdonosaként"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "A (z) {} e-mailt letiltottuk."
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1586
+#: views/generic.py:122 views/generic.py:137 views/list.py:1602
 #, python-format
 msgid "An error occurred: %s"
 msgstr "Hiba történt: %s"
@@ -3331,124 +3329,122 @@ msgid "Invalid data: %s"
 msgstr "Érvénytelen adatok: %s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "A(z) {} e-mail cím tiltását feloldottuk"
 
 #: views/list.py:152
-#, python-brace-format
 msgid "List {}s"
 msgstr "{}s lista"
 
 #: views/list.py:169
-#, python-brace-format
 msgid "Add {}"
 msgstr "{} hozzáadása"
 
 #: views/list.py:172
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Nem található {}s, amely megfelelne a keresésnek."
 
 #: views/list.py:175
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "A listának nincs {}s"
 
-#: views/list.py:187
+#: views/list.py:188
 msgid "The selected members have been unsubscribed"
 msgstr "A kiválasztott tagok leiratkoztak"
 
-#: views/list.py:207
+#: views/list.py:194
+#, fuzzy
+#| msgid "The selected members have been unsubscribed"
+msgid "The selected non-members have been removed"
+msgstr "A kiválasztott tagok leiratkoztak"
+
+#: views/list.py:214
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
 msgstr "{email} hozzáadva a {role} szerepkörhöz"
 
-#: views/list.py:256
+#: views/list.py:272
 msgid "Member does not exist"
 msgstr "A tag nem létezik"
 
-#: views/list.py:289
+#: views/list.py:305
 msgid "The member's preferences have been updated."
 msgstr "A tag preferenciái frissültek."
 
-#: views/list.py:300
+#: views/list.py:316
 msgid "No change to the member's moderation."
 msgstr "Nincs változás a tag moderálásában."
 
-#: views/list.py:316
+#: views/list.py:332
 msgid "The member's moderation settings have been updated."
 msgstr "A tag moderálási beállításai frissültek."
 
-#: views/list.py:532
-#, python-brace-format
+#: views/list.py:548
 msgid "You are not subscribed to {}."
 msgstr "Ön nincs feliratkozva {}."
 
-#: views/list.py:547
+#: views/list.py:563
 msgid "You are already subscribed"
 msgstr "Már feliratkoztál"
 
-#: views/list.py:559
-#, python-brace-format
+#: views/list.py:575
 msgid "Subscription changed to {}"
 msgstr "Az előfizetés módosítva erre: {}"
 
-#: views/list.py:564
-#, python-brace-format
+#: views/list.py:580
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Valami hiba történt. Próbálja meg újra később. {} {}"
 
-#: views/list.py:618
+#: views/list.py:634
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "Előfizetési kérelmét elküldtük, és a moderátor jóváhagyására vár."
 
-#: views/list.py:626
+#: views/list.py:642
 #, python-format
 msgid "You are subscribed to %s."
 msgstr "Feliratkozott a %s -ra."
 
-#: views/list.py:631 views/list.py:667
+#: views/list.py:647 views/list.py:683
 msgid "Something went wrong. Please try again."
 msgstr "Valami hiba történt. Próbálja meg újra később."
 
-#: views/list.py:663
+#: views/list.py:679
 msgid "Please check your inbox for further instructions"
 msgstr "Kérjük, ellenőrizze a postaládáját további utasításokért"
 
-#: views/list.py:687
+#: views/list.py:703
 msgid "You can only unsubscribe yourself."
 msgstr "Csak magadat tudod leiratkozni."
 
-#: views/list.py:693
+#: views/list.py:709
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr "Egy függőben lévő leiratkozási kérésed moderátori jóváhagyásra vár."
 
-#: views/list.py:704
+#: views/list.py:720
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr "A leiratkozási kérelmedet elküldtük, és a moderátor jóváhagyására vár."
 
-#: views/list.py:712
+#: views/list.py:728
 #, python-format
 msgid "%s has been unsubscribed from this list."
 msgstr "%s leiratkoztatva a listáról."
 
-#: views/list.py:749
+#: views/list.py:765
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
 msgstr "A %(address)s címet meghívták a %(list)s címre."
 
-#: views/list.py:754
+#: views/list.py:770
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
 msgstr "A cím %(address)s feliratkoztatva ide: %(list)s."
 
-#: views/list.py:759
+#: views/list.py:775
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
@@ -3456,204 +3452,202 @@ msgstr ""
 " A feliratkozás a cím ellenőrzésére, megerősítésére vagy jóváhagyására "
 "várhat."
 
-#: views/list.py:777 views/list.py:847
+#: views/list.py:793 views/list.py:863
 #, python-format
 msgid "The email address %s is not valid."
 msgstr "Az email cím %s nem valós."
 
-#: views/list.py:816
+#: views/list.py:832
 msgid "Please fill out the form correctly."
 msgstr "Kérjük, töltsd ki helyesen az űrlapot."
 
-#: views/list.py:834
+#: views/list.py:850
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr "Ezeket a címeket {address} a {list}-ből törölték."
 
-#: views/list.py:869
+#: views/list.py:885
 msgid "The selected messages were accepted"
 msgstr "A kiválasztott üzeneteket elfogadva"
 
-#: views/list.py:874
+#: views/list.py:890
 msgid "The selected messages were rejected"
 msgstr "A kiválasztott üzenetek elutasítva"
 
-#: views/list.py:879
+#: views/list.py:895
 msgid "The selected messages were discarded"
 msgstr "A kijelölt üzenetek eldobásra kerültek"
 
-#: views/list.py:882
+#: views/list.py:898
 msgid "Message could not be found"
 msgstr "Az üzenet nem található"
 
-#: views/list.py:913
+#: views/list.py:929
 msgid "The message was accepted"
 msgstr "Az üzenetet elfogadták"
 
-#: views/list.py:916
+#: views/list.py:932
 msgid "The message was rejected"
 msgstr "Az üzenetet elutasították"
 
-#: views/list.py:919
+#: views/list.py:935
 msgid "The message was discarded"
 msgstr "Az üzenetet elvetették"
 
-#: views/list.py:922
+#: views/list.py:938
 msgid "Held message was not found."
 msgstr "A tárolt üzenet nem található."
 
-#: views/list.py:936
-#, python-brace-format
+#: views/list.py:952
 msgid "Moderation action for {} set to {}"
 msgstr "Moderálási művelet {} beállításához {}"
 
-#: views/list.py:944
-#, python-brace-format
+#: views/list.py:960
 msgid "Failed to set moderation action for {}"
 msgstr "Nem sikerült beállítani a moderációs műveletet a következőnél: {}"
 
-#: views/list.py:1000
+#: views/list.py:1016
 msgid "Choose a Domain"
 msgstr "Válassz egy domaint"
 
-#: views/list.py:1024
+#: views/list.py:1040
 msgid "List created"
 msgstr "Lista létrehozva"
 
-#: views/list.py:1036
+#: views/list.py:1052
 msgid "Mailing List already exists."
 msgstr "A levelezőlista már létezik."
 
-#: views/list.py:1216
+#: views/list.py:1232
 msgid "Subscriptions pending user confirmation"
 msgstr "Előfizetések a felhasználó megerősítésére várnak"
 
-#: views/list.py:1229
+#: views/list.py:1245
 msgid "Subscriptions pending approval"
 msgstr "Előfizetések jóváhagyásra várnak"
 
-#: views/list.py:1242
+#: views/list.py:1258
 msgid "Un-subscriptions pending approval"
 msgstr "Jóváhagyásra váró leiratkozások"
 
-#: views/list.py:1291
+#: views/list.py:1307
 msgid "The request has been accepted."
 msgstr "A kérést elfogadták."
 
-#: views/list.py:1292
+#: views/list.py:1308
 msgid "The request has been rejected."
 msgstr "A kérelmet elutasították."
 
-#: views/list.py:1293
+#: views/list.py:1309
 msgid "The request has been discarded."
 msgstr "A kérést elvetették."
 
-#: views/list.py:1294
+#: views/list.py:1310
 msgid "The request has been defered."
 msgstr "A kérést elhalasztották."
 
-#: views/list.py:1314
+#: views/list.py:1330
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "A kérés már moderálva lett: %s"
 
-#: views/list.py:1318
+#: views/list.py:1334
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "A kérés nem volt moderálható: %s"
 
-#: views/list.py:1332
+#: views/list.py:1348
 msgid "List Identity"
 msgstr "Lista identitás"
 
-#: views/list.py:1333
+#: views/list.py:1349
 msgid "Automatic Responses"
 msgstr "Automatikus válaszok"
 
-#: views/list.py:1334
+#: views/list.py:1350
 msgid "Alter Messages"
 msgstr "Üzenetek módosítása"
 
-#: views/list.py:1335
+#: views/list.py:1351
 msgid "DMARC Mitigations"
 msgstr "DMARC-enyhítések"
 
-#: views/list.py:1336
+#: views/list.py:1352
 msgid "Digest"
 msgstr "Kivonatok"
 
-#: views/list.py:1337
+#: views/list.py:1353
 msgid "Message Acceptance"
 msgstr "Üzenet fogadási szabályok"
 
-#: views/list.py:1338
+#: views/list.py:1354
 msgid "Archiving"
 msgstr "Archiválás"
 
-#: views/list.py:1339
+#: views/list.py:1355
 msgid "Member Policy"
 msgstr "Tagsági szabályzat"
 
-#: views/list.py:1340
+#: views/list.py:1356
 msgid "Bounce Processing"
 msgstr "Visszapattanások feldolgozása"
 
-#: views/list.py:1341
+#: views/list.py:1357
 msgid "Newsgroup Gateway"
 msgstr "Hírcsoport-átjáró"
 
-#: views/list.py:1409
+#: views/list.py:1425
 msgid "The settings have been updated."
 msgstr "A beállítások frissítve lettek."
 
-#: views/list.py:1412
+#: views/list.py:1428
 msgid "An error occurred: "
 msgstr "Hiba történt: "
 
-#: views/list.py:1446
+#: views/list.py:1462
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "A felhasználó %(email)s nincs benne a %(role)s csoportban"
 
-#: views/list.py:1453
+#: views/list.py:1469
 msgid "Removing the last owner is impossible"
 msgstr "Az utolsó tulajdonost nem lehet kitörölni"
 
-#: views/list.py:1471
+#: views/list.py:1487
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "A felhasználót nem lehetett törölni: %(msg)s"
 
-#: views/list.py:1477
+#: views/list.py:1493
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "A felhasználó %(address)s ki lett szedve a %(role)s csoportból."
 
-#: views/list.py:1498
+#: views/list.py:1514
 msgid "No member is subscribed to the list currently."
 msgstr "Jelenleg senki sincs feliratkozva a listára."
 
-#: views/list.py:1511
+#: views/list.py:1527
 msgid "All members have been unsubscribed from the list."
 msgstr "Az összes tag leiratkoztatva a listáról."
 
-#: views/list.py:1590
+#: views/list.py:1606
 msgid "The header matches were successfully modified."
 msgstr "A fejlécegyezések módosítása sikeresen megtörtént."
 
-#: views/list.py:1597
+#: views/list.py:1613
 msgid "New header"
 msgstr "Új fejléc"
 
-#: views/list.py:1598
+#: views/list.py:1614
 msgid "New pattern"
 msgstr "Új sablon"
 
-#: views/list.py:1630
+#: views/list.py:1646
 msgid "Invalid confirmation token"
 msgstr "Érvénytelen megerősítési token"
 
-#: views/list.py:1640 views/list.py:1656
+#: views/list.py:1656 views/list.py:1672
 msgid "Token expired or invalid."
 msgstr "A token lejárt vagy érvénytelen."
 
@@ -3690,12 +3684,10 @@ msgid "Subscription does not exist"
 msgstr "Az előfizetés nem létezik"
 
 #: views/user.py:457
-#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "Sikeresen frissített címek {}"
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "A (z) {} tagságok sikeresen frissítve"
 

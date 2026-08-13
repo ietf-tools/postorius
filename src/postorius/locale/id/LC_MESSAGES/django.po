@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-04 10:51-0700\n"
+"POT-Creation-Date: 2026-08-13 19:10+0000\n"
 "PO-Revision-Date: 2026-05-23 13:11+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -351,8 +351,7 @@ msgstr "Mohon masukkan alamat surel yang valid."
 msgid "Your name (optional)"
 msgstr "Nama Anda (opsional)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:554
-#, python-brace-format
+#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:570
 msgid "Primary Address ({})"
 msgstr "Surel Utama ({})"
 
@@ -852,12 +851,10 @@ msgstr ""
 "anggota dan atur moderasi non-anggota ke Moderasi untuk Hapus."
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Regexp alias tidak valid: {}: {}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Alias surel tidak valid: {}"
 
@@ -1167,8 +1164,8 @@ msgstr "Reply-to eksplisit ditetapkan; tidak ada Cc yang ditambahkan"
 #| "There are many reasons not to introduce or override the Reply-To: header. "
 #| "One is that some posters depend on their own Reply-To: settings to convey "
 #| "their valid return address. Another is that modifying Reply-To: makes it "
-#| "much more difficult to send private replies. See <a href=\"http://"
-#| "marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
+#| "much more difficult to send private replies. See <a href=\"http://marc."
+#| "merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
 #| "Considered Harmful</a> for a general discussion of this issue. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
 #| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
@@ -1226,8 +1223,8 @@ msgstr ""
 "Alasan lain adalah bahwa memodifikasi Reply-To: membuat pengiriman balasan "
 "pribadi menjadi jauh lebih sulit. Lihat <a href=\"http://marc.merlins.org/"
 "netrants/reply-to-harmful.html\">`Munging' Reply-To Dianggap Berbahaya</a> "
-"untuk pembahasan umum mengenai masalah ini. Lihat <a href=\"http://"
-"marc.merlins.org/netrants/reply-to-useful.html\">`Munging' Reply-To Dianggap "
+"untuk pembahasan umum mengenai masalah ini. Lihat <a href=\"http://marc."
+"merlins.org/netrants/reply-to-useful.html\">`Munging' Reply-To Dianggap "
 "Berguna</a> untuk pendapat yang berbeda. Beberapa milis memiliki hak kirim "
 "yang dibatasi, dengan milis paralel yang didedikasikan untuk diskusi. "
 "Contohnya adalah milis `patches' atau `checkin', tempat perubahan perangkat "
@@ -1363,8 +1360,8 @@ msgstr "Respons otomatis ke pemilik milis"
 msgid ""
 "Should Mailman send an auto-response to emails sent to the -owner address?"
 msgstr ""
-"Haruskah Mailman mengirim respons otomatis ke email yang dikirim ke alamat "
-"-owner?"
+"Haruskah Mailman mengirim respons otomatis ke email yang dikirim ke alamat -"
+"owner?"
 
 #: forms/list_forms.py:1015
 msgid "Autoresponse owner text"
@@ -1401,8 +1398,8 @@ msgid ""
 "If you choose yes, decide whether you want Mailman to discard the original "
 "email, or forward it on to the system as a normal mail command."
 msgstr ""
-"Haruskah Mailman mengirim respons otomatis ke email yang dikirim ke alamat "
-"-request? Jika Anda memilih ya, tentukan apakah Anda ingin Mailman membuang "
+"Haruskah Mailman mengirim respons otomatis ke email yang dikirim ke alamat -"
+"request? Jika Anda memilih ya, tentukan apakah Anda ingin Mailman membuang "
 "email asli, atau meneruskannya ke sistem sebagai perintah email normal."
 
 #: forms/list_forms.py:1046
@@ -1419,8 +1416,8 @@ msgstr "Masa tenggang respons otomatis"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Jumlah hari di antara respons otomatis ke milis atau alamat -request/-owner "
@@ -1866,7 +1863,6 @@ msgstr ""
 "digunakan untuk notifikasi email Anda dan sebagainya."
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "Tidak dapat mengatur delivery_status ke {}"
 
@@ -1888,8 +1884,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1902,9 +1898,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Catatan: Jangan tambahkan konten rahasia apa pun di templat karena templat "
 "dapat diakses secara publik.\n"
@@ -1923,9 +1919,9 @@ msgstr ""
 "$site_email: Alamat email untuk menghubungi pemilik situs \n"
 "$language: Kode bahasa dua huruf untuk bahasa pilihan milis misalnya fr, en, "
 "de \n"
-"Beberapa templat menerima variabel tambahan. Lihat <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">dokumen ini</a> \n"
+"Beberapa templat menerima variabel tambahan. Lihat <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">dokumen ini</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2257,8 +2253,8 @@ msgstr ""
 #: templates/postorius/domain/index.html:61
 #: templates/postorius/domain/template_index.html:35
 #: templates/postorius/lists/confirm_delete.html:5
-#: templates/postorius/lists/members.html:168
-#: templates/postorius/lists/members.html:179
+#: templates/postorius/lists/members.html:184
+#: templates/postorius/lists/members.html:195
 #: templates/postorius/lists/template_list.html:33
 #: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
@@ -2569,7 +2565,7 @@ msgstr ""
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:21
 #: templates/postorius/lists/mass_removal.html:17
-#: templates/postorius/lists/members.html:63
+#: templates/postorius/lists/members.html:73
 msgid "Remove ALL members"
 msgstr "Hapus SEMUA anggota"
 
@@ -2757,43 +2753,49 @@ msgstr "Anda bukan pemilik dari milis ini"
 msgid "List members"
 msgstr "Anggota milis"
 
-#: templates/postorius/lists/members.html:44
+#: templates/postorius/lists/members.html:47
 msgid "Search members..."
 msgstr "Cari anggota..."
 
-#: templates/postorius/lists/members.html:60
+#: templates/postorius/lists/members.html:68
 msgid "CSV Export"
 msgstr "Ekspor CSV"
 
-#: templates/postorius/lists/members.html:62
+#: templates/postorius/lists/members.html:71
 msgid "Remove Selected"
 msgstr "Hapus yang Dipilih"
 
-#: templates/postorius/lists/members.html:78
+#: templates/postorius/lists/members.html:85
+#, fuzzy
+#| msgid "Select Email"
+msgid "Select all entries"
+msgstr "Pilih Surel"
+
+#: templates/postorius/lists/members.html:90
 #: templates/postorius/user/address_preferences.html:32
 #: templates/postorius/user/manage.html:61
 #: templates/postorius/user/manage.html:97
 msgid "Address"
 msgstr "Alamat"
 
-#: templates/postorius/lists/members.html:82
+#: templates/postorius/lists/members.html:94
 msgid "Delivery Status"
 msgstr "Status Pengiriman"
 
-#: templates/postorius/lists/members.html:85
+#: templates/postorius/lists/members.html:97
 #: templates/postorius/user/subscriptions.html:24
 msgid "Delivery Mode"
 msgstr "Mode Pengiriman"
 
-#: templates/postorius/lists/members.html:88
+#: templates/postorius/lists/members.html:100
 msgid "Moderation Action"
 msgstr "Tindakan Moderasi"
 
-#: templates/postorius/lists/members.html:93
+#: templates/postorius/lists/members.html:105
 msgid "Bounce Score"
 msgstr "Skor Bounce"
 
-#: templates/postorius/lists/members.html:119
+#: templates/postorius/lists/members.html:133
 msgid "Masked per the user request"
 msgstr "Disamarkan sesuai permintaan pengguna"
 
@@ -2855,13 +2857,13 @@ msgstr "Anda harus masuk untuk mengunjungi arsip milis ini."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Arsip</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Arsip</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2903,16 +2905,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Untuk berlangganan, Anda bisa mengirim surel dengan subjek "
 "'subscribe'\n"
-"                ke <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                ke <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                atau gunakan formulir berikut:\n"
 "            "
 
@@ -3291,7 +3293,7 @@ msgstr "Domain Baru terdaftar"
 msgid "Domain %s updated"
 msgstr "Domain %s diperbarui"
 
-#: views/domain.py:132 views/list.py:1044
+#: views/domain.py:132 views/list.py:1060
 msgid "Please check the errors below"
 msgstr "Mohon periksa galat di bawah ini"
 
@@ -3306,26 +3308,22 @@ msgid "The domain could not be deleted: %s"
 msgstr "Domain tidak bisa dihapus: %s"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "Menambahkan {} sebagai pemilik dari {}"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} bukan pemilik dari {}"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "Menghapus {} sebagai pemilik dari {}"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "Surel {} telah dilarang."
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1586
+#: views/generic.py:122 views/generic.py:137 views/list.py:1602
 #, python-format
 msgid "An error occurred: %s"
 msgstr "Galat terjadi: %s"
@@ -3336,75 +3334,73 @@ msgid "Invalid data: %s"
 msgstr "Data tidak valid: %s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "Surel {} telah dihapus larangannya"
 
 #: views/list.py:152
-#, python-brace-format
 msgid "List {}s"
 msgstr "Milis {}s"
 
 #: views/list.py:169
-#, python-brace-format
 msgid "Add {}"
 msgstr "Tambah {}"
 
 #: views/list.py:172
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Tidak ditemukan {} yang cocok dengan pencarian."
 
 #: views/list.py:175
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "Milis tidak mempunyai {}s"
 
-#: views/list.py:187
+#: views/list.py:188
 msgid "The selected members have been unsubscribed"
 msgstr "Anggota yang dipilih telah berhenti berlangganan"
 
-#: views/list.py:207
+#: views/list.py:194
+#, fuzzy
+#| msgid "The selected members have been unsubscribed"
+msgid "The selected non-members have been removed"
+msgstr "Anggota yang dipilih telah berhenti berlangganan"
+
+#: views/list.py:214
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
 msgstr "{email} telah ditambahkan dengan perang {role}"
 
-#: views/list.py:256
+#: views/list.py:272
 msgid "Member does not exist"
 msgstr "Anggota tidak ada"
 
-#: views/list.py:289
+#: views/list.py:305
 msgid "The member's preferences have been updated."
 msgstr "Preferensi anggota telah diperbarui."
 
-#: views/list.py:300
+#: views/list.py:316
 msgid "No change to the member's moderation."
 msgstr "Tidak ada perubahan ke moderasi anggota."
 
-#: views/list.py:316
+#: views/list.py:332
 msgid "The member's moderation settings have been updated."
 msgstr "Pengaturan moderasi anggota telah diperbarui."
 
-#: views/list.py:532
-#, python-brace-format
+#: views/list.py:548
 msgid "You are not subscribed to {}."
 msgstr "Anda tidak berlangganan ke {}."
 
-#: views/list.py:547
+#: views/list.py:563
 msgid "You are already subscribed"
 msgstr "Anda telah berlangganan"
 
-#: views/list.py:559
-#, python-brace-format
+#: views/list.py:575
 msgid "Subscription changed to {}"
 msgstr "Langganan diubah ke {}"
 
-#: views/list.py:564
-#, python-brace-format
+#: views/list.py:580
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Ada sesuatu yang salah. Mohon coba lagi. {} {}"
 
-#: views/list.py:618
+#: views/list.py:634
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
@@ -3412,31 +3408,31 @@ msgstr ""
 "Permintaan langganan Anda telah diajukan dan sedang menunggu persetujuan "
 "moderator."
 
-#: views/list.py:626
+#: views/list.py:642
 #, python-format
 msgid "You are subscribed to %s."
 msgstr "Anda berlangganan ke %s."
 
-#: views/list.py:631 views/list.py:667
+#: views/list.py:647 views/list.py:683
 msgid "Something went wrong. Please try again."
 msgstr "Ada sesuatu yang salah. Mohon coba lagi."
 
-#: views/list.py:663
+#: views/list.py:679
 msgid "Please check your inbox for further instructions"
 msgstr "Periksa kotak masuk Anda untuk petunjuk lebih lanjut"
 
-#: views/list.py:687
+#: views/list.py:703
 msgid "You can only unsubscribe yourself."
 msgstr "Anda hanya dapat menghentikan langganan diri sendiri."
 
-#: views/list.py:693
+#: views/list.py:709
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr ""
 "Anda memiliki permintaan berhenti berlangganan tertahan karena menunggu "
 "persetujuan moderator."
 
-#: views/list.py:704
+#: views/list.py:720
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
@@ -3444,22 +3440,22 @@ msgstr ""
 "Permintaan berhenti berlangganan Anda telah diajukan dan sedang menunggu "
 "persetujuan moderator."
 
-#: views/list.py:712
+#: views/list.py:728
 #, python-format
 msgid "%s has been unsubscribed from this list."
 msgstr "%s telah membatalkan langganan dari milis ini."
 
-#: views/list.py:749
+#: views/list.py:765
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
 msgstr "Alamat surel %(address)s telah diundang ke %(list)s."
 
-#: views/list.py:754
+#: views/list.py:770
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
 msgstr "Alamat surel %(address)s telah berlangganan ke %(list)s."
 
-#: views/list.py:759
+#: views/list.py:775
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
@@ -3467,204 +3463,202 @@ msgstr ""
 " Langganan mungkin sedang menunggu verifikasi alamat, konfirmasi, atau "
 "persetujuan sebagaimana mestinya."
 
-#: views/list.py:777 views/list.py:847
+#: views/list.py:793 views/list.py:863
 #, python-format
 msgid "The email address %s is not valid."
 msgstr "Surel %s tidak valid."
 
-#: views/list.py:816
+#: views/list.py:832
 msgid "Please fill out the form correctly."
 msgstr "Tolong isi formulir dengan benar."
 
-#: views/list.py:834
+#: views/list.py:850
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr "Alamat surel {address} telah berhenti berlangganan dari {list}."
 
-#: views/list.py:869
+#: views/list.py:885
 msgid "The selected messages were accepted"
 msgstr "Pesan terpilih telah diterima"
 
-#: views/list.py:874
+#: views/list.py:890
 msgid "The selected messages were rejected"
 msgstr "Pesan terpilih telah ditolak"
 
-#: views/list.py:879
+#: views/list.py:895
 msgid "The selected messages were discarded"
 msgstr "Pesan terpilih telah dihapus"
 
-#: views/list.py:882
+#: views/list.py:898
 msgid "Message could not be found"
 msgstr "Pesan tidak ditemukan"
 
-#: views/list.py:913
+#: views/list.py:929
 msgid "The message was accepted"
 msgstr "Pesan diterima"
 
-#: views/list.py:916
+#: views/list.py:932
 msgid "The message was rejected"
 msgstr "Pesan ditolak"
 
-#: views/list.py:919
+#: views/list.py:935
 msgid "The message was discarded"
 msgstr "Pesan telah dihapus"
 
-#: views/list.py:922
+#: views/list.py:938
 msgid "Held message was not found."
 msgstr "Pesan tertunda tidak ditemukan."
 
-#: views/list.py:936
-#, python-brace-format
+#: views/list.py:952
 msgid "Moderation action for {} set to {}"
 msgstr "Tindakan moderasi untuk {} diatur ke {}"
 
-#: views/list.py:944
-#, python-brace-format
+#: views/list.py:960
 msgid "Failed to set moderation action for {}"
 msgstr "Gagal untuk mengatur tindakan moderasi untuk {}"
 
-#: views/list.py:1000
+#: views/list.py:1016
 msgid "Choose a Domain"
 msgstr "Pilih Domain"
 
-#: views/list.py:1024
+#: views/list.py:1040
 msgid "List created"
 msgstr "Milis dibuat"
 
-#: views/list.py:1036
+#: views/list.py:1052
 msgid "Mailing List already exists."
 msgstr "Milis telah ada."
 
-#: views/list.py:1216
+#: views/list.py:1232
 msgid "Subscriptions pending user confirmation"
 msgstr "Langganan menunggu konfirmasi pengguna"
 
-#: views/list.py:1229
+#: views/list.py:1245
 msgid "Subscriptions pending approval"
 msgstr "Langganan menunggu persetujuan"
 
-#: views/list.py:1242
+#: views/list.py:1258
 msgid "Un-subscriptions pending approval"
 msgstr "Pembatalan langganan menunggu persetujuan"
 
-#: views/list.py:1291
+#: views/list.py:1307
 msgid "The request has been accepted."
 msgstr "Permintaan telah diterima."
 
-#: views/list.py:1292
+#: views/list.py:1308
 msgid "The request has been rejected."
 msgstr "Permintaan telah ditolak."
 
-#: views/list.py:1293
+#: views/list.py:1309
 msgid "The request has been discarded."
 msgstr "Permintaan telah dihapus."
 
-#: views/list.py:1294
+#: views/list.py:1310
 msgid "The request has been defered."
 msgstr "Permintaan telah ditunda."
 
-#: views/list.py:1314
+#: views/list.py:1330
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "Permintaan telah dimoderasi: %s"
 
-#: views/list.py:1318
+#: views/list.py:1334
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "Permintaan tidak bisa dimoderasi: %s"
 
-#: views/list.py:1332
+#: views/list.py:1348
 msgid "List Identity"
 msgstr "Identitas Milis"
 
-#: views/list.py:1333
+#: views/list.py:1349
 msgid "Automatic Responses"
 msgstr "Respons Otomatis"
 
-#: views/list.py:1334
+#: views/list.py:1350
 msgid "Alter Messages"
 msgstr "Ubah Pesan"
 
-#: views/list.py:1335
+#: views/list.py:1351
 msgid "DMARC Mitigations"
 msgstr "Mitigasi DMARC"
 
-#: views/list.py:1336
+#: views/list.py:1352
 msgid "Digest"
 msgstr "Ringkasan"
 
-#: views/list.py:1337
+#: views/list.py:1353
 msgid "Message Acceptance"
 msgstr "Penerimaan Pesan"
 
-#: views/list.py:1338
+#: views/list.py:1354
 msgid "Archiving"
 msgstr "Mengarsipkan"
 
-#: views/list.py:1339
+#: views/list.py:1355
 msgid "Member Policy"
 msgstr "Kebijakan Anggota"
 
-#: views/list.py:1340
+#: views/list.py:1356
 msgid "Bounce Processing"
 msgstr "Pemrosesan Status Pengiriman"
 
-#: views/list.py:1341
+#: views/list.py:1357
 msgid "Newsgroup Gateway"
 msgstr "Gateway Newsgroup"
 
-#: views/list.py:1409
+#: views/list.py:1425
 msgid "The settings have been updated."
 msgstr "Pengaturan telah diperbarui."
 
-#: views/list.py:1412
+#: views/list.py:1428
 msgid "An error occurred: "
 msgstr "Galat terjadi: "
 
-#: views/list.py:1446
+#: views/list.py:1462
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "Pengguna %(email)s bukan di grup %(role)s"
 
-#: views/list.py:1453
+#: views/list.py:1469
 msgid "Removing the last owner is impossible"
 msgstr "Tidak mungkin untuk menghapus pemilik terakhir"
 
-#: views/list.py:1471
+#: views/list.py:1487
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "Pengguna tidak bisa dihapus: %(msg)s"
 
-#: views/list.py:1477
+#: views/list.py:1493
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "Pengguna %(address)s telah dihapus dari grup %(role)s."
 
-#: views/list.py:1498
+#: views/list.py:1514
 msgid "No member is subscribed to the list currently."
 msgstr "Tidak ada anggota yang saat ini berlangganan ke milis."
 
-#: views/list.py:1511
+#: views/list.py:1527
 msgid "All members have been unsubscribed from the list."
 msgstr "Semua anggota telah dibatalkan langganan dari milis."
 
-#: views/list.py:1590
+#: views/list.py:1606
 msgid "The header matches were successfully modified."
 msgstr "Pencocokan header berhasil diubah."
 
-#: views/list.py:1597
+#: views/list.py:1613
 msgid "New header"
 msgstr "Header baru"
 
-#: views/list.py:1598
+#: views/list.py:1614
 msgid "New pattern"
 msgstr "Pola baru"
 
-#: views/list.py:1630
+#: views/list.py:1646
 msgid "Invalid confirmation token"
 msgstr "Token konfirmasi tidak valid"
 
-#: views/list.py:1640 views/list.py:1656
+#: views/list.py:1656 views/list.py:1672
 msgid "Token expired or invalid."
 msgstr "Token kedaluwarsa atau salah."
 
@@ -3701,12 +3695,10 @@ msgid "Subscription does not exist"
 msgstr "Langganan tidak ada"
 
 #: views/user.py:457
-#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "Berhasil memperbarui surel {}"
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "Berhasil memperbarui keanggotaan untuk {}"
 

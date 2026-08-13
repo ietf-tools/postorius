@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-04 10:51-0700\n"
+"POT-Creation-Date: 2026-08-13 19:10+0000\n"
 "PO-Revision-Date: 2026-03-18 20:09+0000\n"
 "Last-Translator: Timotheus Pokorra <mailinglists@tpokorra.de>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -370,8 +370,7 @@ msgstr "Bitte geben Sie eine gültige E-Mail-Adresse an."
 msgid "Your name (optional)"
 msgstr "Ihr Name (optional)"
 
-#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:554
-#, python-brace-format
+#: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:570
 msgid "Primary Address ({})"
 msgstr "Primäre Adresse ({})"
 
@@ -888,12 +887,10 @@ msgstr ""
 "Nicht-Mitglieds auf Verwerfen zu setzen."
 
 #: forms/list_forms.py:641
-#, python-brace-format
 msgid "Invalid alias regexp: {}: {}"
 msgstr "Ungültiger Alias-Regexp: {}: {}"
 
 #: forms/list_forms.py:648
-#, python-brace-format
 msgid "Invalid alias email: {}"
 msgstr "Ungültige Alias-Email: {}"
 
@@ -1211,12 +1208,12 @@ msgstr "Explizitees Reply-To gesetzt; kein Cc hinzugefügt"
 #| "Reply-To: makes it much more difficult to send private replies. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
 #| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
-#| "useful.html\">`Reply-To' Munging Considered Useful</a> for a dissenting "
-#| "opinion. Some mailing lists have restricted posting privileges, with a "
-#| "parallel list devoted to discussions. Examples are `patches' or `checkin' "
-#| "lists, where software changes are posted by a revision control system, "
-#| "but discussion about the changes occurs on a developers mailing list. To "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
+#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
+#| "Some mailing lists have restricted posting privileges, with a parallel "
+#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
+#| "where software changes are posted by a revision control system, but "
+#| "discussion about the changes occurs on a developers mailing list. To "
 #| "support these types of mailing lists, select Explicit Reply and set the "
 #| "Reply-To: address option to point to the parallel list."
 msgid ""
@@ -1262,19 +1259,18 @@ msgstr ""
 "Header Reply-To: nicht einzufügen oder zu überschreiben. Zum einen hängen "
 "einige Poster von ihren eigenen Reply-To: Einstellungen ab, um ihre gültige "
 "Absenderadresse zu übermitteln. Eine andere ist die Änderung von Reply-To: "
-"macht es viel schwieriger, private Antworten zu senden. Siehe <a "
-"href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
+"macht es viel schwieriger, private Antworten zu senden. Siehe <a href="
+"\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
 "Munging als Schädlich Erachtet</a> für eine allgemeine Behandlung dieses "
-"Themas. Siehe <a href=\"http://marc.merlins.org/netrants/reply-to-"
-"useful.html\">`Reply-To' Munging als Nützlich Erachtet</a> für eine "
-"abweichende Meinung. Einige Mailinglisten haben eingeschränkte "
-"Veröffentlichungsrechte, wobei eine parallele Liste für Diskussionen "
-"vorgesehen ist. Beispiele sind `Patches' oder `Checkin'-Listen, in denen "
-"Softwareänderungen von einem Versionskontrollsystem veröffentlicht werden, "
-"aber die Diskussion über die Änderungen findet auf einer Entwickler-"
-"Mailingliste statt. Um diese Art von Mailinglisten zu unterstützen, wählen "
-"Sie Explizite Antwort und setzen Sie die Option Reply-To: Adresse, um auf "
-"die parallele Liste zu zeigen."
+"Themas. Siehe <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
+"\">`Reply-To' Munging als Nützlich Erachtet</a> für eine abweichende "
+"Meinung. Einige Mailinglisten haben eingeschränkte Veröffentlichungsrechte, "
+"wobei eine parallele Liste für Diskussionen vorgesehen ist. Beispiele sind "
+"`Patches' oder `Checkin'-Listen, in denen Softwareänderungen von einem "
+"Versionskontrollsystem veröffentlicht werden, aber die Diskussion über die "
+"Änderungen findet auf einer Entwickler-Mailingliste statt. Um diese Art von "
+"Mailinglisten zu unterstützen, wählen Sie Explizite Antwort und setzen Sie "
+"die Option Reply-To: Adresse, um auf die parallele Liste zu zeigen."
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1461,8 +1457,8 @@ msgstr "Frist für automatische Antworten"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or "
-"-request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or -"
+"request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Anzahl von Tagen bevor eine weitere automatische Antwort an einen Absender "
@@ -1921,7 +1917,6 @@ msgstr ""
 "Benachrichtigungen und dergleichen verwendet wird."
 
 #: forms/user_forms.py:170
-#, python-brace-format
 msgid "Cannot set delivery_status to {}"
 msgstr "delivery_status kann nicht auf {} gesetzt werden"
 
@@ -1943,8 +1938,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
-"list:member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
+"member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1957,9 +1952,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://docs."
+"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Hinweis: Fügen Sie keine vertraulichen Inhalte in Vorlagen hinzu, da diese "
 "öffentlich verfügbar sind.\n"
@@ -1978,8 +1973,8 @@ msgstr ""
 "$language: Der zweistellige Sprachcode für die bevorzugte Sprache der Liste, "
 "z. B. fr, en, de \n"
 "Einige Vorlagen akzeptieren zusätzliche Variablen. Siehe <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
-"templates.html#templated-texts\">dieses Dokument</a>. \n"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
+"html#templated-texts\">dieses Dokument</a>. \n"
 
 #: models.py:80
 msgid "owner"
@@ -2325,8 +2320,8 @@ msgstr ""
 #: templates/postorius/domain/index.html:61
 #: templates/postorius/domain/template_index.html:35
 #: templates/postorius/lists/confirm_delete.html:5
-#: templates/postorius/lists/members.html:168
-#: templates/postorius/lists/members.html:179
+#: templates/postorius/lists/members.html:184
+#: templates/postorius/lists/members.html:195
 #: templates/postorius/lists/template_list.html:33
 #: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
@@ -2645,7 +2640,7 @@ msgstr ""
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:21
 #: templates/postorius/lists/mass_removal.html:17
-#: templates/postorius/lists/members.html:63
+#: templates/postorius/lists/members.html:73
 #, fuzzy
 #| msgid "List members"
 msgid "Remove ALL members"
@@ -2837,47 +2832,53 @@ msgstr "Sie sind nicht der Besitzer dieser Liste"
 msgid "List members"
 msgstr "Benutzer auflisten"
 
-#: templates/postorius/lists/members.html:44
+#: templates/postorius/lists/members.html:47
 msgid "Search members..."
 msgstr "Mitglieder suchen ..."
 
-#: templates/postorius/lists/members.html:60
+#: templates/postorius/lists/members.html:68
 msgid "CSV Export"
 msgstr "CSV-Export"
 
-#: templates/postorius/lists/members.html:62
+#: templates/postorius/lists/members.html:71
 msgid "Remove Selected"
 msgstr "Ausgewählte entfernen"
 
-#: templates/postorius/lists/members.html:78
+#: templates/postorius/lists/members.html:85
+#, fuzzy
+#| msgid "Select Email"
+msgid "Select all entries"
+msgstr "E-Mail auswählen"
+
+#: templates/postorius/lists/members.html:90
 #: templates/postorius/user/address_preferences.html:32
 #: templates/postorius/user/manage.html:61
 #: templates/postorius/user/manage.html:97
 msgid "Address"
 msgstr "Adresse"
 
-#: templates/postorius/lists/members.html:82
+#: templates/postorius/lists/members.html:94
 #, fuzzy
 #| msgid "Delivery status"
 msgid "Delivery Status"
 msgstr "Zustellstatus"
 
-#: templates/postorius/lists/members.html:85
+#: templates/postorius/lists/members.html:97
 #: templates/postorius/user/subscriptions.html:24
 msgid "Delivery Mode"
 msgstr "Zustellmodus"
 
-#: templates/postorius/lists/members.html:88
+#: templates/postorius/lists/members.html:100
 msgid "Moderation Action"
 msgstr "Moderations Aktion"
 
-#: templates/postorius/lists/members.html:93
+#: templates/postorius/lists/members.html:105
 #, fuzzy
 #| msgid "Bounce score threshold"
 msgid "Bounce Score"
 msgstr "Schwellwert für Bounces"
 
-#: templates/postorius/lists/members.html:119
+#: templates/postorius/lists/members.html:133
 msgid "Masked per the user request"
 msgstr "Gemäß Benutzeranforderung maskiert"
 
@@ -2943,13 +2944,13 @@ msgstr "Sie müssen sich einloggen, um das Archiv dieser Liste zu sehen."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" "
-"href=\"%(hyperkitty_list_url)s\">Archiv</a>\n"
+"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
+"\">Archiv</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2991,16 +2992,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Um Mitglied zu werden, senden Sie bitte eine E-Mail mit "
 "'subscribe' im Betreff an\n"
-"                  <a href=\"mailto:%(address)s?"
-"subject=Subscribe\">%(address)s</a>\n"
+"                  <a href=\"mailto:%(address)s?subject=Subscribe\">"
+"%(address)s</a>\n"
 "                  oder benutzen Sie das Formular unterhalb:\n"
 "            "
 
@@ -3405,7 +3406,7 @@ msgstr "Neue Domain registriert"
 msgid "Domain %s updated"
 msgstr "Domain %s wurde aktualisiert"
 
-#: views/domain.py:132 views/list.py:1044
+#: views/domain.py:132 views/list.py:1060
 msgid "Please check the errors below"
 msgstr "Bitte prüfen Sie die angezeigten Fehler"
 
@@ -3420,26 +3421,22 @@ msgid "The domain could not be deleted: %s"
 msgstr "Die Domain %s konnte nicht gelöscht werden"
 
 #: views/domain.py:185
-#, python-brace-format
 msgid "Added {} as an owner for {}"
 msgstr "{} als Eigentümer für {} hinzugefügt"
 
 #: views/domain.py:220
-#, python-brace-format
 msgid "{} is not an owner for {}"
 msgstr "{} ist kein Eigentümer von {}"
 
 #: views/domain.py:230
-#, python-brace-format
 msgid "Removed {} as an owner for {}"
 msgstr "{} als Eigentümer von {} entfernt"
 
 #: views/generic.py:116
-#, python-brace-format
 msgid "The email {} has been banned."
 msgstr "Die E-Mail-Adresse {} wurde verbannt."
 
-#: views/generic.py:122 views/generic.py:137 views/list.py:1586
+#: views/generic.py:122 views/generic.py:137 views/list.py:1602
 #, python-format
 msgid "An error occurred: %s"
 msgstr "Ein Fehler trat auf: %s"
@@ -3450,75 +3447,73 @@ msgid "Invalid data: %s"
 msgstr "Ungültige Daten: %s"
 
 #: views/generic.py:132
-#, python-brace-format
 msgid "The email {} has been un-banned"
 msgstr "Die Verbannung der E-Mail-Adresse {} wurde aufgehoben"
 
 #: views/list.py:152
-#, python-brace-format
 msgid "List {}s"
 msgstr "Liste {}s"
 
 #: views/list.py:169
-#, python-brace-format
 msgid "Add {}"
 msgstr "Füge {} hinzu"
 
 #: views/list.py:172
-#, python-brace-format
 msgid "No {}s were found matching the search."
 msgstr "Es wurden keine zu der Suche passenden {} gefunden."
 
 #: views/list.py:175
-#, python-brace-format
 msgid "List has no {}s"
 msgstr "Liste hat keine {}"
 
-#: views/list.py:187
+#: views/list.py:188
 msgid "The selected members have been unsubscribed"
 msgstr "Die ausgewählten Mitglieder wurden entfernt"
 
-#: views/list.py:207
+#: views/list.py:194
+#, fuzzy
+#| msgid "The selected members have been unsubscribed"
+msgid "The selected non-members have been removed"
+msgstr "Die ausgewählten Mitglieder wurden entfernt"
+
+#: views/list.py:214
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
 msgstr "{email} wurde mit der Rolle {role} hinzugefügt"
 
-#: views/list.py:256
+#: views/list.py:272
 msgid "Member does not exist"
 msgstr "Mitglied existiert nicht"
 
-#: views/list.py:289
+#: views/list.py:305
 msgid "The member's preferences have been updated."
 msgstr "Die Mitglieds-Einstellungen wurden aktualisiert."
 
-#: views/list.py:300
+#: views/list.py:316
 msgid "No change to the member's moderation."
 msgstr "Keine Änderungen bezüglich der Moderation des Mitglieds."
 
-#: views/list.py:316
+#: views/list.py:332
 msgid "The member's moderation settings have been updated."
 msgstr "Die Moderations-Einstellungen für das Mitglied wurden aktualisiert."
 
-#: views/list.py:532
-#, python-brace-format
+#: views/list.py:548
 msgid "You are not subscribed to {}."
 msgstr "Du bist nicht auf {} eingetragen."
 
-#: views/list.py:547
+#: views/list.py:563
 msgid "You are already subscribed"
 msgstr "Sie sind schon Mitglied"
 
-#: views/list.py:559
-#, python-brace-format
+#: views/list.py:575
 msgid "Subscription changed to {}"
 msgstr "Mitgliedschaft zu {} geändert"
 
-#: views/list.py:564
-#, python-brace-format
+#: views/list.py:580
 msgid "Something went wrong. Please try again. {} {}"
 msgstr "Etwas ging schief, bitte versuche es erneut. {} {}"
 
-#: views/list.py:618
+#: views/list.py:634
 msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
@@ -3526,29 +3521,29 @@ msgstr ""
 "Ihr Mitgliedschaftsantrag wurde eingestellt und wartet auf die Bestätigung "
 "durch einen Moderator."
 
-#: views/list.py:626
+#: views/list.py:642
 #, python-format
 msgid "You are subscribed to %s."
 msgstr "Sie sind Mitglied folgender Listen: %s."
 
-#: views/list.py:631 views/list.py:667
+#: views/list.py:647 views/list.py:683
 msgid "Something went wrong. Please try again."
 msgstr "Etwas ging schief, bitte versuchen Sie es erneut."
 
-#: views/list.py:663
+#: views/list.py:679
 msgid "Please check your inbox for further instructions"
 msgstr "Bitte prüfen Sie Ihr E-Mail-Postfach für weitere Anweisungen"
 
-#: views/list.py:687
+#: views/list.py:703
 msgid "You can only unsubscribe yourself."
 msgstr "Sie können sich nur selbst abmelden."
 
-#: views/list.py:693
+#: views/list.py:709
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr "Eine Abmeldung wartet auf die Bestätigung durch einen Moderator."
 
-#: views/list.py:704
+#: views/list.py:720
 msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
@@ -3556,22 +3551,22 @@ msgstr ""
 "Ihre Abmeldung wurde übermittelt und wartet auf die Bestätigung durch einen "
 "Moderator."
 
-#: views/list.py:712
+#: views/list.py:728
 #, python-format
 msgid "%s has been unsubscribed from this list."
 msgstr "%s wurde von der Liste entfernt."
 
-#: views/list.py:749
+#: views/list.py:765
 #, python-format
 msgid "The address %(address)s has been invited to %(list)s."
 msgstr "Die Adresse %(address)s wurde auf die Liste %(list)s eingeladen."
 
-#: views/list.py:754
+#: views/list.py:770
 #, python-format
 msgid "The address %(address)s has been subscribed to %(list)s."
 msgstr "Die Adresse %(address)s ist nun Mitglied von %(list)s."
 
-#: views/list.py:759
+#: views/list.py:775
 msgid ""
 " Subscription may be pending address verification, confirmation or approval "
 "as appropriate."
@@ -3579,206 +3574,204 @@ msgstr ""
 " Die Anmeldung wartet möglicherweise auf die Bestätigung der E-Mail-Adresse, "
 "Bestätigung des Nutzers oder Bestätigung durch einen Moderator."
 
-#: views/list.py:777 views/list.py:847
+#: views/list.py:793 views/list.py:863
 #, python-format
 msgid "The email address %s is not valid."
 msgstr "Die E-Mail-Adresse %s ist nicht gültig."
 
-#: views/list.py:816
+#: views/list.py:832
 msgid "Please fill out the form correctly."
 msgstr "Bitte füllen Sie das Formular korrekt aus."
 
-#: views/list.py:834
+#: views/list.py:850
 #, python-brace-format
 msgid "These addresses {address} have been unsubscribed from {list}."
 msgstr "Die Adresse {address} wurde von der Liste {list} abgemeldet."
 
-#: views/list.py:869
+#: views/list.py:885
 msgid "The selected messages were accepted"
 msgstr "Die ausgewählten Nachrichten wurden akzeptiert"
 
-#: views/list.py:874
+#: views/list.py:890
 msgid "The selected messages were rejected"
 msgstr "Die ausgewählten Nachrichten wurden zurückgewiesen"
 
-#: views/list.py:879
+#: views/list.py:895
 msgid "The selected messages were discarded"
 msgstr "Die ausgewählten Nachrichten wurden verworfen"
 
-#: views/list.py:882
+#: views/list.py:898
 msgid "Message could not be found"
 msgstr "Die Nachricht wurde nicht gefunden"
 
-#: views/list.py:913
+#: views/list.py:929
 msgid "The message was accepted"
 msgstr "Die Nachricht wurde akzeptiert"
 
-#: views/list.py:916
+#: views/list.py:932
 msgid "The message was rejected"
 msgstr "Die Nachricht wurde zurückgewiesen"
 
-#: views/list.py:919
+#: views/list.py:935
 msgid "The message was discarded"
 msgstr "Die Nachricht wurde verworfen"
 
-#: views/list.py:922
+#: views/list.py:938
 msgid "Held message was not found."
 msgstr "Zurückgehaltene Nachricht wurde nicht gefunden."
 
-#: views/list.py:936
-#, python-brace-format
+#: views/list.py:952
 msgid "Moderation action for {} set to {}"
 msgstr "Moderationsaktion für {} auf {} gesetzt"
 
-#: views/list.py:944
-#, python-brace-format
+#: views/list.py:960
 msgid "Failed to set moderation action for {}"
 msgstr "Fehler beim Festlegen der Moderationsaktion für {}"
 
-#: views/list.py:1000
+#: views/list.py:1016
 msgid "Choose a Domain"
 msgstr "Wählen Sie eine Domain"
 
-#: views/list.py:1024
+#: views/list.py:1040
 msgid "List created"
 msgstr "Liste erzeugt"
 
-#: views/list.py:1036
+#: views/list.py:1052
 msgid "Mailing List already exists."
 msgstr "Mailing-Liste existiert bereits."
 
-#: views/list.py:1216
+#: views/list.py:1232
 msgid "Subscriptions pending user confirmation"
 msgstr "Abonnements mit ausstehender Bestätigung durch den Nutzer"
 
-#: views/list.py:1229
+#: views/list.py:1245
 msgid "Subscriptions pending approval"
 msgstr "Ausstehende Mitgliedsbestätigungen"
 
-#: views/list.py:1242
+#: views/list.py:1258
 msgid "Un-subscriptions pending approval"
 msgstr "Ausstehende Abmeldeanfragen"
 
-#: views/list.py:1291
+#: views/list.py:1307
 msgid "The request has been accepted."
 msgstr "Die Anfrage wurde akzeptiert."
 
-#: views/list.py:1292
+#: views/list.py:1308
 msgid "The request has been rejected."
 msgstr "Die Anfrage wurde abgelehnt."
 
-#: views/list.py:1293
+#: views/list.py:1309
 msgid "The request has been discarded."
 msgstr "Die Anfrage wurde verworfen."
 
-#: views/list.py:1294
+#: views/list.py:1310
 msgid "The request has been defered."
 msgstr "Die Anfrage wurde zurückgestellt."
 
-#: views/list.py:1314
+#: views/list.py:1330
 #, python-format
 msgid "The request was already moderated: %s"
 msgstr "Die Anfrage wurde bereits moderiert: %s"
 
-#: views/list.py:1318
+#: views/list.py:1334
 #, python-format
 msgid "The request could not be moderated: %s"
 msgstr "Die Anfrage konnte nicht moderiert werden: %s"
 
-#: views/list.py:1332
+#: views/list.py:1348
 msgid "List Identity"
 msgstr "Listen-Identität"
 
-#: views/list.py:1333
+#: views/list.py:1349
 msgid "Automatic Responses"
 msgstr "Automatische Antworten"
 
-#: views/list.py:1334
+#: views/list.py:1350
 msgid "Alter Messages"
 msgstr "Nachrichten verändern"
 
-#: views/list.py:1335
+#: views/list.py:1351
 msgid "DMARC Mitigations"
 msgstr "DMARC-Hilfsmaßnahmen"
 
-#: views/list.py:1336
+#: views/list.py:1352
 msgid "Digest"
 msgstr "Digests"
 
-#: views/list.py:1337
+#: views/list.py:1353
 msgid "Message Acceptance"
 msgstr "Nachrichten-Akzeptanz"
 
-#: views/list.py:1338
+#: views/list.py:1354
 msgid "Archiving"
 msgstr "Archivierung"
 
-#: views/list.py:1339
+#: views/list.py:1355
 msgid "Member Policy"
 msgstr "Mitgliederpolitik"
 
-#: views/list.py:1340
+#: views/list.py:1356
 msgid "Bounce Processing"
 msgstr "Bounce-Verarbeitung"
 
-#: views/list.py:1341
+#: views/list.py:1357
 #, fuzzy
 #| msgid "Newsgroup moderation"
 msgid "Newsgroup Gateway"
 msgstr "Newsgroup-Moderation"
 
-#: views/list.py:1409
+#: views/list.py:1425
 msgid "The settings have been updated."
 msgstr "Die Einstellungen wurden aktualisiert."
 
-#: views/list.py:1412
+#: views/list.py:1428
 msgid "An error occurred: "
 msgstr "Ein Fehler trat auf: "
 
-#: views/list.py:1446
+#: views/list.py:1462
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
 msgstr "Der Benutzer %(email)s ist nicht in der Gruppe %(role)s"
 
-#: views/list.py:1453
+#: views/list.py:1469
 msgid "Removing the last owner is impossible"
 msgstr "Es ist nicht möglich, den letzten Besitzer zu entfernen"
 
-#: views/list.py:1471
+#: views/list.py:1487
 #, python-format
 msgid "The user could not be removed: %(msg)s"
 msgstr "Der Benutzer konnte nicht gelöscht werden: %(msg)s"
 
-#: views/list.py:1477
+#: views/list.py:1493
 #, python-format
 msgid "The user %(address)s has been removed from the %(role)s group."
 msgstr "Benutzer %(address)s wurde von der Gruppe %(role)s entfernt."
 
-#: views/list.py:1498
+#: views/list.py:1514
 msgid "No member is subscribed to the list currently."
 msgstr "Derzeit gibt es keine Mitglieder der Liste."
 
-#: views/list.py:1511
+#: views/list.py:1527
 msgid "All members have been unsubscribed from the list."
 msgstr "Alle Mitglieder der Liste wurden entfernt."
 
-#: views/list.py:1590
+#: views/list.py:1606
 msgid "The header matches were successfully modified."
 msgstr "Die Header-Treffer wurden erfolgreich modifiziert."
 
-#: views/list.py:1597
+#: views/list.py:1613
 msgid "New header"
 msgstr "Neuer Header"
 
-#: views/list.py:1598
+#: views/list.py:1614
 msgid "New pattern"
 msgstr "Neues Muster"
 
-#: views/list.py:1630
+#: views/list.py:1646
 msgid "Invalid confirmation token"
 msgstr "Ungültiges Bestätigungs Token"
 
-#: views/list.py:1640 views/list.py:1656
+#: views/list.py:1656 views/list.py:1672
 msgid "Token expired or invalid."
 msgstr "Token abgelaufen oder ungültig."
 
@@ -3815,12 +3808,10 @@ msgid "Subscription does not exist"
 msgstr "Mitgliedschaft existiert nicht"
 
 #: views/user.py:457
-#, python-brace-format
 msgid "Successfully updated addresses {}"
 msgstr "Erfolgreich geänderte Adressen {}"
 
 #: views/user.py:471
-#, python-brace-format
 msgid "Successfully updated memberships for {}"
 msgstr "Erfolgreich geänderte Mitgliedschaften für {}"
 
@@ -3892,13 +3883,13 @@ msgstr "Benutzerkonto erfolgreich geändert."
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a href=\"%"
-#~ "(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a href="
+#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"
-#~ "                Sie können Ihr Abonnement auf <a href=\"%"
-#~ "(user_list_options_url)s\">Ihre Listenoptionen Seite</a> verwalten.\n"
+#~ "                Sie können Ihr Abonnement auf <a href="
+#~ "\"%(user_list_options_url)s\">Ihre Listenoptionen Seite</a> verwalten.\n"
 #~ "              "
 
 #~ msgid ""
