@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-07-02 12:01+0000\n"
+"PO-Revision-Date: 2026-08-14 16:47+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.7.dev0\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1496,6 +1496,8 @@ msgid ""
 "DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
 "list_display_name <list@example.com>\")."
 msgstr ""
+"表示名は Web 画面上にユーザーの名前表示のほか、DMARC 対策を適用したときの "
+"From: の表示名として使用されることもあります。"
 
 #: forms/list_forms.py:1178
 msgid "Subject prefix"
@@ -2667,10 +2669,8 @@ msgid "Remove Selected"
 msgstr "選択したものを退会"
 
 #: templates/postorius/lists/members.html:85
-#, fuzzy
-#| msgid "Select Email"
 msgid "Select all entries"
-msgstr "メールアドレスを選択"
+msgstr "すべて選択"
 
 #: templates/postorius/lists/members.html:90
 #: templates/postorius/user/address_preferences.html:32
@@ -3254,10 +3254,8 @@ msgid "The selected members have been unsubscribed"
 msgstr "選択したメンバーを退会しました"
 
 #: views/list.py:194
-#, fuzzy
-#| msgid "The selected members have been unsubscribed"
 msgid "The selected non-members have been removed"
-msgstr "選択したメンバーを退会しました"
+msgstr "選択した非メンバーを削除しました"
 
 #: views/list.py:214
 #, python-brace-format

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-08-06 10:02+0000\n"
+"PO-Revision-Date: 2026-08-14 16:47+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/tr/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.8.1.dev0\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -2727,10 +2727,8 @@ msgid "Remove Selected"
 msgstr "Seçilenleri Kaldır"
 
 #: templates/postorius/lists/members.html:85
-#, fuzzy
-#| msgid "Select Email"
 msgid "Select all entries"
-msgstr "E-posta Seç"
+msgstr "Tüm girdileri seç"
 
 #: templates/postorius/lists/members.html:90
 #: templates/postorius/user/address_preferences.html:32
@@ -3316,10 +3314,8 @@ msgid "The selected members have been unsubscribed"
 msgstr "Seçilen üyeler abonelikten çıkarıldı"
 
 #: views/list.py:194
-#, fuzzy
-#| msgid "The selected members have been unsubscribed"
 msgid "The selected non-members have been removed"
-msgstr "Seçilen üyeler abonelikten çıkarıldı"
+msgstr "Seçilen üye olmayanlar kaldırıldı"
 
 #: views/list.py:214
 #, python-brace-format

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-06-29 07:01+0000\n"
+"PO-Revision-Date: 2026-08-14 16:47+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/he/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 2026.7.dev0\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1106,33 +1106,6 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "מוגדר Reply-to (להגיב אל) מפורש, אין הוספת עותק (Cc)"
 
 #: forms/list_forms.py:873
-#, fuzzy
-#| msgid ""
-#| "Where are replies to list messages directed? No Munging is strongly "
-#| "recommended for most mailing lists. \n"
-#| "This option controls what Mailman does to the Reply-To: header in "
-#| "messages flowing through this mailing list. When set to No Munging, no "
-#| "Reply-To: header is added by Mailman, although if one is present in the "
-#| "original message, it is not stripped. Setting this value to either Reply "
-#| "to List, Explicit Reply, or Reply Only causes Mailman to insert a "
-#| "specific Reply-To: header in all messages, overriding the header in the "
-#| "original message if necessary (Explicit Reply inserts the value of "
-#| "reply_to_address). Explicit Reply-to set; no Cc added is useful "
-#| "forannounce-only lists where you want to avoid someone replying to the "
-#| "list address. There are many reasons not to introduce or override the "
-#| "Reply-To: header. One is that some posters depend on their own Reply-To: "
-#| "settings to convey their valid return address. Another is that modifying "
-#| "Reply-To: makes it much more difficult to send private replies. See <a "
-#| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
-#| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-#| "Some mailing lists have restricted posting privileges, with a parallel "
-#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
-#| "where software changes are posted by a revision control system, but "
-#| "discussion about the changes occurs on a developers mailing list. To "
-#| "support these types of mailing lists, select Explicit Reply and set the "
-#| "Reply-To: address option to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1165,24 +1138,26 @@ msgstr ""
 "הדיוור.\n"
 "אפשרות זו שולטת שמה שיקרה לכותרת להגיב אל (Reply-To:‎) של הודעות שזורמות דרך "
 "רשימת הדיוור הזו. כאשר ההגדרה היא ללא הסוואה אז הכותרת להגיב אל (Reply-To:‎) "
-"לא תווסף על ידי Mailman, למרות שאם כבר קיימת אחת בהודעה המקורית היא לא "
-"נמחקת. הגדרת ערך זה לכדי תגובה לרשימה, תגובה מפורשת או תגובה בלבד גורמת ל־"
-"Mailman להכניס כותרת Reply-To:‎ מסוימת לכל ההודעות, תוך דריסת הכותרת שבהודעה "
-"המקורית אם יש בכך צורך (תגובה מפורשת מכניסה את הערך של reply_to_address "
-"(כתובת לתגובה). מוגדר Reply-to (להגיב אל) מפורש, אין הוספת עותק (Cc) שימושי "
-"לרשימות להכרזה בלבד בהם עדיף להימנע משליחת תגובות לרשימת הדיוור. יש מגוון "
-"סיבות לא להציג או לדרוס את הכותרת Reply-To:‎. אחת מהן היא שחלק מהמפרסמים "
-"מסתמכים על הגדרות ה־Reply-To:‎ כדי למסור את כתובת התגובה התקנית שלהם. סיבה "
-"נוספת היא ששינוי ה־Reply-To:‎ מקשה על שליחת תגובות פרטיות. כדאי לקרוא את "
-"הכתבה <a href=\"http://marc.merlins.org/netrants/reply-to-harmful.html"
-"\">Reply-To' Munging Considered Harmful</a> (הסוואת כתובת המענה נחשבת "
-"לפוגענית) לקבלת מושג על הנושא. ניתן גם לקרוא את <a href=\"http://marc."
-"merlins.org/netrants/reply-to-useful.html\">`Reply-To' Munging Considered "
-"Useful</a> (הסוואת כתובת המענה נחשבת שימושית) לקבלת מושג על הדעה הנגדית. "
-"הדוגמאות הן רשימות ‚patches’ או ‚checkin’ אליהן מפרסמת מערכת ניהול הגרסאות "
-"את השינויים בתכנה, אך דיונים על השינויים מתרחשים ברשימת הדיוור למתכנתים. כדי "
-"לתמוך בסוגים כאלה של רשימות דיוור, יש לבחור בתגובה מפורשת ולהגדיר את אפשרות "
-"כתובת ה־Reply-To:‎ כך שתצביע אל הרשימה המקבילה."
+"לא תווסף על ידי Mailman, למרות שאם כבר קיימת אחת בהודעה המקורית היא עלולה "
+"להימחק כתלות ברצועת ה־Reply-To הראשונה. הגדרת ערך זה לכדי תגובה לרשימה, או "
+"כל אחת מהגדרות התגובה המפורשת גורמת ל־Mailman להכניס כותרת Reply-To:‎ מסוימת "
+"לכל ההודעות, או על ידי הוספה או תוך דריסת הכותרת שבהודעה המקורית כתלות "
+"ברצועה הראשונה ב־Reply-To. תגובה מפורשת מכניסה את הערך של reply-to_address "
+"(כתובת לתגובה) מפורשת, התגובה שעוברת לרשימה מכניסה את כתובת הפרסום של "
+"הרשימה. מוגדר Reply-to (להגיב אל) מפורש, אין הוספת עותק (Cc) שימושי לרשימות "
+"להכרזה בלבד בהם עדיף להימנע משליחת תגובות לרשימת הדיוור. יש מגוון סיבות לא "
+"להציג או לדרוס את הכותרת Reply-To:‎. אחת מהן היא שחלק מהמפרסמים מסתמכים על "
+"הגדרות ה־Reply-To:‎ כדי למסור את כתובת התגובה התקנית שלהם. סיבה נוספת היא "
+"ששינוי ה־Reply-To:‎ מקשה על שליחת תגובות פרטיות. כדאי לקרוא את הכתבה <a "
+"href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">Reply-To' "
+"Munging Considered Harmful</a> (הסוואת כתובת המענה נחשבת לפוגענית) לקבלת "
+"מושג על הנושא. ניתן גם לקרוא את <a href=\"http://marc.merlins.org/netrants/"
+"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> (הסוואת "
+"כתובת המענה נחשבת שימושית) לקבלת מושג על הדעה הנגדית. הדוגמאות הן רשימות ‚"
+"patches’ או ‚checkin’ אליהן מפרסמת מערכת ניהול הגרסאות את השינויים בתכנה, אך "
+"דיונים על השינויים מתרחשים ברשימת הדיוור למתכנתים. כדי לתמוך בסוגים כאלה של "
+"רשימות דיוור, יש לבחור בתגובה מפורשת ולהגדיר את אפשרות כתובת ה־Reply-To:‎ כך "
+"שתצביע אל הרשימה המקבילה."
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1502,6 +1477,8 @@ msgid ""
 "DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
 "list_display_name <list@example.com>\")."
 msgstr ""
+"שם התצוגה הוא השם שמופיע באתר המערכת והוא משמש גם את אפחות ה־DMARC (כלומר "
+"כחלק משם התצוגה כמו ב־„מאת: מפרסם דרך שם_תצוגת_רשימה <list@example.com>”)."
 
 #: forms/list_forms.py:1178
 msgid "Subject prefix"
@@ -2024,11 +2001,11 @@ msgstr "או שהעמוד הזה לא נמצא או שהוא עבר למקום �
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "יותר מדי בקשות"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
-msgstr ""
+msgstr "הגשת יותר מדי בקשות."
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2365,7 +2342,7 @@ msgstr "בקשות מינוי"
 
 #: templates/postorius/index.html:106
 msgid "This list is unadvertised and hidden from non-admins."
-msgstr ""
+msgstr "הרשימה הזאת אינה ציבורית ומוסתרת מגורמים מחוץ להנהלה."
 
 #: templates/postorius/index.html:107
 msgid "Private list"
@@ -2516,16 +2493,16 @@ msgstr "קבלה"
 
 #: templates/postorius/lists/held_messages.html:31
 msgid "Accept: Deliver the selected messages to the list."
-msgstr ""
+msgstr "אישור: למסור את ההודעות הנבחרות לרשימה."
 
 #: templates/postorius/lists/held_messages.html:34
 msgid ""
 "Reject: Discard the messages and send a rejection notice to each sender."
-msgstr ""
+msgstr "דחייה: לסלק את ההודעות ולשלוח התראת דחייה לכל מוען בנפרד."
 
 #: templates/postorius/lists/held_messages.html:37
 msgid "Discard: Silently delete the messages without notifying the senders."
-msgstr ""
+msgstr "התעלמות: מחיקה שקטה של ההודעות מבלי להודיע למוענים."
 
 #: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
@@ -2576,19 +2553,19 @@ msgstr "הסיבה נשלחת למוען על דחיית הודעה. בפעול�
 
 #: templates/postorius/lists/held_messages.html:128
 msgid "Accept: Deliver this message to the list."
-msgstr ""
+msgstr "אישור: מסירת ההודעה הזאת לרשימה."
 
 #: templates/postorius/lists/held_messages.html:131
 msgid "Reject: Discard this message and send a rejection notice to the sender."
-msgstr ""
+msgstr "דחייה: סילוק ההודעה הזאת ושליחת התראה דחייה למוען."
 
 #: templates/postorius/lists/held_messages.html:134
 msgid "Discard: Silently delete this message without notifying the sender."
-msgstr ""
+msgstr "התעלמות: מחיקת ההודעה הזאת בשקט מבלי להודיע למוען."
 
 #: templates/postorius/lists/held_messages.html:139
 msgid "Show Source"
-msgstr ""
+msgstr "הצגת המקור"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
@@ -2646,10 +2623,8 @@ msgid "Remove Selected"
 msgstr "הסרת המסומנים"
 
 #: templates/postorius/lists/members.html:85
-#, fuzzy
-#| msgid "Select Email"
 msgid "Select all entries"
-msgstr "בחירת דוא״ל"
+msgstr "בחירת כל הרשומות"
 
 #: templates/postorius/lists/members.html:90
 #: templates/postorius/user/address_preferences.html:32
@@ -3228,10 +3203,8 @@ msgid "The selected members have been unsubscribed"
 msgstr "המינוי של החברים הנבחרים בוטל"
 
 #: views/list.py:194
-#, fuzzy
-#| msgid "The selected members have been unsubscribed"
 msgid "The selected non-members have been removed"
-msgstr "המינוי של החברים הנבחרים בוטל"
+msgstr "אלו שאינם חברים אך נבחרו הוסרו"
 
 #: views/list.py:214
 #, python-brace-format
