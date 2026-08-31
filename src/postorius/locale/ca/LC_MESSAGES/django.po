@@ -11,8 +11,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-08-14 16:47+0000\n"
-"Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
+"PO-Revision-Date: 2026-08-31 13:50+0000\n"
+"Last-Translator: Ecron <ecron_89@hotmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ca/>\n"
 "Language: ca\n"
@@ -29,9 +29,9 @@ msgid ""
 "same or different from the Mail Host. You can edit the list of available web "
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
-"El domini des del qual vol que es serveixi el UI. Pot ser el mateix que el "
-"Servidor de Correu o un altre diferent. Podeu editar la llista de servidors "
-"web disponibles <a href=\"%s\">aquí</a>."
+"El domini des del qual voleu que se serveixi la IU web. Pot ser el mateix "
+"que el servidor de correu, o un altre diferent. Podeu editar la llista de "
+"servidors web disponibles <a href=\"%s\">aquí</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -40,19 +40,19 @@ msgstr "Servidor de correu"
 
 #: forms/domain_forms.py:48 forms/domain_forms.py:79
 msgid "Please enter a domain name"
-msgstr "Indiqui un nom de domini"
+msgstr "Introduïu un nom de domini"
 
 #: forms/domain_forms.py:49 forms/domain_forms.py:80
 msgid "Please enter a valid domain name."
-msgstr "Indiqui un nom de domini vàlid."
+msgstr "Introduïu un nom de domini vàlid."
 
 #: forms/domain_forms.py:53
 msgid ""
 "The domain for your mailing lists. For example when you want lists like "
 "testing@example.com, enter example.com here."
 msgstr ""
-"Domini per les seves llistes de correu. Per exemple, si vol llistes com "
-"proves@exemple.com, indiqui aquí exemple.com."
+"Domini per les vostres llistes de correu. Per exemple, si voleu llistes com "
+"proves@exemple.com, indiqueu aquí exemple.com."
 
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
 #: templates/postorius/index.html:89
@@ -65,7 +65,7 @@ msgstr "Àlies de domini"
 
 #: forms/domain_forms.py:61 forms/domain_forms.py:103
 msgid "Please enter a valid domain name or nothing."
-msgstr "Indiqui un domini vàlid o res."
+msgstr "Introduïu un domini vàlid, o res."
 
 #: forms/domain_forms.py:64
 msgid "Normally empty.  Used only for unusual Postfix configs."
@@ -78,11 +78,11 @@ msgstr "URL base"
 
 #: forms/domain_forms.py:69 forms/domain_forms.py:114
 msgid "Please enter a valid URL for accessing Postorius or nothing."
-msgstr "Introduïu un URL vàlid per a accedir al Postorius o res."
+msgstr "Introduïu un URL vàlid per a accedir al Postorius, o res."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr "L’URL base per accedir a Postorius."
+msgstr "L'URL base per a accedir a Postorius."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -90,11 +90,11 @@ msgstr "Servidor Web"
 
 #: forms/domain_forms.py:93
 msgid "Please enter a valid domain name"
-msgstr "Indiqui un nom de domini vàlid"
+msgstr "Introduïu un nom de domini vàlid"
 
 #: forms/domain_forms.py:133
 msgid "Owner's Email"
-msgstr "Correu del propietari"
+msgstr "Adreça electrònica del propietari"
 
 #: forms/fields.py:36
 msgid "Regular"
@@ -134,19 +134,19 @@ msgstr "Desactivat a partir de MM<2.1"
 
 #: forms/fields.py:52
 msgid "Hold for moderation"
-msgstr "Retenir per moderar"
+msgstr "Manteniu per a moderar"
 
 #: forms/fields.py:53
 msgid "Reject (with notification)"
-msgstr "Rebutjar (amb notificació)"
+msgstr "Rebutja (amb notificació)"
 
 #: forms/fields.py:54
 msgid "Discard (no notification)"
-msgstr "Descartar (sense notificació)"
+msgstr "Descarta (sense notificació)"
 
 #: forms/fields.py:55
 msgid "Accept immediately (bypass other rules)"
-msgstr "Acceptar immediatament (saltar altres regles)"
+msgstr "Accepta immediatament (ignora altres regles)"
 
 #: forms/fields.py:56
 msgid "Default processing"
@@ -154,11 +154,11 @@ msgstr "Processament per defecte"
 
 #: forms/fields.py:139
 msgid "Make at least one selection"
-msgstr "Trieu almenys un"
+msgstr "Trieu-ne almenys un"
 
 #: forms/fields.py:150 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
-msgstr "Modalitat d’entrega"
+msgstr "Modalitat d'entrega"
 
 #: forms/fields.py:152
 msgid ""
@@ -168,11 +168,12 @@ msgid ""
 "digests are preferred, but if you have a problem reading them, select plain "
 "text digests. Summary Digests are currently equivalent to MIME Digests."
 msgstr ""
-"Si seleccioneu resums, rebrà els enviaments junts (normalment un al dia, "
-"però possiblement més en llistes amb molt trànsit), en lloc d'un a un tal "
-"com s'enviïn. El seu lector de correu pot o no admetre tractar resums MIME. "
-"En general, els resums MIME són preferibles, però si té problemes per llegir-"
-"los, seleccionar resums en text sense format."
+"Si seleccioneu resums, rebreu els enviaments junts (normalment un al dia, "
+"però possiblement més en llistes amb molt de trànsit), en lloc d'un a un tal "
+"com s'enviïn. El vostre lector de correu podria o no admetre tractar resums "
+"MIME. En general, els resums MIME són preferibles, però si teniu problemes "
+"per a llegir-los, seleccioneu resums en text sense format. El recull de "
+"resums és actualment equivalent als resums MIME."
 
 #: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
@@ -186,9 +187,9 @@ msgid ""
 "mail delivery, don't forget to re-enable it when you come back; it will not "
 "be automatically re-enabled."
 msgstr ""
-"Estableix aquesta opció a Activat per rebre missatges publicats a aquesta "
+"Establiu aquesta opció a Activat per a rebre missatges publicats en aquesta "
 "llista de correu. Configureu-lo a Desactivat si voleu romandre subscrit, "
-"però no voleu que us envieu el correu durant un temps (per exemple, que "
+"però no voleu que se us enviï el correu durant un temps (per exemple, quan "
 "esteu de vacances). Si desactiveu l'enviament de correu, no oblideu tornar a "
 "activar-lo quan torneu; no es tornarà a activar automàticament."
 
@@ -199,7 +200,7 @@ msgstr "Moderació"
 #: forms/fields.py:191 forms/list_forms.py:1314
 #: templatetags/membership_helpers.py:93
 msgid "List default"
-msgstr "Llista per omissió"
+msgstr "Predefinit de la llista"
 
 #: forms/fields.py:193
 msgid ""
@@ -214,16 +215,16 @@ msgid ""
 "Accept -- accepts any postings without any further checks. \n"
 "Default Processing -- run additional checks and accept the message. \n"
 msgstr ""
-"Acció per defecte a dur a terme quan aquest membre enviï a la llista.\n"
-"Per defecte per llista -- seguir l'acció per defecte per membres de la "
+"Acció predefinida a dur a terme quan aquest membre enviï a la llista.\n"
+"Predefinit de la llista: segueix l'acció predefinida dels membres de la "
 "llista.\n"
-"Retenir -- reté el missatge per ser aprovat pels moderadors de la llista.\n"
-"Rebutjar -- rebutja automàticament el missatge enviant un avís de rebot a "
-"l'autor de l'enviament. Es pot configurar el text de l'avís de rebot.\n"
-"Descartar -- això simplement descarta el missatge, sense que s'enviï cap "
-"notificació a l'autor de l'enviament.\n"
-"Acceptar -- accepta qualsevol enviament sense més comprovacions.\n"
-"Processament per defecte - executa comprovacions addicionals i accepta el "
+"Reté: reté el missatge fins que un moderador de la llista l'aprovi.\n"
+"Rebutja: rebutja automàticament el missatge enviant un avís de rebot a "
+"l'autor de l'enviament. El text d'aquest avís es pot configurar.\n"
+"Descarta: descarta el missatge, sense que s'enviï cap notificació a l'autor "
+"de l'enviament.\n"
+"Accepta: accepta qualsevol enviament sense més comprovacions.\n"
+"Processament per defecte: executa comprovacions addicionals i accepta el "
 "missatge. \n"
 
 #: forms/list_forms.py:43
@@ -264,11 +265,11 @@ msgstr "Nom de la llista"
 
 #: forms/list_forms.py:71
 msgid "Please enter a name for your list."
-msgstr "Indicar un nom per a la seva llista."
+msgstr "Indiqueu un nom per a la llista."
 
 #: forms/list_forms.py:72
 msgid "Please enter a valid list name."
-msgstr "Indicar un nom de llista vàlid."
+msgstr "Introduïu un nom de llista vàlid."
 
 #: forms/list_forms.py:77
 msgid "Initial list owner address"
@@ -276,23 +277,23 @@ msgstr "Direcció inicial del propietari de la llista"
 
 #: forms/list_forms.py:79
 msgid "Please enter the list owner's email address."
-msgstr "Indiqui l'adreça de correu del propietari de la llista."
+msgstr "Indiqueu l'adreça electrònica del propietari de la llista."
 
 #: forms/list_forms.py:85
 msgid "Advertise this list?"
-msgstr "Mostrar aquesta llista?"
+msgstr "Voleu publicitar aquesta llista?"
 
 #: forms/list_forms.py:86
 msgid "Please choose a list type."
-msgstr "Triar un tipus de llista."
+msgstr "Trieu un tipus de llista."
 
 #: forms/list_forms.py:89
 msgid "Advertise this list in list index"
-msgstr "Mostra aquesta llista en l'índex de llistes"
+msgstr "Publicita aquesta llista en l'índex de llistes"
 
 #: forms/list_forms.py:90
 msgid "Hide this list in list index"
-msgstr "Amagar aquesta llista en l'índex de llistes"
+msgstr "Amaga aquesta llista en l'índex de llistes"
 
 #: forms/list_forms.py:94 forms/list_forms.py:1154
 msgid "Short Description"
@@ -300,11 +301,11 @@ msgstr "Descripció breu"
 
 #: forms/list_forms.py:104
 msgid "Choose an existing Domain."
-msgstr "Triar un domini existent."
+msgstr "Trieu un domini existent."
 
 #: forms/list_forms.py:105
 msgid "Choose a valid Mail Host"
-msgstr "Triar un servidor de correu vàlid"
+msgstr "Trieu un servidor de correu vàlid"
 
 #: forms/list_forms.py:110
 msgid "List Style"
@@ -312,66 +313,66 @@ msgstr "Estil de llista"
 
 #: forms/list_forms.py:114
 msgid "Choose a List Style."
-msgstr "Escullir un estil de llista."
+msgstr "Trieu un estil de llista."
 
 #: forms/list_forms.py:115
 msgid "Choose a valid List Style."
-msgstr "Escullir un estil de llista vàlid."
+msgstr "Trieu un estil de llista vàlid."
 
 #: forms/list_forms.py:120
 msgid "Site admin has not created any domains"
-msgstr "L'administrador del lloc no ha creat dominis"
+msgstr "L'administrador del lloc no ha creat cap domini"
 
 #: forms/list_forms.py:134
 msgid "Please enter a valid listname"
-msgstr "Indicar un nom de llista vàlid"
+msgstr "Introduïu un nom de llista vàlid"
 
 #: forms/list_forms.py:169 forms/list_forms.py:207
 msgid "Your email address"
-msgstr "La seva adreça de correu"
+msgstr "La vostra adreça de correu"
 
 #: forms/list_forms.py:175
 msgid ""
 "Subscribing via \"Primary Address\" will change subscription address when "
 "you change your primary address."
 msgstr ""
-"La subscripció a través de l'\"Adreça primària\" canviarà l'adreça de "
+"La subscripció a través de l'«Adreça primària» canviarà l'adreça de "
 "subscripció quan canvieu la vostra adreça principal."
 
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
 #: forms/system.py:38
 msgid "Please enter an email address."
-msgstr "Indicar una adreça de correu."
+msgstr "Introduïu una adreça electrònica."
 
 #: forms/list_forms.py:180 forms/list_forms.py:211 forms/member_forms.py:31
 #: forms/system.py:39
 msgid "Please enter a valid email address."
-msgstr "Indicar una adreça de correu vàlida."
+msgstr "Introduïu una adreça electrònica vàlida."
 
 #: forms/list_forms.py:185 forms/list_forms.py:216
 msgid "Your name (optional)"
-msgstr "El seu nom (opcional)"
+msgstr "El vostre nom (opcional)"
 
 #: forms/list_forms.py:198 forms/list_forms.py:1460 views/list.py:570
 msgid "Primary Address ({})"
-msgstr "Adreça de correu electrònic principal ({})"
+msgstr "Adreça electrònica principal ({})"
 
 #: forms/list_forms.py:233
 msgid "Open"
-msgstr "Obrir"
+msgstr "Oberta"
 
 #: forms/list_forms.py:234 templates/postorius/domain/template_delete.html:27
 #: templates/postorius/lists/template_delete.html:24
 msgid "Confirm"
-msgstr "Confirmar"
+msgstr "Confirmada"
 
 #: forms/list_forms.py:235
 msgid "Moderate"
-msgstr "Moderar"
+msgstr "Moderada"
 
 #: forms/list_forms.py:236
 msgid "Confirm, then moderate"
-msgstr "Confirmació, seguit de moderació"
+msgstr "Confirmada i moderada"
 
 #: forms/list_forms.py:246
 msgid "Subscription Policy"
@@ -389,9 +390,9 @@ msgstr ""
 "Oberta: les subscripcions s'afegeixen automàticament\n"
 "Confirmada: els subscriptors han de confirmar la subscripció mitjançant un "
 "correu electrònic enviat a ells\n"
-"Moderada: els moderadors hauran d'autoritzar cada subscripció manualment.\n"
-"Confirmació seguida de moderació: els primers subscriptors han de confirmar, "
-"llavors un moderador ha d'autoritzar."
+"Moderada: els moderadors han d'autoritzar cada subscripció manualment.\n"
+"Confirmada i moderada: primer els subscriptors han de confirmar, llavors un "
+"moderador ha d'autoritzar."
 
 #: forms/list_forms.py:260
 msgid "Un-Subscription Policy"
@@ -409,9 +410,9 @@ msgstr ""
 "Oberta: les cancel·lacions es fan automàticament\n"
 "Confirmada: els subscriptors han de confirmar la cancel·lació mitjançant un "
 "correu electrònic enviat a ells\n"
-"Moderada: els moderadors hauran d'autoritzar cada cancel·lació manualment.\n"
-"Confirmació seguida de moderació: els primers subscriptors han de confirmar, "
-"llavors un moderador ha d'autoritzar."
+"Moderada: els moderadors han d'autoritzar cada cancel·lació manualment.\n"
+"Confirmada i moderada: primer els subscriptors han de confirmar, llavors un "
+"moderador ha d'autoritzar."
 
 #: forms/list_forms.py:278 forms/list_forms.py:779
 #: templates/postorius/lists/held_messages.html:35
@@ -419,7 +420,7 @@ msgstr ""
 #: templates/postorius/lists/pending_confirmations.html:37
 #: templates/postorius/lists/subscription_requests.html:43
 msgid "Discard"
-msgstr "Descartar"
+msgstr "Descarta"
 
 #: forms/list_forms.py:279
 msgid "List Admins"
@@ -545,10 +546,10 @@ msgid ""
 "List Admins: Send to the list owners and moderators\n"
 "Site Admin: Send to the site's configured site_owner"
 msgstr ""
-"Descartar: els rebots no reconeguts es descartaran\n"
+"Descarta: els rebots no reconeguts es descartaran\n"
 "Administradors de la llista: s’enviaran als propietaris i moderadors de la "
 "llista\n"
-"Administrador del lloc: s’enviaran al site_owner configurat del lloc"
+"Administrador del lloc: s’enviaran al site_owner del lloc configurat"
 
 #: forms/list_forms.py:360
 msgid "Bounce disabled warnings interval"
@@ -584,7 +585,7 @@ msgstr "Arxius privats"
 
 #: forms/list_forms.py:389
 msgid "Do not archive this list"
-msgstr "No arxivar aquesta llista"
+msgstr "No arxivis aquesta llista"
 
 #: forms/list_forms.py:393
 msgid "Plain text"
@@ -600,7 +601,7 @@ msgstr "Política d’arxiu"
 
 #: forms/list_forms.py:401
 msgid "Policy for archiving messages for this list"
-msgstr "Política per arxivar missatges per a aquesta llista"
+msgstr "Política per arxivar missatges d'aquesta llista"
 
 #: forms/list_forms.py:406
 msgid "Active archivers"
@@ -1186,34 +1187,35 @@ msgstr ""
 "A on es dirigeixen les respostes a missatges de la llista? Es recomana molt "
 "utilitzar «No Ofuscar» (No Munging) per a la majoria de les llistes de "
 "correu. \n"
-"Aquesta opció controla el que Mailman li fa a la capçalera «Respondre-"
-"A:» (Reply-To:) en els missatges que passen per aquesta llista de correu. "
-"Quan s'habilita «No Ofuscar», Mailman no afegeix una capçalera de «Respondre-"
-"A:», encara que si el missatge original ja n'incloïa una, aquesta es pot "
-"eliminar depenent del primer «Respondre-A:». Definir aquest valor com a "
-"«Respon a la Llista», o qualsevol de les opcions de «Resposta Explícita» fa "
-"que Mailman insereixi una capçalera específica de «Respondre-A:» a tots els "
-"missatges, ja sigui afegint o anul·lant la capçalera del missatge original "
-"depenent del primer «Respondre-A:». L'opció «Resposta Explícita» insereix el "
-"valor de l'adreça «Respondre-A:» explícita, i la «Resposta que va a la "
-"llista» insereix l’adreça d’enviament de la llista. Resposta Explícita; no "
-"afegeix Cc és útil per a llistes només per anuncis on es vol evitar que algú "
-"respongui a l'adreça de la llista. Hi ha moltes raons per no introduir o "
+"Aquesta opció controla el que Mailman li fa a la capçalera «Respondre-A:» "
+"(Reply-To:) en els missatges que passen per aquesta llista de correu. Quan "
+"s’habilita «No Ofuscar», Mailman no afegeix una capçalera de «Respondre-A:», "
+"encara que si el missatge original ja n’incloïa una, aquesta es pot eliminar "
+"depenent del primer «Respondre-A:». Definir aquest valor com a «Respon a la "
+"Llista», o qualsevol de les opcions de «Resposta Explícita» fa que Mailman "
+"insereixi una capçalera específica de «Respondre-A:» a tots els missatges, "
+"ja sigui afegint o anul·lant la capçalera del missatge original depenent del "
+"primer «Respondre-A:». L’opció «Resposta Explícita» insereix el valor de "
+"l’adreça «Respondre-A:» explícita, i la «Resposta que va a la llista» "
+"insereix l’adreça d’enviament de la llista. Resposta Explícita; no afegeix "
+"Cc és útil per a llistes només per anuncis on es vol evitar que algú "
+"respongui a l’adreça de la llista. Hi ha moltes raons per a no introduir o "
 "forçar la capçalera Reply-To:. Una és que alguns remitents depenen de la "
 "seva pròpia configuració de Respondre-A: per declarar la seva adreça de "
 "retorn vàlida. Una altra és que modificar el Respondre-A: fa que sigui molt "
-"més difícil enviar respostes privades. Consulteu <a href=\"http://marc."
-"merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging Considered "
-"Harmful</a> si voleu veure una discussió general sobre aquest tema. "
-"Consulteu <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-"\">`Reply-To' Munging Considered Usefull</a> per una opinió discordant. "
-"Algunes llistes de correu tenen privilegis d'enviament restringits, amb una "
-"llista paral·lela dedicada a discussions. Exemples d'això són les llistes de "
-"`pegats 'o` checkin', a on els canvis en programes es publiquen per un "
-"sistema de control de revisions, però la discussió sobre els canvis es dóna "
-"en una llista de correu de desenvolupadors. Per admetre aquests tipus de "
-"llistes de correu, seleccionar Resposta Explícita i posar a l'opció "
-"Respondre-A: una direcció que apunti a la llista paral·lela."
+"més difícil enviar respostes privades. Consulteu <a href=\"http://"
+"marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
+"Considered Harmful</a> si voleu veure una discussió general sobre aquest "
+"tema. Consulteu <a href=\"http://marc.merlins.org/netrants/reply-to-"
+"useful.html\">`Reply-To' Munging Considered Useful</a> per una opinió "
+"discordant. Algunes llistes de correu tenen privilegis d’enviament "
+"restringits, amb una llista paral·lela dedicada a discussions. Exemples "
+"d’això són les llistes de `patches' o `checkin', a on els canvis en "
+"programes es publiquen per un sistema de control de revisions, però la "
+"discussió sobre els canvis es dona en una llista de correu de "
+"desenvolupadors. Per admetre aquests tipus de llistes de correu, seleccionar "
+"Resposta Explícita i posar a l’opció Respondre-A: una direcció que apunti a "
+"la llista paral·lela."
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1556,7 +1558,7 @@ msgid ""
 "DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
 "list_display_name <list@example.com>\")."
 msgstr ""
-"Nom visible és el nom que es mostra a la interfície web i també s'utilitza "
+"Nom visible és el nom que es mostra a la interfície web i també s’utilitza "
 "en la Mitigació DMARC (p. ex., com a part del nom a \"De: poster via "
 "list_display_name <list@example.com>\")."
 
@@ -1902,28 +1904,28 @@ msgid ""
 "mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
 "html#templated-texts\">this doc</a> \n"
 msgstr ""
-"Nota: No afegiu cap contingut secret a les plantilles, ja que són d'accés "
+"Nota: No afegiu cap contingut secret a les plantilles, ja que són d’accés "
 "públic.\n"
 "Podeu utilitzar aquestes variables a les plantilles.\n"
 "$hyperkitty_url: Enllaç permanent al missatge arxivat a Hyperkitty  – Només "
 "al list:member:regular:footer i list:member:regular:header\n"
 "$listname: Nom de la Llista de Correu, p. ex. formiga@exemple.com\n"
-"$list_id: Capçalera de l'identificador de llista (List-ID), p. ex. formiga."
-"exemple.com\n"
+"$list_id: Capçalera de l’identificador de llista (List-ID), p. ex. "
+"formiga.exemple.com\n"
 "$display_name: Nom públic de la llista de correu, p. ex. Formiga\n"
 "$short_listname: Part local del nom de la llista, p. ex. formiga\n"
 "$domain: La part del domini del nom de la llista, p. ex. exemple.com\n"
 "$description: El text descriptiu curt de la llista de correu\n"
 "$info: El text descriptiu detallat de la llista de correu\n"
-"$request_email: L'adreça de correu per a adreces -request\n"
-"$owner_email: L'adreça de correu per a adreces -owner\n"
-"$site_email: L'adreça de correu per a comunicar-se amb els propietaris del "
+"$request_email: L’adreça de correu per a adreces -request\n"
+"$owner_email: L’adreça de correu per a adreces -owner\n"
+"$site_email: L’adreça de correu per a comunicar-se amb els propietaris del "
 "lloc\n"
-"$language: El codi de llengua de dues lletres de l'idioma preferit de la "
+"$language: El codi de llengua de dues lletres de l’idioma preferit de la "
 "llista, p. ex. es, ca, en \n"
 "Algunes plantilles accepten variables addicionals. Vegeu <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">aquest document</a> \n"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">aquest document</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2185,7 +2187,7 @@ msgstr "Configuració del Mailman"
 #: templates/postorius/base.html:64 templates/postorius/base.html:143
 #: templates/postorius/base.html:171
 msgid "Posting activity"
-msgstr "Activitat d'enviaments"
+msgstr "Activitat d’enviaments"
 
 #: templates/postorius/base.html:70 templates/postorius/base.html:148
 #: templates/postorius/base.html:177
@@ -2736,7 +2738,7 @@ msgstr "Elimina els usuaris llistats"
 #: templates/postorius/menu/list_nav.html:93
 #: templates/postorius/menu/list_nav.html:97
 msgid "Mass subscribe"
-msgstr "Subscripció en bloc"
+msgstr "Subscriu en bloc"
 
 #: templates/postorius/lists/mass_subscribe.html:16
 msgid "Subscribe users"
@@ -2773,7 +2775,7 @@ msgstr "Elimina els seleccionats"
 
 #: templates/postorius/lists/members.html:85
 msgid "Select all entries"
-msgstr "Selecciona totes les entrades"
+msgstr "Seleccioneu totes les entrades"
 
 #: templates/postorius/lists/members.html:90
 #: templates/postorius/user/address_preferences.html:32
@@ -3188,7 +3190,7 @@ msgstr "L'usuari no té cap subscripció."
 
 #: templates/postorius/user/manage.html:88
 msgid "Ownerships"
-msgstr "Propietaris"
+msgstr "Propietat"
 
 #: templates/postorius/user/manage.html:111
 msgid "User has no ownerships."
@@ -3367,7 +3369,7 @@ msgstr "Els membres seleccionats s'han donat de baixa"
 
 #: views/list.py:194
 msgid "The selected non-members have been removed"
-msgstr "S'han eliminat els no-membres seleccionats"
+msgstr "S’han eliminat els no-membres seleccionats"
 
 #: views/list.py:214
 #, python-brace-format
