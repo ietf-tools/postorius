@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-08-31 13:50+0000\n"
+"PO-Revision-Date: 2026-09-01 01:23+0000\n"
 "Last-Translator: Ecron <ecron_89@hotmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ca/>\n"
@@ -3202,7 +3202,7 @@ msgstr "Compte web"
 
 #: templates/postorius/user/manage.html:118
 msgid "Username"
-msgstr "Nom d'usuari"
+msgstr "Nom d’usuari"
 
 #: templates/postorius/user/manage.html:122
 msgid "Superuser"
