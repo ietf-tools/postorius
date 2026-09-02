@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-09-01 01:23+0000\n"
+"PO-Revision-Date: 2026-09-02 03:06+0000\n"
 "Last-Translator: Ecron <ecron_89@hotmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ca/>\n"
@@ -70,7 +70,7 @@ msgstr "Introduïu un domini vàlid, o res."
 #: forms/domain_forms.py:64
 msgid "Normally empty.  Used only for unusual Postfix configs."
 msgstr ""
-"Normalment buit.  S'usa només per a configuracions de Postfix poc freqüents."
+"Normalment buit.  S’usa només per a configuracions de Postfix poc freqüents."
 
 #: forms/domain_forms.py:67 templates/postorius/domain/index.html:24
 msgid "Base Url"
@@ -82,7 +82,7 @@ msgstr "Introduïu un URL vàlid per a accedir al Postorius, o res."
 
 #: forms/domain_forms.py:73
 msgid "The base URL for accessing Postorius."
-msgstr "L'URL base per a accedir a Postorius."
+msgstr "L’URL base per a accedir a Postorius."
 
 #: forms/domain_forms.py:77 templates/postorius/domain/index.html:25
 msgid "Web Host"
@@ -158,7 +158,7 @@ msgstr "Trieu-ne almenys un"
 
 #: forms/fields.py:150 templates/postorius/lists/summary.html:54
 msgid "Delivery mode"
-msgstr "Modalitat d'entrega"
+msgstr "Mode d’entrega"
 
 #: forms/fields.py:152
 msgid ""
@@ -169,15 +169,15 @@ msgid ""
 "text digests. Summary Digests are currently equivalent to MIME Digests."
 msgstr ""
 "Si seleccioneu resums, rebreu els enviaments junts (normalment un al dia, "
-"però possiblement més en llistes amb molt de trànsit), en lloc d'un a un tal "
-"com s'enviïn. El vostre lector de correu podria o no admetre tractar resums "
+"però possiblement més en llistes amb molt de trànsit), en lloc d’un a un tal "
+"com s’enviïn. El vostre lector de correu podria o no admetre tractar resums "
 "MIME. En general, els resums MIME són preferibles, però si teniu problemes "
 "per a llegir-los, seleccioneu resums en text sense format. El recull de "
 "resums és actualment equivalent als resums MIME."
 
 #: forms/fields.py:174 templates/postorius/lists/summary.html:53
 msgid "Delivery status"
-msgstr "Estat d'entrega"
+msgstr "Estat d’entrega"
 
 #: forms/fields.py:176
 msgid ""
@@ -190,7 +190,7 @@ msgstr ""
 "Establiu aquesta opció a Activat per a rebre missatges publicats en aquesta "
 "llista de correu. Configureu-lo a Desactivat si voleu romandre subscrit, "
 "però no voleu que se us enviï el correu durant un temps (per exemple, quan "
-"esteu de vacances). Si desactiveu l'enviament de correu, no oblideu tornar a "
+"esteu de vacances). Si desactiveu l’enviament de correu, no oblideu tornar a "
 "activar-lo quan torneu; no es tornarà a activar automàticament."
 
 #: forms/fields.py:189
@@ -216,13 +216,13 @@ msgid ""
 "Default Processing -- run additional checks and accept the message. \n"
 msgstr ""
 "Acció predefinida a dur a terme quan aquest membre enviï a la llista.\n"
-"Predefinit de la llista: segueix l'acció predefinida dels membres de la "
+"Predefinit de la llista: segueix l’acció predefinida dels membres de la "
 "llista.\n"
-"Reté: reté el missatge fins que un moderador de la llista l'aprovi.\n"
+"Reté: reté el missatge fins que un moderador de la llista l’aprovi.\n"
 "Rebutja: rebutja automàticament el missatge enviant un avís de rebot a "
-"l'autor de l'enviament. El text d'aquest avís es pot configurar.\n"
-"Descarta: descarta el missatge, sense que s'enviï cap notificació a l'autor "
-"de l'enviament.\n"
+"l’autor de l’enviament. El text d’aquest avís es pot configurar.\n"
+"Descarta: descarta el missatge, sense que s’enviï cap notificació a l’autor "
+"de l’enviament.\n"
 "Accepta: accepta qualsevol enviament sense més comprovacions.\n"
 "Processament per defecte: executa comprovacions addicionals i accepta el "
 "missatge. \n"
@@ -277,7 +277,7 @@ msgstr "Direcció inicial del propietari de la llista"
 
 #: forms/list_forms.py:79
 msgid "Please enter the list owner's email address."
-msgstr "Indiqueu l'adreça electrònica del propietari de la llista."
+msgstr "Indiqueu l’adreça electrònica del propietari de la llista."
 
 #: forms/list_forms.py:85
 msgid "Advertise this list?"
@@ -289,11 +289,11 @@ msgstr "Trieu un tipus de llista."
 
 #: forms/list_forms.py:89
 msgid "Advertise this list in list index"
-msgstr "Publicita aquesta llista en l'índex de llistes"
+msgstr "Publicita aquesta llista en l’índex de llistes"
 
 #: forms/list_forms.py:90
 msgid "Hide this list in list index"
-msgstr "Amaga aquesta llista en l'índex de llistes"
+msgstr "Amaga aquesta llista en l’índex de llistes"
 
 #: forms/list_forms.py:94 forms/list_forms.py:1154
 msgid "Short Description"
@@ -321,7 +321,7 @@ msgstr "Trieu un estil de llista vàlid."
 
 #: forms/list_forms.py:120
 msgid "Site admin has not created any domains"
-msgstr "L'administrador del lloc no ha creat cap domini"
+msgstr "L’administrador del lloc no ha creat cap domini"
 
 #: forms/list_forms.py:134
 msgid "Please enter a valid listname"
@@ -336,7 +336,7 @@ msgid ""
 "Subscribing via \"Primary Address\" will change subscription address when "
 "you change your primary address."
 msgstr ""
-"La subscripció a través de l'«Adreça primària» canviarà l'adreça de "
+"La subscripció a través de l'«Adreça primària» canviarà l’adreça de "
 "subscripció quan canvieu la vostra adreça principal."
 
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
@@ -387,12 +387,12 @@ msgid ""
 "Confirm then Moderate: First subscribers have to confirm, then a moderator "
 "needs to authorize."
 msgstr ""
-"Oberta: les subscripcions s'afegeixen automàticament\n"
+"Oberta: les subscripcions s’afegeixen automàticament\n"
 "Confirmada: els subscriptors han de confirmar la subscripció mitjançant un "
 "correu electrònic enviat a ells\n"
-"Moderada: els moderadors han d'autoritzar cada subscripció manualment.\n"
+"Moderada: els moderadors han d’autoritzar cada subscripció manualment.\n"
 "Confirmada i moderada: primer els subscriptors han de confirmar, llavors un "
-"moderador ha d'autoritzar."
+"moderador ha d’autoritzar."
 
 #: forms/list_forms.py:260
 msgid "Un-Subscription Policy"
@@ -410,9 +410,9 @@ msgstr ""
 "Oberta: les cancel·lacions es fan automàticament\n"
 "Confirmada: els subscriptors han de confirmar la cancel·lació mitjançant un "
 "correu electrònic enviat a ells\n"
-"Moderada: els moderadors han d'autoritzar cada cancel·lació manualment.\n"
+"Moderada: els moderadors han d’autoritzar cada cancel·lació manualment.\n"
 "Confirmada i moderada: primer els subscriptors han de confirmar, llavors un "
-"moderador ha d'autoritzar."
+"moderador ha d’autoritzar."
 
 #: forms/list_forms.py:278 forms/list_forms.py:779
 #: templates/postorius/lists/held_messages.html:35
@@ -424,7 +424,7 @@ msgstr "Descarta"
 
 #: forms/list_forms.py:279
 msgid "List Admins"
-msgstr "Llista d'administradors"
+msgstr "Llista d’administradors"
 
 #: forms/list_forms.py:280
 msgid "Site Admin"
