@@ -265,7 +265,7 @@ class EmailTemplate(models.Model):
         blank=True,
     )
     language = models.CharField(
-        max_length=5,
+        max_length=7,
         choices=LANGUAGES,
         help_text=_(
             "Language for the template, this should be the list's preferred language."  # noqa: E501
