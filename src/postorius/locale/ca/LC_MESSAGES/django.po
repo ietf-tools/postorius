@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-09-02 03:06+0000\n"
+"PO-Revision-Date: 2026-09-05 17:26+0000\n"
 "Last-Translator: Ecron <ecron_89@hotmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ca/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.9.1.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -477,7 +477,7 @@ msgid ""
 "score will be reset to zero."
 msgstr ""
 "Aquesta és la puntuació de rebot per sobre de la qual es desactivarà "
-"automàticament la subscripció d'un membre. Quan es torni a activar la "
+"automàticament la subscripció d’un membre. Quan es torni a activar la "
 "subscripció, la puntuació de rebot es restablirà a zero."
 
 #: forms/list_forms.py:305
@@ -601,7 +601,7 @@ msgstr "Política d’arxiu"
 
 #: forms/list_forms.py:401
 msgid "Policy for archiving messages for this list"
-msgstr "Política per arxivar missatges d'aquesta llista"
+msgstr "Política per a arxivar missatges d’aquesta llista"
 
 #: forms/list_forms.py:406
 msgid "Active archivers"
@@ -635,14 +635,14 @@ msgid ""
 "message. The matching is performed with Python's re.match() function, "
 "meaning they are anchored to the start of the string."
 msgstr ""
-"Aquesta és una llista, una per línia, d'adreces i expressions regexp que "
+"Aquesta és una llista, una per línia, d’adreces i expressions regexp que "
 "encaixen amb les adreces que són acceptables per A: o CC: en lloc de "
-"l'adreça de publicació de la llista quan 'require_explicit_destination' està "
+"l’adreça de publicació de la llista quan 'require_explicit_destination' està "
 "activat.  Les entrades són adreces de correu o regexps que encaixen amb "
 "adreces de correus.  Els regexps són entrades que comencen amb \"^\" i "
-"s'apliquen a cada adreça de destinatari del missatge. La coincidència es "
+"s’apliquen a cada adreça de destinatari del missatge. La coincidència es "
 "realitza amb la funció re.match() de Python, el que significa que estan "
-"alineades a l'inici de la cadena."
+"alineades a l’inici de la cadena."
 
 #: forms/list_forms.py:469
 msgid "Require Explicit Destination"
@@ -653,8 +653,8 @@ msgid ""
 "This checks to ensure that the list posting address or an acceptable alias "
 "explicitly appears in a To: or Cc: header in the post."
 msgstr ""
-"Això comprova que l'adreça de publicació de la llista o un àlies acceptable "
-"aparegui explícitament a una capçalera A: o CC: a l'enviament."
+"Això comprova que l’adreça de publicació de la llista o un àlies acceptable "
+"aparegui explícitament en una capçalera A: o CC: a l’enviament."
 
 #: forms/list_forms.py:479
 msgid "Administrivia"
@@ -668,9 +668,9 @@ msgid ""
 "new request, in the process."
 msgstr ""
 "Les proves administratives comprovaran els enviaments per veure si realment "
-"s'entén com a sol·licitud administrativa (com subscriure's, donar-se de "
-"baixa, etc.), i s'afegiran a la cua de peticions administratives, notificant "
-"a l'administrador de la nova sol·licitud."
+"s’entén com a sol·licitud administrativa (com subscriure’s, donar-se de "
+"baixa, etc.), i s’afegiran a la cua de peticions administratives, notificant "
+"a l’administrador de la nova sol·licitud."
 
 #: forms/list_forms.py:490
 msgid "Default action to take when a member posts to the list"
@@ -691,13 +691,13 @@ msgid ""
 "Accept: accepts any postings without any further checks.\n"
 "Default Processing: run additional checks and accept the message."
 msgstr ""
-"Acció per defecte que es realitza quan un membre publica a la llista.\n"
-"Retenir: reté el missatge per a l'aprovació dels moderadors de la llista.\n"
-"Rebutjar: rebutja automàticament el missatge enviant un avís de rebot a "
-"l’autor de l'enviament. El text de l’avís de rebot el podeu configurar.\n"
-"Descartar: simplement descarta el missatge, sense avisar a l'autor de la "
-"publicació.\n"
-"Accepta: accepta enviaments sense més revisions.\n"
+"Acció predefinida a dur a terme quan aquest membre enviï a la llista.\n"
+"Reté: reté el missatge fins que un moderador de la llista l'aprovi.\n"
+"Rebutja: rebutja automàticament el missatge enviant un avís de rebot a "
+"l'autor de l'enviament. El text d'aquest avís es pot configurar.\n"
+"Descarta: descarta el missatge, sense que s'enviï cap notificació a l'autor "
+"de l'enviament.\n"
+"Accepta: accepta qualsevol enviament sense més comprovacions.\n"
 "Processament per defecte: executa comprovacions addicionals i accepta el "
 "missatge."
 
@@ -722,7 +722,7 @@ msgstr ""
 
 #: forms/list_forms.py:528
 msgid "Emergency Moderation"
-msgstr "Moderació d'emergència"
+msgstr "Moderació d’emergència"
 
 #: forms/list_forms.py:530
 msgid ""
@@ -801,7 +801,7 @@ msgstr ""
 
 #: forms/list_forms.py:585
 msgid "Hold these non-members"
-msgstr "Retenció d'aquests no membres"
+msgstr "Reté aquests no membres"
 
 #: forms/list_forms.py:588
 msgid ""
@@ -861,7 +861,7 @@ msgstr ""
 
 #: forms/list_forms.py:641
 msgid "Invalid alias regexp: {}: {}"
-msgstr "Regexp d'alias no vàlid: {}: {}"
+msgstr "Regexp d’alias no vàlid: {}: {}"
 
 #: forms/list_forms.py:648
 msgid "Invalid alias email: {}"
@@ -881,7 +881,7 @@ msgstr "Enviar resum periòdicament"
 
 #: forms/list_forms.py:670
 msgid "Should Mailman send out digests periodically?"
-msgstr "Ha d'enviar Mailman resums periòdicament?"
+msgstr "Hauria d’enviar Mailman resums periòdicament?"
 
 #: forms/list_forms.py:676
 msgid "Digest Volume Frequency"
@@ -892,8 +892,8 @@ msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
 msgstr ""
-"Amb quina freqüència hauria d'enviar Mailman el nombre de volums de resums i "
-"reiniciar el número d'enviaments?"
+"Amb quina freqüència hauria d'incrementar Mailman el número de volum de "
+"resum i restablir el número d'emissió?"
 
 #: forms/list_forms.py:683
 msgid "Digest size threshold"
@@ -917,7 +917,7 @@ msgstr "Cap mitigació de DMARC"
 
 #: forms/list_forms.py:704
 msgid "Replace From: with list address"
-msgstr "Substitueix De: amb l'adreça de la llista"
+msgstr "Substitueix De: amb l’adreça de la llista"
 
 #: forms/list_forms.py:707
 msgid "Wrap the message in an outer message From: the list."
@@ -937,9 +937,9 @@ msgid ""
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
 "True."
 msgstr ""
-"L'acció a aplicar als missatges De: un domini que publica una política DMARC "
-"de rebuig o quarantena o a tots els missatges si Mitigació DMARC és "
-"incondicionalment cert."
+"L’acció a aplicar als missatges De: un domini que publica una política DMARC "
+"de rebuig o quarantena o a tots els missatges si Mitigació DMARC "
+"incondicionalment és cert."
 
 #: forms/list_forms.py:722
 msgid "DMARC Mitigate unconditionally"
@@ -981,8 +981,8 @@ msgid ""
 "Text to replace the default reason in any rejection notice to be sent when "
 "DMARC mitigation action of reject applies."
 msgstr ""
-"Text per substituir el motiu per defecte en qualsevol avís de rebuig que "
-"s'enviarà quan s'apliqui l'acció de mitigació DMARC de rebuig."
+"Text per a substituir el motiu predefinit en qualsevol avís de rebuig que "
+"s'enviï quan s'apliqui l'acció de rebuig de la mitigació DMARC."
 
 #: forms/list_forms.py:750
 msgid "DMARC wrapped message text"
@@ -994,9 +994,9 @@ msgid ""
 "message part in the wrapped message when DMARC mitigation action of wrap "
 "message applies."
 msgstr ""
-"Text a afegir com a part separada MIME text/plain que precedeix a la part de "
-"missatge original del missatge embolicat quan s'aplica l'acció de mitigació "
-"DMARC de missatge embolicat."
+"Text a afegir com a una part separada MIME text/plain que precedeix a la "
+"part del missatge original de l’embolcall del missatge quan s’aplica l’acció "
+"de mitigació DMARC del missatge embolicat."
 
 #: forms/list_forms.py:762 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
@@ -1076,8 +1076,8 @@ msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
 msgstr ""
-"Amagar el remitent d'un missatge, substituint-lo per l'adreça de la llista "
-"(Elimina els camps De, Remitent i Respondre-A)"
+"Amaga el remitent d’un missatge, substituint-lo per l’adreça de la llista "
+"(elimina els camps De, Remitent i Respondre-A)"
 
 #: forms/list_forms.py:823
 msgid "Include RFC2369 headers"
@@ -1110,16 +1110,16 @@ msgstr ""
 
 #: forms/list_forms.py:843
 msgid "Include the list post header"
-msgstr "Incloure la capçalera d'enviament de la llista"
+msgstr "Inclou la capçalera d’enviament de la llista"
 
 #: forms/list_forms.py:845
 msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
 msgstr ""
-"Es pot configurar com a no per a les llistes d'anuncis que no desitgen "
-"incloure la capçalera de List-Post a la llista perquè es desaconsellen "
-"enviaments a la llista."
+"Això es pot establir com a No per a les llistes d'anuncis que no volen "
+"incloure la capçalera List-Post perquè es desaconsellen els enviaments a la "
+"llista."
 
 #: forms/list_forms.py:854
 msgid "First strip Reply-To"
@@ -1131,9 +1131,9 @@ msgid ""
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
 "To: header is added by Mailman or not."
 msgstr ""
-"S'hauria de ser treure qualsevol capçalera Reply-To: que es trobi en el "
-"missatge original? Si és així, es farà sense considerar si Mailman afegeix o "
-"no una capçalera explícita de Reply-To:."
+"S’hauria de treure qualsevol capçalera Reply-To: que es trobi en el missatge "
+"original? Si és així, es farà independentment de si Mailman afegeix o no una "
+"capçalera explícita Reply-To:."
 
 #: forms/list_forms.py:862 forms/list_forms.py:868
 msgid "Reply goes to list"
@@ -1153,7 +1153,7 @@ msgstr "Definir la capçalera Respondre (Reply-to) de manera explícita"
 
 #: forms/list_forms.py:870
 msgid "Explicit Reply-to set; no Cc added"
-msgstr "Capçalera Respondre (Reply-to) explícita; no s'ha afegit CC"
+msgstr "Capçalera Respondre (Reply-to) explícita; no s’ha afegit CC"
 
 #: forms/list_forms.py:873
 msgid ""
@@ -1310,7 +1310,7 @@ msgstr ""
 
 #: forms/list_forms.py:979
 msgid "Filter Action"
-msgstr "Filtra l'acció"
+msgstr "Filtra l’acció"
 
 #: forms/list_forms.py:986
 msgid "Convert html to plaintext"
@@ -1321,8 +1321,8 @@ msgid ""
 "Should Mailman convert text/html parts to plain text? This conversion "
 "happens after MIME attachments have been stripped."
 msgstr ""
-"Hauria de convertir Mailman parts text/html en text sense format? Aquesta "
-"conversió passa després que s'hagin tret els adjunts MIME."
+"Hauria de convertir Mailman les parts text/html en text sense format? "
+"Aquesta conversió passa després que s’hagin tret els adjunts MIME."
 
 #: forms/list_forms.py:1001
 msgid "Respond and continue processing"
@@ -1363,17 +1363,18 @@ msgstr "Autorespond missatges"
 #: forms/list_forms.py:1025
 msgid "Should Mailman send an auto-response to mailing list posters?"
 msgstr ""
-"Mailman hauria d’enviar una resposta automàtica als que s'envien a la "
-"llista??"
+"Hauria d’enviar Mailman una resposta automàtica als remitents de la llista "
+"de correu?"
 
 #: forms/list_forms.py:1029
 msgid "Autoresponse postings text"
-msgstr "Text de les missatges d'autoresposta"
+msgstr "Text dels missatges d’autoresposta"
 
 #: forms/list_forms.py:1032
 msgid "Auto-response text to send to mailing list posters."
 msgstr ""
-"Text de resposta automàtica per enviar-lo als que s'envien a la llista."
+"Text de resposta automàtica per a enviar als subscriptors de la llista de "
+"correu."
 
 #: forms/list_forms.py:1037
 msgid "Autorespond requests"
@@ -1410,9 +1411,9 @@ msgid ""
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Nombre de dies entre respostes automàtiques a la llista de correu o a "
-"l'adreça de sol·licitud/propietari del mateix envio. Configureu-ho a zero (o "
-"negatiu) sense període de gràcia (és a dir, responen automàticament a tots "
-"els missatges)."
+"l’adreça -request/-owner del mateix remitent. Configureu-ho a zero (o "
+"negatiu) per a eliminar qualsevol període de gràcia (p. ex., resposta "
+"automàtica a tots els missatges)."
 
 #: forms/list_forms.py:1064
 msgid "Notify users of held messages"
@@ -1424,9 +1425,9 @@ msgid ""
 "say 'No', no notifications will be sent to users about the pending approval "
 "on their messages."
 msgstr ""
-"Mailman hauria de notificar als usuaris sobre els seus missatges retinguts "
-"per a la seva aprovació. Si diuen \"No\", no s'enviarà cap notificació als "
-"usuaris sobre l'aprovació pendent dels seus missatges."
+"Hauria de notificar Mailman als usuaris sobre els seus missatges retinguts "
+"per a aprovació? Si trieu «No», no s'enviaran notificacions als usuaris "
+"sobre l'aprovació pendent dels seus missatges."
 
 #: forms/list_forms.py:1075 forms/list_forms.py:1319
 msgid "Send welcome message"
@@ -1440,16 +1441,15 @@ msgid ""
 "some other mailing list manager to Mailman.\n"
 "The text of Welcome message can be set via the Templates tab."
 msgstr ""
-"Enviar missatge de benvinguda als membres recentment subscrits? Desactivar "
-"això només si pensa subscriure persones manualment i no vol que sàpiguen que "
-"ho va fer. Posar-ho en No serveix per a la migració de forma transparent de "
-"llistes d'algun gestor de llistes de correu a Mailman.\n"
-"El text de l'missatge de benvinguda es pot configurar a través de la "
-"pestanya Plantilles."
+"Voleu enviar un missatge de benvinguda als nous membres subscrits? "
+"Desactiveu-ho només si teniu previst subscriure la gent manualment i no "
+"voleu que ho sàpiguen. Establir això a No és més útil per a migrar de manera "
+"transparent llistes d'algun altre gestor de llistes de correu a Mailman.\n"
+"El text del missatge de benvinguda es pot definir en la pestanya Plantilles."
 
 #: forms/list_forms.py:1089
 msgid "Send goodbye message"
-msgstr "Envia missatge d'acomiadament"
+msgstr "Envia missatge d’acomiadament"
 
 #: forms/list_forms.py:1091
 msgid ""
@@ -1458,15 +1458,14 @@ msgid ""
 "you did so.\n"
 "The text of Goodbye message can be set via the Templates tab."
 msgstr ""
-"Voleu enviar un missatge d'acomiadament als membres que s'han deixat de "
-"subscriure recentment? Desactiveu-ho només si penseu deixar de subscriure "
-"persones manualment i no voleu que sàpiguen que ho heu fet.\n"
-"El text del missatge d'acomiadament es pot configurar a través de la "
-"pestanya Plantilles."
+"Voleu enviar un missatge d’acomiadament als membres que cancel·len la "
+"subscripció? Desactiveu-ho només si teniu previst cancel·lar la subscripció "
+"de la gent manualment i no voleu que ho sàpiguen.\n"
+"El text del missatge d’acomiadament es pot definir en la pestanya Plantilles."
 
 #: forms/list_forms.py:1100
 msgid "Admin immed notify"
-msgstr "Notificació immediata de l'administrador"
+msgstr "Notificació immediata de l’administrador"
 
 #: forms/list_forms.py:1102
 msgid ""
@@ -1503,7 +1502,7 @@ msgstr ""
 
 #: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
-msgstr "Notificar a l'administrador els canvis d'afiliació"
+msgstr "Notifica a l’administrador els canvis d’afiliació"
 
 #: forms/list_forms.py:1127
 msgid "Should administrator get notices of subscribes and unsubscribes?"
@@ -1523,7 +1522,7 @@ msgstr "Moderat"
 
 #: forms/list_forms.py:1148
 msgid "Show list on index page"
-msgstr "Mostra la llista a la pàgina d'índex"
+msgstr "Mostra la llista a la pàgina d’índex"
 
 #: forms/list_forms.py:1150
 msgid "Choose whether to include this list on the list of all lists"
@@ -1536,9 +1535,9 @@ msgid ""
 "lists, or in headers, and so forth. It should be as succinct as you can get "
 "it, while still identifying what the list is."
 msgstr ""
-"Aquesta descripció s'utilitza quan la llista de correu es mostra amb altres "
-"llistes de distribució, o en capçaleres, etc. Hauria de ser tan succinta com "
-"es pot aconseguir, alhora que identifiques quina és la llista."
+"Aquesta descripció s’utilitza quan la llista de correu es mostra amb altres "
+"llistes, o en capçaleres, etc. Hauria de ser tan succinta com es pugui "
+"aconseguir, alhora que identifiqui quina llista és."
 
 #: forms/list_forms.py:1164
 msgid "Long Description"
@@ -1546,7 +1545,7 @@ msgstr "Descripció llarga"
 
 #: forms/list_forms.py:1165
 msgid "A longer description of this mailing list."
-msgstr "Una descripció més llarga d'aquesta llista de correu."
+msgstr "Una descripció més llarga d’aquesta llista de correu."
 
 #: forms/list_forms.py:1170
 msgid "Display name"
@@ -1576,7 +1575,7 @@ msgstr "Visibilitat de la llista de membres"
 
 #: forms/list_forms.py:1194
 msgid "Who is allowed to see members list for this MailingList?"
-msgstr "Qui pot veure la llista de membres d'aquesta llista de correu?"
+msgstr "Qui pot veure la llista de membres d’aquesta llista de correu?"
 
 #: forms/list_forms.py:1213
 msgid "Gateway to mail"
@@ -1628,12 +1627,12 @@ msgid ""
 "Flag indicating whether the list's \"Subject Prefix\" should be included in "
 "posts gated to usenet."
 msgstr ""
-"Indicador que especifica si el \"prefix del Tema\" de la llista s’ha "
+"Indicador que especifica si el «prefix del Tema» de la llista s’hauria "
 "d’incloure en els missatges passats a usenet."
 
 #: forms/list_forms.py:1258
 msgid "Emails to mass subscribe"
-msgstr "Correus electrònics per subscriure's en bloc"
+msgstr "Correus electrònics per a la subscripció en bloc"
 
 #: forms/list_forms.py:1260
 msgid ""
@@ -1645,13 +1644,14 @@ msgid ""
 "jdoe@example.com (John Doe)\n"
 "Use the last three to associate a display name with the address\n"
 msgstr ""
-"S'accepten els següents formats:\n"
+"S’accepten els següents formats:\n"
 "jdoe@example.com\n"
 "&lt;jdoe@example.com&gt;\n"
-"Joan Doe &lt;jdoe@example.com&gt;\n"
-"\"Joan Doe\" &lt;jdoe@example.com&gt;\n"
-"jdoe@example.com (Joan Doe)\n"
-"Feu servir els tres últims per associar un nom per mostrar amb l'adreça\n"
+"John Doe &lt;jdoe@example.com&gt;\n"
+"\"John Doe\" &lt;jdoe@example.com&gt;\n"
+"jdoe@example.com (John Doe)\n"
+"Feu servir els tres últims per a associar un nom de visualització amb "
+"l’adreça\n"
 
 #: forms/list_forms.py:1271
 msgid "Pre confirm"
@@ -1703,9 +1703,9 @@ msgid ""
 "will be ignored for these subscribers and a welcome message will be sent or "
 "not sent based on the choice."
 msgstr ""
-"Si s’estableix a \"Sí\" o \"No\", la configuració per defecte de la llista "
-"de send_welcome_message s’ignorarà per a aquests subscriptors i s’enviarà o "
-"no un missatge de benvinguda segons l’opció escollida."
+"Si s’estableix a «Sí» o «No», la configuració per defecte "
+"send_welcome_message de la llista s’ignorarà per a aquests subscriptors i "
+"s’enviarà o no un missatge de benvinguda segons l’opció escollida."
 
 #: forms/list_forms.py:1361
 msgid "Emails to Unsubscribe"
@@ -1821,7 +1821,7 @@ msgstr "¿Rebre correu de confirmació quan envieu un correu a la llista?"
 
 #: forms/user_forms.py:88
 msgid "Hide address"
-msgstr "Amagar l'adreça"
+msgstr "Amaga l’adreça"
 
 #: forms/user_forms.py:90
 msgid ""
@@ -1844,10 +1844,10 @@ msgid ""
 "you can opt to not receive another copy from the mailing list. Select Yes to "
 "receive copies. Select No to avoid receiving copies from the mailing list"
 msgstr ""
-"Quan apareixeu de forma explícita en les capçaleres A: o Cc: d'un missatge a "
+"Quan apareixeu de forma explícita en les capçaleres A: o Cc: d’un missatge a "
 "la llista, podeu optar per no rebre una altra còpia de la llista de correu. "
-"Seleccionar Sí per rebre còpies. Seleccionar No per evitar rebre còpies de "
-"la llista de correu"
+"Seleccioneu Sí per a rebre còpies. Seleccioneu No per a evitar rebre còpies "
+"de la llista de correu"
 
 #: forms/user_forms.py:112
 msgid "Preferred language"
@@ -1879,7 +1879,7 @@ msgstr "Especifica si aquesta adreça de correu és verificada o no"
 #: forms/validators.py:39
 #, python-brace-format
 msgid "Invalid: \"{0}\" should be either email or UUID"
-msgstr "No vàlid: \"{0}\" ha de ser una adreça de correu electrònic o un UUID"
+msgstr "No vàlid: «{0}» ha de ser una adreça de correu electrònic o un UUID"
 
 #: models.py:43
 msgid ""
@@ -1958,7 +1958,7 @@ msgid ""
 "Sent to the list administrators when moderator approval for a posting is "
 "required."
 msgstr ""
-"Enviat als administradors de la llista quan calgui aprovació d'un moderador "
+"Enviat als administradors de la llista quan calgui aprovació d’un moderador "
 "per a un enviament."
 
 #: template_list.py:34
@@ -1982,44 +1982,44 @@ msgid ""
 "Sent to the list administrators to notify them when a new member has been "
 "subscribed."
 msgstr ""
-"Enviat als administradors de la llista per notificar-los quan s'ha subscrit "
-"un nou membre."
+"Enviat als administradors de la llista per a notificar-los quan s’ha "
+"subscrit un nou membre."
 
 #: template_list.py:52
 msgid ""
 "Sent to the list administrators when a bounce message in an unrecognized "
 "format has been received."
 msgstr ""
-"Enviat als administradors de la llista quan s'ha rebut un missatge de rebot "
+"Enviat als administradors de la llista quan s’ha rebut un missatge de rebot "
 "en un format desconegut."
 
 #: template_list.py:58
 msgid "Sent to the list administrators from the 'mailman notify' command."
-msgstr "Enviat a la llista d'administradors de l'ordre «mailman notify»."
+msgstr "Enviat a la llista d’administradors des de l’ordre «mailman notify»."
 
 #: template_list.py:64
 msgid ""
 "Sent to the list administrators to notify them when a member's bounce score "
 "is incremented."
 msgstr ""
-"Enviat als administradors de la llista per notificar-los quan la puntuació "
-"de rebots d'un membre ha incrementat."
+"Enviat als administradors de la llista per a notificar-los quan la puntuació "
+"de rebots d’un membre ha incrementat."
 
 #: template_list.py:70
 msgid ""
 "Sent to the list administrators to notify them when a member's delivery is "
 "disabled due to excessive bounces."
 msgstr ""
-"Enviat als administradors de la llista per notificar-los quan l'entrega d'un "
-"membre s'ha desactivat per rebots excessius."
+"Enviat als administradors de la llista per a notificar-los quan l’entrega "
+"d’un membre s’ha desactivat per rebots excessius."
 
 #: template_list.py:76
 msgid ""
 "Sent to the list administrators to notify them when a member has been "
 "unsubscribed."
 msgstr ""
-"Enviat als administradors de la llista per notificar-los quan un membre s'ha "
-"donat de baixa."
+"Enviat als administradors de la llista per a notificar-los quan un membre "
+"s’ha donat de baixa."
 
 #: template_list.py:79
 msgid "The footer for a digest message."
@@ -2027,13 +2027,13 @@ msgstr "El peu de pàgina per a un missatge de resum."
 
 #: template_list.py:80
 msgid "The header for a digest message."
-msgstr "La capçalera d'un missatge resum."
+msgstr "La capçalera d’un missatge resum."
 
 #: template_list.py:84
 msgid ""
 "The digest “masthead”; i.e. a common introduction for all digest messages."
 msgstr ""
-"El resum \"masthead\"; és a dir, una introducció comuna per a tots els "
+"El resum «masthead»; és a dir, una introducció comuna per a tots els "
 "missatges de resum."
 
 #: template_list.py:89
@@ -2042,7 +2042,7 @@ msgstr "El peu de pàgina per a un missatge normal (no resumit)."
 
 #: template_list.py:93
 msgid "The header for a regular (non-digest) message."
-msgstr "La capçalera d'un missatge normal (no resum)."
+msgstr "La capçalera d’un missatge normal (no resum)."
 
 #: template_list.py:98
 msgid ""
@@ -2059,13 +2059,13 @@ msgstr "El missatge enviat als subscriptors quan cal confirmació de baixa."
 #: template_list.py:110
 msgid "The message sent to subscribers when they are invited to join a list."
 msgstr ""
-"El missatge enviat als subscriptors quan se'ls convida a unir-se a una "
+"El missatge enviat als subscriptors quan se’ls convida a unir-se a una "
 "llista."
 
 #: template_list.py:116
 msgid "The notice sent to a member when they unsubscribe from a mailing list."
 msgstr ""
-"La notificació enviada a un membre quan es dóna de baixa d'una llista de "
+"La notificació enviada a un membre quan es dona de baixa d’una llista de "
 "correu."
 
 #: template_list.py:122
@@ -2073,16 +2073,16 @@ msgid ""
 "The notice sent to a poster when their message is being held for moderator "
 "approval."
 msgstr ""
-"L'avís enviat a un remitent quan el seu missatge es reté per a l'aprovació "
-"del moderador."
+"L’avís enviat a un remitent quan el seu missatge es reté per a l’aprovació "
+"de la moderació."
 
 #: template_list.py:128
 msgid ""
 "Sent to a user when the maximum number of autoresponses has been reached for "
 "that day."
 msgstr ""
-"Enviat a un usuari quan s'ha arribat al nombre màxim d'auto-respostes "
-"d'aquest dia."
+"Enviat a un usuari quan s’ha arribat al nombre màxim d’autorespostes "
+"d’aquest dia."
 
 #: template_list.py:134
 msgid ""
@@ -2097,8 +2097,8 @@ msgid ""
 "A bounce probe sent to a member when their subscription has been disabled "
 "due to bounces."
 msgstr ""
-"Enviada una prova de rebot a un membre quan la seva subscripció s'ha "
-"desactivat a causa de rebots."
+"Una sonda de rebot enviada a un membre quan la seva subscripció s'ha "
+"desactivat a causa dels rebots."
 
 #: template_list.py:146
 msgid ""
@@ -2126,7 +2126,7 @@ msgid ""
 "The notice sent to a member when their membership has been disabled due to "
 "excessive bounces."
 msgstr ""
-"Avís enviat a un membre quan la seva pertinença s'ha desactivat a causa de "
+"Avís enviat a un membre quan la seva pertinença s’ha desactivat a causa de "
 "rebots excessius."
 
 #: templates/403.html:5
@@ -2155,7 +2155,7 @@ msgstr "Error del servidor"
 
 #: templates/500.html:19
 msgid "An error occurred while processing your request."
-msgstr "S'ha produït un error en processar la seva sol·licitud."
+msgstr "S’ha produït un error en processar la vostra sol·licitud."
 
 #: templates/postorius/bans.html:5 templates/postorius/bans.html:10
 msgid "Global Bans"
@@ -2234,7 +2234,7 @@ msgstr "Feliç dia de Mailman!"
 
 #: templates/postorius/domain/confirm_delete.html:5
 msgid "Confirm domain removal"
-msgstr "Confirmar l'eliminació del domini"
+msgstr "Confirmeu l’eliminació del domini"
 
 #: templates/postorius/domain/confirm_delete.html:13
 msgid "Confirm deletion"
@@ -2379,8 +2379,8 @@ msgid ""
 "           "
 msgstr ""
 "\n"
-"           Esteu segur que voleu suprimir la plantilla \"%(name)s\"\n"
-"           per al domini \"%(identifier)s\"?\n"
+"           Esteu segur que voleu suprimir la plantilla «%(name)s»\n"
+"           per al domini «%(identifier)s»?\n"
 "           "
 
 #: templates/postorius/domain/template_index.html:16
@@ -2464,7 +2464,7 @@ msgstr "Nom de la llista"
 
 #: templates/postorius/index.html:88
 msgid "Post address"
-msgstr "Adreça d'enviament"
+msgstr "Adreça d’enviament"
 
 #: templates/postorius/index.html:91 templates/postorius/menu/list_nav.html:68
 #: templates/postorius/menu/list_nav.html:74
@@ -2502,7 +2502,7 @@ msgstr ""
 #: templates/postorius/index.html:148
 msgid "Only admins see unadvertised lists in the list index."
 msgstr ""
-"Només els administradors veuen llistes no anunciades a l'índex de la llista."
+"Només els administradors veuen llistes no anunciades a l’índex de la llista."
 
 #: templates/postorius/index.html:154
 msgid "There are currently no mailing lists."
@@ -2522,7 +2522,7 @@ msgstr "Es perdran totes les configuracions i dades de membres!"
 
 #: templates/postorius/lists/confirm_delete.html:15
 msgid "Archives will NOT be deleted."
-msgstr "Els arxius NO s'eliminaran."
+msgstr "Els arxius NO s’eliminaran."
 
 #: templates/postorius/lists/confirm_delete.html:21
 #, python-format
@@ -2546,7 +2546,7 @@ msgstr "Voleu eliminar %(address)s com a %(role_translated)s?"
 
 #: templates/postorius/lists/confirm_remove_role.html:19
 msgid "Are you sure?"
-msgstr "N'esteu segur?"
+msgstr "N’esteu segur?"
 
 #: templates/postorius/lists/confirm_remove_role.html:22
 #, python-format
@@ -2582,7 +2582,7 @@ msgid ""
 "    "
 msgstr ""
 "\n"
-"    Confirmer l'inscripció de %(addr)s a %(name)s(%(listid)s) :\n"
+"    Confirmeu la inscripció de %(addr)s a %(name)s(%(listid)s):\n"
 "    "
 
 #: templates/postorius/lists/confirm_token.html:16
@@ -2706,17 +2706,17 @@ msgstr "Accepta: Envia el missatge a la llista."
 
 #: templates/postorius/lists/held_messages.html:131
 msgid "Reject: Discard this message and send a rejection notice to the sender."
-msgstr "Rebutja: Descarta el missatge i envia un avís de rebuig a l'emissor."
+msgstr "Rebutja: Descarta el missatge i envia un avís de rebuig a l’emissor."
 
 #: templates/postorius/lists/held_messages.html:134
 msgid "Discard: Silently delete this message without notifying the sender."
 msgstr ""
 "Descarta: Suprimeix de manera silenciosa el missatge sense notificar a "
-"l'emissor."
+"l’emissor."
 
 #: templates/postorius/lists/held_messages.html:139
 msgid "Show Source"
-msgstr "Mostra l'origen"
+msgstr "Mostra l’origen"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
@@ -2728,7 +2728,7 @@ msgstr "Actualment no hi ha missatges retinguts."
 
 #: templates/postorius/lists/held_messages.html:156
 msgid "Message could not be retrieved"
-msgstr "El missatge no s'ha pogut recuperar"
+msgstr "El missatge no s’ha pogut recuperar"
 
 #: templates/postorius/lists/mass_removal.html:14
 msgid "Remove listed users"
@@ -2755,7 +2755,7 @@ msgstr "No hi ha preferències disponibles"
 
 #: templates/postorius/lists/memberoptions.html:16
 msgid "You are not the owner for this list"
-msgstr "No sou el propietari d'aquesta llista"
+msgstr "No sou el propietari d’aquesta llista"
 
 #: templates/postorius/lists/members.html:8
 msgid "List members"
@@ -2786,7 +2786,7 @@ msgstr "Adreça"
 
 #: templates/postorius/lists/members.html:94
 msgid "Delivery Status"
-msgstr "Estat d'entrega"
+msgstr "Estat d’entrega"
 
 #: templates/postorius/lists/members.html:97
 #: templates/postorius/user/subscriptions.html:24
@@ -2905,7 +2905,7 @@ msgstr "Gestiona la subscripció"
 
 #: templates/postorius/lists/summary.html:86
 msgid "Subscribe to this list"
-msgstr "Subscriure's a aquesta llista"
+msgstr "Subscriu-me a aquesta llista"
 
 #: templates/postorius/lists/summary.html:88
 #, python-format
@@ -2919,10 +2919,10 @@ msgid ""
 "            "
 msgstr ""
 "\n"
-"                Per a subscriure-us, podeu enviar un correu electrònic amb "
-"«subscribe» a l'assumpte a\n"
-"                  <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                Per a subscriure-us, podeu enviar un correu electrònic amb «"
+"subscribe» a l’assumpte a\n"
+"                  <a href=\"mailto:%(address)s?subject=Subscribe\">%(address)"
+"s</a>\n"
 "                  o utilitzeu el formulari següent:\n"
 "            "
 
@@ -2997,14 +2997,14 @@ msgid ""
 "     "
 msgstr ""
 "\n"
-"     Segur que voleu suprimir la plantilla \"%(name)s\"\n"
-"     de la llista \"%(identifier)s\"?\n"
+"     Segur que voleu suprimir la plantilla «%(name)s»\n"
+"     de la llista «%(identifier)s»?\n"
 "     "
 
 #: templates/postorius/menu/list_nav.html:24
 #: templates/postorius/menu/list_nav.html:41
 msgid "Pending Approval"
-msgstr "Pendent d'aprovació"
+msgstr "Pendent d’aprovació"
 
 #: templates/postorius/menu/list_nav.html:30
 #: templates/postorius/menu/list_nav.html:44
@@ -3102,8 +3102,8 @@ msgid ""
 "Any options showing as not set here inherit at runtime from your global "
 "preferences (viewable on other tab)"
 msgstr ""
-"Qualsevol opció que aparegui aquí com no establerta s'hereta durant "
-"l'execució des de les vostres preferències globals (visible en una altra "
+"Qualsevol opció que aparegui aquí com no establerta s’hereta durant "
+"l’execució des de les vostres preferències globals (visible en una altra "
 "pestanya)"
 
 #: templates/postorius/user/all.html:20
@@ -3143,8 +3143,8 @@ msgid ""
 "Any options showing as not set inherit at runtime from your global or "
 "address specific preferences (viewable on other tabs)"
 msgstr ""
-"Qualsevol opció que aparegui com no establerta, s'hereta en temps d'execució "
-"de les teves preferències globals o específiques de cada direcció (visible "
+"Qualsevol opció que aparegui com no establerta s’hereta en temps d’execució "
+"de les vostres preferències globals o específiques de cada direcció (visible "
 "en altres pestanyes)"
 
 #: templates/postorius/user/list_options.html:19
@@ -3163,7 +3163,7 @@ msgstr "Configuració de la subscripció"
 
 #: templates/postorius/user/manage.html:8
 msgid "Manage user"
-msgstr "Gestiona l'usuari"
+msgstr "Gestiona l’usuari"
 
 #: templates/postorius/user/manage.html:18
 msgid "Addresses"
@@ -3186,7 +3186,7 @@ msgstr "Rol"
 
 #: templates/postorius/user/manage.html:85
 msgid "User has no subscriptions."
-msgstr "L'usuari no té cap subscripció."
+msgstr "L’usuari no té cap subscripció."
 
 #: templates/postorius/user/manage.html:88
 msgid "Ownerships"
@@ -3194,7 +3194,7 @@ msgstr "Propietat"
 
 #: templates/postorius/user/manage.html:111
 msgid "User has no ownerships."
-msgstr "L'usuari no té cap propietat."
+msgstr "L’usuari no té cap propietat."
 
 #: templates/postorius/user/manage.html:115
 msgid "Web Account"
@@ -3214,7 +3214,7 @@ msgstr "Últim inici de sessió"
 
 #: templates/postorius/user/manage.html:130
 msgid "Date joined"
-msgstr "Data d'incorporació"
+msgstr "Data d’incorporació"
 
 #: templates/postorius/user/manage.html:135
 #: templates/postorius/user/manage.html:138
@@ -3276,7 +3276,7 @@ msgstr "Resum"
 
 #: templatetags/nav_helpers.py:37
 msgid "Confirm Removal of All Members"
-msgstr "Confirmar l'eliminació de tots els membres"
+msgstr "Confirmació de l’eliminació de tots els membres"
 
 #: templatetags/nav_helpers.py:40
 msgid "Address-based Settings"
@@ -3310,12 +3310,12 @@ msgstr "Comprovar els errors següents"
 #: views/domain.py:157
 #, python-format
 msgid "The domain %s has been deleted."
-msgstr "El domini %s s'ha suprimit."
+msgstr "El domini %s s’ha suprimit."
 
 #: views/domain.py:163
 #, python-format
 msgid "The domain could not be deleted: %s"
-msgstr "El domini no s'ha pogut suprimir: %s"
+msgstr "El domini no s’ha pogut suprimir: %s"
 
 #: views/domain.py:185
 msgid "Added {} as an owner for {}"
@@ -3336,7 +3336,7 @@ msgstr "El correu {} ha estat vetat."
 #: views/generic.py:122 views/generic.py:137 views/list.py:1602
 #, python-format
 msgid "An error occurred: %s"
-msgstr "S'ha produït un error: %s"
+msgstr "S’ha produït un error: %s"
 
 #: views/generic.py:125 views/generic.py:139
 #, python-format
@@ -3345,7 +3345,7 @@ msgstr "Dades no vàlides: %s"
 
 #: views/generic.py:132
 msgid "The email {} has been un-banned"
-msgstr "A l'correu electrònic {} se li ha tret el veto"
+msgstr "S’ha deixat de bandejar l’adreça {}"
 
 #: views/list.py:152
 msgid "List {}s"
@@ -3357,7 +3357,7 @@ msgstr "Afegir {}"
 
 #: views/list.py:172
 msgid "No {}s were found matching the search."
-msgstr "No s'han trobat {}s les coincidències amb la cerca."
+msgstr "No s’ha trobat cap {}s que coincideixi amb la cerca."
 
 #: views/list.py:175
 msgid "List has no {}s"
@@ -3365,7 +3365,7 @@ msgstr "La llista no té {}s"
 
 #: views/list.py:188
 msgid "The selected members have been unsubscribed"
-msgstr "Els membres seleccionats s'han donat de baixa"
+msgstr "Els membres seleccionats s’han donat de baixa"
 
 #: views/list.py:194
 msgid "The selected non-members have been removed"
@@ -3374,7 +3374,7 @@ msgstr "S’han eliminat els no-membres seleccionats"
 #: views/list.py:214
 #, python-brace-format
 msgid "{email} has been added with the role {role}"
-msgstr "{email} s'ha afegit amb el rol de {role}"
+msgstr "{email} s’ha afegit amb el rol de {role}"
 
 #: views/list.py:272
 msgid "Member does not exist"
@@ -3382,7 +3382,7 @@ msgstr "El membre no existeix"
 
 #: views/list.py:305
 msgid "The member's preferences have been updated."
-msgstr "Les preferències de membres s'han actualitzat."
+msgstr "Les preferències del membre s’han actualitzat."
 
 #: views/list.py:316
 msgid "No change to the member's moderation."
@@ -3390,7 +3390,7 @@ msgstr "No hi ha cap canvi a la moderació de membres."
 
 #: views/list.py:332
 msgid "The member's moderation settings have been updated."
-msgstr "La configuració de moderació de membres s'ha actualitzat."
+msgstr "La configuració de moderació del membre s’ha actualitzat."
 
 #: views/list.py:548
 msgid "You are not subscribed to {}."
@@ -3402,7 +3402,7 @@ msgstr "Ja estàs subscrit"
 
 #: views/list.py:575
 msgid "Subscription changed to {}"
-msgstr "La subscripció s'ha canviat a {}"
+msgstr "La subscripció s’ha canviat a {}"
 
 #: views/list.py:580
 msgid "Something went wrong. Please try again. {} {}"
@@ -3413,8 +3413,8 @@ msgid ""
 "Your subscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr ""
-"La seva sol·licitud de subscripció s'ha enviat i està a l'espera d'aprovació "
-"del moderador."
+"La vostra sol·licitud de subscripció s’ha enviat i està a l’espera "
+"d’aprovació per part de la moderació."
 
 #: views/list.py:642
 #, python-format
@@ -3437,7 +3437,7 @@ msgstr "Només us podeu donar de baixa vós mateix."
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
 msgstr ""
-"Teniu pendent una sol·licitud de baixa a l'espera d'aprovació per part de la "
+"Teniu pendent una sol·licitud de baixa a l’espera d’aprovació per part de la "
 "moderació."
 
 #: views/list.py:720
@@ -3445,13 +3445,13 @@ msgid ""
 "Your unsubscription request has been submitted and is waiting for moderator "
 "approval."
 msgstr ""
-"La vostra sol·licitud de baixa s'ha enviat i està a l'espera d'aprovació per "
+"La vostra sol·licitud de baixa s’ha enviat i està a l’espera d’aprovació per "
 "part de la moderació."
 
 #: views/list.py:728
 #, python-format
 msgid "%s has been unsubscribed from this list."
-msgstr "%s s'ha donat de baixa d'aquesta llista."
+msgstr "%s s’ha donat de baixa d’aquesta llista."
 
 #: views/list.py:765
 #, python-format
@@ -3474,7 +3474,7 @@ msgstr ""
 #: views/list.py:793 views/list.py:863
 #, python-format
 msgid "The email address %s is not valid."
-msgstr "L'adreça de correu %s no és vàlida."
+msgstr "L’adreça de correu %s no és vàlida."
 
 #: views/list.py:832
 msgid "Please fill out the form correctly."
@@ -3487,7 +3487,7 @@ msgstr "Les adreces {address} s’han donat de baixa de {list}."
 
 #: views/list.py:885
 msgid "The selected messages were accepted"
-msgstr "S'han acceptat els missatges seleccionats"
+msgstr "S’han acceptat els missatges seleccionats"
 
 #: views/list.py:890
 msgid "The selected messages were rejected"
@@ -3495,15 +3495,15 @@ msgstr "Els missatges seleccionats van ser rebutjats"
 
 #: views/list.py:895
 msgid "The selected messages were discarded"
-msgstr "S'han descartat els missatges seleccionats"
+msgstr "S’han descartat els missatges seleccionats"
 
 #: views/list.py:898
 msgid "Message could not be found"
-msgstr "No s'ha trobat el missatge"
+msgstr "No s’ha trobat el missatge"
 
 #: views/list.py:929
 msgid "The message was accepted"
-msgstr "S'ha acceptat el missatge"
+msgstr "S’ha acceptat el missatge"
 
 #: views/list.py:932
 msgid "The message was rejected"
@@ -3523,7 +3523,7 @@ msgstr "Acció de moderació per a {} establerta a {}"
 
 #: views/list.py:960
 msgid "Failed to set moderation action for {}"
-msgstr "No s'ha pogut definir l'acció de moderació per a {}"
+msgstr "No s’ha pogut definir l’acció de moderació per a {}"
 
 #: views/list.py:1016
 msgid "Choose a Domain"
@@ -3539,11 +3539,11 @@ msgstr "La llista de correu ja existeix."
 
 #: views/list.py:1232
 msgid "Subscriptions pending user confirmation"
-msgstr "Subscripcions pendents de confirmació de l'usuari"
+msgstr "Subscripcions pendents de confirmació de l’usuari"
 
 #: views/list.py:1245
 msgid "Subscriptions pending approval"
-msgstr "Subscripcions pendents d'aprovació"
+msgstr "Subscripcions pendents d’aprovació"
 
 #: views/list.py:1258
 msgid "Un-subscriptions pending approval"
@@ -3613,29 +3613,29 @@ msgstr "Processament de rebots"
 
 #: views/list.py:1357
 msgid "Newsgroup Gateway"
-msgstr "Porta d'accés grups de notícies"
+msgstr "Porta d’accés al grup de notícies"
 
 #: views/list.py:1425
 msgid "The settings have been updated."
-msgstr "Els ajustaments s'han actualitzat."
+msgstr "Els paràmetres s’han actualitzat."
 
 #: views/list.py:1428
 msgid "An error occurred: "
-msgstr "S'ha produït un error: "
+msgstr "S’ha produït un error: "
 
 #: views/list.py:1462
 #, python-format
 msgid "The user %(email)s is not in the %(role)s group"
-msgstr "L'usuari %(email)s no es troba en el grup %(role)s"
+msgstr "L’usuari %(email)s no es troba en el grup %(role)s"
 
 #: views/list.py:1469
 msgid "Removing the last owner is impossible"
-msgstr "No es pot eliminar a l'últim propietari"
+msgstr "No es pot eliminar l’últim propietari"
 
 #: views/list.py:1487
 #, python-format
 msgid "The user could not be removed: %(msg)s"
-msgstr "No s'ha pogut eliminar l'usuari: %(msg)s"
+msgstr "No s’ha pogut eliminar l’usuari: %(msg)s"
 
 #: views/list.py:1493
 #, python-format
