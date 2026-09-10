@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-09-10 01:23+0000\n"
+"PO-Revision-Date: 2026-09-10 11:49+0000\n"
 "Last-Translator: Ecron <ecron_89@hotmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ca/>\n"
@@ -637,9 +637,9 @@ msgid ""
 msgstr ""
 "Aquesta és una llista, una per línia, d’adreces i expressions regexp que "
 "encaixen amb les adreces que són acceptables per A: o CC: en lloc de "
-"l’adreça de publicació de la llista quan 'require_explicit_destination' està "
+"l’adreça de publicació de la llista quan «require_explicit_destination» està "
 "activat.  Les entrades són adreces de correu o regexps que encaixen amb "
-"adreces de correus.  Els regexps són entrades que comencen amb \"^\" i "
+"adreces de correus.  Els regexps són entrades que comencen amb «^» i "
 "s’apliquen a cada adreça de destinatari del missatge. La coincidència es "
 "realitza amb la funció re.match() de Python, el que significa que estan "
 "alineades a l’inici de la cadena."
@@ -667,10 +667,10 @@ msgid ""
 "it to the administrative requests queue, notifying the administrator of the "
 "new request, in the process."
 msgstr ""
-"Les proves administratives comprovaran els enviaments per veure si realment "
-"s’entén com a sol·licitud administrativa (com subscriure’s, donar-se de "
-"baixa, etc.), i s’afegiran a la cua de peticions administratives, notificant "
-"a l’administrador de la nova sol·licitud."
+"Les proves administratives comprovaran els enviaments per a veure si "
+"realment s’entén com a sol·licitud administrativa (com subscriure’s, donar-"
+"se de baixa, etc.), i s’afegiran a la cua de peticions administratives, "
+"notificant a l’administrador de la nova sol·licitud."
 
 #: forms/list_forms.py:490
 msgid "Default action to take when a member posts to the list"
@@ -692,11 +692,11 @@ msgid ""
 "Default Processing: run additional checks and accept the message."
 msgstr ""
 "Acció predefinida a dur a terme quan aquest membre enviï a la llista.\n"
-"Reté: reté el missatge fins que un moderador de la llista l'aprovi.\n"
+"Reté: reté el missatge fins que un moderador de la llista l’aprovi.\n"
 "Rebutja: rebutja automàticament el missatge enviant un avís de rebot a "
-"l'autor de l'enviament. El text d'aquest avís es pot configurar.\n"
-"Descarta: descarta el missatge, sense que s'enviï cap notificació a l'autor "
-"de l'enviament.\n"
+"l’autor de l’enviament. El text d’aquest avís es pot configurar.\n"
+"Descarta: descarta el missatge, sense que s’enviï cap notificació a l’autor "
+"de l’enviament.\n"
 "Accepta: accepta qualsevol enviament sense més comprovacions.\n"
 "Processament per defecte: executa comprovacions addicionals i accepta el "
 "missatge."
@@ -717,7 +717,7 @@ msgid ""
 msgstr ""
 "Quan es rep un enviament d’algú que no sigui membre, l’emissor del missatge "
 "es compara amb la llista d’adreces explícitament acceptades, retingudes, "
-"rebutjades (rebotades) i descartardes. Si no es troba cap coincidència, es "
+"rebutjades (rebotades) i descartades. Si no es troba cap coincidència, es "
 "farà aquesta acció."
 
 #: forms/list_forms.py:528
@@ -757,7 +757,7 @@ msgid ""
 "will be held for moderation. This can be used to prevent mass mailings from "
 "being accepted. A value of 0 disables the check."
 msgstr ""
-"Si una publicació té tants destinataris explícits o més (Per: i Cc:), "
+"Si una publicació té tants destinataris explícits o més (To: i Cc:), "
 "l’enviament es retindrà per a ser moderat. Es pot utilitzar per a evitar que "
 "s’acceptin enviaments en bloc. Un valor de 0 inhabilita la comprovació."
 
@@ -892,8 +892,8 @@ msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
 msgstr ""
-"Amb quina freqüència hauria d'incrementar Mailman el número de volum de "
-"resum i restablir el número d'emissió?"
+"Amb quina freqüència hauria d’incrementar Mailman el número de volum de "
+"resum i restablir el número d’emissió?"
 
 #: forms/list_forms.py:683
 msgid "Digest size threshold"
@@ -901,7 +901,7 @@ msgstr "Llindar de la mida dels resums"
 
 #: forms/list_forms.py:685
 msgid "How big in Kb should a digest be before it gets sent out?"
-msgstr "Com de gran, en Kb, ha de ser un resum abans d’enviar-se?"
+msgstr "Com de gran, en kB, ha de ser un resum abans d’enviar-se?"
 
 #: forms/list_forms.py:696
 msgid "DMARC mitigation action"
@@ -982,7 +982,7 @@ msgid ""
 "DMARC mitigation action of reject applies."
 msgstr ""
 "Text per a substituir el motiu predefinit en qualsevol avís de rebuig que "
-"s'enviï quan s'apliqui l'acció de rebuig de la mitigació DMARC."
+"s’enviï quan s’apliqui l’acció de rebuig de la mitigació DMARC."
 
 #: forms/list_forms.py:750
 msgid "DMARC wrapped message text"
@@ -1117,7 +1117,7 @@ msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
 msgstr ""
-"Això es pot establir com a No per a les llistes d'anuncis que no volen "
+"Això es pot establir com a No per a les llistes d’anuncis que no volen "
 "incloure la capçalera List-Post perquè es desaconsellen els enviaments a la "
 "llista."
 
@@ -1131,7 +1131,7 @@ msgid ""
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
 "To: header is added by Mailman or not."
 msgstr ""
-"S’hauria de treure qualsevol capçalera Reply-To: que es trobi en el missatge "
+"Hauria de treure’s qualsevol capçalera Reply-To: que es trobi en el missatge "
 "original? Si és així, es farà independentment de si Mailman afegeix o no una "
 "capçalera explícita Reply-To:."
 
@@ -1426,8 +1426,8 @@ msgid ""
 "on their messages."
 msgstr ""
 "Hauria de notificar Mailman als usuaris sobre els seus missatges retinguts "
-"per a aprovació? Si trieu «No», no s'enviaran notificacions als usuaris "
-"sobre l'aprovació pendent dels seus missatges."
+"per a aprovació? Si trieu «No», no s’enviaran notificacions als usuaris "
+"sobre l’aprovació pendent dels seus missatges."
 
 #: forms/list_forms.py:1075 forms/list_forms.py:1319
 msgid "Send welcome message"
@@ -1444,7 +1444,7 @@ msgstr ""
 "Voleu enviar un missatge de benvinguda als nous membres subscrits? "
 "Desactiveu-ho només si teniu previst subscriure la gent manualment i no "
 "voleu que ho sàpiguen. Establir això a No és més útil per a migrar de manera "
-"transparent llistes d'algun altre gestor de llistes de correu a Mailman.\n"
+"transparent llistes d’algun altre gestor de llistes de correu a Mailman.\n"
 "El text del missatge de benvinguda es pot definir en la pestanya Plantilles."
 
 #: forms/list_forms.py:1089
@@ -1619,7 +1619,7 @@ msgstr ""
 
 #: forms/list_forms.py:1246
 msgid "NNTP Include subject prefix "
-msgstr "NNTP inclou prefix d'assumpte "
+msgstr "NNTP inclou prefix d’assumpte "
 
 #: forms/list_forms.py:1248
 msgid ""
@@ -1647,7 +1647,7 @@ msgstr ""
 "jdoe@example.com\n"
 "&lt;jdoe@example.com&gt;\n"
 "John Doe &lt;jdoe@example.com&gt;\n"
-"\"John Doe\" &lt;jdoe@example.com&gt;\n"
+"«John Doe» &lt;jdoe@example.com&gt;\n"
 "jdoe@example.com (John Doe)\n"
 "Feu servir els tres últims per a associar un nom de visualització amb "
 "l’adreça\n"
@@ -2096,7 +2096,7 @@ msgid ""
 "A bounce probe sent to a member when their subscription has been disabled "
 "due to bounces."
 msgstr ""
-"Una sonda de rebot enviada a un membre quan la seva subscripció s'ha "
+"Una sonda de rebot enviada a un membre quan la seva subscripció s’ha "
 "desactivat a causa dels rebots."
 
 #: template_list.py:146
@@ -2385,7 +2385,7 @@ msgstr ""
 #: templates/postorius/domain/template_index.html:16
 #: templates/postorius/lists/template_list.html:15
 msgid "New Template"
-msgstr "Nova plantilla"
+msgstr "Plantilla nova"
 
 #: templates/postorius/domain/template_index.html:25
 #: templates/postorius/lists/template_list.html:24
@@ -2536,7 +2536,7 @@ msgstr ""
 
 #: templates/postorius/lists/confirm_remove_role.html:5
 msgid "Confirm remove role"
-msgstr "Confirmeu la supresió de rol"
+msgstr "Confirmeu la supressió de rol"
 
 #: templates/postorius/lists/confirm_remove_role.html:15
 #, python-format
@@ -3656,11 +3656,11 @@ msgstr "Les capçaleres coincidents es van modificar correctament."
 
 #: views/list.py:1613
 msgid "New header"
-msgstr "Nova capçalera"
+msgstr "Capçalera nova"
 
 #: views/list.py:1614
 msgid "New pattern"
-msgstr "Nou patró"
+msgstr "Patró nou"
 
 #: views/list.py:1646
 msgid "Invalid confirmation token"
