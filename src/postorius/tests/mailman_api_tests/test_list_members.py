@@ -52,6 +52,11 @@ class ListMembersAccessTest(ViewTestCase):
             )
         self.foo_list.add_owner('owner@example.com')
         self.foo_list.add_moderator('moderator@example.com')
+        # These tests assume the default (moderators-only) roster
+        # visibility, so set it explicitly rather than relying on whatever
+        # Mailman Core's default happens to be.
+        self.foo_list.settings['member_roster_visibility'] = 'moderators'
+        self.foo_list.settings.save()
 
     def test_page_not_accessible_if_not_logged_in(self):
         for role in ['owner', 'moderator', 'member', 'nonmember']:
@@ -139,6 +144,137 @@ class ListMembersAccessTest(ViewTestCase):
             [member.email for member in self.foo_list.nonmembers],
             ['nonmember@example.com'],
         )
+
+
+class ListMembersRosterVisibilityTest(ViewTestCase):
+    """Tests for the list members page access depending on the
+    ``member_roster_visibility`` list setting.
+
+    See https://gitlab.com/mailman/postorius (member roster visibility
+    'public' regression) for context.
+    """
+
+    def setUp(self):
+        super(ListMembersRosterVisibilityTest, self).setUp()
+        self.domain = self.mm_client.create_domain('example.com')
+        self.foo_list = self.domain.create_list('foo')
+        self.superuser = User.objects.create_superuser(
+            'testsu', 'su@example.com', 'testpass'
+        )
+        self.owner = User.objects.create_user(
+            'testowner', 'owner@example.com', 'testpass'
+        )
+        self.moderator = User.objects.create_user(
+            'testmoderator', 'moderator@example.com', 'testpass'
+        )
+        self.member = User.objects.create_user(
+            'testmember', 'member@example.com', 'testpass'
+        )
+        self.nonmember = User.objects.create_user(
+            'testnonmember', 'nonmember@example.com', 'testpass'
+        )
+        for user in (
+            self.superuser,
+            self.owner,
+            self.moderator,
+            self.member,
+            self.nonmember,
+        ):
+            EmailAddress.objects.create(
+                user=user, email=user.email, verified=True
+            )
+        self.foo_list.add_owner('owner@example.com')
+        self.foo_list.add_moderator('moderator@example.com')
+        self.foo_list.subscribe(
+            'member@example.com',
+            pre_verified=True,
+            pre_confirmed=True,
+            pre_approved=True,
+        )
+
+    def _get_list_members_page(self):
+        return self.client.get(
+            reverse(
+                'list_members',
+                args=(
+                    'foo.example.com',
+                    'member',
+                ),
+            )
+        )
+
+    def test_visibility_moderators_only_moderators_can_see(self):
+        self.foo_list.settings['member_roster_visibility'] = 'moderators'
+        self.foo_list.settings.save()
+        expected_status = {
+            'testsu': 200,
+            'testowner': 200,
+            'testmoderator': 200,
+            'testmember': 403,
+            'testnonmember': 403,
+        }
+        for username, status in expected_status.items():
+            self.client.login(username=username, password='testpass')
+            response = self._get_list_members_page()
+            self.assertEqual(
+                response.status_code,
+                status,
+                f'{username} expected {status}, got '
+                f'{response.status_code}',
+            )
+            self.client.logout()
+
+    def test_visibility_members_moderators_and_members_can_see(self):
+        self.foo_list.settings['member_roster_visibility'] = 'members'
+        self.foo_list.settings.save()
+        expected_status = {
+            'testsu': 200,
+            'testowner': 200,
+            'testmoderator': 200,
+            'testmember': 200,
+            'testnonmember': 403,
+        }
+        for username, status in expected_status.items():
+            self.client.login(username=username, password='testpass')
+            response = self._get_list_members_page()
+            self.assertEqual(
+                response.status_code,
+                status,
+                f'{username} expected {status}, got '
+                f'{response.status_code}',
+            )
+            self.client.logout()
+
+    def test_visibility_public_any_logged_in_user_can_see(self):
+        self.foo_list.settings['member_roster_visibility'] = 'public'
+        self.foo_list.settings.save()
+        expected_status = {
+            'testsu': 200,
+            'testowner': 200,
+            'testmoderator': 200,
+            'testmember': 200,
+            'testnonmember': 200,
+        }
+        for username, status in expected_status.items():
+            self.client.login(username=username, password='testpass')
+            response = self._get_list_members_page()
+            self.assertEqual(
+                response.status_code,
+                status,
+                f'{username} expected {status}, got '
+                f'{response.status_code}',
+            )
+            self.client.logout()
+
+    def test_page_not_accessible_if_not_logged_in_regardless_of_visibility(
+        self,
+    ):
+        # Login is always required, even when the roster is public.
+        for visibility in ('moderators', 'members', 'public'):
+            self.foo_list.settings['member_roster_visibility'] = visibility
+            self.foo_list.settings.save()
+            response = self._get_list_members_page()
+            self.assertEqual(response.status_code, 403)
 
 
 class AddRemoveOwnerTest(ViewTestCase):

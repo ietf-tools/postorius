@@ -60,6 +60,8 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 * Guard account_signup navbar links when SOCIALACCOUNT_ONLY=True (See !1117)
 * Fix moderation action can't be set if nonmember is also owner.  (Closes #646)
 * Update help text for Display Name to clarify DMARC usage. (Fixes #629)
+* Fix the member list link and page being unavailable when
+  ``member_roster_visibility`` is set to "Anyone" (``public``). (Closes #657)
 
 Security
 --------
