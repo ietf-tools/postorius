@@ -103,6 +103,8 @@ def set_list_access_props(user, mlist, owner=True, moderator=True):
                     is_list_moderator
                     or user_is_in_list_roster(user, mlist, 'member')
                 )
+            ) or (
+                member_roster_visibility == 'public'
             )
 
 
