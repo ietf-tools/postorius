@@ -4,13 +4,13 @@
 # Szylu <chipolade@gmail.com>, 2020, 2025.
 # Piotr Frankowski <piotr@ten.net.pl>, 2022.
 # Eryk Michalak <gnu.ewm@protonmail.com>, 2023.
-# Tomasz Berner <tom@lodz.pl>, 2025.
+# Tomasz Berner <tom@lodz.pl>, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2025-05-29 15:50+0000\n"
+"PO-Revision-Date: 2026-10-12 10:57+0000\n"
 "Last-Translator: Tomasz Berner <tom@lodz.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/pl/>\n"
@@ -18,10 +18,10 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n"
-"%100<12 || n%100>=14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n"
-"%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
-"X-Generator: Weblate 5.12-dev\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && "
+"(n%100<12 || n%100>=14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
+"n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+"X-Generator: Weblate 2026.10.1.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -639,7 +639,7 @@ msgid ""
 "meaning they are anchored to the start of the string."
 msgstr ""
 "Jest to lista, po jednym w wierszu, adresów i wyrażeń regularnych pasujących "
-"do adresów, które są dopuszczalne w Do: lub DW: zamiast adresu wysyłania "
+"do adresów, które są dopuszczalne w To: lub Cc: zamiast adresu wysyłania "
 "listy, gdy włączona jest opcja „Wymagać Jawnego Adresowania”.  Wpisy to "
 "adresy e-mail lub wyrażenia regularne pasujące do adresów email. Wyrażenia "
 "regularne są wpisami rozpoczynającymi się od „^” i są dopasowywane do "
@@ -655,8 +655,8 @@ msgid ""
 "This checks to ensure that the list posting address or an acceptable alias "
 "explicitly appears in a To: or Cc: header in the post."
 msgstr ""
-"Sprawdza to, czy adres lista lub jej alias jawnie pojawia się w nagłówku Do: "
-"lub DW: w mailu."
+"Sprawdzanie, czy adres listy lub jej alias jawnie pojawia się w nagłówku To: "
+"lub Cc: w mailu."
 
 #: forms/list_forms.py:479
 msgid "Administrivia"
@@ -774,10 +774,8 @@ msgstr ""
 "masowych wysyłek. Wartość 0 wyłącza sprawdzanie."
 
 #: forms/list_forms.py:560
-#, fuzzy
-#| msgid "Discard the message"
 msgid "Discard held posts after"
-msgstr "Zignoruj Wiadomość"
+msgstr "Zignoruj wstrzymane wiadomości po"
 
 #: forms/list_forms.py:563
 msgid ""
@@ -1137,11 +1135,6 @@ msgid "First strip Reply-To"
 msgstr "Wyczyść pole Reply-To"
 
 #: forms/list_forms.py:856
-#, fuzzy
-#| msgid ""
-#| "Should any existing Reply-To: header found in the original message be "
-#| "stripped? If so, this will be done regardless of whether an explict Reply-"
-#| "To: header is added by Mailman or not."
 msgid ""
 "Should any existing Reply-To: header found in the original message be "
 "stripped? If so, this will be done regardless of whether an explicit Reply-"
@@ -1149,7 +1142,7 @@ msgid ""
 msgstr ""
 "Czy każdy istniejący nagłówek Reply-To: znaleziony w oryginalnej wiadomości "
 "powinien zostać usunięty? Jeśli tak, zostanie to zrobione niezależnie od "
-"tego, czy nagłówek Reply-To: zostanie dodany przez Mailmana, czy nie."
+"tego, czy nagłówek Reply-To: jawnie zostanie dodany przez Mailmana, czy nie."
 
 #: forms/list_forms.py:862 forms/list_forms.py:868
 msgid "Reply goes to list"
@@ -1172,33 +1165,6 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "Ustaw nagłówek Reply-to; nie dodawaj Cc"
 
 #: forms/list_forms.py:873
-#, fuzzy
-#| msgid ""
-#| "Where are replies to list messages directed? No Munging is strongly "
-#| "recommended for most mailing lists. \n"
-#| "This option controls what Mailman does to the Reply-To: header in "
-#| "messages flowing through this mailing list. When set to No Munging, no "
-#| "Reply-To: header is added by Mailman, although if one is present in the "
-#| "original message, it is not stripped. Setting this value to either Reply "
-#| "to List, Explicit Reply, or Reply Only causes Mailman to insert a "
-#| "specific Reply-To: header in all messages, overriding the header in the "
-#| "original message if necessary (Explicit Reply inserts the value of "
-#| "reply_to_address). Explicit Reply-to set; no Cc added is useful "
-#| "forannounce-only lists where you want to avoid someone replying to the "
-#| "list address. There are many reasons not to introduce or override the "
-#| "Reply-To: header. One is that some posters depend on their own Reply-To: "
-#| "settings to convey their valid return address. Another is that modifying "
-#| "Reply-To: makes it much more difficult to send private replies. See <a "
-#| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
-#| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-#| "Some mailing lists have restricted posting privileges, with a parallel "
-#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
-#| "where software changes are posted by a revision control system, but "
-#| "discussion about the changes occurs on a developers mailing list. To "
-#| "support these types of mailing lists, select Explicit Reply and set the "
-#| "Reply-To: address option to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1230,29 +1196,32 @@ msgstr ""
 "Gdzie kierowane są odpowiedzi na wiadomości z listy? W przypadku większości "
 "list mailingowych zdecydowanie zaleca się wybranie opcji „Nie modyfikuj\".\n"
 "Ta opcja kontroluje, co Mailman robi z nagłówkiem Reply-To: w wiadomościach "
-"przepływających przez tę listę mailingową. Po ustawieniu na „Nie modyfikuj"
-"\", nagłówek Reply-To: nie jest dodawany przez Mailmana, jeśli jest obecny w "
-"oryginalnej wiadomości, nie jest usuwany. Ustawienie tej wartości na "
-"„Odpowiedź trafia do listy” powoduje, że Mailman wstawia określony nagłówek "
-"Reply-To: we wszystkich wiadomościach, zastępując nagłówek w oryginalnej "
-"wiadomości, jeśli to konieczne dodawany jest nagłówek Reply-to. „Ustaw "
-"nagłówek Reply-to; nie dodawaj Cc” jest przydatny dla list rozsyłających "
-"tylko komunikaty, w takim przypadku pozwala to uniknąć odpowiadania na adres "
-"listy. Istnieje wiele powodów, dla których nie należy dodawać lub zastępować "
-"nagłówka Reply-To:. Jednym z nich jest to, że niektórzy użytkownicy polegają "
-"na własnych ustawieniach Reply-To:, aby przekazać swój prawidłowy adres "
-"zwrotny. Innym jest to, że modyfikacja Reply-To: znacznie utrudnia wysyłanie "
-"prywatnych odpowiedzi. Patrz<a href=\"http://marc.merlins.org/netrants/reply-"
-"to-harmful.html\">`Reply-To' Munging Considered Harmful</a> ogólna dyskusja "
-"na temat tego problemu. Patrz <a href=\"http://marc.merlins.org/netrants/"
-"reply-to-useful.html\">`Reply-To' Munging Considered Useful</a> zdanie "
-"odebne w tym temacie. Niektóre listy mailingowe mają ograniczone uprawnienia "
-"do publikowania, a równolegle istnieje listą poświęconą dyskusjom. "
-"Przykładami mogą być listy typu `patches' lub `checkin', gdzie zmiany w "
-"oprogramowaniu są publikowane przez system kontroli wersji, ale dyskusja na "
-"temat zmian odbywa się na liście mailingowej deweloperów. Aby obsługiwać "
-"tego typu listy mailingowe, wybierz opcję „Adres zwrotny Reply-to” i ustaw "
-"adres zwrotny tak, aby wskazywała na listę równoległą."
+"przepływających przez tę listę mailingową. Po ustawieniu na „Nie "
+"modyfikuj\", nagłówek Reply-To: nie jest dodawany przez Mailmana, jeśli jest "
+"obecny w oryginalnej wiadomości, czy będzie usunięty zależy od ustawienia "
+"\"Wyczyść pole Reply-To\" . Ustawienie tej wartości na „Odpowiedź trafia do "
+"listy” lub wybranie którejś z opcji \"Ustaw nagłówek\" powoduje, że Mailman "
+"wstawia określony nagłówek Reply-To: we wszystkich wiadomościach, dodając "
+"lub zastępując nagłówek w oryginalnej wiadomości, w zależności od ustawienia "
+"\"Wyczyść pole Reply-To\". \"Ustaw nagłówek Reply-to\" wstawia adres "
+"wskazany w \"Adres zwrotny Reply-to\" tym polu, „Ustaw nagłówek Reply-to; "
+"nie dodawaj Cc” jest przydatny dla list rozsyłających tylko komunikaty, w "
+"takim przypadku pozwala to uniknąć odpowiadania na adres listy. Istnieje "
+"wiele powodów, dla których nie należy dodawać lub zastępować nagłówka Reply-"
+"To:. Jednym z nich jest to, że niektórzy użytkownicy polegają na własnych "
+"ustawieniach Reply-To:, aby przekazać swój prawidłowy adres zwrotny. Innym "
+"jest to, że modyfikacja Reply-To: znacznie utrudnia wysyłanie prywatnych "
+"odpowiedzi. Patrz<a href=\"http://marc.merlins.org/netrants/reply-to-"
+"harmful.html\">`Reply-To' Munging Considered Harmful</a> ogólna dyskusja na "
+"temat tego problemu. Patrz <a href=\"http://marc.merlins.org/netrants/reply-"
+"to-useful.html\">`Reply-To' Munging Considered Useful</a> zdanie odebne w "
+"tym temacie. Niektóre listy mailingowe mają ograniczone uprawnienia do "
+"publikowania, a równolegle istnieje listą poświęconą dyskusjom. Przykładami "
+"mogą być listy typu `patches' lub `checkin', gdzie zmiany w oprogramowaniu "
+"są publikowane przez system kontroli wersji, ale dyskusja na temat zmian "
+"odbywa się na liście mailingowej deweloperów. Aby obsługiwać tego typu listy "
+"mailingowe, wybierz opcję „Adres zwrotny Reply-to” i ustaw adres zwrotny "
+"tak, aby wskazywała na listę równoległą."
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1368,7 +1337,7 @@ msgstr "Odpowiedz i kontynuuj przetwarzanie"
 
 #: forms/list_forms.py:1002
 msgid "Respond and discard message"
-msgstr "Odpowiedz i odrzuć wiadomość"
+msgstr "Odpowiedz i zignoruj wiadomość"
 
 #: forms/list_forms.py:1003
 msgid "No automatic response"
@@ -1424,7 +1393,7 @@ msgid ""
 msgstr ""
 "Czy Mailman powinien wysyłać automatyczną odpowiedź na wiadomości e-mail "
 "wysłane na adres *-request? Jeśli wybierzesz tak, zdecyduj, czy chcesz, aby "
-"Mailman odrzucił oryginalną wiadomość e-mail, czy przekazał ją dalej do "
+"Mailman zignorował oryginalną wiadomość e-mail, czy przekazał ją dalej do "
 "systemu jako normalne polecenie dla listy."
 
 #: forms/list_forms.py:1046
@@ -1595,6 +1564,10 @@ msgid ""
 "DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
 "list_display_name <list@example.com>\")."
 msgstr ""
+"Wyświetlana nazwa to nazwa widoczna w interfejsie internetowym; jest ona "
+"również wykorzystywana w mechanizmie łagodzenia skutków DMARC (np. jako "
+"część nazwy wyświetlanej, jak w przypadku „From: poster via "
+"list_display_name <list@example.com>”)."
 
 #: forms/list_forms.py:1178
 msgid "Subject prefix"
@@ -2176,11 +2149,11 @@ msgstr "Ta strona albo nie istnieje, albo została przeniesiona gdzie indziej."
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "Zbyt Wiele Żądań"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
-msgstr ""
+msgstr "Wysyłasz zbyt wiele żądań."
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2518,12 +2491,12 @@ msgstr "Prośby subskrypcyjne"
 #: templates/postorius/index.html:106
 msgid "This list is unadvertised and hidden from non-admins."
 msgstr ""
+"Ta lista nie jest publiczna i jest ukryta przed użytkownikami niebędącymi "
+"administratorami."
 
 #: templates/postorius/index.html:107
-#, fuzzy
-#| msgid "Create list"
 msgid "Private list"
-msgstr "Utwórz listę"
+msgstr "Lista prywatna"
 
 #: templates/postorius/index.html:143
 msgid ""
@@ -2670,20 +2643,22 @@ msgstr "Akceptuj"
 
 #: templates/postorius/lists/held_messages.html:31
 msgid "Accept: Deliver the selected messages to the list."
-msgstr ""
+msgstr "Akceptuj: Wyślij wybrane wiadomości do listy."
 
 #: templates/postorius/lists/held_messages.html:34
 msgid ""
 "Reject: Discard the messages and send a rejection notice to each sender."
 msgstr ""
+"Odrzuć: Odrzuć wiadomości i wyślij powiadomienie o odrzuceniu do każdego "
+"nadawcy."
 
 #: templates/postorius/lists/held_messages.html:37
 msgid "Discard: Silently delete the messages without notifying the senders."
-msgstr ""
+msgstr "Zignoruj: Odrzuć wiadomości bez powiadamiania nadawców."
 
 #: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
-msgstr "Kliknij temat wiadomości, aby uzyskać więcej opcji."
+msgstr "Kliknij temat wiadomości, aby wyświetlić więcej opcji."
 
 #: templates/postorius/lists/held_messages.html:47
 msgid "Subject"
@@ -2732,19 +2707,20 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:128
 msgid "Accept: Deliver this message to the list."
-msgstr ""
+msgstr "Zaakceptuj: Prześlij tę wiadomość na listę."
 
 #: templates/postorius/lists/held_messages.html:131
 msgid "Reject: Discard this message and send a rejection notice to the sender."
 msgstr ""
+"Odrzuć: Odrzuć tę wiadomość i wyślij nadawcy powiadomienie o odrzuceniu."
 
 #: templates/postorius/lists/held_messages.html:134
 msgid "Discard: Silently delete this message without notifying the sender."
-msgstr ""
+msgstr "Zignoruj: Usuń tę wiadomość bez powiadamiania nadawcy."
 
 #: templates/postorius/lists/held_messages.html:139
 msgid "Show Source"
-msgstr ""
+msgstr "Pokaż Żródło"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
@@ -2802,10 +2778,8 @@ msgid "Remove Selected"
 msgstr "Usuń Wybrane"
 
 #: templates/postorius/lists/members.html:85
-#, fuzzy
-#| msgid "Select Email"
 msgid "Select all entries"
-msgstr "Wybierz Email"
+msgstr "Wybierz wszystkie wpisy"
 
 #: templates/postorius/lists/members.html:90
 #: templates/postorius/user/address_preferences.html:32
@@ -3394,10 +3368,8 @@ msgid "The selected members have been unsubscribed"
 msgstr "Wybrani członkowie zostali wypisani z subskrypcji"
 
 #: views/list.py:194
-#, fuzzy
-#| msgid "The selected members have been unsubscribed"
 msgid "The selected non-members have been removed"
-msgstr "Wybrani członkowie zostali wypisani z subskrypcji"
+msgstr "Wybrani nie-członkowie zostali usunięci"
 
 #: views/list.py:214
 #, python-brace-format
