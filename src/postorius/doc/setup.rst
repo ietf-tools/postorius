@@ -12,7 +12,7 @@ Installation
 Install Postorius
 =================
 
-Postorius supports Python 3.6+ and Django 2.2+. This information could however
+Postorius supports Python 3.10+ and Django 5.2+. This information could however
 be out-of-date at a future time. Please refer to the setup.py for the
 latest supported version of Django.
 

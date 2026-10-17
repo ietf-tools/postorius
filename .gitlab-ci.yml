@@ -20,14 +20,6 @@ test-django52:
   script:
     - tox -e "py$PYTHON_VER-django52-git"
 
-test-django42:
-  stage: test
-  parallel:
-    matrix:
-      - PYTHON_VER: ["310", "311", "312"]
-  script:
-    - tox -e "py$PYTHON_VER-django42-git"
-
 released:
   stage: test
   allow_failure: true

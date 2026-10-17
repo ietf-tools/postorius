@@ -37,9 +37,9 @@ along with mailman.client. If not, see <http://www.gnu.org/licenses/>.
 Requirements
 ============
 
-Postorius requires Python 3.9+.
+Postorius requires Python 3.10+.
 
-The minimum Django version is 4.2.
+The minimum Django version is 5.2.
 
 Postorius needs a running version of GNU Mailman version 3.3.10.
 
