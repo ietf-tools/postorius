@@ -54,7 +54,7 @@ master_doc = 'index'
 
 # General information about the project.
 project = 'Postorius'
-copyright = '2012, The Free Software Foundation'
+copyright = '2026, The Free Software Foundation'
 
 # The version info for the project you're documenting, acts as replacement for
 # |version| and |release|, also used in various other places throughout the
@@ -240,7 +240,7 @@ man_pages = [
 epub_title = 'postorius'
 epub_author = 'Mailman Coders'
 epub_publisher = 'Mailman Coders'
-epub_copyright = '2012, The Free Software Foundation'
+epub_copyright = '2026, The Free Software Foundation'
 
 # The language of the text. It defaults to the language option
 # or en if the language is not set.

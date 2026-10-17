@@ -2,7 +2,7 @@
 Deployment
 ============
 
-Postorius support Python 3.6+ and Django 2.2+.
+Postorius support Python 3.10+ and Django 5.2+.
 
 Head over to `Mailman Suite installation guide
 <https://docs.mailman3.org/en/latest/install/install.html>`_ for a detailed
