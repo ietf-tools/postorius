@@ -17,6 +17,7 @@
 
 import os
 import tempfile
+import time
 from unittest.mock import MagicMock
 from urllib.parse import (
     parse_qsl,
@@ -148,6 +149,21 @@ class ViewTestCase(TransactionTestCase):
             d.delete()
         for u in self.mm_client.users:
             u.delete()
+
+    def _wait_until(self, condition_func, timeout=5, interval=0.1):
+        end_time = time.monotonic() + timeout
+        while time.monotonic() < end_time:
+            if condition_func():
+                return
+            time.sleep(interval)
+        self.fail(f'Timed out before conditions were met ({timeout} seconds)')
+
+    def _wait_for_processing(self, queue):
+        self._wait_until(lambda: len(queue.files) == 0)
+
+    def _wait_for_held_message(self, mlist):
+        # Wait for the message to land in held queue.
+        self._wait_until(lambda: len(mlist.held) > 0)
 
     def assertHasSuccessMessage(self, response, count=1):
         msgs = get_flash_messages(response)

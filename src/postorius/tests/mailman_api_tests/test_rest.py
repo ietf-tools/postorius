@@ -17,7 +17,6 @@
 # Postorius.  If not, see <http://www.gnu.org/licenses/>.
 #
 import json
-import time
 from email import message_from_bytes, message_from_file
 
 from django.contrib.auth.models import User
@@ -89,15 +88,17 @@ class TestGetHeldMessage(ViewTestCase):
             user=self.su, email=self.su.email, verified=True
         )
         self.domain = self.mm_client.create_domain('example.com')
-        self.foo_list = self.domain.create_list('foo')
+        self.mlist = self.domain.create_list('foo')
         self.inq = self.mm_client.queues['in']
         with open(get_test_file('test-email-attachment.txt')) as fp:
             message = message_from_file(fp)
         # Now, we inject a non-member post to this email list to simulate a
         # held message.
         self.inq.inject('foo.example.com', message.as_string())
-        # We sleep till this message is processed and held.
-        time.sleep(2)
+        # Wait for the message to be processed.
+        self._wait_for_processing(self.inq)
+        # Wait for message to show up in held queue.
+        self._wait_for_held_message(self.mlist)
 
     def test_get_held_message(self):
         self.client.login(username='alice', password='testpass')

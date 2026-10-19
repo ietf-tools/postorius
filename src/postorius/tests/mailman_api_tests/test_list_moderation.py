@@ -16,8 +16,6 @@
 # You should have received a copy of the GNU General Public License along with
 # Postorius.  If not, see <http://www.gnu.org/licenses/>.
 
-import time
-
 from django.contrib.auth.models import User
 from django.urls import reverse
 
@@ -39,20 +37,6 @@ class HeldMessageTest(ViewTestCase):
             user=self.superuser, email=self.superuser.email, verified=True
         )
         self.client.login(username='su', password='pwd')
-
-    def _wait_for_processing(self, queue):
-        while True:
-            if len(queue.files) == 0:
-                break
-            time.sleep(0.1)
-
-    def _wait_for_held_message(self, mlist):
-        # Wait for the message to land in held queue.
-        while True:
-            all_held = mlist.held
-            if len(all_held) > 0:
-                break
-            time.sleep(0.1)
 
     def test_accept_held_messages(self):
         # Test that held messages are visible.

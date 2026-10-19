@@ -18,7 +18,6 @@
 #
 
 import sys
-import time
 from unittest import skipIf
 
 from django import __version__
@@ -72,15 +71,8 @@ Hello.
         inq = self.mm_client.queues['in']
         inq.inject('test_list.example.com', msg)
         # Wait for the message to be processed.
-        while True:
-            if len(inq.files) == 0:
-                break
-            time.sleep(0.1)
+        self._wait_for_processing(inq)
         # Wait for message to show up in held queue.
-        while True:
-            all_held = self.mlist.held
-            if len(all_held) > 0:
-                break
-            time.sleep(0.1)
-
+        self._wait_for_held_message(self.mlist)
+        # Check that there is a held message.
         self.assertEqual(held_count(self.mlist), 1)
