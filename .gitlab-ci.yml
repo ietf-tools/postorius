@@ -16,7 +16,7 @@ test-django52:
   stage: test
   parallel:
     matrix:
-      - PYTHON_VER: ["310", "311", "312", "313"]
+      - PYTHON_VER: ["311", "312", "313"]
   script:
     - tox -e "py$PYTHON_VER-django52-git"
 

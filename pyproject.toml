@@ -21,7 +21,7 @@ dependencies = [
     "readme_renderer[md]",
 ]
 license = {text = "GPLv3"}
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 
 [project.urls]
 Homepage = " https://gitlab.com/mailman/postorius"
