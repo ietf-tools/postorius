@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-10-18 19:10+0000\n"
+"PO-Revision-Date: 2026-10-26 06:24+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -32,7 +32,7 @@ msgid ""
 msgstr ""
 "Den domän från vilken du vill att webbgränssnittet ska visas. Den kan vara "
 "densamma som eller skilja sig från e-postvärden. Du kan redigera listan över "
-"tillgängliga webbhotell <a href=\"%s\">här</a>."
+"tillgängliga webbvärdar <a href=\"%s\">här</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -127,7 +127,7 @@ msgstr "Inaktiverad av ägaren"
 
 #: forms/fields.py:47
 msgid "Disabled by Bounces"
-msgstr "Inaktiverad av studsande e-post"
+msgstr "Inaktiverad på grund av returer"
 
 #: forms/fields.py:48
 msgid "Disabled from MM<2.1"
@@ -278,7 +278,7 @@ msgstr "Ange ett giltigt listnamn."
 
 #: forms/list_forms.py:77
 msgid "Initial list owner address"
-msgstr "Ägarens adress för initial lista"
+msgstr "Den första listägarens adress"
 
 #: forms/list_forms.py:79
 msgid "Please enter the list owner's email address."
@@ -377,7 +377,7 @@ msgstr "Moderera"
 
 #: forms/list_forms.py:236
 msgid "Confirm, then moderate"
-msgstr "Bekräfta och sedan moderera"
+msgstr "Bekräfta, sedan moderera"
 
 #: forms/list_forms.py:246
 msgid "Subscription Policy"
@@ -393,11 +393,11 @@ msgid ""
 "needs to authorize."
 msgstr ""
 "Öppen: Prenumerationer läggs till automatiskt\n"
-"Bekräfta: Prenumeranter måste bekräfta prenumerationen med hjälp av ett e-"
+"Bekräfta: Prenumeranter måste bekräfta prenumerationen via ett e-"
 "postmeddelande som skickas till dem\n"
 "Moderera: Moderatorer måste godkänna varje prenumeration manuellt.\n"
-"Bekräfta och sedan moderera: Först måste prenumeranterna bekräfta, sedan "
-"måste en moderator godkänna."
+"Bekräfta, sedan moderera: Först måste prenumeranten bekräfta och sedan måste "
+"en moderator godkänna."
 
 #: forms/list_forms.py:260
 msgid "Un-Subscription Policy"
@@ -413,11 +413,11 @@ msgid ""
 "needs to authorize."
 msgstr ""
 "Öppen: Avprenumerationer sker automatiskt\n"
-"Bekräfta: Prenumeranter måste bekräfta avregistreringen med hjälp av ett e-"
+"Bekräfta: Prenumeranter måste bekräfta avprenumerationen via ett e-"
 "postmeddelande som skickas till dem\n"
-"Måttlig: Moderatorer måste godkänna varje avprenumeration manuellt.\n"
-"Bekräfta och sedan moderera: Först måste prenumeranterna bekräfta, sedan "
-"måste en moderator godkänna."
+"Moderera: Moderatorer måste godkänna varje avprenumeration manuellt.\n"
+"Bekräfta, sedan moderera: Först måste prenumeranten bekräfta och sedan måste "
+"en moderator godkänna."
 
 #: forms/list_forms.py:278 forms/list_forms.py:779
 #: templates/postorius/lists/held_messages.html:35
@@ -429,11 +429,11 @@ msgstr "Förkasta"
 
 #: forms/list_forms.py:279
 msgid "List Admins"
-msgstr "Lista över administratörer"
+msgstr "Listadministratörer"
 
 #: forms/list_forms.py:280
 msgid "Site Admin"
-msgstr "Platsadmin"
+msgstr "Platsadministratör"
 
 #: forms/list_forms.py:284 forms/list_forms.py:316 forms/list_forms.py:327
 #: forms/list_forms.py:338 forms/list_forms.py:467 forms/list_forms.py:477
@@ -463,17 +463,16 @@ msgstr "Nej"
 
 #: forms/list_forms.py:286
 msgid "Process Bounces"
-msgstr "Behandla studsande e-post"
+msgstr "Behandla returmeddelanden"
 
 #: forms/list_forms.py:288
 msgid ""
 "Specifies whether or not this list should do automatic bounce processing."
-msgstr ""
-"Anger om den här listan ska göra automatisk studsbearbetning eller inte."
+msgstr "Anger om listan ska behandla returmeddelanden automatiskt."
 
 #: forms/list_forms.py:295
 msgid "Bounce score threshold"
-msgstr "Tröskelvärde för betyg för studsande e-post"
+msgstr "Tröskelvärde för returpoäng"
 
 #: forms/list_forms.py:298
 msgid ""
@@ -481,13 +480,13 @@ msgid ""
 "automatically disabled. When the subscription is  re-enabled, their bounce "
 "score will be reset to zero."
 msgstr ""
-"Detta är den studspoäng över vilken en medlems prenumeration automatiskt "
-"inaktiveras. När prenumerationen återaktiveras kommer deras studspoäng att "
-"återställas till noll."
+"När en medlems returpoäng överstiger detta värde inaktiveras prenumerationen "
+"automatiskt. När prenumerationen återaktiveras återställs returpoängen till "
+"noll."
 
 #: forms/list_forms.py:305
 msgid "Bounce info stale after"
-msgstr "Information om studsande e-post föråldrad efter"
+msgstr "Returinformation blir inaktuell efter"
 
 #: forms/list_forms.py:308
 msgid ""
@@ -495,13 +494,13 @@ msgid ""
 "stale. If no new bounces have been received in the interim, the bounce score "
 "is reset to zero. This value must be an integer. "
 msgstr ""
-"Det antal dagar efter vilket en medlems studsinformation anses vara "
-"inaktuell. Om inga nya studsar har mottagits under tiden återställs "
-"studspoängen till noll. Detta värde måste vara ett heltal. "
+"Antalet dagar innan en medlems returinformation anses inaktuell. Om inga nya "
+"returmeddelanden har kommit under tiden återställs returpoängen till noll. "
+"Värdet måste vara ett heltal. "
 
 #: forms/list_forms.py:318
 msgid "Notify owner on bounce increment"
-msgstr "Meddela ägaren om ökning av studsande e-post"
+msgstr "Meddela ägaren när returpoängen ökar"
 
 #: forms/list_forms.py:320
 msgid ""
@@ -509,8 +508,8 @@ msgid ""
 "member's bounce score is incremented, but to a value less than their bounce "
 "threshold. "
 msgstr ""
-"Det här alternativet styr om listägaren ska meddelas när en medlems "
-"studspoäng ökas, men till ett värde som är lägre än studströskeln. "
+"Det här alternativet styr om listägaren meddelas när en medlems returpoäng "
+"ökar men fortfarande ligger under tröskelvärdet. "
 
 #: forms/list_forms.py:329
 msgid "Notify owner on disable"
@@ -522,9 +521,9 @@ msgid ""
 "member's subscription is automatically disabled due to their bounce "
 "threshold being reached. "
 msgstr ""
-"Det här alternativet styr om listägaren ska meddelas när en medlems "
-"prenumeration automatiskt inaktiveras på grund av att deras studströskel har "
-"uppnåtts. "
+"Det här alternativet styr om listägaren meddelas när en medlems "
+"prenumeration inaktiveras automatiskt eftersom tröskelvärdet för returpoäng "
+"har nåtts. "
 
 #: forms/list_forms.py:340
 msgid "Notify owner on removal"
@@ -536,12 +535,12 @@ msgid ""
 "is removed from the list after their disabled notifications have been "
 "exhausted. "
 msgstr ""
-"Det här alternativet styr om listans ägare ska meddelas när en medlem tas "
-"bort från listan efter att de inaktiverade meddelandena har förbrukats. "
+"Det här alternativet styr om listägaren ska meddelas när en medlem tas bort "
+"från listan efter att alla aviseringar om inaktiveringen har skickats. "
 
 #: forms/list_forms.py:351
 msgid "Forward unrecognized bounces"
-msgstr "Vidarebefordra okända studsar"
+msgstr "Vidarebefordra returmeddelanden som inte känns igen"
 
 #: forms/list_forms.py:353
 msgid ""
@@ -549,13 +548,13 @@ msgid ""
 "List Admins: Send to the list owners and moderators\n"
 "Site Admin: Send to the site's configured site_owner"
 msgstr ""
-"Förkasta: Oigenkända studsar kommer att förkastas\n"
-"Administratörer av listan: Skicka till listans ägare och moderatorer\n"
+"Förkasta: Returmeddelanden som inte känns igen förkastas\n"
+"Listadministratörer: Skicka till listans ägare och moderatorer\n"
 "Platsadministratör: Skicka till platsens konfigurerade site_owner"
 
 #: forms/list_forms.py:360
 msgid "Bounce disabled warnings interval"
-msgstr "Varningsintervall för inaktivering vid studsande e-post"
+msgstr "Intervall mellan meddelanden om inaktivering"
 
 #: forms/list_forms.py:362
 msgid "The number of days between each disabled notification."
@@ -563,7 +562,7 @@ msgstr "Antal dagar mellan varje meddelande om inaktivering."
 
 #: forms/list_forms.py:367
 msgid "Bounce disable warnings"
-msgstr "Inaktiveringsvarningar för studsande e-post"
+msgstr "Antal meddelanden om inaktivering"
 
 #: forms/list_forms.py:370
 msgid ""
@@ -572,10 +571,9 @@ msgid ""
 "an address from the list once their bounce score exceeds the threshold. This "
 "value must be an integer. "
 msgstr ""
-"Antalet meddelanden som en inaktiverad medlem ska få innan adressen tas bort "
-"från sändlistan. Ställ in detta på 0 för att omedelbart ta bort en adress "
-"från listan när deras studspoäng överskrider tröskelvärdet. Detta värde "
-"måste vara ett heltal. "
+"Antalet meddelanden som en inaktiverad medlem får innan adressen tas bort "
+"från sändlistan. Ange 0 för att ta bort adressen direkt när returpoängen "
+"överstiger tröskelvärdet. Värdet måste vara ett heltal. "
 
 #: forms/list_forms.py:387
 msgid "Public archives"
@@ -637,13 +635,13 @@ msgid ""
 "message. The matching is performed with Python's re.match() function, "
 "meaning they are anchored to the start of the string."
 msgstr ""
-"Detta är en lista, en per rad, med adresser och regexps-matchande adresser "
-"som kan accepteras i To: eller Cc: i stället för adressen till listan när "
-"`require_explicit_destination' är aktiverat.  Posterna är antingen e-"
-"postadresser eller regexps som matchar e-postadresser.  Regexps är poster "
-"som börjar med `^' och matchas mot varje mottagaradress i meddelandet. "
-"Matchningen utförs med Pythons re.match()-funktion, vilket innebär att de är "
-"förankrade i början av strängen."
+"Ange en adress eller ett reguljärt uttryck per rad. Dessa adresser får stå i "
+"To: eller Cc: i stället för listans inläggsadress när "
+"require_explicit_destination är aktiverat. Posterna är antingen e-"
+"postadresser eller reguljära uttryck som matchar e-postadresser. Reguljära "
+"uttryck börjar med ^ och jämförs med varje mottagaradress i meddelandet. "
+"Matchningen görs med Pythons re.match(), vilket innebär att den börjar vid "
+"strängens början."
 
 #: forms/list_forms.py:469
 msgid "Require Explicit Destination"
@@ -654,8 +652,8 @@ msgid ""
 "This checks to ensure that the list posting address or an acceptable alias "
 "explicitly appears in a To: or Cc: header in the post."
 msgstr ""
-"Detta kontrollerar att inläggsadressen för listan eller ett godtagbart alias "
-"uttryckligen visas i en To: eller Cc: rubrik i inlägget."
+"Kontrollerar att listans inläggsadress eller ett godtagbart alias "
+"uttryckligen finns i inläggets To:- eller Cc:-fält."
 
 #: forms/list_forms.py:479
 msgid "Administrivia"
@@ -668,10 +666,9 @@ msgid ""
 "it to the administrative requests queue, notifying the administrator of the "
 "new request, in the process."
 msgstr ""
-"Administrativa uppgiftstester kontrollerar inlägg för att se om det "
-"verkligen är menat som en administrativ begäran (som att prenumerera, "
-"avsluta prenumerationen etc.) och lägger till det i kön för administrativa "
-"begäranden och meddelar administratören om den nya begäran i processen."
+"Kontrollerar om ett inlägg egentligen är en administrativ begäran, till "
+"exempel om att börja eller avsluta en prenumeration. Sådana begäranden läggs "
+"i kön för administrativa ärenden och administratören meddelas."
 
 #: forms/list_forms.py:490
 msgid "Default action to take when a member posts to the list"
@@ -692,15 +689,13 @@ msgid ""
 "Accept: accepts any postings without any further checks.\n"
 "Default Processing: run additional checks and accept the message."
 msgstr ""
-"Standardåtgärd som ska vidtas när en medlem gör ett inlägg på listan.\n"
-"Håll kvar: Detta håller meddelandet för godkännande av listans moderatorer.\n"
-"Avvisa: Detta avvisar automatiskt meddelandet genom att skicka ett "
-"avvisningsmeddelande till inläggets författare. Texten i "
-"avvisningsmeddelandet kan konfigureras av dig.\n"
-"Förkasta: meddelandet förkastas helt enkelt, utan att något meddelande "
-"skickas till inläggets författare.\n"
-"Acceptera: accepterar alla inlägg utan några ytterligare kontroller.\n"
-"Standardbehandling: kör ytterligare kontroller och accepterar meddelandet."
+"Standardåtgärd när en medlem skickar ett inlägg till listan.\n"
+"Håll kvar: Meddelandet väntar på godkännande av listans moderatorer.\n"
+"Avvisa: Meddelandet avvisas automatiskt och avsändaren får ett meddelande om "
+"detta. Du kan anpassa texten i meddelandet.\n"
+"Förkasta: Meddelandet förkastas utan att avsändaren underrättas.\n"
+"Acceptera: Inlägget godkänns utan ytterligare kontroller.\n"
+"Standardbehandling: Ytterligare kontroller utförs och meddelandet godkänns."
 
 #: forms/list_forms.py:512
 msgid "Default action to take when a non-member posts to the list"
@@ -731,9 +726,9 @@ msgid ""
 "held for moderation. Turn this option on when your list is experiencing a "
 "flamewar and you want a cooling off period. "
 msgstr ""
-"När det här alternativet är aktiverat nödmodereras all listtrafik, dvs. "
-"hålls kvar för moderering. Aktivera det här alternativet när din lista är i "
-"konflikt och du vill ha en avkylningsperiod. "
+"När alternativet är aktiverat hålls all listtrafik kvar för moderering. "
+"Aktivera det om en hätsk diskussion har uppstått på listan och du vill ge "
+"deltagarna tid att lugna sig. "
 
 #: forms/list_forms.py:538
 msgid "Maximum message size"
@@ -771,8 +766,8 @@ msgid ""
 "No. of days after which held messages will be automatically discarded.  Set "
 "to zero for no automatic discard."
 msgstr ""
-"Antal dagar efter vilka sparade meddelanden automatiskt ska förkastas.  "
-"Ställ in på noll för ingen automatisk förkastning."
+"Antal dagar innan kvarhållna meddelanden förkastas automatiskt. Ange noll "
+"för att stänga av automatisk förkastning."
 
 #: forms/list_forms.py:567
 msgid "Accept these non-members"
@@ -789,14 +784,12 @@ msgid ""
 "add the address as a nonmember and set the nonmember's Moderation to Default "
 "Processing."
 msgstr ""
-"Detta är en lista, en per rad, med regexps som matchar adresser eller andra "
-"listor på den här servern vars medlemmar får skicka meddelanden till den här "
-"sändlistan utan att prenumerera på listan. Poster som börjar med `^' är "
-"regexps och matchas mot avsändaradresserna i meddelandet. Poster som börjar "
-"med `@' är andra mailman-listor på den här servern vars medlemmar kommer att "
-"matchas. Även om adresser som inte är regexp kan anges här, är det bättre "
-"att lägga till adressen som en icke-medlem och ställa in icke-medlemmens "
-"moderering till Standardbehandling."
+"Ange en post per rad för de avsändare som får skicka inlägg till sändlistan "
+"utan att prenumerera. Poster som börjar med ^ är reguljära uttryck som "
+"matchas mot meddelandets avsändaradresser. Poster som börjar med @ anger "
+"andra Mailman-listor på servern vars medlemmar ska matchas. Det går även att "
+"ange enskilda adresser, men det är bättre att lägga till adressen som icke-"
+"medlem och ställa in modereringen på Standardbehandling."
 
 #: forms/list_forms.py:585
 msgid "Hold these non-members"
@@ -810,12 +803,11 @@ msgid ""
 "regexp addresses can be entered here, it is preferred to add the address as "
 "a nonmember and set the nonmember's Moderation to Hold."
 msgstr ""
-"Detta är en lista, en per rad, med regexps som matchar adresser till icke-"
-"medlemmar, från vilka inlägg hålls automatiskt. Posterna är regexps som "
-"börjar med `^' och matchas mot avsändaradresserna i meddelandet. Även om "
-"adresser som inte är regexp kan anges här, är det att föredra att lägga till "
-"adressen som en icke-medlem och ställa in icke-medlemmens moderering på Håll "
-"kvar."
+"Ange ett reguljärt uttryck per rad för adresser till icke-medlemmar vars "
+"inlägg automatiskt ska hållas kvar. Uttrycken börjar med ^ och matchas mot "
+"meddelandets avsändaradresser. Det går även att ange enskilda adresser, men "
+"det är bättre att lägga till adressen som icke-medlem och ställa in "
+"modereringen på Håll kvar."
 
 #: forms/list_forms.py:599
 msgid "Reject these non-members"
@@ -829,12 +821,11 @@ msgid ""
 "message. While non-regexp addresses can be entered here, it is preferred to "
 "add the address as a nonmember and set the nonmember's Moderation to Reject."
 msgstr ""
-"Detta är en lista, en per rad, med regexps som matchar adresser till icke-"
-"medlemmar, vars inlägg avvisas med meddelande till avsändaren. Posterna är "
-"regexps som börjar med `^' och matchas mot avsändaradresserna i meddelandet. "
-"Även om adresser som inte är regexp kan anges här, är det att föredra att "
-"lägga till adressen som en icke-medlem och ställa in icke-medlemmens "
-"moderering till Avvisa."
+"Ange ett reguljärt uttryck per rad för adresser till icke-medlemmar vars "
+"inlägg ska avvisas med ett meddelande till avsändaren. Uttrycken börjar med "
+"^ och matchas mot meddelandets avsändaradresser. Det går även att ange "
+"enskilda adresser, men det är bättre att lägga till adressen som icke-medlem "
+"och ställa in modereringen på Avvisa."
 
 #: forms/list_forms.py:614
 msgid "Discard these non-members"
@@ -848,15 +839,15 @@ msgid ""
 "regexp addresses can be entered here, it is preferred to add the address as "
 "a nonmember and set the nonmember's Moderation to Discard."
 msgstr ""
-"Detta är en lista, en per rad, med regexps som matchar adresser till icke-"
-"medlemmar, vars inlägg förkastas automatiskt. Posterna är regexps som börjar "
-"med `^' och matchas mot avsändaradresserna i meddelandet. Även om adresser "
-"som inte är regexp kan anges här, är det att föredra att lägga till adressen "
-"som en icke-medlem och ställa in icke-medlemmens moderering till Förkasta."
+"Ange ett reguljärt uttryck per rad för adresser till icke-medlemmar vars "
+"inlägg automatiskt ska förkastas. Uttrycken börjar med ^ och matchas mot "
+"meddelandets avsändaradresser. Det går även att ange enskilda adresser, men "
+"det är bättre att lägga till adressen som icke-medlem och ställa in "
+"modereringen på Förkasta."
 
 #: forms/list_forms.py:641
 msgid "Invalid alias regexp: {}: {}"
-msgstr "Ogiltig regexp för alias: {}: {}"
+msgstr "Ogiltigt reguljärt uttryck för alias: {}: {}"
 
 #: forms/list_forms.py:648
 msgid "Invalid alias email: {}"
@@ -868,7 +859,7 @@ msgstr "Aktivera sammanställningar"
 
 #: forms/list_forms.py:663
 msgid "Should Mailman enable digests for this MailingList?"
-msgstr "Bör Mailman aktivera sammanfattningar för denna sändlista?"
+msgstr "Ska Mailman aktivera sammanställningar för den här sändlistan?"
 
 #: forms/list_forms.py:669
 msgid "Send Digest Periodically"
@@ -876,19 +867,19 @@ msgstr "Skicka sammanställning periodiskt"
 
 #: forms/list_forms.py:670
 msgid "Should Mailman send out digests periodically?"
-msgstr "Bör Mailman skicka ut sammanfattningar med jämna mellanrum?"
+msgstr "Ska Mailman skicka sammanställningar med jämna mellanrum?"
 
 #: forms/list_forms.py:676
 msgid "Digest Volume Frequency"
-msgstr "Frekvens för sammanställningsvolym"
+msgstr "Intervall för ny sammanställningsvolym"
 
 #: forms/list_forms.py:678
 msgid ""
 "At what frequency should Mailman increment the digest volume number and "
 "reset the issue number?"
 msgstr ""
-"Med vilken frekvens ska Mailman öka numret på den sammanställda volymen och "
-"återställa numret på utgåvan?"
+"Hur ofta ska Mailman öka volymnumret för sammanställningarna och återställa "
+"utgåvenumret?"
 
 #: forms/list_forms.py:683
 msgid "Digest size threshold"
@@ -900,11 +891,11 @@ msgstr "Hur stor i Kb ska en sammanställning vara innan den skickas ut?"
 
 #: forms/list_forms.py:696
 msgid "DMARC mitigation action"
-msgstr "DMARC begränsande åtgärd"
+msgstr "DMARC-skyddsåtgärd"
 
 #: forms/list_forms.py:700
 msgid "Please choose a DMARC mitigation action."
-msgstr "Välj en åtgärd för DMARC-skyddsåtgärder."
+msgstr "Välj en DMARC-skyddsåtgärd."
 
 #: forms/list_forms.py:703
 msgid "No DMARC mitigations"
@@ -916,7 +907,7 @@ msgstr "Ersätt From: med listadressen"
 
 #: forms/list_forms.py:707
 msgid "Wrap the message in an outer message From: the list."
-msgstr "Bädda in meddelandet i ett större meddelande From:-listan."
+msgstr "Bädda in meddelandet i ett nytt meddelande med listan som avsändare."
 
 #: forms/list_forms.py:709
 msgid "Reject the message"
@@ -932,13 +923,13 @@ msgid ""
 "reject or quarantine or to all messages if DMARC Mitigate unconditionally is "
 "True."
 msgstr ""
-"Den åtgärd som ska tillämpas på meddelanden från: en domän som publicerar en "
-"DMARC-policy för avvisande eller karantän eller på alla meddelanden om DMARC "
-"Mitigate ovillkorligen är True."
+"Åtgärden som ska tillämpas på meddelanden från en domän med en DMARC-policy "
+"för avvisning eller karantän. Om ovillkorlig DMARC-skyddsåtgärd är aktiverad "
+"tillämpas den på alla meddelanden."
 
 #: forms/list_forms.py:722
 msgid "DMARC Mitigate unconditionally"
-msgstr "DMARC Begränsa ovillkorligt"
+msgstr "Tillämpa DMARC-skyddsåtgärd ovillkorligt"
 
 #: forms/list_forms.py:724
 msgid ""
@@ -959,10 +950,11 @@ msgid ""
 "to posts From: an address matching, case insensitevely, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
-"E-postadresser och regexps som matchar e-postadresser, en per rad. Regexps "
-"börjar med \"^\" som i \"^.*@exempel\\.se\". DMARC-begränsande åtgärd kommer "
-"att tillämpas på inlägg från: en adress som matchar, skiftlägesokänsligt, en "
-"av dessa adresser eller mönster oavsett From:-domänens DMARC-policy."
+"E-postadresser och reguljära uttryck som matchar e-postadresser, ett per "
+"rad. Reguljära uttryck börjar med ”^”, som i ”^.*@example\\.com”. DMARC-"
+"skyddsåtgärden tillämpas på inlägg vars avsändaradress matchar någon av "
+"adresserna eller något av mönstren, oavsett skiftläge och avsändardomänens "
+"DMARC-policy."
 
 #: forms/list_forms.py:741
 msgid "DMARC rejection notice"
@@ -978,7 +970,7 @@ msgstr ""
 
 #: forms/list_forms.py:750
 msgid "DMARC wrapped message text"
-msgstr "DMARC-förpackad meddelandetext"
+msgstr "Text för DMARC-inbäddat meddelande"
 
 #: forms/list_forms.py:754
 msgid ""
@@ -986,9 +978,9 @@ msgid ""
 "message part in the wrapped message when DMARC mitigation action of wrap "
 "message applies."
 msgstr ""
-"Text som ska läggas till som en separat text/plain MIME-del före den "
-"ursprungliga meddelandedelen i det inbakade meddelandet när DMARC-åtgärden "
-"för inbakade meddelande tillämpas."
+"Text som läggs till som en separat MIME-del av typen text/plain före "
+"originalmeddelandet när DMARC-skyddsåtgärden bäddar in meddelandet i ett "
+"nytt meddelande."
 
 #: forms/list_forms.py:762 templates/postorius/lists/summary.html:146
 #: templates/postorius/lists/summary.html:155
@@ -1049,8 +1041,8 @@ msgid ""
 msgstr ""
 "Åtgärd för meddelanden som inte har något innehåll\n"
 "efter filtrering.\n"
-" Förkasta = förkasta meddelandet i tysthet.\n"
-" Avvisa = förkasta meddelandet och meddela avsändaren.\n"
+" Kassera = kassera meddelandet utan att meddela avsändaren.\n"
+" Avvisa = kassera meddelandet och meddela avsändaren.\n"
 " Vidarebefordra = vidarebefordra meddelandet till listans ägare.\n"
 " Behåll = spara meddelandet i qfiles/bad.\n"
 
@@ -1067,8 +1059,8 @@ msgid ""
 "Hide the sender of a message, replacing it with the list address (Removes "
 "From, Sender and Reply-To fields)"
 msgstr ""
-"Dölj avsändaren av ett meddelande och ersätt den med listadressen (tar bort "
-"fälten From, Sender och Reply-To)"
+"Dölj meddelandets avsändare och ersätt avsändaren med listans adress (tar "
+"bort fälten From, Sender och Reply-To)"
 
 #: forms/list_forms.py:823
 msgid "Include RFC2369 headers"
@@ -1101,15 +1093,15 @@ msgstr ""
 
 #: forms/list_forms.py:843
 msgid "Include the list post header"
-msgstr "Inkludera rubriken för listinlägget"
+msgstr "Inkludera List-Post-huvudet"
 
 #: forms/list_forms.py:845
 msgid ""
 "This can be set to no for announce lists that do not wish to include the "
 "List-Post header because posting to the list is discouraged."
 msgstr ""
-"Detta kan ställas in på nej för announce-listor som inte vill inkludera List-"
-"Post-rubriken eftersom det inte är tillåtet att posta till listan."
+"Ange nej för utskickslistor som inte ska inkludera List-Post-huvudet "
+"eftersom inlägg till listan inte uppmuntras."
 
 #: forms/list_forms.py:854
 msgid "First strip Reply-To"
@@ -1131,19 +1123,19 @@ msgstr "Svar går till lista"
 
 #: forms/list_forms.py:865
 msgid "Please choose a reply-to action."
-msgstr "Välj en svar-till-åtgärd."
+msgstr "Välj hur Reply-To ska hanteras."
 
 #: forms/list_forms.py:867
 msgid "No Munging"
-msgstr "Ingen munging"
+msgstr "Lägg inte till Reply-To"
 
 #: forms/list_forms.py:869
 msgid "Explicit Reply-to header set"
-msgstr "Uttrycklig Reply-to-rubrikuppsättning"
+msgstr "Ange ett särskilt Reply-To-huvud"
 
 #: forms/list_forms.py:870
 msgid "Explicit Reply-to set; no Cc added"
-msgstr "Uttrycklig Reply-to inställd; ingen Cc lades till"
+msgstr "Ange ett särskilt Reply-To-huvud utan att lägga till Cc"
 
 #: forms/list_forms.py:873
 msgid ""
@@ -1174,11 +1166,11 @@ msgid ""
 "list. To support these types of mailing lists, select Explicit Reply and set "
 "the Reply-To: address option to point to the parallel list."
 msgstr ""
-"Vart riktas svar på listmeddelanden? No Munging rekommenderas starkt för de "
-"flesta sändlistor. \n"
+"Vart riktas svar på listmeddelanden? Alternativet ”Lägg inte till Reply-To” "
+"rekommenderas starkt för de flesta sändlistor. \n"
 "Det här alternativet styr vad Mailman gör med Reply-To:-huvudet i "
-"meddelanden som passerar genom sändlistan. När No Munging är valt lägger "
-"Mailman inte till något Reply-To:-huvud. Finns det ett i "
+"meddelanden som passerar genom sändlistan. När ”Lägg inte till Reply-To” är "
+"valt lägger Mailman inte till något Reply-To:-huvud. Finns det ett i "
 "ursprungsmeddelandet kan det dock tas bort beroende på First strip Reply-To. "
 "Om du väljer Reply to List eller någon av inställningarna Explicit Reply "
 "infogar Mailman ett särskilt Reply-To:-huvud i alla meddelanden. Det läggs "
@@ -1203,24 +1195,23 @@ msgstr ""
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
-msgstr "Uttrycklig reply-to-adress"
+msgstr "Särskild Reply-To-adress"
 
 #: forms/list_forms.py:912
 msgid ""
 "This option allows admins to set an explicit Reply-to address. It is only "
 "used if the reply-to is set to use an explicitly set header"
 msgstr ""
-"Detta alternativ gör det möjligt för administratörer att ange en uttrycklig "
-"svarsadress. Det används endast om svarsadressen är inställd på att använda "
-"en uttryckligt angiven rubrik"
+"Här kan administratörer ange en särskild Reply-To-adress. Adressen används "
+"endast om ett särskilt Reply-To-huvud har valts."
 
 #: forms/list_forms.py:918
 msgid "Pipeline"
-msgstr "Rörledning"
+msgstr "Bearbetningskedja"
 
 #: forms/list_forms.py:924
 msgid "Type of pipeline you want to use for this mailing list"
-msgstr "Typ av rörledning som du vill använda för den här sändlistan"
+msgstr "Typ av bearbetningskedja som ska användas för den här sändlistan"
 
 #: forms/list_forms.py:930
 msgid "Filter content"
@@ -1238,7 +1229,7 @@ msgstr ""
 
 #: forms/list_forms.py:938
 msgid "Filter types"
-msgstr "Filtertyper"
+msgstr "MIME-typer att filtrera bort"
 
 #: forms/list_forms.py:941
 msgid ""
@@ -1246,21 +1237,21 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"MIME-typer som ska filtreras från de inkommande inläggen. En lista över "
+"MIME-typer som ska filtreras bort från inkommande inlägg. En lista över "
 "vanliga typer finns <a href=\"https://developer.mozilla.org/en-US/docs/Web/"
 "HTTP/Basics_of_HTTP/MIME_types/Common_types\">här </a>"
 
 #: forms/list_forms.py:947
 msgid "Filter extensions"
-msgstr "Filtertillägg"
+msgstr "Filändelser att filtrera bort"
 
 #: forms/list_forms.py:949
 msgid "Extensions to filter from the incoming posts."
-msgstr "Tillägg för att filtrera från de inkommande inläggen."
+msgstr "Filändelser som ska filtreras bort från inkommande inlägg."
 
 #: forms/list_forms.py:952
 msgid "Pass types"
-msgstr "Typer att godkänna"
+msgstr "MIME-typer att tillåta"
 
 #: forms/list_forms.py:955
 msgid ""
@@ -1274,7 +1265,7 @@ msgstr ""
 
 #: forms/list_forms.py:961
 msgid "Pass extensions"
-msgstr "Filändelser att godkänna"
+msgstr "Filändelser att tillåta"
 
 #: forms/list_forms.py:963
 msgid "Extensions to allow in the incoming posts."
@@ -1282,13 +1273,13 @@ msgstr "Filändelser som ska tillåtas i de inkommande inläggen."
 
 #: forms/list_forms.py:969
 msgid "Collapse alternatives"
-msgstr "Fäll in alternativ"
+msgstr "Behåll första alternativet"
 
 #: forms/list_forms.py:971
 msgid ""
 "Should Mailman collapse multipart/alternative to its first part content?"
 msgstr ""
-"Bör Mailman kollapsa multipart/alternative till dess första delinnehåll?"
+"Ska Mailman ersätta multipart/alternative med innehållet i dess första del?"
 
 #: forms/list_forms.py:979
 msgid "Filter Action"
@@ -1312,7 +1303,7 @@ msgstr "Svara och fortsätt bearbetningen"
 
 #: forms/list_forms.py:1002
 msgid "Respond and discard message"
-msgstr "Svara och förkasta meddelandet"
+msgstr "Svara och kassera meddelandet"
 
 #: forms/list_forms.py:1003
 msgid "No automatic response"
@@ -1320,7 +1311,7 @@ msgstr "Inget automatiskt svar"
 
 #: forms/list_forms.py:1008
 msgid "Autorespond to list owner"
-msgstr "Automatiska svar till listägare"
+msgstr "Svara automatiskt på meddelanden till listägaren"
 
 #: forms/list_forms.py:1010
 msgid ""
@@ -1331,31 +1322,36 @@ msgstr ""
 
 #: forms/list_forms.py:1015
 msgid "Autoresponse owner text"
-msgstr "Ägartext för automatiska svar"
+msgstr "Text för automatiska svar på meddelanden till listägaren"
 
 #: forms/list_forms.py:1018
 msgid "Auto-response text to send to -owner emails."
-msgstr "Automatisk svarstext som skickas till -owner (ägaren)."
+msgstr ""
+"Text som skickas i automatiska svar på meddelanden till -owner-adressen."
 
 #: forms/list_forms.py:1023
 msgid "Autorespond postings"
-msgstr "Inlägg med automatiska svar"
+msgstr "Svara automatiskt på inlägg"
 
 #: forms/list_forms.py:1025
 msgid "Should Mailman send an auto-response to mailing list posters?"
-msgstr "Bör Mailman skicka ett automatiskt svar till postare på sändlistan?"
+msgstr ""
+"Ska Mailman skicka ett automatiskt svar till dem som skickar inlägg till "
+"sändlistan?"
 
 #: forms/list_forms.py:1029
 msgid "Autoresponse postings text"
-msgstr "Text för inlägg med automatiska svar"
+msgstr "Text för automatiska svar på inlägg"
 
 #: forms/list_forms.py:1032
 msgid "Auto-response text to send to mailing list posters."
-msgstr "Automatisk svarstext som skickas till postare på sändlistan."
+msgstr ""
+"Text som skickas i automatiska svar till dem som skickar inlägg till "
+"sändlistan."
 
 #: forms/list_forms.py:1037
 msgid "Autorespond requests"
-msgstr "Begäran med automatiska svar"
+msgstr "Svara automatiskt på begäranden"
 
 #: forms/list_forms.py:1039
 msgid ""
@@ -1370,11 +1366,12 @@ msgstr ""
 
 #: forms/list_forms.py:1046
 msgid "Autoresponse request text"
-msgstr "Text för begäran för automatiska svar"
+msgstr "Text för automatiska svar på begäranden"
 
 #: forms/list_forms.py:1049
 msgid "Auto-response text to send to -request emails."
-msgstr "Automatisk svarstext som skickas till -request (begäran)."
+msgstr ""
+"Text som skickas i automatiska svar på meddelanden till -request-adressen."
 
 #: forms/list_forms.py:1052
 msgid "Autoresponse grace period"
@@ -1386,9 +1383,10 @@ msgid ""
 "request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
-"Antal dagar mellan automatiska svar till antingen sändlistan eller -request/-"
-"owner-adressen från samma avsändare. Ställ in på noll (eller negativt) för "
-"ingen karensperiod (dvs. automatiska svar på varje meddelande)."
+"Antal dagar mellan automatiska svar till samma avsändare när personen "
+"skickar meddelanden till sändlistan eller till -request- eller -owner-"
+"adressen. Ange noll eller ett negativt tal för att inaktivera karenstiden "
+"och svara automatiskt på varje meddelande."
 
 #: forms/list_forms.py:1064
 msgid "Notify users of held messages"
@@ -1400,9 +1398,9 @@ msgid ""
 "say 'No', no notifications will be sent to users about the pending approval "
 "on their messages."
 msgstr ""
-"Ska Mailman meddela användare om deras meddelanden som hålls för "
-"godkännande. Om du säger \"Nej\" kommer inga meddelanden att skickas till "
-"användare om att deras meddelanden väntar på att godkännas."
+"Ska Mailman meddela användare när deras meddelanden hålls kvar för "
+"godkännande? Om du väljer Nej får användarna ingen avisering om att deras "
+"meddelanden väntar på godkännande."
 
 #: forms/list_forms.py:1075 forms/list_forms.py:1319
 msgid "Send welcome message"
@@ -1416,12 +1414,11 @@ msgid ""
 "some other mailing list manager to Mailman.\n"
 "The text of Welcome message can be set via the Templates tab."
 msgstr ""
-"Skicka välkomstmeddelande till nyregistrerade medlemmar? Stäng av detta "
-"endast om du planerar att prenumerera på personer manuellt och inte vill att "
-"de ska veta att du har gjort det. Att ställa in detta till Nej är mest "
-"användbart för att på ett transparent sätt migrera listor från någon annan e-"
-"postlisthanterare till Mailman.\n"
-"Texten i välkomstmeddelandet kan ställas in via fliken Mallar."
+"Skicka välkomstmeddelande till nya prenumeranter? Stäng bara av detta om du "
+"tänker lägga till personer manuellt och inte vill att de ska veta att du "
+"gjort det. Alternativet Nej är särskilt användbart när listor flyttas från "
+"en annan sändlistehanterare till Mailman utan att märkas för medlemmarna.\n"
+"Texten i välkomstmeddelandet kan anges på fliken Mallar."
 
 #: forms/list_forms.py:1089
 msgid "Send goodbye message"
@@ -1441,7 +1438,7 @@ msgstr ""
 
 #: forms/list_forms.py:1100
 msgid "Admin immed notify"
-msgstr "Admin meddelar omedelbart"
+msgstr "Meddela moderatorer omedelbart"
 
 #: forms/list_forms.py:1102
 msgid ""
@@ -1462,7 +1459,7 @@ msgstr ""
 
 #: forms/list_forms.py:1114
 msgid "Admin notify held with attachment"
-msgstr "Admin meddelar hålls med bifogad fil"
+msgstr "Bifoga kvarhållna meddelanden i aviseringar"
 
 #: forms/list_forms.py:1116
 msgid ""
@@ -1470,10 +1467,9 @@ msgid ""
 "message have the message attached.  You may want to set this to No if "
 "notices of held spammy messages are caught in the admin's spam filters."
 msgstr ""
-"Om ovanstående inställning för Admin meddelar omedelbart är Ja, ska "
-"meddelandet om ett kvarhållet meddelande ha själva meddelandet bifogat.  Du "
-"kanske vill ställa in detta till Nej om meddelanden om kvarhållna "
-"skräppostmeddelanden fångas upp av administratörens skräppostfilter."
+"Om ”Meddela moderatorer omedelbart” ovan är inställt på Ja, ska det "
+"kvarhållna meddelandet bifogas aviseringen? Välj Nej om aviseringar om "
+"kvarhållen skräppost fastnar i administratörens skräppostfilter."
 
 #: forms/list_forms.py:1125
 msgid "Notify admin of membership changes"
@@ -1510,9 +1506,9 @@ msgid ""
 "lists, or in headers, and so forth. It should be as succinct as you can get "
 "it, while still identifying what the list is."
 msgstr ""
-"Den här beskrivningen används när sändlistan listas tillsammans med andra e-"
-"postlistor, i sidhuvud och så vidare. Den bör vara så kortfattad som "
-"möjligt, samtidigt som den identifierar vad listan är."
+"Beskrivningen används bland annat när sändlistan visas tillsammans med andra "
+"listor och i meddelandehuvuden. Den bör vara så kort som möjligt men ändå "
+"förklara vad listan handlar om."
 
 #: forms/list_forms.py:1164
 msgid "Long Description"
@@ -1546,7 +1542,7 @@ msgstr "Föredraget språk"
 
 #: forms/list_forms.py:1189
 msgid "Members List Visibility"
-msgstr "Synlighet i medlemslistan"
+msgstr "Medlemslistans synlighet"
 
 #: forms/list_forms.py:1194
 msgid "Who is allowed to see members list for this MailingList?"
@@ -1566,7 +1562,7 @@ msgstr ""
 
 #: forms/list_forms.py:1222
 msgid "Gateway to news"
-msgstr "Gateway för news"
+msgstr "Brygga till nyhetsgrupp"
 
 #: forms/list_forms.py:1224
 msgid ""
@@ -1607,7 +1603,7 @@ msgstr ""
 
 #: forms/list_forms.py:1258
 msgid "Emails to mass subscribe"
-msgstr "E-postmeddelanden för massprenumeration"
+msgstr "E-postadresser för massprenumeration"
 
 #: forms/list_forms.py:1260
 msgid ""
@@ -1681,7 +1677,7 @@ msgstr ""
 
 #: forms/list_forms.py:1361
 msgid "Emails to Unsubscribe"
-msgstr "E-postmeddelanden att avregistrera"
+msgstr "E-postadresser att avregistrera"
 
 #: forms/list_forms.py:1362
 msgid "Add one email address on each line"
@@ -1693,19 +1689,19 @@ msgstr "Standardåtgärd för antispam"
 
 #: forms/list_forms.py:1383
 msgid "Header"
-msgstr "Rubrik"
+msgstr "Meddelandehuvud"
 
 #: forms/list_forms.py:1384
 msgid "Email header to filter on (case-insensitive)."
-msgstr "E-postrubriker att filtrera på (skiftlägesokänsligt)."
+msgstr "Meddelandehuvud att filtrera på (skiftlägesokänsligt)."
 
 #: forms/list_forms.py:1386
 msgid "Please enter a header."
-msgstr "Ange en rubrik."
+msgstr "Ange ett meddelandehuvud."
 
 #: forms/list_forms.py:1387
 msgid "Please enter a valid header."
-msgstr "Ange en giltig rubrik."
+msgstr "Ange ett giltigt meddelandehuvud."
 
 #: forms/list_forms.py:1391
 msgid "Pattern"
@@ -1713,7 +1709,8 @@ msgstr "Mönster"
 
 #: forms/list_forms.py:1393
 msgid "Regular expression matching the header's value (case-insensitive)."
-msgstr "Reguljärt uttryck som matchar rubrikens värde (skiftlägesokänsligt)."
+msgstr ""
+"Reguljärt uttryck som matchar meddelandehuvudets värde (skiftlägesokänsligt)."
 
 #: forms/list_forms.py:1397
 msgid "Please enter a pattern."
@@ -1733,7 +1730,7 @@ msgstr "Ange en giltig åtgärd."
 
 #: forms/list_forms.py:1406
 msgid "Action to take when a header matches"
-msgstr "Åtgärder som ska vidtas när en rubrik matchar"
+msgstr "Åtgärd när ett meddelandehuvud matchar"
 
 #: forms/list_forms.py:1441
 msgid "Select Email"
@@ -1781,11 +1778,13 @@ msgstr ""
 
 #: forms/user_forms.py:80
 msgid "Acknowledge posts"
-msgstr "Bekräfta inlägg"
+msgstr "Få bekräftelse på inlägg"
 
 #: forms/user_forms.py:82
 msgid "Receive acknowledgement mail when you send mail to the list?"
-msgstr "Få bekräftelsemail när du skickar e-post till listan?"
+msgstr ""
+"Vill du få en bekräftelse via e-post när du skickar ett meddelande till "
+"listan?"
 
 #: forms/user_forms.py:88
 msgid "Hide address"
@@ -1803,7 +1802,7 @@ msgstr ""
 
 #: forms/user_forms.py:99
 msgid "Receive list copies (possible duplicates)"
-msgstr "Få kopior av listan (eventuella dubbletter)"
+msgstr "Få kopior från listan (kan ge dubbletter)"
 
 #: forms/user_forms.py:101
 msgid ""
@@ -1811,9 +1810,9 @@ msgid ""
 "you can opt to not receive another copy from the mailing list. Select Yes to "
 "receive copies. Select No to avoid receiving copies from the mailing list"
 msgstr ""
-"När du uttryckligen anges i rubrikerna To: eller Cc: i ett meddelande från "
-"en sändlista kan du välja att inte ta emot fler kopior från sändlistan. Välj "
-"Ja för att få kopior. Välj Nej för att undvika att få kopior från sändlistan"
+"När din adress står i fältet To: eller Cc: i ett listmeddelande kan du välja "
+"om du även vill få en kopia från sändlistan. Välj Ja för att få kopian eller "
+"Nej för att undvika den"
 
 #: forms/user_forms.py:112
 msgid "Preferred language"
@@ -1844,7 +1843,7 @@ msgstr "Anger om den här e-postadressen är verifierad eller inte"
 #: forms/validators.py:39
 #, python-brace-format
 msgid "Invalid: \"{0}\" should be either email or UUID"
-msgstr "Ogiltig: \"{0}\" ska vara antingen email eller UUID"
+msgstr "Ogiltigt värde: ”{0}” måste vara en e-postadress eller en UUID"
 
 #: models.py:43
 msgid ""
@@ -1869,27 +1868,26 @@ msgid ""
 "mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
 "html#templated-texts\">this doc</a> \n"
 msgstr ""
-"Observera: Lägg inte till något hemligt innehåll i mallarna eftersom de är "
-"tillgängliga för allmänheten.\n"
-"Du kan använda dessa variabler i mallarna. \n"
-"$hyperkitty_url: Permalink till arkiverat meddelande i Hyperkitty - endast i "
-"list:member:regular:footer och list:member:regular:header\n"
-"$listname: Namnet på sändlistan, t.ex. ant@exempel.se \n"
-"$list_id: List-ID-huvudet, t.ex. ant.exempel.se \n"
-"$display_name: Visningsnamn för sändlistan, t.ex. Ant \n"
-"$short_listname: Den lokala delen av listnamnet, t.ex. ant \n"
-"$domain: Domändelen av listnamnet, t.ex. exempel.se \n"
-"$description: Sändlistans korta beskrivningstext \n"
-"$info: Mailinglistans längre beskrivande text \n"
-"$request_email: E-postadressen för -request address \n"
-"$owner_email (ägarens e-postadress): E-postadressen för -owner address "
-"(ägarens adress) \n"
-"$site_email: E-postadressen för att nå webbplatsens ägare \n"
+"Observera: Lägg inte in hemligt innehåll i mallarna eftersom de är "
+"offentligt tillgängliga.\n"
+"Du kan använda följande variabler i mallarna:\n"
+"$hyperkitty_url: Permanent länk till ett arkiverat meddelande i HyperKitty – "
+"endast i list:member:regular:footer och list:member:regular:header\n"
+"$listname: Sändlistans namn, t.ex. ant@example.com\n"
+"$list_id: List-ID-huvudet, t.ex. ant.example.com\n"
+"$display_name: Sändlistans visningsnamn, t.ex. Ant\n"
+"$short_listname: Den lokala delen av listnamnet, t.ex. ant\n"
+"$domain: Domändelen av listnamnet, t.ex. example.com\n"
+"$description: Sändlistans korta beskrivning\n"
+"$info: Sändlistans längre beskrivning\n"
+"$request_email: Listans -request-adress\n"
+"$owner_email: Listans -owner-adress\n"
+"$site_email: E-postadressen till webbplatsens ägare\n"
 "$language: Språkkoden med två bokstäver för listans föredragna språk, t.ex. "
-"sv, en, de \n"
-"Vissa mallar accepterar ytterligare variabler. Se <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">detta dokument</a> \n"
+"fr, en, de\n"
+"Vissa mallar stöder ytterligare variabler. Se <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">dokumentationen</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -1929,32 +1927,31 @@ msgid ""
 "Sent to the list administrators when moderator approval for a subscription "
 "request is required."
 msgstr ""
-"Skickas till listadministratörerna när moderatorgodkännande krävs för en "
-"prenumerationsbegäran."
+"Skickas till listadministratörerna när en prenumerationsbegäran kräver "
+"godkännande av en moderator."
 
 #: template_list.py:40
 msgid ""
 "Sent to the list administrators when moderator approval for an "
 "unsubscription request is required."
 msgstr ""
-"Skickas till listadministratörerna när moderatorgodkännande krävs för en "
-"avregistreringsbegäran."
+"Skickas till listadministratörerna när en begäran om att avsluta en "
+"prenumeration kräver godkännande av en moderator."
 
 #: template_list.py:46
 msgid ""
 "Sent to the list administrators to notify them when a new member has been "
 "subscribed."
 msgstr ""
-"Skickas till listadministratörerna för att meddela dem när en ny medlem har "
-"registrerats."
+"Skickas till listadministratörerna när en ny medlem har börjat prenumerera."
 
 #: template_list.py:52
 msgid ""
 "Sent to the list administrators when a bounce message in an unrecognized "
 "format has been received."
 msgstr ""
-"Skickas till listadministratörerna när ett studsmeddelande i ett format som "
-"inte känns igen har tagits emot."
+"Skickas till listadministratörerna när ett returmeddelande i ett okänt "
+"format har tagits emot."
 
 #: template_list.py:58
 msgid "Sent to the list administrators from the 'mailman notify' command."
@@ -1964,25 +1961,23 @@ msgstr "Skickas till listadministratörerna från kommandot \"mailman notify\"."
 msgid ""
 "Sent to the list administrators to notify them when a member's bounce score "
 "is incremented."
-msgstr ""
-"Skickas till listadministratörerna för att meddela dem när en medlems "
-"studspoäng ökas."
+msgstr "Skickas till listadministratörerna när en medlems returpoäng ökar."
 
 #: template_list.py:70
 msgid ""
 "Sent to the list administrators to notify them when a member's delivery is "
 "disabled due to excessive bounces."
 msgstr ""
-"Skickas till listadministratörerna för att meddela dem när en medlems "
-"leverans inaktiveras på grund av för många studsar."
+"Skickas till listadministratörerna när utskicken till en medlem inaktiveras "
+"på grund av för många returer."
 
 #: template_list.py:76
 msgid ""
 "Sent to the list administrators to notify them when a member has been "
 "unsubscribed."
 msgstr ""
-"Skickas till listadministratörerna för att meddela dem när en medlem har "
-"avregistrerats."
+"Skickas till listadministratörerna när en medlems prenumeration har "
+"avslutats."
 
 #: template_list.py:79
 msgid "The footer for a digest message."
@@ -1995,52 +1990,46 @@ msgstr "Sidhuvudet för ett sammanställningsmeddelande."
 #: template_list.py:84
 msgid ""
 "The digest “masthead”; i.e. a common introduction for all digest messages."
-msgstr ""
-"Digest-\"masthead\", dvs. en gemensam inledning för alla "
-"sammanställningsmeddelanden."
+msgstr "En gemensam inledning för alla sammanställningar."
 
 #: template_list.py:89
 msgid "The footer for a regular (non-digest) message."
-msgstr "Sidfoten för ett vanligt (icke-sammanställning) meddelande."
+msgstr "Sidfoten för ett vanligt meddelande som inte är en sammanställning."
 
 #: template_list.py:93
 msgid "The header for a regular (non-digest) message."
-msgstr "Sidhuvudet för ett vanligt (icke-sammanställning) meddelande."
+msgstr "Sidhuvudet för ett vanligt meddelande som inte är en sammanställning."
 
 #: template_list.py:98
 msgid ""
 "The message sent to subscribers when a subscription confirmation is required."
-msgstr ""
-"Det meddelande som skickas till prenumeranter när en "
-"prenumerationsbekräftelse krävs."
+msgstr "Meddelandet som skickas när någon måste bekräfta sin prenumeration."
 
 #: template_list.py:104
 msgid ""
 "The message sent to subscribers when an unsubscription confirmation is "
 "required."
 msgstr ""
-"Det meddelande som skickas till prenumeranter när en "
-"avregistreringsbekräftelse krävs."
+"Meddelandet som skickas till prenumeranter när de måste bekräfta att de vill "
+"avsluta prenumerationen."
 
 #: template_list.py:110
 msgid "The message sent to subscribers when they are invited to join a list."
-msgstr ""
-"Det meddelande som skickas till prenumeranterna när de bjuds in att gå med i "
-"en lista."
+msgstr "Meddelandet som skickas när någon bjuds in att prenumerera på en lista."
 
 #: template_list.py:116
 msgid "The notice sent to a member when they unsubscribe from a mailing list."
 msgstr ""
-"Det meddelande som skickas till en medlem när denne avregistrerar sig från "
-"en sändlista."
+"Meddelandet som skickas till en medlem när prenumerationen på en sändlista "
+"avslutas."
 
 #: template_list.py:122
 msgid ""
 "The notice sent to a poster when their message is being held for moderator "
 "approval."
 msgstr ""
-"Det meddelande som skickas till en postare när dennes meddelande hålls kvar "
-"för godkännande av moderator."
+"Meddelandet som skickas till avsändaren när ett inlägg hålls kvar för "
+"godkännande av en moderator."
 
 #: template_list.py:128
 msgid ""
@@ -2055,45 +2044,45 @@ msgid ""
 "Notice sent to a poster when their message has been received by the mailing "
 "list."
 msgstr ""
-"Meddelande som skickas till en postare när dennes meddelande har mottagits "
-"av sändlistan."
+"Meddelande som skickas till avsändaren när sändlistan har tagit emot "
+"inlägget."
 
 #: template_list.py:140
 msgid ""
 "A bounce probe sent to a member when their subscription has been disabled "
 "due to bounces."
 msgstr ""
-"En studsprob som skickas till en medlem när dennes prenumeration har "
-"inaktiverats på grund av studsande e-post."
+"Ett kontrollmeddelande som skickas till en medlem vars prenumeration har "
+"inaktiverats på grund av returnerad e-post."
 
 #: template_list.py:146
 msgid ""
 "Notice sent to a poster when their message has been rejected by the list’s "
 "moderator."
 msgstr ""
-"Meddelande som skickas till en postare när dennes meddelande har avvisats av "
-"listans moderator."
+"Meddelande som skickas till avsändaren när listans moderator har avvisat "
+"inlägget."
 
 #: template_list.py:152
 msgid ""
 "Notice sent to a poster when their message has been rejected automatically."
 msgstr ""
-"Meddelande som skickas till en postare när dennes meddelande har avvisats "
-"automatiskt."
+"Meddelande som skickas till avsändaren när inlägget har avvisats automatiskt."
 
 #: template_list.py:158
 msgid ""
 "The notice sent to a member when they are subscribed to the mailing list."
 msgstr ""
-"Det meddelande som skickas till en medlem när de prenumererar på sändlistan."
+"Meddelandet som skickas till en medlem när prenumerationen på sändlistan har "
+"börjat."
 
 #: template_list.py:164
 msgid ""
 "The notice sent to a member when their membership has been disabled due to "
 "excessive bounces."
 msgstr ""
-"Det meddelande som skickas till en medlem när dennes medlemskap har "
-"inaktiverats på grund av för många studsar."
+"Meddelandet som skickas till en medlem när medlemskapet har inaktiverats på "
+"grund av för många returer."
 
 #: templates/403.html:5
 msgid "Forbidden"
@@ -2105,9 +2094,7 @@ msgstr "Sidan hittades inte"
 
 #: templates/404.html:6
 msgid "This page either doesn't exist, or it moved somewhere else."
-msgstr ""
-"Den här sidan finns antingen inte, eller så har den flyttats någon "
-"annanstans."
+msgstr "Den här sidan finns inte eller har flyttats."
 
 #: templates/429.html:5
 msgid "Too Many Requests"
@@ -2388,7 +2375,7 @@ msgstr "Inga adresser är för närvarande bannlysta."
 
 #: templates/postorius/index.html:7
 msgid "List Index"
-msgstr "Listans index"
+msgstr "Listöversikt"
 
 #: templates/postorius/index.html:13
 msgid "Mailing Lists"
@@ -2432,7 +2419,7 @@ msgstr "Listnamn"
 
 #: templates/postorius/index.html:88
 msgid "Post address"
-msgstr "Postadress"
+msgstr "Adress för inlägg"
 
 #: templates/postorius/index.html:91 templates/postorius/menu/list_nav.html:68
 #: templates/postorius/menu/list_nav.html:74
@@ -2576,7 +2563,7 @@ msgstr ""
 #: templates/postorius/lists/header_matches.html:7
 #: templates/postorius/menu/list_nav.html:102
 msgid "Header filters"
-msgstr "Rubrikfilter"
+msgstr "Filter för meddelandehuvuden"
 
 #: templates/postorius/lists/header_matches.html:68
 #: templates/postorius/lists/memberoptions.html:21
@@ -2685,7 +2672,7 @@ msgstr "Visa källa"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
-msgstr "Visa rubriker"
+msgstr "Visa meddelandehuvuden"
 
 #: templates/postorius/lists/held_messages.html:149
 msgid "There are currently no held messages."
@@ -2707,7 +2694,7 @@ msgstr "Massprenumerering"
 
 #: templates/postorius/lists/mass_subscribe.html:16
 msgid "Subscribe users"
-msgstr "Prenumerera användare"
+msgstr "Registrera användare som prenumeranter"
 
 #: templates/postorius/lists/memberoptions.html:7
 #: templates/postorius/user/list_options.html:7
@@ -2764,7 +2751,7 @@ msgstr "Modereringsåtgärd"
 
 #: templates/postorius/lists/members.html:105
 msgid "Bounce Score"
-msgstr "Poäng för studsande e-post"
+msgstr "Returpoäng"
 
 #: templates/postorius/lists/members.html:133
 msgid "Masked per the user request"
@@ -2977,7 +2964,7 @@ msgstr "Inväntar bekräftelse"
 #: templates/postorius/menu/list_nav.html:33
 #: templates/postorius/menu/list_nav.html:47
 msgid "Unsubscription Requests"
-msgstr "Avprenumereringsbegäran"
+msgstr "Begäranden om avregistrering"
 
 #: templates/postorius/menu/list_nav.html:69
 #: templates/postorius/menu/list_nav.html:75
@@ -3065,8 +3052,9 @@ msgid ""
 "Any options showing as not set here inherit at runtime from your global "
 "preferences (viewable on other tab)"
 msgstr ""
-"Alla alternativ som visas som icke-inställda här ärver vid körning från dina "
-"globala inställningar (visas på annan flik)"
+"Alternativ som inte är inställda här använder värdena från dina globala "
+"inställningar när de tillämpas. De globala inställningarna visas på en annan "
+"flik."
 
 #: templates/postorius/user/all.html:20
 msgid "Search"
@@ -3105,8 +3093,9 @@ msgid ""
 "Any options showing as not set inherit at runtime from your global or "
 "address specific preferences (viewable on other tabs)"
 msgstr ""
-"Alla alternativ som visas som icke-inställda ärvs vid körning från dina "
-"globala eller adressspecifika inställningar (visas på andra flikar)"
+"Alternativ som inte är inställda använder dina globala inställningar eller "
+"inställningarna för adressen när de tillämpas. Dessa inställningar visas på "
+"andra flikar."
 
 #: templates/postorius/user/list_options.html:19
 msgid "Use this form to change the email used for this subscription"
@@ -3200,7 +3189,7 @@ msgstr "Du är ännu inte registrerad på några listor."
 
 #: templatetags/nav_helpers.py:27
 msgid "Header Filters"
-msgstr "Rubrikfilter"
+msgstr "Filter för meddelandehuvuden"
 
 #: templatetags/nav_helpers.py:28
 msgid "Banned Addresses"
@@ -3291,7 +3280,7 @@ msgstr "Tog bort {} som ägare till {}"
 
 #: views/generic.py:116
 msgid "The email {} has been banned."
-msgstr "E-postmeddelandet {} har bannlysts."
+msgstr "E-postadressen {} har bannlysts."
 
 #: views/generic.py:122 views/generic.py:137 views/list.py:1602
 #, python-format
@@ -3305,7 +3294,7 @@ msgstr "Ogiltig data: %s"
 
 #: views/generic.py:132
 msgid "The email {} has been un-banned"
-msgstr "E-postmeddelandet {} är inte längre bannlyst"
+msgstr "E-postadressen {} är inte längre bannlyst"
 
 #: views/list.py:152
 msgid "List {}s"
@@ -3396,9 +3385,7 @@ msgstr "Du kan bara avregistrera dig själv."
 #: views/list.py:709
 msgid ""
 "You have a pending unsubscription request waiting for moderator approval."
-msgstr ""
-"Du har en väntande avregistreringsbegäran som väntar på godkännande av "
-"moderator."
+msgstr "Din begäran om avregistrering väntar på godkännande av en moderator."
 
 #: views/list.py:720
 msgid ""
@@ -3451,11 +3438,11 @@ msgstr "De utvalda meddelandena godkändes"
 
 #: views/list.py:890
 msgid "The selected messages were rejected"
-msgstr "De utvalda meddelandena avvisades"
+msgstr "De valda meddelandena avvisades"
 
 #: views/list.py:895
 msgid "The selected messages were discarded"
-msgstr "De valda meddelandena förkastades"
+msgstr "De valda meddelandena kasserades"
 
 #: views/list.py:898
 msgid "Message could not be found"
@@ -3463,7 +3450,7 @@ msgstr "Meddelandet kunde inte hittas"
 
 #: views/list.py:929
 msgid "The message was accepted"
-msgstr "Meddelandet accepterades"
+msgstr "Meddelandet godkändes"
 
 #: views/list.py:932
 msgid "The message was rejected"
@@ -3471,7 +3458,7 @@ msgstr "Meddelandet avvisades"
 
 #: views/list.py:935
 msgid "The message was discarded"
-msgstr "Meddelandet förkastades"
+msgstr "Meddelandet kasserades"
 
 #: views/list.py:938
 msgid "Held message was not found."
@@ -3479,7 +3466,7 @@ msgstr "Det kvarhållna meddelandet hittades inte."
 
 #: views/list.py:952
 msgid "Moderation action for {} set to {}"
-msgstr "Modereringsåtgärd för {} inställd till {}"
+msgstr "Modereringsåtgärden för {} har ställts in på {}"
 
 #: views/list.py:960
 msgid "Failed to set moderation action for {}"
@@ -3507,11 +3494,11 @@ msgstr "Prenumerationer som väntar på godkännande"
 
 #: views/list.py:1258
 msgid "Un-subscriptions pending approval"
-msgstr "Avprenumereringar som väntar godkännande"
+msgstr "Avregistreringar som väntar på godkännande"
 
 #: views/list.py:1307
 msgid "The request has been accepted."
-msgstr "Begäran har godtagits."
+msgstr "Begäran har godkänts."
 
 #: views/list.py:1308
 msgid "The request has been rejected."
@@ -3519,7 +3506,7 @@ msgstr "Begäran har avvisats."
 
 #: views/list.py:1309
 msgid "The request has been discarded."
-msgstr "Begäran har förkastats."
+msgstr "Begäran har kasserats."
 
 #: views/list.py:1310
 msgid "The request has been defered."
@@ -3569,7 +3556,7 @@ msgstr "Medlemspolicy"
 
 #: views/list.py:1356
 msgid "Bounce Processing"
-msgstr "Bearbetning av studsande e-post"
+msgstr "Hantering av returmeddelanden"
 
 #: views/list.py:1357
 msgid "Newsgroup Gateway"
@@ -3612,11 +3599,11 @@ msgstr "Alla medlemmar har avregistrerats från listan."
 
 #: views/list.py:1606
 msgid "The header matches were successfully modified."
-msgstr "Rubrikmatchningarna ändrades."
+msgstr "Filtren för meddelandehuvuden ändrades."
 
 #: views/list.py:1613
 msgid "New header"
-msgstr "Ny rubrik"
+msgstr "Nytt meddelandehuvud"
 
 #: views/list.py:1614
 msgid "New pattern"
