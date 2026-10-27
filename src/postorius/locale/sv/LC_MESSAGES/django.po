@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-10-26 06:24+0000\n"
+"PO-Revision-Date: 2026-10-27 06:51+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -1486,7 +1486,7 @@ msgstr "Inte modererad"
 
 #: forms/list_forms.py:1135
 msgid "Moderated but allows for open posting"
-msgstr "Modererad men tillåter öppen postning"
+msgstr "Modererad men tillåter öppna inlägg"
 
 #: forms/list_forms.py:1136
 msgid "Moderated"
@@ -2435,7 +2435,7 @@ msgstr "Kvarhållna meddelanden"
 
 #: templates/postorius/index.html:93 templates/postorius/menu/list_nav.html:14
 msgid "Subscription requests"
-msgstr "Begäran om prenumeration"
+msgstr "Prenumerationsbegäranden"
 
 #: templates/postorius/index.html:106
 msgid "This list is unadvertised and hidden from non-admins."
@@ -3164,7 +3164,7 @@ msgstr "Senaste inloggning"
 
 #: templates/postorius/user/manage.html:130
 msgid "Date joined"
-msgstr "Datum då du gick med"
+msgstr "Registreringsdatum"
 
 #: templates/postorius/user/manage.html:135
 #: templates/postorius/user/manage.html:138
@@ -3306,7 +3306,7 @@ msgstr "Lägg till {}"
 
 #: views/list.py:172
 msgid "No {}s were found matching the search."
-msgstr "Inga {}s hittades som matchade sökningen."
+msgstr "Sökningen gav inga träffar för {}."
 
 #: views/list.py:175
 msgid "List has no {}s"
