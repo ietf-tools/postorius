@@ -44,7 +44,7 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
 * Move ``Explicit reply-to address`` setting item under ``Reply goes to list``
   in the ``Alter messages`` list settings page. (Closes #631)
 * Add support for Python 3.13.
-* Drop support for Python 3.9 (EOL).
+* Drop support for Python 3.9, 3.10 (EOL).
 * Add support for Django 5.2 (LTS).
 * Drop support for Django 4.2 (EOL).
 * Added a trailing slash to the link to held messages. The missing trailing
