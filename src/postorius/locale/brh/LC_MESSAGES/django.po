@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-03 01:45+0000\n"
-"PO-Revision-Date: 2026-10-31 23:51+0000\n"
+"PO-Revision-Date: 2026-11-02 20:20+0000\n"
 "Last-Translator: HammadMengal <khangreat@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Brahui <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/brh/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2026.11.1.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1533,7 +1533,7 @@ msgstr ""
 
 #: forms/user_forms.py:268
 msgid "Verified"
-msgstr ""
+msgstr "تصدیق مروک"
 
 #: forms/user_forms.py:269
 msgid "Specifies whether or not this email address is verified"
