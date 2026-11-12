@@ -1,22 +1,22 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
-#, fuzzy
+# julen <julen@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"PO-Revision-Date: 2026-11-12 13:51+0000\n"
+"Last-Translator: julen <julen@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Basque <https://hosted.weblate.org/projects/gnu-mailman/"
+"postorius/eu/>\n"
+"Language: eu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -48,7 +48,7 @@ msgstr ""
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
 #: templates/postorius/index.html:89
 msgid "Description"
-msgstr ""
+msgstr "Azalpena"
 
 #: forms/domain_forms.py:59 templates/postorius/domain/index.html:23
 msgid "Alias Domain"
@@ -330,7 +330,7 @@ msgstr ""
 #: forms/list_forms.py:234 templates/postorius/domain/template_delete.html:27
 #: templates/postorius/lists/template_delete.html:24
 msgid "Confirm"
-msgstr ""
+msgstr "Berretsi"
 
 #: forms/list_forms.py:235
 msgid "Moderate"
@@ -1533,7 +1533,7 @@ msgstr ""
 
 #: forms/user_forms.py:268
 msgid "Verified"
-msgstr ""
+msgstr "Egiaztatuta"
 
 #: forms/user_forms.py:269
 msgid "Specifies whether or not this email address is verified"
@@ -1770,16 +1770,16 @@ msgstr ""
 #: templates/postorius/base.html:34 templates/postorius/base.html:119
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
-msgstr ""
+msgstr "Hasi saioa"
 
 #: templates/postorius/base.html:39 templates/postorius/base.html:124
 msgid "Sign Up"
-msgstr ""
+msgstr "Erregistratu"
 
 #: templates/postorius/base.html:55 templates/postorius/base.html:134
 #: templates/postorius/base.html:162
 msgid "Account"
-msgstr ""
+msgstr "Kontua"
 
 #: templates/postorius/base.html:59 templates/postorius/base.html:138
 #: templates/postorius/base.html:166
@@ -1794,7 +1794,7 @@ msgstr ""
 #: templates/postorius/base.html:70 templates/postorius/base.html:148
 #: templates/postorius/base.html:177
 msgid "Sign Out"
-msgstr ""
+msgstr "Amaitu saioa"
 
 #: templates/postorius/base.html:80
 msgid "Lists"
@@ -1863,7 +1863,7 @@ msgstr ""
 #: templates/postorius/lists/template_list.html:33
 #: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
-msgstr ""
+msgstr "Ezabatu"
 
 #: templates/postorius/domain/confirm_delete.html:34
 #: templates/postorius/domain/template_delete.html:28
@@ -1886,7 +1886,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:46
 #: templates/postorius/user/manage.html:82
 msgid "Update"
-msgstr ""
+msgstr "Eguneratu"
 
 #: templates/postorius/domain/index.html:14
 msgid "Add Domain"
@@ -2657,7 +2657,7 @@ msgstr ""
 #: templates/postorius/user/confirm_delete.html:22
 #: templates/postorius/user/manage.html:141
 msgid "Delete Account"
-msgstr ""
+msgstr "Ezabatu kontua"
 
 #: templates/postorius/user/confirm_delete.html:17
 msgid ""
@@ -2703,7 +2703,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:60
 #: templates/postorius/user/manage.html:96
 msgid "List"
-msgstr ""
+msgstr "Zerrenda"
 
 #: templates/postorius/user/manage.html:62
 #: templates/postorius/user/manage.html:98
@@ -2729,7 +2729,7 @@ msgstr ""
 
 #: templates/postorius/user/manage.html:118
 msgid "Username"
-msgstr ""
+msgstr "Erabiltzaile-izena"
 
 #: templates/postorius/user/manage.html:122
 msgid "Superuser"
@@ -3238,4 +3238,4 @@ msgstr ""
 
 #: views/user.py:528
 msgid "Successfully deleted account"
-msgstr ""
+msgstr "Kontua ondo ezabatu da"
