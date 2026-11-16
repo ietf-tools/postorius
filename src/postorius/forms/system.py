@@ -17,17 +17,16 @@
 # Postorius.  If not, see <http://www.gnu.org/licenses/>.
 #
 
+import re
+
 from django import forms
+from django.core.validators import validate_email
 from django.utils.translation import gettext_lazy as _
 
 
 class AddBanForm(forms.Form):
     """Ban an email address or regular expression."""
 
-    # TODO maxking: This form should only accept valid emails or regular
-    # expressions. Anything else that doesn't look like a valid email address
-    # or regexp for email should not be a valid value for the field. However,
-    # checking for that might not be easy.
     email = forms.CharField(
         label=_('Add ban'),
         help_text=_(
@@ -39,3 +38,23 @@ class AddBanForm(forms.Form):
             'invalid': _('Please enter a valid email address.'),
         },
     )
+
+    def clean_email(self):
+        email = self.cleaned_data.get('email')
+        if not email:
+            return email
+
+        try:
+            validate_email(email)
+        except forms.ValidationError:
+            try:
+                re.compile(email)
+            except re.error:
+                raise forms.ValidationError(
+                    _(
+                        'Please enter a valid email address'
+                        ' or regular expression.'
+                    )
+                )
+
+        return email

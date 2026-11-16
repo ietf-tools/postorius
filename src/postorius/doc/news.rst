@@ -56,6 +56,8 @@ along with Postorius. If not, see <http://www.gnu.org/licenses/>.
   messages view to improve usability.
 * Make sender email clickable in held messages view to link to the member
   options page. (closes #337)
+* Add regex syntax validation to the ``AddBanForm``. Site administrators
+  will get immediate feedback if the entered regular expression is malformed. (!1113)
 * Fixed minor typos in ``APICountingMiddleware``.
 * Marked the string ``Show Source`` for translation in held_messages.html
   template. (see !1119)

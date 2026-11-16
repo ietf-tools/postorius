@@ -520,15 +520,13 @@ class TestAddBanForm(TestCase):
             form.errors['email'], ['Please enter an email address.']
         )
 
-    @unittest.expectedFailure
     def test_invalid_fields_type(self):
-        # Valid values for email is either a regexp or an email address.
-        # However, this is currently not validated by the form.
-        form = AddBanForm({'email': 'invalid@'})
+        form = AddBanForm({'email': '*@invalid('})
         self.assertFalse(form.is_valid())
         self.assertTrue('email' in form.errors)
         self.assertEqual(
-            form.errors['email'], ['Please enter a valid email address.']
+            form.errors['email'],
+            ['Please enter a valid email address or regular expression.'],  # noqa: E501
         )
 
 
