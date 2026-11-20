@@ -6,13 +6,14 @@
 # Francisco Serrador <fserrador@gmail.com>, 2022, 2023, 2026.
 # gallegonovato <fran-carro@hotmail.es>, 2023, 2024.
 # Leandro Navarro <leandro@pangea.org>, 2026.
+# fserrador <fserrador@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 19:10+0000\n"
-"PO-Revision-Date: 2026-03-07 11:09+0000\n"
-"Last-Translator: Francisco Serrador <fserrador@gmail.com>\n"
+"PO-Revision-Date: 2026-11-20 16:21+0000\n"
+"Last-Translator: fserrador <fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/es/>\n"
 "Language: es\n"
@@ -20,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17-dev\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -1164,35 +1165,6 @@ msgid "Explicit Reply-to set; no Cc added"
 msgstr "Cabecera Responder a (Reply-to) definida; no añadir Cc"
 
 #: forms/list_forms.py:873
-#, fuzzy
-#| msgid ""
-#| "Where are replies to list messages directed? No Munging is strongly "
-#| "recommended for most mailing lists. \n"
-#| "This option controls what Mailman does to the Reply-To: header in "
-#| "messages flowing through this mailing list. When set to No Munging, no "
-#| "Reply-To: header is added by Mailman, although if one is present in the "
-#| "original message, it may be stripped depending on First strip Reply-To. "
-#| "Setting this value to Reply to List or either of the Explicit Reply "
-#| "settings causes Mailman to insert a specific Reply-To: header in all "
-#| "messages, either adding to or overriding the header in the original "
-#| "message depending on First Strip Reply-To. Explicit Reply inserts the "
-#| "value of Explicit reply-to_address, Reply goes to list inserts the list "
-#| "posting address. Explicit Reply-to set; no Cc added is useful forannounce-"
-#| "only lists where you want to avoid someone replying to the list address. "
-#| "There are many reasons not to introduce or override the Reply-To: header. "
-#| "One is that some posters depend on their own Reply-To: settings to convey "
-#| "their valid return address. Another is that modifying Reply-To: makes it "
-#| "much more difficult to send private replies. See <a href=\"http://marc."
-#| "merlins.org/netrants/reply-to-harmful.html\">`Reply-To' Munging "
-#| "Considered Harmful</a> for a general discussion of this issue. See <a "
-#| "href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
-#| "Munging Considered Useful</a> for a dissenting opinion. Some mailing "
-#| "lists have restricted posting privileges, with a parallel list devoted to "
-#| "discussions. Examples are `patches' or `checkin' lists, where software "
-#| "changes are posted by a revision control system, but discussion about the "
-#| "changes occurs on a developers mailing list. To support these types of "
-#| "mailing lists, select Explicit Reply and set the Reply-To: address option "
-#| "to point to the parallel list."
 msgid ""
 "Where are replies to list messages directed? No Munging is strongly "
 "recommended for most mailing lists. \n"
@@ -1234,24 +1206,21 @@ msgstr ""
 "añadiendo o sustituyendo la cabecera del mensaje original según el primer "
 "segmento de Reply-To: . La Respuesta Explícita inserta el valor de la "
 "dirección de Respuesta Explícita, la respuesta va a la dirección de la "
-"lista. La opción Reply-To: explícita; no Añadir Cc es útil para listas de "
+"lista. La opción Reply-To: explícita; no añadir Cc es útil para listas de "
 "solo anuncios donde se desea evitar que alguien responda a la dirección de "
 "la lista. Hay muchas razones para no introducir o forzar la cabecera Reply-"
 "To:. Una es que algunos remitentes dependen de su propia configuración de "
 "Reply-To: para transmitir su dirección de retorno válida. Otra es que "
-"modificar el Reply-To: : hace que sea mucho más difícil enviar respuestas "
+"modificar el Reply-To: hace que sea mucho más difícil enviar respuestas "
 "privadas. Consulta <a href=\"http://marc.merlins.org/netrants/reply-to-"
-"harmful.html\">`Reply-To' El munging se Considera Perjudicial</a>si deseas "
-"ver una discusión general sobre este tema. Consulta <a href=\"http://marc."
-"merlins.org/netrants/reply-to-useful.html\"> `Reply-To' Munging Considered "
-"Useful</a>para una opinión discordante. Algunas listas de correo tienen "
-"privilegios de envío restringidos, con una lista paralela dedicada a las "
-"discusiones. Ejemplos de ello son las listas de `parches' o `checkin', donde "
-"los cambios en programas se publican por un sistema de control de "
-"revisiones, pero la discusión sobre los cambios se da en una lista de correo "
-"de desarrolladores. Para admitir estos tipos de listas de correo, selecciona "
-"Respuesta Explícita y configura la opción Responder-A: una dirección que "
-"apunte a la lista paralela."
+"useful.html\"> `Reply-To' Munging Considered Useful</a> para una opinión "
+"discordante. Algunas listas de correo tienen privilegios de envío "
+"restringidos, con una lista paralela dedicada a las discusiones. Ejemplos de "
+"ello son las listas de `parches' o `checkin', donde los cambios en programas "
+"se publican por un sistema de control de revisiones, pero la discusión sobre "
+"los cambios se da en una lista de correo de desarrolladores. Para admitir "
+"estos tipos de listas de correo, selecciona Respuesta Explícita y configura "
+"la opción Responder-A: una dirección que apunte a la lista paralela."
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1578,11 +1547,15 @@ msgid "Display name"
 msgstr "Nombre a mostrar"
 
 #: forms/list_forms.py:1172
+#, fuzzy
 msgid ""
 "Display name is the name shown in the web interface and is also used in "
 "DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
 "list_display_name <list@example.com>\")."
 msgstr ""
+"El nombre para mostrar es el nombre que aparece en la interfaz web y también "
+"se utiliza en la mitigación de DMARC (p. ej., como parte del nombre para "
+"mostrar, como en \"Remite: autor vía list_display_name <list@example.com>\")."
 
 #: forms/list_forms.py:1178
 msgid "Subject prefix"
@@ -2163,12 +2136,14 @@ msgid "This page either doesn't exist, or it moved somewhere else."
 msgstr "Esta página o no existe, o se movió a otro lugar."
 
 #: templates/429.html:5
+#, fuzzy
 msgid "Too Many Requests"
-msgstr ""
+msgstr "Demasiadas Solicitudes"
 
 #: templates/429.html:6
+#, fuzzy
 msgid "You are making too many requests."
-msgstr ""
+msgstr "Estás haciendo demasiadas solicitudes."
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2504,14 +2479,16 @@ msgid "Subscription requests"
 msgstr "﻿Peticiones de suscripción"
 
 #: templates/postorius/index.html:106
+#, fuzzy
 msgid "This list is unadvertised and hidden from non-admins."
 msgstr ""
+"Esta lista no se anuncia y está oculta para quienes no son administradores."
 
 #: templates/postorius/index.html:107
 #, fuzzy
 #| msgid "Create list"
 msgid "Private list"
-msgstr "Crear lista"
+msgstr "Lista privada"
 
 #: templates/postorius/index.html:143
 msgid ""
@@ -2659,13 +2636,17 @@ msgid "Accept"
 msgstr "Aceptar"
 
 #: templates/postorius/lists/held_messages.html:31
+#, fuzzy
 msgid "Accept: Deliver the selected messages to the list."
-msgstr ""
+msgstr "Aceptar: Entregar los mensajes seleccionados a la lista."
 
 #: templates/postorius/lists/held_messages.html:34
+#, fuzzy
 msgid ""
 "Reject: Discard the messages and send a rejection notice to each sender."
 msgstr ""
+"Rechazar: Descartar los mensajes y enviar una notificación de rechazo a cada "
+"remitente."
 
 #: templates/postorius/lists/held_messages.html:37
 msgid "Discard: Silently delete the messages without notifying the senders."
