@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-13 19:10+0000\n"
+"POT-Creation-Date: 2026-11-29 01:32+0000\n"
 "PO-Revision-Date: 2026-11-25 08:08+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -345,12 +345,12 @@ msgstr ""
 "du ändrar din primära adress."
 
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
-#: forms/system.py:38
+#: forms/system.py:37
 msgid "Please enter an email address."
 msgstr "Ange en e-postadress."
 
 #: forms/list_forms.py:180 forms/list_forms.py:211 forms/member_forms.py:31
-#: forms/system.py:39
+#: forms/system.py:38
 msgid "Please enter a valid email address."
 msgstr "Ange en giltig e-postadress."
 
@@ -944,10 +944,16 @@ msgid "DMARC Addresses"
 msgstr "DMARC-adresser"
 
 #: forms/list_forms.py:733
+#, fuzzy
+#| msgid ""
+#| "Email addresses and regexps matching email addresses, one per line. "
+#| "Regexps begin with '^' as in '^.*@example\\.com'. DMARC mitigation action "
+#| "will apply to posts From: an address matching, case insensitevely, one of "
+#| "these addresses or patterns regardless of the From: domain's DMARC policy."
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
-"to posts From: an address matching, case insensitevely, one of these "
+"to posts From: an address matching, case insensitively, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
 "E-postadresser och reguljära uttryck som matchar e-postadresser, ett per "
@@ -1379,8 +1385,8 @@ msgstr "Karenstid för automatiska svar"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Antal dagar mellan automatiska svar till samma avsändare när personen "
@@ -1752,17 +1758,23 @@ msgstr "Visningsnamn"
 msgid "Please enter a display name."
 msgstr "Ange ett visningsnamn."
 
-#: forms/system.py:32
+#: forms/system.py:31
 msgid "Add ban"
 msgstr "Lägg till bannlysning"
 
-#: forms/system.py:34
+#: forms/system.py:33
 msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
 msgstr ""
 "Du kan bannlysa en enda e-postadress eller använda ett reguljärt uttryck för "
 "att matcha liknande e-postadresser."
+
+#: forms/system.py:55
+#, fuzzy
+#| msgid "Please enter a valid email address."
+msgid "Please enter a valid email address or regular expression."
+msgstr "Ange en giltig e-postadress."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
@@ -1850,8 +1862,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1864,9 +1876,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Observera: Lägg inte in hemligt innehåll i mallarna eftersom de är "
 "offentligt tillgängliga.\n"
@@ -2015,7 +2027,8 @@ msgstr ""
 
 #: template_list.py:110
 msgid "The message sent to subscribers when they are invited to join a list."
-msgstr "Meddelandet som skickas när någon bjuds in att prenumerera på en lista."
+msgstr ""
+"Meddelandet som skickas när någon bjuds in att prenumerera på en lista."
 
 #: template_list.py:116
 msgid "The notice sent to a member when they unsubscribe from a mailing list."
@@ -2816,13 +2829,13 @@ msgstr "Du måste logga in för att besöka arkivet för denna lista."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Arkiv</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Arkiv</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2864,16 +2877,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                För att prenumerera kan du skicka ett e-postmeddelande med "
 "\"subscribe\" i ämnesraden till\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                eller använda formuläret nedan:\n"
 "            "
 

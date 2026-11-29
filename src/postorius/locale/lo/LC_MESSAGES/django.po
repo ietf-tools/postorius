@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-13 19:10+0000\n"
+"POT-Creation-Date: 2026-11-29 01:32+0000\n"
 "PO-Revision-Date: 2026-09-06 07:10+0000\n"
 "Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -327,12 +327,12 @@ msgid ""
 msgstr "ການຕິດຕາມຜ່ານ \"ທີ່ຢູ່ຫຼັກ\" ຈະປ່ຽນທີ່ຢູ່ການຕິດຕາມ ເມື່ອທ່ານປ່ຽນທີ່ຢູ່ຫຼັກຂອງທ່ານ."
 
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
-#: forms/system.py:38
+#: forms/system.py:37
 msgid "Please enter an email address."
 msgstr "ກະລຸນາໃສ່ທີ່ຢູ່ອີເມວ."
 
 #: forms/list_forms.py:180 forms/list_forms.py:211 forms/member_forms.py:31
-#: forms/system.py:39
+#: forms/system.py:38
 msgid "Please enter a valid email address."
 msgstr "ກະລຸນາໃສ່ທີ່ຢູ່ອີເມວທີ່ຖືກຕ້ອງ."
 
@@ -906,14 +906,20 @@ msgid "DMARC Addresses"
 msgstr "ທີ່ຢູ່ DMARC"
 
 #: forms/list_forms.py:733
+#, fuzzy
+#| msgid ""
+#| "Email addresses and regexps matching email addresses, one per line. "
+#| "Regexps begin with '^' as in '^.*@example\\.com'. DMARC mitigation action "
+#| "will apply to posts From: an address matching, case insensitevely, one of "
+#| "these addresses or patterns regardless of the From: domain's DMARC policy."
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
-"to posts From: an address matching, case insensitevely, one of these "
+"to posts From: an address matching, case insensitively, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
-"ທີ່ຢູ່ອີເມວ ແລະ regexps ທີ່ກົງກັບທີ່ຢູ່ອີເມວ, ໜຶ່ງອັນຕໍ່ແຖວ. Regexps ຂຶ້ນຕົ້ນດ້ວຍ '^' ເຊັ່ນ '^."
-"*@example\\.com'. ການກະທຳການຫຼຸດຜ່ອນຜົນກະທົບ DMARC ຈະນຳໃຊ້ກັບໂພສທີ່ From: ທີ່ຢູ່ທີ່ກົງກັນ "
+"ທີ່ຢູ່ອີເມວ ແລະ regexps ທີ່ກົງກັບທີ່ຢູ່ອີເມວ, ໜຶ່ງອັນຕໍ່ແຖວ. Regexps ຂຶ້ນຕົ້ນດ້ວຍ '^' ເຊັ່ນ "
+"'^.*@example\\.com'. ການກະທຳການຫຼຸດຜ່ອນຜົນກະທົບ DMARC ຈະນຳໃຊ້ກັບໂພສທີ່ From: ທີ່ຢູ່ທີ່ກົງກັນ "
 "(ບໍ່ສົນຕົວພິມນ້ອຍ/ໃຫຍ່) ກັບໜຶ່ງໃນທີ່ຢູ່ ຫຼື ຮູບແບບເຫຼົ່ານີ້ ໂດຍບໍ່ສົນໃຈນະໂຍບາຍ DMARC ຂອງໂດເມນ From:."
 
 #: forms/list_forms.py:741
@@ -1186,8 +1192,8 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"ປະເພດ MIME ທີ່ຈະກັ່ນຕອງອອກຈາກໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a href="
-"\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
+"ປະເພດ MIME ທີ່ຈະກັ່ນຕອງອອກຈາກໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a "
+"href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
 "MIME_types/Common_types\">ທີ່ນີ້ </a>"
 
 #: forms/list_forms.py:947
@@ -1208,8 +1214,8 @@ msgid ""
 "found <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/"
 "Basics_of_HTTP/MIME_types/Common_types\">here </a>"
 msgstr ""
-"ປະເພດ MIME ທີ່ຈະອະນຸຍາດໃນໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a href="
-"\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
+"ປະເພດ MIME ທີ່ຈະອະນຸຍາດໃນໂພສທີ່ເຂົ້າມາ. ລາຍຊື່ຂອງປະເພດທົ່ວໄປສາມາດເບິ່ງໄດ້ <a "
+"href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/"
 "MIME_types/Common_types\">ທີ່ນີ້ </a>"
 
 #: forms/list_forms.py:961
@@ -1317,8 +1323,8 @@ msgstr "ໄລຍະຜ່ອນຜັນການຕອບກັບອັດຕ
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "ຈຳນວນມື້ລະຫວ່າງການຕອບກັບອັດຕະໂນມັດ ຕໍ່ mailing list ຫຼື ທີ່ຢູ່ -request/-owner "
@@ -1459,8 +1465,8 @@ msgid ""
 "list_display_name <list@example.com>\")."
 msgstr ""
 "ຊື່ທີ່ສະແດງ ແມ່ນຊື່ທີ່ປະກົດຢູ່ໃນສ່ວນຕິດຕໍ່ເວັບ ແລະ ຍັງຖືກນຳໃຊ້ເຂົ້າໃນການຫຼຸດຜ່ອນຜົນກະທົບ DMARC (ຕົວຢ່າງ: "
-"ເປັນສ່ວນໜຶ່ງຂອງຊື່ທີ່ສະແດງ ຄືໃນ \"From: poster via list_display_name list@example.com"
-"\")."
+"ເປັນສ່ວນໜຶ່ງຂອງຊື່ທີ່ສະແດງ ຄືໃນ \"From: poster via list_display_name "
+"list@example.com\")."
 
 #: forms/list_forms.py:1178
 msgid "Subject prefix"
@@ -1669,15 +1675,21 @@ msgstr "ຊື່ທີ່ສະແດງ"
 msgid "Please enter a display name."
 msgstr "ກະລຸນາໃສ່ຊື່ທີ່ສະແດງ."
 
-#: forms/system.py:32
+#: forms/system.py:31
 msgid "Add ban"
 msgstr "ເພີ່ມການແບນ"
 
-#: forms/system.py:34
+#: forms/system.py:33
 msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
 msgstr "ທ່ານສາມາດແບນທີ່ຢູ່ອີເມວດຽວ ຫຼື ໃຊ້ regular expression ເພື່ອຈັບຄູ່ທີ່ຢູ່ອີເມວທີ່ຄ້າຍຄືກັນ."
+
+#: forms/system.py:55
+#, fuzzy
+#| msgid "Please enter a valid email address."
+msgid "Please enter a valid email address or regular expression."
+msgstr "ກະລຸນາໃສ່ທີ່ຢູ່ອີເມວທີ່ຖືກຕ້ອງ."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
@@ -1761,8 +1773,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1775,14 +1787,14 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "ໝາຍເຫດ: ຫ້າມເພີ່ມເນື້ອໃນທີ່ເປັນຄວາມລັບລົງໃນແມ່ແບບ ເພາະວ່າພວກມັນຖືກເປີດເຜີຍເປັນສາທາລະນະ.\n"
 "ທ່ານສາມາດນຳໃຊ້ຕົວປ່ຽນເຫຼົ່ານີ້ໃນແມ່ແບບ.\n"
-"$hyperkitty_url: ລິ້ງຖາວອນໄປຫາຂໍ້ຄວາມທີ່ຖືກຈັດເກັບໄວ້ໃນ Hyperkitty - ມີສະເພາະໃນ list:"
-"member:regular:footer ແລະ list:member:regular:header\n"
+"$hyperkitty_url: ລິ້ງຖາວອນໄປຫາຂໍ້ຄວາມທີ່ຖືກຈັດເກັບໄວ້ໃນ Hyperkitty - ມີສະເພາະໃນ "
+"list:member:regular:footer ແລະ list:member:regular:header\n"
 "$listname: ຊື່ຂອງລາຍຊື່ຜູ້ຮັບເມລ ຕົວຢ່າງ: ant@example.com\n"
 "$list_id: ສ່ວນຫົວ List-ID ຕົວຢ່າງ: ant.example.com\n"
 "$display_name: ຊື່ສະແດງຂອງລາຍຊື່ຜູ້ຮັບເມລ ຕົວຢ່າງ: Ant\n"
@@ -1795,8 +1807,8 @@ msgstr ""
 "$site_email: ທີ່ຢູ່ອີເມລເພື່ອຕິດຕໍ່ເຈົ້າຂອງເວັບໄຊ\n"
 "$language: ລະຫັດພາສາສອງຕົວອັກສອນສຳລັບພາສາທີ່ລາຍຊື່ຕ້ອງການ ຕົວຢ່າງ: fr, en, de\n"
 "ບາງແມ່ແບບຮອງຮັບຕົວປ່ຽນເພີ່ມເຕີມ. ເບິ່ງ <a href=\"https://docs.mailman3.org/projects/"
-"mailman/en/latest/src/mailman/rest/docs/templates.html#templated-texts"
-"\">ເອກະສານນີ້</a> \n"
+"mailman/en/latest/src/mailman/rest/docs/templates.html#templated-"
+"texts\">ເອກະສານນີ້</a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2687,13 +2699,13 @@ msgstr "ເຈົ້າຕ້ອງເຂົ້າສູ່ລະບົບເພ
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">ຄັງເກັບ</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">ຄັງເກັບ</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2735,15 +2747,15 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                ເພື່ອບອກຮັບ ເຈົ້າສາມາດສົ່ງອີເມວທີ່ມີຄຳວ່າ 'subscribe' ໃນຫົວຂໍ້ໄປທີ່\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                ຫຼື ໃຊ້ແບບຟອມລຸ່ມນີ້:\n"
 "            "
 

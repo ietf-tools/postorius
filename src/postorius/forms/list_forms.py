@@ -733,7 +733,7 @@ class DMARCMitigationsForm(ListSettingsForm):
             'Email addresses and regexps matching email addresses, one per '
             "line. Regexps begin with '^' as in '^.*@example\\.com'. DMARC "
             'mitigation action will apply to posts From: an address matching, '
-            'case insensitevely, one of these addresses or patterns '
+            'case insensitively, one of these addresses or patterns '
             "regardless of the From: domain's DMARC policy."
         ),
     )

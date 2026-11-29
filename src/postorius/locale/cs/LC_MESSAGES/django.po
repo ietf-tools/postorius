@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-13 19:10+0000\n"
+"POT-Creation-Date: 2026-11-29 01:32+0000\n"
 "PO-Revision-Date: 2022-11-21 19:47+0000\n"
 "Last-Translator: Jiří Setnička <setnicka@seznam.cz>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -30,8 +30,8 @@ msgid ""
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
 "Doména na které chcete provozovat webové prostředí. Ta může být shodná, ale "
-"i rozdílná, od Mail Host. Seznam dostupných web hostů můžete upravit <a href="
-"\"%s\">zde</a>."
+"i rozdílná, od Mail Host. Seznam dostupných web hostů můžete upravit <a "
+"href=\"%s\">zde</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -345,12 +345,12 @@ msgstr ""
 "automaticky upravena pokud si v profilu změníte svojí výchozí adresu."
 
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
-#: forms/system.py:38
+#: forms/system.py:37
 msgid "Please enter an email address."
 msgstr "Prosím zadejte emailovou adresu."
 
 #: forms/list_forms.py:180 forms/list_forms.py:211 forms/member_forms.py:31
-#: forms/system.py:39
+#: forms/system.py:38
 msgid "Please enter a valid email address."
 msgstr "Prosím zadejte platnou emailovou adresu."
 
@@ -654,8 +654,8 @@ msgid ""
 "This checks to ensure that the list posting address or an acceptable alias "
 "explicitly appears in a To: or Cc: header in the post."
 msgstr ""
-"Tato kontrola zabezpečí, že se v hlavičce \"Příjemce\" (To:) nebo \"Kopie"
-"\" (Cc:) příspěvku vyskytuje buď adresa listu, nebo jeden z akceptovaných "
+"Tato kontrola zabezpečí, že se v hlavičce \"Příjemce\" (To:) nebo \"Kopie\" "
+"(Cc:) příspěvku vyskytuje buď adresa listu, nebo jeden z akceptovaných "
 "aliasů."
 
 #: forms/list_forms.py:479
@@ -954,7 +954,7 @@ msgstr ""
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
-"to posts From: an address matching, case insensitevely, one of these "
+"to posts From: an address matching, case insensitively, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
 
@@ -1292,8 +1292,8 @@ msgstr ""
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 
@@ -1608,15 +1608,21 @@ msgstr ""
 msgid "Please enter a display name."
 msgstr "Prosím zadejte doménové jméno."
 
-#: forms/system.py:32
+#: forms/system.py:31
 msgid "Add ban"
 msgstr ""
 
-#: forms/system.py:34
+#: forms/system.py:33
 msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
 msgstr ""
+
+#: forms/system.py:55
+#, fuzzy
+#| msgid "Please enter a valid email address."
+msgid "Please enter a valid email address or regular expression."
+msgstr "Prosím zadejte platnou emailovou adresu."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
@@ -1691,8 +1697,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1705,9 +1711,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 
 #: models.py:80
@@ -2584,8 +2590,8 @@ msgstr ""
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 
@@ -2628,8 +2634,8 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""

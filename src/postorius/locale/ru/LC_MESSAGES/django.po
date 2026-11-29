@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-13 19:10+0000\n"
+"POT-Creation-Date: 2026-11-29 01:32+0000\n"
 "PO-Revision-Date: 2026-07-01 01:01+0000\n"
 "Last-Translator: hyperflint <yourflint@tutamail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -25,9 +25,9 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n"
-"%100>=11 && n%100<=14)? 2 : 3);\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.7.dev0\n"
 
 #: forms/domain_forms.py:34
@@ -38,8 +38,8 @@ msgid ""
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
 "Домен web-интерфеса. Может совпадать или отличаться от имени почтового "
-"домена выше. Вы можете изменить список доступных доменов <a href=\"%s"
-"\">здесь</a>."
+"домена выше. Вы можете изменить список доступных доменов <a "
+"href=\"%s\">здесь</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -59,8 +59,8 @@ msgid ""
 "The domain for your mailing lists. For example when you want lists like "
 "testing@example.com, enter example.com here."
 msgstr ""
-"Почтовый домен. Например, если вы хотите создать рассылку testing@example."
-"com, укажите example.com."
+"Почтовый домен. Например, если вы хотите создать рассылку "
+"testing@example.com, укажите example.com."
 
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
 #: templates/postorius/index.html:89
@@ -349,12 +349,12 @@ msgstr ""
 "при его изменении."
 
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
-#: forms/system.py:38
+#: forms/system.py:37
 msgid "Please enter an email address."
 msgstr "Пожалуйста, укажите адрес E-Mail."
 
 #: forms/list_forms.py:180 forms/list_forms.py:211 forms/member_forms.py:31
-#: forms/system.py:39
+#: forms/system.py:38
 msgid "Please enter a valid email address."
 msgstr "Пожалуйста, укажите корректный адрес E-Mail."
 
@@ -973,17 +973,23 @@ msgid "DMARC Addresses"
 msgstr "DMARC Адреса"
 
 #: forms/list_forms.py:733
+#, fuzzy
+#| msgid ""
+#| "Email addresses and regexps matching email addresses, one per line. "
+#| "Regexps begin with '^' as in '^.*@example\\.com'. DMARC mitigation action "
+#| "will apply to posts From: an address matching, case insensitevely, one of "
+#| "these addresses or patterns regardless of the From: domain's DMARC policy."
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
-"to posts From: an address matching, case insensitevely, one of these "
+"to posts From: an address matching, case insensitively, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
 "Адреса электронной почты и считывают соответствующие адреса электронной "
-"почты, по одному на строку. Regexps начинается с '^', как в '^.*@example\\."
-"com'. Действия DMARC по предотвращению изменения климата будут применяться к "
-"постам От: сопоставление адресов, случай insensitevely, один из этих адресов "
-"или шаблонов независимо от политики DMARC от домена."
+"почты, по одному на строку. Regexps начинается с '^', как в "
+"'^.*@example\\.com'. Действия DMARC по предотвращению изменения климата "
+"будут применяться к постам От: сопоставление адресов, случай insensitevely, "
+"один из этих адресов или шаблонов независимо от политики DMARC от домена."
 
 #: forms/list_forms.py:741
 msgid "DMARC rejection notice"
@@ -1182,12 +1188,12 @@ msgstr "Явно указать адрес для ответа; не добав�
 #| "Reply-To: makes it much more difficult to send private replies. See <a "
 #| "href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-"
 #| "To' Munging Considered Harmful</a> for a general discussion of this "
-#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-useful.html"
-#| "\">`Reply-To' Munging Considered Useful</a> for a dissenting opinion. "
-#| "Some mailing lists have restricted posting privileges, with a parallel "
-#| "list devoted to discussions. Examples are `patches' or `checkin' lists, "
-#| "where software changes are posted by a revision control system, but "
-#| "discussion about the changes occurs on a developers mailing list. To "
+#| "issue. See <a href=\"http://marc.merlins.org/netrants/reply-to-"
+#| "useful.html\">`Reply-To' Munging Considered Useful</a> for a dissenting "
+#| "opinion. Some mailing lists have restricted posting privileges, with a "
+#| "parallel list devoted to discussions. Examples are `patches' or `checkin' "
+#| "lists, where software changes are posted by a revision control system, "
+#| "but discussion about the changes occurs on a developers mailing list. To "
 #| "support these types of mailing lists, select Explicit Reply and set the "
 #| "Reply-To: address option to point to the parallel list."
 msgid ""
@@ -1411,8 +1417,8 @@ msgid ""
 "If you choose yes, decide whether you want Mailman to discard the original "
 "email, or forward it on to the system as a normal mail command."
 msgstr ""
-"Должен ли Mailman отправлять автоматические ответы на запросы (на адрес -"
-"request)? Если автоответ нужен, выберите, следует ли удалить исходный "
+"Должен ли Mailman отправлять автоматические ответы на запросы (на адрес "
+"-request)? Если автоответ нужен, выберите, следует ли удалить исходный "
 "запрос, или же обработать его, как обычно."
 
 #: forms/list_forms.py:1046
@@ -1431,8 +1437,8 @@ msgstr "Период автоответов"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Количество дней между повторяющимися автоматическими ответами для каждого "
@@ -1798,17 +1804,23 @@ msgstr "Отображаемое имя"
 msgid "Please enter a display name."
 msgstr "Пожалуйста, введите отображаемое имя."
 
-#: forms/system.py:32
+#: forms/system.py:31
 msgid "Add ban"
 msgstr "Добавить запрет"
 
-#: forms/system.py:34
+#: forms/system.py:33
 msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
 msgstr ""
 "Вы можете заблокировать один конкретный адрес или использовать регулярное "
 "выражение."
+
+#: forms/system.py:55
+#, fuzzy
+#| msgid "Please enter a valid email address."
+msgid "Please enter a valid email address or regular expression."
+msgstr "Пожалуйста, укажите корректный адрес E-Mail."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
@@ -1900,8 +1912,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1914,9 +1926,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Примечание: Не добавляйте какой-либо секретный контент в шаблоны, поскольку "
 "они общедоступны.\n"
@@ -1936,8 +1948,8 @@ msgstr ""
 "Язык: Код двух букв для предпочтительного языка списка, например, fr, en, "
 "de\n"
 "Некоторые шаблоны принимают дополнительные переменные. См. <a href=\"https://"
-"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\"> этот док </a> \n"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\"> этот док </a> \n"
 
 #: models.py:80
 msgid "owner"
@@ -2873,13 +2885,13 @@ msgstr "Для просмотра архива списка рассылки т�
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Архивы</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Архивы</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2921,16 +2933,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Для подписки отправьте сообщение со словом 'subscribe' в "
 "теме на адрес\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                или воспользуйтесь формой ниже:\n"
 "            "
 

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-13 19:10+0000\n"
+"POT-Creation-Date: 2026-11-29 01:32+0000\n"
 "PO-Revision-Date: 2026-11-14 14:51+0000\n"
 "Last-Translator: Zeno Tajoli <zenotajoli@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/gnu-mailman/"
@@ -30,8 +30,8 @@ msgid ""
 "hosts <a href=\"%s\">here</a>."
 msgstr ""
 "Il dominio per l'interfaccia grafica. Questo può essere un nome diverso dal "
-"server della posta. Puoi modificare la lista dei server disponibili <a href="
-"\"%s\">qui</a>."
+"server della posta. Puoi modificare la lista dei server disponibili <a "
+"href=\"%s\">qui</a>."
 
 #: forms/domain_forms.py:46 forms/list_forms.py:100
 #: templates/postorius/domain/index.html:21
@@ -339,12 +339,12 @@ msgstr ""
 "iscrizione quando cambi il tuo indirizzo principale."
 
 #: forms/list_forms.py:179 forms/list_forms.py:210 forms/member_forms.py:30
-#: forms/system.py:38
+#: forms/system.py:37
 msgid "Please enter an email address."
 msgstr "Inserisci un indirizzo e-mail."
 
 #: forms/list_forms.py:180 forms/list_forms.py:211 forms/member_forms.py:31
-#: forms/system.py:39
+#: forms/system.py:38
 msgid "Please enter a valid email address."
 msgstr "Inserisci un indirizzo e-mail valido."
 
@@ -957,10 +957,16 @@ msgid "DMARC Addresses"
 msgstr "Indirizzi DMARC"
 
 #: forms/list_forms.py:733
+#, fuzzy
+#| msgid ""
+#| "Email addresses and regexps matching email addresses, one per line. "
+#| "Regexps begin with '^' as in '^.*@example\\.com'. DMARC mitigation action "
+#| "will apply to posts From: an address matching, case insensitevely, one of "
+#| "these addresses or patterns regardless of the From: domain's DMARC policy."
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
-"to posts From: an address matching, case insensitevely, one of these "
+"to posts From: an address matching, case insensitively, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
 "Indirizzi e-mail ed regexps per cercare indirizzi e-mail, una per linea. Le "
@@ -1390,8 +1396,8 @@ msgstr "Periodo di grazia per la risposta automatica"
 
 #: forms/list_forms.py:1054
 msgid ""
-"Number of days between auto-responses to either the mailing list or -"
-"request/-owner address from the same poster. Set to zero (or negative) for "
+"Number of days between auto-responses to either the mailing list or "
+"-request/-owner address from the same poster. Set to zero (or negative) for "
 "no grace period (i.e. auto-respond to every message)."
 msgstr ""
 "Numero di giorni fra le risposte automatiche per la lista or per gli "
@@ -1766,17 +1772,23 @@ msgstr "Nome da mostrare"
 msgid "Please enter a display name."
 msgstr "Inserisci un nome da mostrare."
 
-#: forms/system.py:32
+#: forms/system.py:31
 msgid "Add ban"
 msgstr "Aggiungi preclusione"
 
-#: forms/system.py:34
+#: forms/system.py:33
 msgid ""
 "You can ban a single email address or use a regular expression to match "
 "similar email addresses."
 msgstr ""
 "Puoi precludere un singolo indirizzo e-mail o usare un'espressione regolare "
 "per trovare corrispondenze fra indirizzi simili."
+
+#: forms/system.py:55
+#, fuzzy
+#| msgid "Please enter a valid email address."
+msgid "Please enter a valid email address or regular expression."
+msgstr "Inserisci un indirizzo e-mail valido."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
@@ -1864,8 +1876,8 @@ msgid ""
 "Note: Do not add any secret content in templates as they are publicly "
 "accessible.\n"
 "You can use these variables in the templates. \n"
-"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in list:"
-"member:regular:footer and list:member:regular:header\n"
+"$hyperkitty_url: Permalink to archived message in Hyperkitty  - only in "
+"list:member:regular:footer and list:member:regular:header\n"
 "$listname: Name of the Mailing List e.g. ant@example.com \n"
 "$list_id: The List-ID header e.g. ant.example.com \n"
 "$display_name: Display name of the mailing list e.g. Ant \n"
@@ -1878,9 +1890,9 @@ msgid ""
 "$site_email: The email address to reach the owners of the site \n"
 "$language: The two letter language code for list's preferred language e.g. "
 "fr, en, de \n"
-"Some templates accept additional variables. See <a href=\"https://docs."
-"mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/templates."
-"html#templated-texts\">this doc</a> \n"
+"Some templates accept additional variables. See <a href=\"https://"
+"docs.mailman3.org/projects/mailman/en/latest/src/mailman/rest/docs/"
+"templates.html#templated-texts\">this doc</a> \n"
 msgstr ""
 "Nota: Non aggiungere nessun segreto al modello, è accessibile "
 "pubblicamente.\n"
@@ -2540,8 +2552,8 @@ msgid ""
 "    "
 msgstr ""
 "\n"
-"        Attenzione! Stai rimuovendo tutti i membri dalla lista %(listname)"
-"s!\n"
+"        Attenzione! Stai rimuovendo tutti i membri dalla lista "
+"%(listname)s!\n"
 "    "
 
 #: templates/postorius/lists/confirm_removeall_subscribers.html:21
@@ -2839,13 +2851,13 @@ msgstr "Devi loggarti per vedere gli archivi della lista."
 #, python-format
 msgid ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archives</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archives</a>\n"
 "          "
 msgstr ""
 "\n"
-"            <a class=\"btn btn-primary\" href=\"%(hyperkitty_list_url)s"
-"\">Archivi</a>\n"
+"            <a class=\"btn btn-primary\" "
+"href=\"%(hyperkitty_list_url)s\">Archivi</a>\n"
 "          "
 
 #: templates/postorius/lists/summary.html:47
@@ -2887,16 +2899,16 @@ msgid ""
 "\n"
 "                To subscribe you can send an email with 'subscribe' in the "
 "subject to\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">"
-"%(address)s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                or use the form below:\n"
 "            "
 msgstr ""
 "\n"
 "                Per iscriverti puoi mandare una mail con 'subscribe' nel "
 "subject a\n"
-"                <a href=\"mailto:%(address)s?subject=Subscribe\">%(address)"
-"s</a>\n"
+"                <a href=\"mailto:%(address)s?"
+"subject=Subscribe\">%(address)s</a>\n"
 "                o usare il form qui sotto:\n"
 "            "
 
@@ -3748,13 +3760,13 @@ msgstr "Account eliminato con successo"
 
 #~ msgid ""
 #~ "\n"
-#~ "                You can manage your subscription on <a href="
-#~ "\"%(user_list_options_url)s\">your list options page</a>\n"
+#~ "                You can manage your subscription on <a href=\"%"
+#~ "(user_list_options_url)s\">your list options page</a>\n"
 #~ "              "
 #~ msgstr ""
 #~ "\n"
-#~ "                Gestisci le iscrizioni a <a href="
-#~ "\"%(user_list_options_url)s\">pagina delle opzioni</a>\n"
+#~ "                Gestisci le iscrizioni a <a href=\"%"
+#~ "(user_list_options_url)s\">pagina delle opzioni</a>\n"
 #~ "              "
 
 #~ msgid ""
