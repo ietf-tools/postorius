@@ -2,13 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # Yaron Shahrabani <sh.yaron@gmail.com>, 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+# Yaron Shahrabani <yaron@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 01:32+0000\n"
-"PO-Revision-Date: 2026-08-14 16:47+0000\n"
-"Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
+"PO-Revision-Date: 2026-11-30 08:51+0000\n"
+"Last-Translator: Yaron Shahrabani <yaron@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/he/>\n"
 "Language: he\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -918,12 +919,6 @@ msgid "DMARC Addresses"
 msgstr "כתובות DMARC"
 
 #: forms/list_forms.py:733
-#, fuzzy
-#| msgid ""
-#| "Email addresses and regexps matching email addresses, one per line. "
-#| "Regexps begin with '^' as in '^.*@example\\.com'. DMARC mitigation action "
-#| "will apply to posts From: an address matching, case insensitevely, one of "
-#| "these addresses or patterns regardless of the From: domain's DMARC policy."
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
@@ -1709,10 +1704,8 @@ msgstr ""
 "דומות."
 
 #: forms/system.py:55
-#, fuzzy
-#| msgid "Please enter a valid email address."
 msgid "Please enter a valid email address or regular expression."
-msgstr "נא להקליד כתובת דוא״ל תקנית."
+msgstr "נא להקליד כתובת דוא״ל תקנית או ביטוי רגולרי."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
