@@ -686,6 +686,15 @@ class TestDMARCMitigationsForm(TestCase):
         form = DMARCMitigationsForm(formdata, mlist=None)
         self.assertTrue(form.is_valid())
 
+    def test_defer_to_mta(self):
+        form = DMARCMitigationsForm(
+            dict(dmarc_mitigate_action='defer_to_mta'), mlist=None
+        )
+        self.assertTrue(form.is_valid())
+        self.assertEqual(
+            form.cleaned_data['dmarc_mitigate_action'], 'defer_to_mta'
+        )
+
 
 class TestDigestSettingsForm(TestCase):
     def test_required_fields(self):
