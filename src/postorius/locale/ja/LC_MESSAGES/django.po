@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 01:32+0000\n"
-"PO-Revision-Date: 2026-11-18 17:51+0000\n"
+"PO-Revision-Date: 2026-11-30 08:51+0000\n"
 "Last-Translator: SATOH Fumiyasu <fumiyas@osstech.co.jp>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/ja/>\n"
@@ -931,23 +931,17 @@ msgid "DMARC Addresses"
 msgstr "DMARC アドレス"
 
 #: forms/list_forms.py:733
-#, fuzzy
-#| msgid ""
-#| "Email addresses and regexps matching email addresses, one per line. "
-#| "Regexps begin with '^' as in '^.*@example\\.com'. DMARC mitigation action "
-#| "will apply to posts From: an address matching, case insensitevely, one of "
-#| "these addresses or patterns regardless of the From: domain's DMARC policy."
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
 "to posts From: an address matching, case insensitively, one of these "
 "addresses or patterns regardless of the From: domain's DMARC policy."
 msgstr ""
-"メールアドレスと、メールアドレスと照合する正規表現を 1 行に 1 つずつ記載して"
-"ください。正規表現は「^.*@example\\.com」のように「^」で始めます。DMARC の緩"
-"和処理は、From: ドメインの DMARC ポリシーに関係なく、大文字・小文字を区別せず"
-"にこれらのアドレスまたはパターンに一致する From: アドレスの投稿に適用されま"
-"す。"
+"メールアドレス、またはメールアドレスと照合する正規表現を 1 行に 1 つずつ記載"
+"してください。正規表現は「^.*@example\\.com」のように「^」で始めます。DMARC "
+"の緩和処理は、From: ドメインの DMARC ポリシーに関係なく、大文字・小文字を区別"
+"せずにこれらのアドレスまたはパターンに一致する From: アドレスの投稿に適用され"
+"ます。"
 
 #: forms/list_forms.py:741
 msgid "DMARC rejection notice"
@@ -1732,10 +1726,8 @@ msgstr ""
 "スと照合してブロックすることもできます。"
 
 #: forms/system.py:55
-#, fuzzy
-#| msgid "Please enter a valid email address."
 msgid "Please enter a valid email address or regular expression."
-msgstr "正しいメールアドレスを入力してください。"
+msgstr "正しいメールアドレスまたは正規表現を入力してください。"
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
