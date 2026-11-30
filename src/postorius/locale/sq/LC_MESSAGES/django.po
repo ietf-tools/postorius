@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 01:32+0000\n"
-"PO-Revision-Date: 2026-11-18 17:51+0000\n"
+"PO-Revision-Date: 2026-11-30 08:51+0000\n"
 "Last-Translator: Besnik Bleta <besnik_b@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Albanian <https://hosted.weblate.org/projects/gnu-mailman/"
 "postorius/sq/>\n"
@@ -958,12 +958,6 @@ msgid "DMARC Addresses"
 msgstr "Adresa DMARC"
 
 #: forms/list_forms.py:733
-#, fuzzy
-#| msgid ""
-#| "Email addresses and regexps matching email addresses, one per line. "
-#| "Regexps begin with '^' as in '^.*@example\\.com'. DMARC mitigation action "
-#| "will apply to posts From: an address matching, case insensitevely, one of "
-#| "these addresses or patterns regardless of the From: domain's DMARC policy."
 msgid ""
 "Email addresses and regexps matching email addresses, one per line. Regexps "
 "begin with '^' as in '^.*@example\\.com'. DMARC mitigation action will apply "
@@ -1127,7 +1121,7 @@ msgstr ""
 
 #: forms/list_forms.py:854
 msgid "First strip Reply-To"
-msgstr ""
+msgstr "Së pari hiq “Përgjigjuni-Te:”"
 
 #: forms/list_forms.py:856
 msgid ""
@@ -1188,6 +1182,35 @@ msgid ""
 "list. To support these types of mailing lists, select Explicit Reply and set "
 "the Reply-To: address option to point to the parallel list."
 msgstr ""
+"Ku drejtohet mesazhet përgjigje për listën? “Pa Rishkrim Kryesh” "
+"rekomandohet me forcë për shumicën e listave të postimeve. \n"
+"Kjo mundësi kontrollon se ç’bën Mailman-i me kryet “Përgjigjuni-Te:” në "
+"mesazhe që kalojnë nëpër këtë listë postimesh. Kur vihet si “Pa Rishkrim "
+"Kryesh”, nga Mailman-i s’shtohet ndonjë krye “Përgjigjuni-Te:”, por nëse ka "
+"të pranishëm një të tillë te mesazhi origjinal, mund të hiqet, varet nga “Së "
+"pari hiq “Përgjigjuni-Te:””. Vënia e kësaj vlere si “Përgjigjuni te Lista”, "
+"ose si cilido nga dy rregullimet për Përgjigje Shprehimisht, e bën Mailman-"
+"in të fusë në krejt mesazhet një krye specifike “Përgjigjuni-Te:”, qoftë "
+"duke shtuar, qoftë duke anashkaluar kryet te mesazhi origjinal, në varësi të "
+"“Së pari hiq “Përgjigjuni-Te:””. “Përgjigje Shprehimisht” fut vlerën e "
+"Explicit reply-to_address, “Përgjigja shkon te lista” fut adresën e postimit "
+"për në listë. Explicit Reply-to set; no Cc added is useful for announce-only "
+"lists where you want to avoid someone replying to the list address. Ka mjaft "
+"arsye për të mos futur, ose anashkaluar kryet “Përgjigjuni-Te:”. Njëra është "
+"fakti që disa postues varen nga rregullimet e tyre për “Përgjigjuni-Te:” për "
+"të dhënë adresën e tyre të vlefshme për kthim. Një tjetër është se ndryshimi "
+"i “Përgjigjuni-Te:” e bën shumë më të vështirë dërgimin e përgjigjeve "
+"private. Për një diskutim të përgjithshëm të kësaj çështjeje, shihni <a "
+"href=\"http://marc.merlins.org/netrants/reply-to-harmful.html\">`Reply-To' "
+"Munging Considered Harmful</a>. Për një mendim që s’pajtohet me të, shihni "
+"<a href=\"http://marc.merlins.org/netrants/reply-to-useful.html\">`Reply-To' "
+"Munging Considered Useful</a>. Disa lista postimesh kanë privilegje të "
+"kufizuara postimi, me një listë paralele kushtuar diskutimeve. Shembuj janë "
+"lista `patches', ose `checkin', ku ndryshime software-i postohen nga një "
+"sistem kontrolli versionesh, por diskutimi rreth ndryshimeve bëhet në një "
+"listë postimi zhvilluesish. Për të mbuluar këto lloje listash postimesh, "
+"përzgjidhni Përgjigje Shprehimisht dhe ujdisni mundësinë “Përgjigjuni-Te:” "
+"të adresës që të shpjerë te lista paralele."
 
 #: forms/list_forms.py:909
 msgid "Explicit reply-to address"
@@ -1519,6 +1542,9 @@ msgid ""
 "DMARC Mitigation (e.g., as part of the display name as in \"From: poster via "
 "list_display_name <list@example.com>\")."
 msgstr ""
+"Emri në ekran është emri i shfaqur te ndërfaqja web dhe përdoret gjithashtu "
+"në DMARC Mitigation (p.sh., si pjesë e emrit në ekran si te \"Nga: postues "
+"përmes list_display_name <list@example.com>\")."
 
 #: forms/list_forms.py:1178
 msgid "Subject prefix"
@@ -1759,10 +1785,9 @@ msgstr ""
 "rregullt për përputhje kundrejt adresash të ngjashme."
 
 #: forms/system.py:55
-#, fuzzy
-#| msgid "Please enter a valid email address."
 msgid "Please enter a valid email address or regular expression."
-msgstr "Ju lutemi, jepni një adresë email të vlefshme."
+msgstr ""
+"Ju lutemi, jepni një adresë email, ose një shprehje të rregullt të vlefshme."
 
 #: forms/user_forms.py:70
 msgid "Receive own postings"
@@ -2096,11 +2121,11 @@ msgstr "Kjo faqe ose s’ekziston, ose është shpënë diku gjetkë."
 
 #: templates/429.html:5
 msgid "Too Many Requests"
-msgstr ""
+msgstr "Shumë Kërkesa"
 
 #: templates/429.html:6
 msgid "You are making too many requests."
-msgstr ""
+msgstr "Po bëni shumë kërkesa."
 
 #: templates/500.html:18
 msgid "Server error"
@@ -2437,7 +2462,7 @@ msgstr "Kërkesë pajtimi"
 
 #: templates/postorius/index.html:106
 msgid "This list is unadvertised and hidden from non-admins."
-msgstr ""
+msgstr "Kjo listë është e pashpallur dhe e fshehur për kë s’është përgjegjës."
 
 #: templates/postorius/index.html:107
 msgid "Private list"
@@ -2588,16 +2613,18 @@ msgstr "Pranojeni"
 
 #: templates/postorius/lists/held_messages.html:31
 msgid "Accept: Deliver the selected messages to the list."
-msgstr ""
+msgstr "Pranojeni: Dërgoji te lista mesazhet e përzgjedhur."
 
 #: templates/postorius/lists/held_messages.html:34
 msgid ""
 "Reject: Discard the messages and send a rejection notice to each sender."
 msgstr ""
+"Hidhi Poshtë: Hidhi tej mesazhet dhe dërgo një njoftim hedhjeje poshtë për "
+"secilin dërgues."
 
 #: templates/postorius/lists/held_messages.html:37
 msgid "Discard: Silently delete the messages without notifying the senders."
-msgstr ""
+msgstr "Hidhi Tej: Fshi heshtazi mesazhet, pa njoftuar dërguesit."
 
 #: templates/postorius/lists/held_messages.html:40
 msgid "Click the message's subject for more options."
@@ -2650,19 +2677,21 @@ msgstr ""
 
 #: templates/postorius/lists/held_messages.html:128
 msgid "Accept: Deliver this message to the list."
-msgstr ""
+msgstr "Pranoje: Jepja listës këtë mesazh."
 
 #: templates/postorius/lists/held_messages.html:131
 msgid "Reject: Discard this message and send a rejection notice to the sender."
 msgstr ""
+"Hidhe Tej: Hidhe tej këtë mesazh dhe dërgo një njoftim hedhjeje poshtë "
+"dërguesit."
 
 #: templates/postorius/lists/held_messages.html:134
 msgid "Discard: Silently delete this message without notifying the sender."
-msgstr ""
+msgstr "Hidhe Tej: Fshije heshtazi këtë mesazh, pa njoftuar dërguesin."
 
 #: templates/postorius/lists/held_messages.html:139
 msgid "Show Source"
-msgstr ""
+msgstr "Shfaq Burimin"
 
 #: templates/postorius/lists/held_messages.html:141
 msgid "Show Headers"
