@@ -1,22 +1,22 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
-#, fuzzy
+# Ben Finney <bignose@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 01:32+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"PO-Revision-Date: 2026-11-30 08:51+0000\n"
+"Last-Translator: Ben Finney <bignose@users.noreply.hosted.weblate.org>\n"
+"Language-Team: English (Australia) <https://hosted.weblate.org/projects/gnu-"
+"mailman/postorius/en_AU/>\n"
+"Language: en_AU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: forms/domain_forms.py:34
 #, python-format
@@ -48,7 +48,7 @@ msgstr ""
 #: forms/domain_forms.py:57 templates/postorius/domain/index.html:22
 #: templates/postorius/index.html:89
 msgid "Description"
-msgstr ""
+msgstr "Description"
 
 #: forms/domain_forms.py:59 templates/postorius/domain/index.html:23
 msgid "Alias Domain"
@@ -330,7 +330,7 @@ msgstr ""
 #: forms/list_forms.py:234 templates/postorius/domain/template_delete.html:27
 #: templates/postorius/lists/template_delete.html:24
 msgid "Confirm"
-msgstr ""
+msgstr "Confirm"
 
 #: forms/list_forms.py:235
 msgid "Moderate"
@@ -519,7 +519,7 @@ msgstr ""
 
 #: forms/list_forms.py:393
 msgid "Plain text"
-msgstr ""
+msgstr "Plain text"
 
 #: forms/list_forms.py:394
 msgid "Markdown text"
@@ -1537,7 +1537,7 @@ msgstr ""
 
 #: forms/user_forms.py:268
 msgid "Verified"
-msgstr ""
+msgstr "Verified"
 
 #: forms/user_forms.py:269
 msgid "Specifies whether or not this email address is verified"
@@ -1774,31 +1774,31 @@ msgstr ""
 #: templates/postorius/base.html:34 templates/postorius/base.html:119
 #: templates/postorius/lists/summary.html:110
 msgid "Sign In"
-msgstr ""
+msgstr "Sign In"
 
 #: templates/postorius/base.html:39 templates/postorius/base.html:124
 msgid "Sign Up"
-msgstr ""
+msgstr "Sign Up"
 
 #: templates/postorius/base.html:55 templates/postorius/base.html:134
 #: templates/postorius/base.html:162
 msgid "Account"
-msgstr ""
+msgstr "Account"
 
 #: templates/postorius/base.html:59 templates/postorius/base.html:138
 #: templates/postorius/base.html:166
 msgid "Mailman settings"
-msgstr ""
+msgstr "Mailman settings"
 
 #: templates/postorius/base.html:64 templates/postorius/base.html:143
 #: templates/postorius/base.html:171
 msgid "Posting activity"
-msgstr ""
+msgstr "Posting activity"
 
 #: templates/postorius/base.html:70 templates/postorius/base.html:148
 #: templates/postorius/base.html:177
 msgid "Sign Out"
-msgstr ""
+msgstr "Sign Out"
 
 #: templates/postorius/base.html:80
 msgid "Lists"
@@ -1867,7 +1867,7 @@ msgstr ""
 #: templates/postorius/lists/template_list.html:33
 #: templates/postorius/menu/list_nav.html:103
 msgid "Delete"
-msgstr ""
+msgstr "Delete"
 
 #: templates/postorius/domain/confirm_delete.html:34
 #: templates/postorius/domain/template_delete.html:28
@@ -1890,7 +1890,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:46
 #: templates/postorius/user/manage.html:82
 msgid "Update"
-msgstr ""
+msgstr "Update"
 
 #: templates/postorius/domain/index.html:14
 msgid "Add Domain"
@@ -1915,7 +1915,7 @@ msgstr ""
 
 #: templates/postorius/domain/index.html:56
 msgid "Add"
-msgstr ""
+msgstr "Add"
 
 #: templates/postorius/domain/index.html:59
 #: templates/postorius/domain/template_add.html:6
@@ -2661,7 +2661,7 @@ msgstr ""
 #: templates/postorius/user/confirm_delete.html:22
 #: templates/postorius/user/manage.html:141
 msgid "Delete Account"
-msgstr ""
+msgstr "Delete Account"
 
 #: templates/postorius/user/confirm_delete.html:17
 msgid ""
@@ -2707,7 +2707,7 @@ msgstr ""
 #: templates/postorius/user/manage.html:60
 #: templates/postorius/user/manage.html:96
 msgid "List"
-msgstr ""
+msgstr "List"
 
 #: templates/postorius/user/manage.html:62
 #: templates/postorius/user/manage.html:98
@@ -2733,7 +2733,7 @@ msgstr ""
 
 #: templates/postorius/user/manage.html:118
 msgid "Username"
-msgstr ""
+msgstr "Username"
 
 #: templates/postorius/user/manage.html:122
 msgid "Superuser"
