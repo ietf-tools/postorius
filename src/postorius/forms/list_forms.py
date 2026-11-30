@@ -708,6 +708,10 @@ class DMARCMitigationsForm(ListSettingsForm):
             ),
             ('reject', _('Reject the message')),
             ('discard', _('Discard the message')),
+            (
+                'defer_to_mta',
+                _('Leave From: unchanged for the outgoing MTA to handle'),
+            ),
         ),
         help_text=_(
             'The action to apply to messages From: a domain publishing a '
